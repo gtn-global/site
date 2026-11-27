@@ -248,14 +248,23 @@
   ]
 }
 </script>
+<style>
+.hm-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:18px;}
+.hm-card{border:1px solid var(--rule,#e2ded5);padding:18px;background:#fff;}
+.hm-card h3{margin:0 0 4px;font-size:20px;display:inline-block;vertical-align:middle;}
+.hm-logo{width:46px;height:46px;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:var(--seal,#9a7b3f);color:#fff;font-weight:700;margin-right:12px;vertical-align:middle;}
+.hm-meta{font-size:13px;color:var(--ink-soft,#5b6470);line-height:1.6;}
+.hm-tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0;}
+.hm-tags span{border:1px solid var(--rule,#e2ded5);padding:3px 8px;font-size:12px;}
+.hm-card a{font-weight:700;text-decoration:none;}
+@media(max-width:760px){.hm-grid{grid-template-columns:1fr;}}
+</style>
 </head>
 <body>
-<div id="fileWarn" class="file-warn" hidden>Please double-click <b>start-preview.bat</b> to preview</div>
-<script>if(location.protocol==='file:'){var fw=document.getElementById('fileWarn');if(fw)fw.hidden=false;}</script>
 
 <header class="topbar">
   <div class="topbar-inner">
-    <a href="en/index.html" class="wordmark"><img src="assets/img/logo-primary.svg" alt="Gateway To New" class="logo-wordmark" fetchpriority="high"><span class="wm-text"><span class="sub">GATEWAY TO NEW</span><span class="slogan">Connecting China's Strengths with Global Opportunities</span></span></a>
+    <a href="en/index.html" class="wordmark"><img src="assets/img/logo-primary.svg" alt="Gateway To New" class="logo-wordmark" fetchpriority="high"><span class="wm-text"><span class="sub">GATEWAY TO NEW</span><span class="slogan">Connecting China with the World. Integrating Global Resources. Creating New Opportunities for Industry Collaboration.</span></span></a>
     <div class="lang-switch" aria-label="Language"><a href="index.html" hreflang="zh-CN" lang="zh-CN">CN</a><span>|</span><b aria-current="true">EN</b></div>
     <button type="button" class="nav-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span></button>
     <nav class="nav-links" id="primary-nav">
@@ -308,10 +317,10 @@
         </div>
       </div>
 
-      <div class="nav-item"><span class="nav-row"><a href="#ecosystem" class="nav-top">Ecosystem</a><button type="button" class="nav-caret" aria-expanded="false" aria-label="Expand Ecosystem submenu">▾</button></span>
+      <div class="nav-item"><span class="nav-row"><a href="#ecosystem" class="nav-top">STRATEGIC PARTNERS</a><button type="button" class="nav-caret" aria-expanded="false" aria-label="Expand Ecosystem submenu">▾</button></span>
         <div class="nav-drop">
-          <span class="drop-group">ECOSYSTEM</span>
-          <a href="en/ecosystem-index.html">Global ecosystem members</a>
+          <span class="drop-group">STRATEGIC PARTNERS</span>
+          <a href="global-network/strategic-partners/en/">Strategic partners</a>
           <a href="../05-ecosystem/news-index.html">Partner coverage</a>
         </div>
       </div>
@@ -368,10 +377,9 @@
   <div class="eyebrow">01 — WHO WE ARE</div>
   <div class="about-hero">
     <div class="about-hero-left">
-      <p class="about-bio">Gateway To New (GTN) is a Singapore-based platform for international industry collaboration and global business growth, connecting China with markets and partners around the world.</p>
-      <p class="about-bio">Built on a global membership network, GTN brings together growth-oriented companies, technology innovators, industry organisations, investors and professional service partners from China, Singapore, ASEAN and other international markets. Its areas of focus include artificial intelligence, digital technology, advanced manufacturing, clean energy, healthcare and other innovation-driven sectors.</p>
-      <p class="about-bio">Through industry insights, business exchanges, corporate visits, market matchmaking and international partnership networks, GTN connects businesses, technologies, capital, markets and industry resources across borders. GTN supports Chinese companies in expanding into Singapore, ASEAN and global markets, while helping companies from Singapore, ASEAN and around the world access opportunities in China, connect with Chinese customers, supply chains, technologies and business partners, and develop collaborations with international businesses.</p>
-      <p class="about-bio">GTN values innovation, industry relevance, market potential and a commitment to international collaboration—not revenue size alone. Its mission is to turn global connections and resources into meaningful partnerships, business opportunities and sustainable growth.</p>
+      <p class="about-bio">Gateway To New (GTN) is a Singapore-based platform connecting Chinese industries with global markets through research, business networks and cross-border partnerships.</p>
+      <p class="about-bio">We work with growth-oriented Chinese companies, typically with annual revenues of RMB 20 million to RMB 200 million, particularly in advanced manufacturing, technology and innovation-driven sectors. We collaborate with international trade organisations, industry associations, business networks, investors and local partners to exchange market intelligence, identify business opportunities and facilitate cross-border connections.</p>
+      <p class="about-bio">Through our network in China and internationally, GTN supports two-way market engagement — helping Chinese companies expand overseas while enabling international partners to explore opportunities in China and develop meaningful business collaborations.</p>
       <p class="about-bio"><strong>Connecting China with the World. Integrating Global Resources. Creating New Opportunities for Industry Collaboration.</strong></p>
     </div>
     <div class="about-hero-right">
@@ -387,7 +395,7 @@
 
 <section class="section" id="proof">
   <div class="eyebrow">02 — OUR TRACK RECORD</div>
-  <h2 class="section-title">Since 2024: Connecting China, Singapore, ASEAN and the World</h2>
+  <h2 class="section-title">Since 2012: From China to the World</h2>
   <div class="stat-line">
     <div class="stat-item"><div class="stat-num"><span class="stat-count" data-count="70">70</span><span class="stat-plus">+</span></div><div class="stat-cap">Firms researched</div></div>
     <div class="stat-item"><div class="stat-num"><span class="stat-count" data-count="20">20</span><span class="stat-plus">+</span></div><div class="stat-cap">Countries · regions</div></div>
@@ -409,6 +417,65 @@
   </section>
 
 
+<!-- ===== 新03 INDUSTRY × REGION / Industry × Region（原 01） ===== -->
+
+<section class="section" id="home">
+  <div class="eyebrow">03 — INDUSTRY × REGION</div>
+  <h1 class="headline">Should you go global — and which path? Think it through first.</h1>
+  <p class="subline">GTN gives the leadership of Chinese "little giant" manufacturers, tech firms and listed companies a going-global decision diagnosis: judge first, then act.</p>
+  <p class="hero-en">Decide first. Then go global.</p>
+
+  <div class="home-selector" id="selector">
+    <div class="selector-row">
+      <span class="selector-lead">I'm in</span>
+      <label class="selector-field">Industry
+        <select id="selIndustry" class="selector-select"><option value="">Select an industry</option></select>
+      </label>
+      <span class="selector-mid">, and want to go to</span>
+      <label class="selector-field">Region
+        <select id="selCountry" class="selector-select"><option value="">Select a region</option></select>
+      </label>
+      <button type="button" id="selGo" class="btn-submit btn-seal">Explore →</button>
+    </div>
+    <p class="selector-hint">Once selected, this cell expands its report, past visits, matched advisors, local ops center and next event.</p>
+  </div>
+
+  <div class="worldmap" id="worldMap"></div>
+  <p class="map-note"><span class="map-legend"><span class="lg-dot"></span>Countries &amp; regions with content</span>Click a red dot to view this cell. Schematic only — not a geographic or boundary reference.</p>
+
+  <p class="hot-combos">Popular going-global combinations:
+    <a href="07-research/matrix/auto-tech-europe/index.html">NEVs &amp; smart mobility × Europe</a> ·
+    <a href="07-research/matrix/new-energy-europe/index.html">Clean energy &amp; power × Europe</a> ·
+    <a href="07-research/matrix/ai-southeast-asia/index.html">AI × Southeast Asia</a> ·
+    <a href="07-research/matrix/new-energy-middle-east/index.html">Clean energy &amp; power × Middle East</a>
+  </p>
+
+  <div class="desk" id="decisionDesk" hidden>
+    <div class="desk-head">
+      <div>
+        <div class="desk-kicker">Decision desk</div>
+        <h2 class="desk-title" id="deskTitle"></h2>
+        <div class="desk-summary" id="deskSummary"></div>
+      </div>
+      <button type="button" class="desk-close" id="deskClose">Collapse ✕</button>
+    </div>
+    <div class="desk-grid">
+      <div class="desk-col desk-col--left" id="deskLeft"></div>
+      <div class="desk-col desk-col--right" id="deskRight"></div>
+    </div>
+    <div class="desk-foot" id="deskFoot"></div>
+  </div>
+
+  <div class="hero-cta">
+    <a class="btn-submit btn-seal" href="06-engage/self-test/index.html">Start the self-test (free · 3 min)</a>
+    <a class="btn-outline" href="02-projects/project/en/">I have a going-global project to discuss</a>
+  </div>
+
+
+  <div class="industry-entry" id="industryEntry"></div>
+</section>
+
+
 <!-- ===== 新04 INDUSTRY ADVISOR NETWORK / Advisors（原 07） ===== -->
 
 <section class="section" id="advisors">
@@ -417,14 +484,24 @@
   <p class="subline">30+ industry advisors from listed companies, cross-border investment and the front lines.</p>
   <div class="adv-wall" id="advWall"></div>
   <p class="adv-note">30+ advisor network; 14 public so far, more coming.</p>
-  <a class="adv-all" href="advisors-index.html">View all advisors →</a>
+  <a class="adv-all" href="global-network/advisors/en/">View all advisors →</a>
   <!-- 运营团队 -->
-  <h3 class="ops-sub-title">Local operations centers</h3>
+  <h3 class="ops-sub-title">GLOBAL OPERATIONS</h3>
   <p class="subline">For execution on the ground, trust the locals.</p>
   <div class="adv-wall" id="opsWall"></div>
-  <a class="adv-all" href="ecosystem-index.html">View all operations →</a>
+  <a class="adv-all" href="global-network/operations/en/">View all operations →</a>
 </section>
 
+
+<!-- ===== GLOBAL MEMBERS / 全球会员 ===== -->
+
+<section class="section" id="members">
+  <div class="eyebrow">GLOBAL MEMBERS</div>
+  <h2 class="section-title">Global Members</h2>
+  <p class="subline">2 public member profiles; more members are being verified.</p>
+  <div class="hm-grid" id="gnHomeMembers"></div>
+  <a class="adv-all" href="global-network/members/en/">View all members →</a>
+</section>
 
 <!-- ===== 新05 TWO-WAY GATEWAY / Two-Way Gateway（原 02） ===== -->
 
@@ -448,8 +525,8 @@
 <!-- ===== 新07 ECOSYSTEM / The GTN ecosystem（原 10） ===== -->
 
 <section id="ecosystem" class="section eco">
-  <div class="eyebrow">06 — ECOSYSTEM</div>
-  <h2 class="section-title">The GTN ecosystem</h2>
+  <div class="eyebrow">06 — STRATEGIC PARTNERS</div>
+  <h2 class="section-title">STRATEGIC PARTNERS</h2>
   <p class="subline">With our partners, we build one service network for going global and coming to China.</p>
 
   <div class="eco-honey">
@@ -478,10 +555,19 @@
         <image href="05-ecosystem/with-WTC-Singapore.webp" x="0" y="0" width="180" height="156" preserveAspectRatio="xMidYMid slice" clip-path="url(#enHex3)"/>
         <polygon class="photo-veil" points="45,0 135,0 180,78 135,156 45,156 0,78"/>
         <text class="ph-name" x="90" y="84" text-anchor="middle" font-size="13" font-weight="600">World Trade Center Singapore</text>
-      </svg>
-    </a>
+        </svg>
+        </a>
 
-    <button type="button" class="eco-hex more h-gray" aria-label="More partners">
+        <a href="05-ecosystem/news-index.html#itcc" class="eco-hex h-blue" aria-label="GTN and ITCC Chicago International Trade Club">
+        <svg viewBox="0 0 180 156" aria-hidden="true">
+        <defs><clipPath id="enHex4"><polygon points="45,0 135,0 180,78 135,156 45,156 0,78"/></clipPath></defs>
+        <image href="05-ecosystem/with-itcc.jpg" x="0" y="0" width="180" height="156" preserveAspectRatio="xMidYMid slice" clip-path="url(#enHex4)"/>
+        <polygon class="photo-veil" points="45,0 135,0 180,78 135,156 45,156 0,78"/>
+        <text class="ph-name" x="90" y="77" text-anchor="middle" font-size="11" font-weight="600"><tspan x="90" dy="0">ITCC</tspan><tspan x="90" dy="14">Chicago International Trade Club</tspan></text>
+        </svg>
+        </a>
+
+        <button type="button" class="eco-hex more h-gray" aria-label="More partners">
       <svg viewBox="0 0 110 95" aria-hidden="true">
         <polygon class="bg" points="27.5,0 82.5,0 110,47.5 82.5,95 27.5,95 0,47.5"/>
         <circle class="dt" cx="38" cy="47.5" r="3.5"/>
@@ -497,6 +583,7 @@
     <a href="https://www.hejun.com" target="_blank" rel="noopener">Hejun</a>
     <a href="https://www.wtcasg.org" target="_blank" rel="noopener">World Trade Center Singapore</a>
     <a href="https://www.uibe.edu.cn/" target="_blank" rel="noopener">University of International Business and Economics (UIBE)</a>
+    <a href="https://itcc.org/" target="_blank" rel="noopener">ITCC</a>
   </div>
   <div class="eco-links about-links">
     <strong>Related news:</strong>
@@ -713,6 +800,33 @@ document.addEventListener('DOMContentLoaded',function(){
 
 
 
+</script>
+<script src="data/global-network.js?v=2"></script>
+<script>
+(function(){
+var D=window.GTN&&(window.GTN['global-network']||window.GTN.network);if(!D)return;
+var box=document.getElementById('gnHomeMembers');if(!box)return;
+var isEn=document.documentElement.lang.indexOf('en')===0;
+var ind={},reg={},cap={};
+D.taxonomy.industries.forEach(function(x){ind[x.id]=isEn?x.en:x.cn;});
+D.taxonomy.regions.forEach(function(x){reg[x.id]=isEn?x.en:x.cn;});
+D.taxonomy.capabilities.forEach(function(x){cap[x.id]=isEn?x.en:x.cn;});
+function e(s){return String(s||'').replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function labels(ids,dict){return (ids||[]).slice(0,3).map(function(i){return e(dict[i]||i);});}
+var list=D.profiles.filter(function(p){return p.category==='GLOBAL MEMBERS'&&D.taxonomy.publicStatuses.indexOf(p.status)>=0&&p.memberType==='Corporate Member';});
+box.innerHTML=list.map(function(p){
+  var name=e(isEn&&p.en&&p.en.name?p.en.name:p.name);
+  var lead=e(isEn&&p.en&&p.en.role?p.en.role:(p.contact&&p.position?p.contact+' · '+p.position:p.role));
+  var base=e(reg[p.base]||p.base||'');
+  var inds=labels(p.industries,ind).concat(labels(p.subIndustries||[],{}));
+  var caps=labels(p.capabilities,cap);
+  var logo=p.photo?'<img class="hm-logo" src="'+e(p.photo)+'" alt="">':'<span class="hm-logo">'+e(name.charAt(0))+'</span>';
+  return '<article class="hm-card"><div>'+logo+'<h3>'+name+'</h3><p class="hm-meta">'+lead+'</p></div>'+
+    '<div class="hm-tags">'+inds.concat(caps).map(function(t){return '<span>'+t+'</span>';}).join('')+'</div>'+
+    '<p class="hm-meta">'+(isEn?'Base: ':'总部：')+base+'</p>'+
+    '<a href="'+e(p.detail||'#')+'">'+(isEn?'View Profile →':'查看档案 →')+'</a></article>';
+}).join('');
+})();
 </script>
 </body>
 </html>

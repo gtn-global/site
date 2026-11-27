@@ -239,14 +239,23 @@
   ]
 }
 </script>
+<style>
+.hm-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:18px;}
+.hm-card{border:1px solid var(--rule,#e2ded5);padding:18px;background:#fff;}
+.hm-card h3{margin:0 0 4px;font-size:20px;display:inline-block;vertical-align:middle;}
+.hm-logo{width:46px;height:46px;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:var(--seal,#9a7b3f);color:#fff;font-weight:700;margin-right:12px;vertical-align:middle;}
+.hm-meta{font-size:13px;color:var(--ink-soft,#5b6470);line-height:1.6;}
+.hm-tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0;}
+.hm-tags span{border:1px solid var(--rule,#e2ded5);padding:3px 8px;font-size:12px;}
+.hm-card a{font-weight:700;text-decoration:none;}
+@media(max-width:760px){.hm-grid{grid-template-columns:1fr;}}
+</style>
 </head>
 <body>
-<div id="fileWarn" class="file-warn" hidden>请双击 <b>start-preview.bat</b> 预览</div>
-<script>if(location.protocol==='file:'){var fw=document.getElementById('fileWarn');if(fw)fw.hidden=false;}</script>
 
 <header class="topbar">
   <div class="topbar-inner">
-    <a href="index.html" class="wordmark"><img src="assets/img/logo-primary.svg" alt="海鑫汇" class="logo-wordmark" fetchpriority="high"><span class="wm-text"><span class="sub">GATEWAY TO NEW</span><span class="slogan">汇聚中国优势，链接全球机遇</span></span></a>
+    <a href="index.html" class="wordmark"><img src="assets/img/logo-primary.svg" alt="海鑫汇" class="logo-wordmark" fetchpriority="high"><span class="wm-text"><span class="sub">GATEWAY TO NEW</span><span class="slogan">连接中国与世界，汇聚全球资源，共创产业合作新机遇。</span></span></a>
     <div class="lang-switch" aria-label="Language"><b aria-current="true">CN</b><span>|</span><a href="en/index.html" hreflang="en" lang="en">EN</a></div>
     <button type="button" class="nav-toggle" aria-label="打开导航菜单" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span></button>
     <nav class="nav-links" id="primary-nav">
@@ -299,10 +308,10 @@
         </div>
       </div>
 
-      <div class="nav-item"><span class="nav-row"><a href="#ecosystem" class="nav-top">合作生态<span class="en">ECOSYSTEM</span></a><button type="button" class="nav-caret" aria-expanded="false" aria-label="展开「合作生态」子菜单">▾</button></span>
+      <div class="nav-item"><span class="nav-row"><a href="#ecosystem" class="nav-top">战略合作伙伴<span class="en">STRATEGIC PARTNERS</span></a><button type="button" class="nav-caret" aria-expanded="false" aria-label="展开「合作生态」子菜单">▾</button></span>
         <div class="nav-drop">
-          <span class="drop-group">ECOSYSTEM</span>
-          <a href="ecosystem-index.html">全球生态成员</a>
+          <span class="drop-group">STRATEGIC PARTNERS</span>
+          <a href="global-network/strategic-partners/">战略合作伙伴</a>
           <a href="05-ecosystem/news-index.html">合作伙伴动态</a>
         </div>
       </div>
@@ -378,12 +387,12 @@
 
 <section class="section" id="proof">
   <div class="eyebrow">02 — OUR TRACK RECORD</div>
-  <h2 class="section-title">始于2024：连接中国、新加坡、东盟与全球</h2>
+  <h2 class="section-title">始于2012：从中国走向世界</h2>
   <div class="stat-line">
     <div class="stat-item"><div class="stat-num"><span class="stat-count" data-count="70">70</span><span class="stat-plus">+</span></div><div class="stat-cap">出海企业调研</div></div>
     <div class="stat-item"><div class="stat-num"><span class="stat-count" data-count="20">20</span><span class="stat-plus">+</span></div><div class="stat-cap">国家 · 地区</div></div>
     <div class="stat-item"><div class="stat-num"><span class="stat-count" data-count="1000">1000</span><span class="stat-plus">+</span></div><div class="stat-cap">人次</div></div>
-    <div class="stat-item"><div class="stat-num"><span class="stat-count" data-count="100">100</span><span class="stat-plus">+</span></div><div class="stat-cap">国际企业会员</div></div>
+    <div class="stat-item"><div class="stat-num"><span class="stat-count" data-count="30">30</span><span class="stat-plus">+</span></div><div class="stat-cap">签约顾问</div></div>
   </div>
   <div class="client-wall" id="clientWall"></div>
   <p class="lede proof-one">70+ 场活动，覆盖产业研究与对接、海鑫汇 Talk、海鑫汇全球行、全球 CEO 中国行、战略合作伙伴与生态。</p>
@@ -400,6 +409,64 @@
 </section>
 
 
+<!-- ===== 新03 INDUSTRY × REGION / 产业与区域（原 01） ===== -->
+
+<section class="section" id="home">
+  <div class="eyebrow">03 — INDUSTRY × REGION</div>
+  <h1 class="headline">产业与区域</h1>
+  <p class="subline">海鑫汇 GTN 为专精特新、科创企业和上市公司的管理层，做出海决策诊断：先判断，再行动。</p>
+  <p class="hero-en">Decide first. Then go global.</p>
+
+  <div class="home-selector" id="selector">
+    <div class="selector-row">
+      <span class="selector-lead">我做</span>
+      <label class="selector-field">产业
+        <select id="selIndustry" class="selector-select"><option value="">请选择产业</option></select>
+      </label>
+      <span class="selector-mid">，想去</span>
+      <label class="selector-field">区域
+        <select id="selCountry" class="selector-select"><option value="">请选择区域</option></select>
+      </label>
+      <button type="button" id="selGo" class="btn-submit btn-seal">查看 →</button>
+    </div>
+    <p class="selector-hint">选完直接展开这一格的报告、往期考察、对口顾问、当地运营中心和下一次活动。</p>
+  </div>
+
+  <div class="worldmap" id="worldMap"></div>
+
+  <p class="hot-combos">热门出海组合：
+    <a href="07-research/matrix/auto-tech-europe/index.html">新能源车与智慧交通 × 欧洲</a> ·
+    <a href="07-research/matrix/new-energy-europe/index.html">新能源电力电气 × 欧洲</a> ·
+    <a href="07-research/matrix/ai-southeast-asia/index.html">人工智能 × 东南亚</a> ·
+    <a href="07-research/matrix/new-energy-middle-east/index.html">新能源电力电气 × 中东</a>
+  </p>
+
+  <div class="desk" id="decisionDesk" hidden>
+    <div class="desk-head">
+      <div>
+        <div class="desk-kicker">Decision desk · 决策台</div>
+        <h2 class="desk-title" id="deskTitle"></h2>
+        <div class="desk-summary" id="deskSummary"></div>
+      </div>
+      <button type="button" class="desk-close" id="deskClose">收起 ✕</button>
+    </div>
+    <div class="desk-grid">
+      <div class="desk-col desk-col--left" id="deskLeft"></div>
+      <div class="desk-col desk-col--right" id="deskRight"></div>
+    </div>
+    <div class="desk-foot" id="deskFoot"></div>
+  </div>
+
+  <div class="hero-cta">
+    <a class="btn-submit btn-seal" href="06-engage/self-test/index.html">开始自测（免费 · 3 分钟）</a>
+    <a class="btn-outline" href="02-projects/project/index.html">我有一个出海项目，想聊聊</a>
+  </div>
+
+
+  <div class="industry-entry" id="industryEntry"></div>
+</section>
+
+
 <!-- ===== 新04 INDUSTRY ADVISOR NETWORK / 产业顾问网络（原 07） ===== -->
 
 <section class="section" id="advisors">
@@ -407,16 +474,26 @@
   <h2 class="section-title">产业顾问网络</h2>
   <p class="subline">30+ 位产业顾问，来自上市公司、跨国投资与产业一线。</p>
   <div class="adv-wall" id="advWall"></div>
-  <a class="adv-all" href="advisors-index.html">查看全部顾问 →</a><br>
+  <a class="adv-all" href="global-network/advisors/">查看全部顾问 →</a><br>
   <a class="adv-all" href="brucedong.html">董立鑫 · 主讲课程 →</a>
   <a class="adv-all" href="chenjunwen.html" style="margin-left:40px">陈俊文 · 主讲课程 →</a>
   <!-- 运营团队 -->
-  <h3 class="ops-sub-title">当地运营中心</h3>
+  <h3 class="ops-sub-title">GLOBAL OPERATIONS 全球运营</h3>
   <p class="subline">落地，交给在当地的人。</p>
   <div class="adv-wall" id="opsWall"></div>
-  <a class="adv-all" href="ecosystem-index.html">查看全部运营 →</a>
+  <a class="adv-all" href="global-network/operations/">查看全部运营 →</a>
 </section>
 
+
+<!-- ===== GLOBAL MEMBERS / 全球会员 ===== -->
+
+<section class="section" id="members">
+  <div class="eyebrow">GLOBAL MEMBERS</div>
+  <h2 class="section-title">全球会员</h2>
+  <p class="subline">已公开 2 家会员档案，更多会员资料核验中。</p>
+  <div class="hm-grid" id="gnHomeMembers"></div>
+  <a class="adv-all" href="global-network/members/">查看全部会员 →</a>
+</section>
 
 <!-- ===== 新05 TWO-WAY GATEWAY / 连接两个方向（原 02） ===== -->
 
@@ -440,8 +517,8 @@
 <!-- ===== 新07 ECOSYSTEM / 海鑫汇生态（原 10） ===== -->
 
 <section id="ecosystem" class="section eco">
-  <div class="eyebrow">06 — ECOSYSTEM</div>
-  <h2 class="section-title">海鑫汇生态</h2>
+  <div class="eyebrow">06 — STRATEGIC PARTNERS</div>
+  <h2 class="section-title">STRATEGIC PARTNERS 战略合作伙伴</h2>
   <p class="subline">携手伙伴，共建出海与来华服务网络</p>
 
   <div class="eco-honey">
@@ -828,6 +905,33 @@ document.addEventListener('DOMContentLoaded',function(){
       .then(function(j){ if(!j.ok) throw new Error(j.error||'feishu error'); if(btn){ btn.textContent='已提交，我们会联系你'; } if(ok){ ok.hidden=false; } f.dataset.busy=''; })
       .catch(function(e){ console.error(e); var cw=window.CONTACT_WECHAT; if(err){ err.textContent='提交失败，请稍后重试'+(cw?('，或加微信 '+cw):''); err.hidden=false; } if(btn){ btn.disabled=false; btn.textContent='提交登记'; } f.dataset.busy=''; });
   });
+})();
+</script>
+<script src="data/global-network.js?v=2"></script>
+<script>
+(function(){
+var D=window.GTN&&(window.GTN['global-network']||window.GTN.network);if(!D)return;
+var box=document.getElementById('gnHomeMembers');if(!box)return;
+var isEn=document.documentElement.lang.indexOf('en')===0;
+var ind={},reg={},cap={};
+D.taxonomy.industries.forEach(function(x){ind[x.id]=isEn?x.en:x.cn;});
+D.taxonomy.regions.forEach(function(x){reg[x.id]=isEn?x.en:x.cn;});
+D.taxonomy.capabilities.forEach(function(x){cap[x.id]=isEn?x.en:x.cn;});
+function e(s){return String(s||'').replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function labels(ids,dict){return (ids||[]).slice(0,3).map(function(i){return e(dict[i]||i);});}
+var list=D.profiles.filter(function(p){return p.category==='GLOBAL MEMBERS'&&D.taxonomy.publicStatuses.indexOf(p.status)>=0&&p.memberType==='Corporate Member';});
+box.innerHTML=list.map(function(p){
+  var name=e(isEn&&p.en&&p.en.name?p.en.name:p.name);
+  var lead=e(isEn&&p.en&&p.en.role?p.en.role:(p.contact&&p.position?p.contact+' · '+p.position:p.role));
+  var base=e(reg[p.base]||p.base||'');
+  var inds=labels(p.industries,ind).concat(labels(p.subIndustries||[],{}));
+  var caps=labels(p.capabilities,cap);
+  var logo=p.photo?'<img class="hm-logo" src="'+e(p.photo)+'" alt="">':'<span class="hm-logo">'+e(name.charAt(0))+'</span>';
+  return '<article class="hm-card"><div>'+logo+'<h3>'+name+'</h3><p class="hm-meta">'+lead+'</p></div>'+
+    '<div class="hm-tags">'+inds.concat(caps).map(function(t){return '<span>'+t+'</span>';}).join('')+'</div>'+
+    '<p class="hm-meta">'+(isEn?'Base: ':'总部：')+base+'</p>'+
+    '<a href="'+e(p.detail||'#')+'">'+(isEn?'View Profile →':'查看档案 →')+'</a></article>';
+}).join('');
 })();
 </script>
 </body>

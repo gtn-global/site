@@ -15,71 +15,104 @@
 <meta property="og:url" content="https://gatewaytonew.com/global-network/strategic-partners/en/">
 <meta property="og:site_name" content="Gateway To New (GTN)">
 <link rel="stylesheet" href="../../../style.css">
-<style>
-/* GTN Global Network — shared styles */
-.gn-page{--gn-ink:#1E2530;--gn-muted:#5C6672;--gn-line:#E2DED5;--gn-gold:#9A7B3F;--gn-paper:#FBF9F5;}
-.gn-page .gn-wrap{max-width:1180px;margin:0 auto;padding:0 28px;}
-.gn-page .gn-hero{padding:56px 0 30px;}
-.gn-page .gn-eyebrow{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:2px;color:var(--gn-gold);margin-bottom:14px;}
-.gn-page .gn-title{font-family:'Noto Serif SC',serif;font-size:40px;line-height:1.25;margin:0 0 12px;color:var(--gn-ink);}
-.gn-page .gn-sub{font-size:17px;color:var(--gn-muted);margin:0 0 8px;}
-.gn-page .gn-sub-en{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.5px;color:var(--gn-muted);margin:0;}
-.gn-page .gn-crumb{font-size:12px;color:var(--gn-muted);margin:22px 0 0;}
-.gn-page .gn-crumb a{color:var(--gn-muted);text-decoration:none;}
-.gn-page .gn-crumb a:hover{color:var(--gn-gold);}
-.gn-page .gn-cats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:28px 0 40px;}
-.gn-page .gn-cat{display:block;padding:24px 20px;border:1px solid var(--gn-line);background:var(--gn-paper);text-decoration:none;color:var(--gn-ink);transition:.2s;}
-.gn-page .gn-cat:hover{border-color:var(--gn-gold);transform:translateY(-2px);}
-.gn-page .gn-cat b{display:block;font-family:'IBM Plex Mono',monospace;font-size:15px;letter-spacing:1px;color:var(--gn-gold);margin-bottom:6px;}
-.gn-page .gn-cat span{font-size:13px;color:var(--gn-muted);}
-.gn-page .gn-tools{border:1px solid var(--gn-line);background:var(--gn-paper);padding:18px 20px;margin:0 0 26px;}
-.gn-page .gn-search{width:100%;padding:11px 14px;border:1px solid var(--gn-line);background:#fff;font-size:14px;margin-bottom:16px;}
-.gn-page .gn-filter-row{display:flex;flex-wrap:wrap;gap:18px;}
-.gn-page .gn-fgroup{flex:1 1 220px;min-width:180px;}
-.gn-page .gn-flabel{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:1px;color:var(--gn-gold);margin-bottom:8px;display:block;}
-.gn-page .gn-chips{display:flex;flex-wrap:wrap;gap:6px;}
-.gn-page .gn-chip{border:1px solid var(--gn-line);background:#fff;color:var(--gn-muted);font-size:12px;padding:5px 9px;cursor:pointer;font-family:inherit;}
-.gn-page .gn-chip:hover{border-color:var(--gn-gold);}
-.gn-page .gn-chip.on{background:var(--gn-gold);border-color:var(--gn-gold);color:#fff;}
-.gn-page .gn-toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px;flex-wrap:wrap;}
-.gn-page .gn-count{font-size:13px;color:var(--gn-muted);}
-.gn-page .gn-reset{border:1px solid var(--gn-line);background:#fff;color:var(--gn-muted);font-size:12px;padding:7px 12px;cursor:pointer;}
-.gn-page .gn-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;}
-.gn-page .gn-card{border:1px solid var(--gn-line);background:var(--gn-paper);padding:20px;text-decoration:none;color:var(--gn-ink);display:block;transition:.2s;}
-.gn-page .gn-card:hover{border-color:var(--gn-gold);box-shadow:0 6px 22px rgba(30,37,48,.07);transform:translateY(-2px);}
-.gn-page .gn-card-head{display:flex;gap:14px;align-items:center;margin-bottom:12px;}
-.gn-page .gn-photo{width:56px;height:56px;border-radius:50%;object-fit:cover;border:1px solid var(--gn-line);background:#eee;flex:none;}
-.gn-page .gn-card h3{font-size:16px;margin:0 0 3px;line-height:1.35;}
-.gn-page .gn-card .gn-role{font-size:12px;color:var(--gn-muted);margin:0;line-height:1.45;}
-.gn-page .gn-tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px;}
-.gn-page .gn-tag{font-size:10.5px;padding:3px 6px;background:#F1EDE4;color:#6E5A33;line-height:1.3;}
-.gn-page .gn-tag.reg{background:#E9F0F2;color:#3E616B;}
-.gn-page .gn-tag.cap{background:#ECEDEA;color:#4C5A4B;}
-.gn-page .gn-none{display:none;padding:50px 20px;text-align:center;border:1px dashed var(--gn-line);color:var(--gn-muted);font-size:15px;}
-.gn-page .gn-detail{padding:44px 0 70px;}
-.gn-page .gn-detail-head{display:flex;gap:26px;align-items:flex-start;margin-bottom:32px;flex-wrap:wrap;}
-.gn-page .gn-detail-photo{width:150px;height:150px;border-radius:50%;object-fit:cover;border:2px solid var(--gn-gold);flex:none;}
-.gn-page .gn-detail h1{font-size:32px;margin:0 0 8px;font-family:'Noto Serif SC',serif;}
-.gn-page .gn-detail .gn-sect{margin:0 0 26px;}
-.gn-page .gn-detail .gn-sect h2{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:1.5px;color:var(--gn-gold);border-bottom:1px solid var(--gn-line);padding-bottom:8px;margin:0 0 12px;}
-.gn-page .gn-detail .gn-sect p{font-size:14.5px;line-height:1.8;color:var(--gn-ink);margin:0;}
-.gn-page .gn-detail a{color:var(--gn-gold);}
-@media(max-width:900px){.gn-page .gn-cats,.gn-page .gn-grid{grid-template-columns:1fr 1fr;}}
-@media(max-width:620px){.gn-page .gn-wrap{padding:0 18px;}.gn-page .gn-title{font-size:30px;}.gn-page .gn-cats,.gn-page .gn-grid{grid-template-columns:1fr;}.gn-page .gn-detail-photo{width:100px;height:100px;}}
-
-
-</style>
+<link rel="stylesheet" href="../../../global-network/network.css">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebPage","name":"STRATEGIC PARTNERS | Global Network | GTN","description":"GTN Global Network — STRATEGIC PARTNERS: searchable profiles by industry, region and capability.","url":"https://gatewaytonew.com/global-network/strategic-partners/en/"}
 </script>
 </head>
-<body><header class="topbar"><div class="topbar-inner"><a href="../../../en/index.html" class="wordmark"><img src="../../../assets/img/logo-primary.svg" alt="GTN" class="logo-wordmark" fetchpriority="high"><span class="wm-text"><span class="sub">GATEWAY TO NEW</span></span></a><a href="../../../en/index.html" class="subpage-back">&larr; Back to home</a></div></header>
-<div class="gn-page"><div class="gn-wrap"><div class="gn-crumb"><a href="../../../en/index.html">Home</a> / Global Network / STRATEGIC PARTNERS</div></div></div>
-<section class="gn-hero"><div class="gn-wrap"><div class="gn-eyebrow">GLOBAL NETWORK / STRATEGIC PARTNERS</div><h1 class="gn-title">STRATEGIC PARTNERS</h1><p class="gn-sub">STRATEGIC PARTNERS</p><p class="gn-sub-en">Connecting Global Businesses, Industry Expertise and Opportunities.</p></div></section>
+<body class="gtn-network-page"><header class="topbar gtn-network-header">
+  <div class="topbar-inner">
+    <a href="../../../en/index.html" class="wordmark"><img src="../../../assets/img/logo-primary.svg" alt="Gateway To New" class="logo-wordmark" fetchpriority="high"><span class="wm-text"><span class="sub">GATEWAY TO NEW</span><span class="slogan">Connecting China with the World. Integrating Global Resources. Creating New Opportunities for Industry Collaboration.</span></span></a>
+    <div class="lang-switch" aria-label="Language"><a href="../../../index.html" hreflang="zh-CN" lang="zh-CN">CN</a><span>|</span><b aria-current="true">EN</b></div>
+    <button type="button" class="nav-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span></button>
+    <nav class="nav-links" id="primary-nav">
+      <div class="nav-item is-active"><span class="nav-row"><a href="../../../en/index.html" class="nav-top">Home</a></span></div>
+
+      <div class="nav-item"><span class="nav-row"><a href="../../../en/index.html#about" class="nav-top">About GTN</a><button type="button" class="nav-caret" aria-expanded="false" aria-label="Expand About GTN submenu">▾</button></span>
+        <div class="nav-drop">
+          <span class="drop-group">ABOUT GTN</span>
+          <a href="../../../en/index.html#about">Who we are</a>
+          <a href="../../../en/index.html#proof">Track record</a>
+          <a href="../../../global-network/en/">GLOBAL NETWORK</a>
+          <a href="../../../global-network/advisors/en/">ADVISORS</a>
+          <a href="../../../global-network/members/en/">GLOBAL MEMBERS</a>
+          <a href="../../../global-network/operations/en/">GLOBAL OPERATIONS</a>
+          <a href="../../../global-network/strategic-partners/en/">STRATEGIC PARTNERS</a>
+        </div>
+      </div>
+
+      <div class="nav-item"><span class="nav-row"><a href="../../../en/index.html#proof" class="nav-top">Solutions</a><button type="button" class="nav-caret" aria-expanded="false" aria-label="Expand Solutions submenu">▾</button></span>
+        <div class="nav-drop">
+          <span class="drop-group">SERVICES</span>
+          <a href="../../../06-engage/self-test/index.html">Going-global self-test</a>
+          <a href="../../../02-projects/project/en/">Discuss a project</a>
+          <a href="../../../02-projects/closed-door/index.html">Closed-door sessions</a>
+          <a href="../../../02-projects/ceo-tour/index.html">Global CEO China Tour</a>
+          <a href="../../../02-projects/global-trip/index.html">GTN Global tour</a>
+          <a href="../../../02-projects/online-connect/index.html">Online connect</a>
+        </div>
+      </div>
+
+      <div class="nav-item"><span class="nav-row"><a href="../../../02-projects/closed-door/en/" class="nav-top">Research &amp; Insights</a><button type="button" class="nav-caret" aria-expanded="false" aria-label="Expand Research and Insights submenu">▾</button></span>
+        <div class="nav-drop">
+          <span class="drop-group">RESEARCH &amp; INSIGHTS</span>
+          <a href="../../../07-research/reports/index.html">Reports</a>
+          <a href="../../../03-diagnose/ready-to-go-global/index.html">Readiness self-check</a>
+          <a href="../../../03-diagnose/first-market/index.html">Choosing a first market</a>
+          <a href="../../../03-diagnose/export-or-build/index.html">Export or build locally</a>
+          <a href="../../../03-diagnose/overseas-risks/index.html">Overseas risks</a>
+        </div>
+      </div>
+
+      <div class="nav-item"><span class="nav-row"><a href="../../../en/index.html#channels" class="nav-top">Programs &amp; Activities</a><button type="button" class="nav-caret" aria-expanded="false" aria-label="Expand Programs and Activities submenu">▾</button></span>
+        <div class="nav-drop">
+          <span class="drop-group">PROGRAMS &amp; ACTIVITIES</span>
+          <a href="../../../calendar.html">Upcoming schedule</a>
+          <a href="../../../events-index.html">Past events</a>
+          <a href="../../../02-projects/global-trip/index.html">GTN Global tour</a>
+          <a href="../../../02-projects/ceo-tour/index.html">Global CEO China Tour</a>
+          <a href="../../../02-projects/featured/index.html">Featured programs</a>
+        </div>
+      </div>
+
+      <div class="nav-item"><span class="nav-row"><a href="../../../en/index.html#ecosystem" class="nav-top">STRATEGIC PARTNERS</a><button type="button" class="nav-caret" aria-expanded="false" aria-label="Expand Ecosystem submenu">▾</button></span>
+        <div class="nav-drop">
+          <span class="drop-group">STRATEGIC PARTNERS</span>
+          <a href="../../../global-network/strategic-partners/en/">Strategic partners</a>
+          <a href="../../../../05-ecosystem/news-index.html">Partner coverage</a>
+        </div>
+      </div>
+
+      <div class="nav-item"><span class="nav-row"><a href="../../../07-research/reports/index.html" class="nav-top">Industries &amp; Markets</a><button type="button" class="nav-caret" aria-expanded="false" aria-label="Expand Industries and Markets submenu">▾</button></span>
+        <div class="nav-drop">
+          <span class="drop-group">INDUSTRIES &amp; MARKETS</span>
+          <a href="../../../02-projects/closed-door/en/">Industry × region</a>
+          <a href="../../../07-research/markets/index.html">Markets</a>
+          <a href="../../../industries/ai-industry/index.html">Artificial intelligence</a>
+          <a href="../../../industries/new-energy/index.html">New energy</a>
+          <a href="../../../industries/smart-manufacturing/index.html">SMART MANUFACTURING</a>
+          <a href="../../../industries/consumer-brands/index.html">Consumer brands</a>
+        </div>
+      </div>
+
+      <div class="nav-item"><span class="nav-row"><a href="../../../en/index.html#stage" class="nav-top">Contact</a></span></div>
+    </nav>
+  </div>
+</header>
+<div class="gn-page"><div class="gn-wrap"><div class="gn-crumb gtn-network-breadcrumb"><a href="../../../en/index.html">Home</a> / Global Network / STRATEGIC PARTNERS</div></div></div>
+<section class="gn-hero gtn-network-hero"><div class="gn-wrap"><div class="gn-eyebrow">GLOBAL NETWORK / STRATEGIC PARTNERS</div><h1 class="gn-title">STRATEGIC PARTNERS</h1><p class="gn-sub">STRATEGIC PARTNERS</p><p class="gn-sub-en">Connecting Global Businesses, Industry Expertise and Opportunities.</p></div></section>
 <div class="gn-page"><div class="gn-wrap">
-<div class="gn-tools"><input class="gn-search" id="gnSearch" type="search" placeholder="Search name, company, country, industry, capability…" aria-label="Search"><div class="gn-filter-row"><div class="gn-fgroup"><span class="gn-flabel">INDUSTRY</span><div class="gn-chips" id="gnF-industry"></div></div><div class="gn-fgroup"><span class="gn-flabel">COUNTRY / REGION</span><div class="gn-chips" id="gnF-region"></div></div><div class="gn-fgroup"><span class="gn-flabel">PARTNERSHIP CAPABILITY</span><div class="gn-chips" id="gnF-capability"></div></div></div></div>
+<div class="gn-tools gtn-network-filters"><input class="gn-search gtn-network-search" id="gnSearch" type="search" placeholder="Search name, company, country, industry, capability…" aria-label="Search"><div class="gn-filter-row"><div class="gn-fgroup"><span class="gn-flabel">INDUSTRY</span><div class="gn-chips" id="gnF-industry"></div></div><div class="gn-fgroup"><span class="gn-flabel">COUNTRY / REGION</span><div class="gn-chips" id="gnF-region"></div></div><div class="gn-fgroup"><span class="gn-flabel">PARTNERSHIP CAPABILITY</span><div class="gn-chips" id="gnF-capability"></div></div></div></div>
 <div class="gn-toolbar"><span class="gn-count" id="gnCount"></span><button type="button" class="gn-reset" id="gnReset">Reset all</button></div>
-<div class="gn-grid" id="gnGrid"></div><div class="gn-none" id="gnNone">No Results Found</div>
-</div></div><footer class="footer" data-depth="3"></footer>
+<div class="gn-grid gtn-network-grid" id="gnGrid"></div><div class="gn-none gtn-network-empty" id="gnNone" style="display:none">No matching profiles found.</div>
+</div></div><footer class="footer gtn-network-footer" data-depth="3"></footer>
 <script src="../../../script.js" defer></script>
-<script>window.GN_CAT='STRATEGIC PARTNERS';window.GN_ROOT='../../../';</script><script src="../../../data/global-network.js"></script><script src="../../../global-network/network.js"></script></body></html>
+<script>window.GN_CAT='STRATEGIC PARTNERS';window.GN_ROOT='../../../';</script><script src="../../../data/global-network.js?v=2"></script><script src="../../../global-network/network.js?v=2"></script><script>
+(function(){
+var nav=document.getElementById('primary-nav');var toggle=document.querySelector('.nav-toggle');
+if(toggle&&nav){toggle.addEventListener('click',function(){var open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',open?'true':'false');});}
+Array.prototype.forEach.call(document.querySelectorAll('.nav-caret'),function(btn){btn.addEventListener('click',function(e){e.preventDefault();var item=btn.closest('.nav-item');var drop=item?item.querySelector('.nav-drop'):null;if(!drop)return;var open=drop.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');});});
+Array.prototype.forEach.call(document.querySelectorAll('.nav-links a'),function(a){a.addEventListener('click',function(){if(nav)nav.classList.remove('open');if(toggle)toggle.setAttribute('aria-expanded','false');});});
+})();
+</script>
+</body></html>

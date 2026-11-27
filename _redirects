@@ -143,3 +143,7 @@ https://www.gatewaytonew.com/*    https://gatewaytonew.com/:splat    301
 /questions/ready-to-go-global/index.html   /03-diagnose/ready-to-go-global/index.html   301
 /matrix/*    /07-research/matrix/:splat    301
 /markets/*    /07-research/markets/:splat    301
+/advisors-index.html    /global-network/advisors/    301
+/en/advisors-index.html    /global-network/advisors/en/    301
+/ecosystem-index.html    /global-network/    301
+/en/ecosystem-index.html    /global-network/en/    301

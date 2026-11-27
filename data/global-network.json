@@ -312,6 +312,36 @@
       {
         "id": "project-execution",
         "en": "Project Execution"
+      },
+      {
+        "id": "ai-testing-assurance",
+        "en": "AI Testing & Assurance",
+        "cn": "AI 测试与保障"
+      },
+      {
+        "id": "ai-risk-assessment",
+        "en": "AI Risk Assessment",
+        "cn": "AI 风险评估"
+      },
+      {
+        "id": "technology-solutions",
+        "en": "Technology Solutions",
+        "cn": "技术解决方案"
+      },
+      {
+        "id": "digital-wellness-solutions",
+        "en": "Digital Wellness Solutions",
+        "cn": "数字健康解决方案"
+      },
+      {
+        "id": "movement-science",
+        "en": "Movement Science",
+        "cn": "运动科学"
+      },
+      {
+        "id": "wellness-programmes",
+        "en": "Wellness Programmes",
+        "cn": "健康项目"
       }
     ],
     "memberTypes": [
@@ -336,7 +366,8 @@
     ],
     "publicStatuses": [
       "Confirmed",
-      "Active"
+      "Active",
+      "Project Partner"
     ]
   },
   "profiles": [
@@ -368,7 +399,7 @@
         "name": "Wang Gaoge",
         "role": "Corporate globalization strategy advisor"
       },
-      "intro": "",
+      "intro": "专注企业管理咨询与中国企业全球化，具备企业国际化战略与出海咨询服务能力。",
       "intro_en": "Focused on management consulting and Chinese corporate globalization, with capabilities in internationalization strategy and outbound advisory.",
       "website": "",
       "linkedin": "",
@@ -403,7 +434,7 @@
         "name": "Zhao Weidong",
         "role": "Corporate restructuring & investment advisor"
       },
-      "intro": "",
+      "intro": "专注困境投资与价值创造，具备全球化投资与企业重组的实战能力。",
       "intro_en": "Focused on distressed investment and value creation, with hands-on capability in global investment and corporate restructuring.",
       "website": "",
       "linkedin": "",
@@ -438,7 +469,7 @@
         "name": "Zhang Guosheng",
         "role": "Listed-company investment head"
       },
-      "intro": "",
+      "intro": "专注制造业全球化与企业国际化，具备全球制造布局与供应链出海的实战能力。",
       "intro_en": "Focused on manufacturing globalization and corporate internationalization, with practical experience in global manufacturing footprint and supply-chain outbound.",
       "website": "",
       "linkedin": "",
@@ -473,7 +504,7 @@
         "name": "Zhang Le",
         "role": "Listed-company marketing GM"
       },
-      "intro": "",
+      "intro": "专注跨境电商增长与企业出海，具备品牌全球化与海外营销的实战能力。",
       "intro_en": "Focused on cross-border e-commerce growth and corporate outbound, with practical strength in brand globalization and overseas marketing.",
       "website": "",
       "linkedin": "",
@@ -508,7 +539,7 @@
         "name": "Tang Zhaobo",
         "role": "Listed-company board secretary"
       },
-      "intro": "",
+      "intro": "专注中国宠物品牌全球化与国际市场实践，具备宠物产业出海的实战经验。",
       "intro_en": "Focused on the globalization of Chinese pet brands and international market practice, with hands-on experience in pet-industry outbound.",
       "website": "",
       "linkedin": "",
@@ -541,7 +572,7 @@
         "name": "Tian Guo",
         "role": "Listed-company director"
       },
-      "intro": "",
+      "intro": "专注AI时代硬科技全球化，具备中国科技企业出海与全球竞争洞察能力。",
       "intro_en": "Focused on hard-tech globalization in the AI era, with insight into Chinese tech companies' outbound strategy and global competition.",
       "website": "",
       "linkedin": "",
@@ -576,7 +607,7 @@
         "name": "Zhang Chenggang",
         "role": "Industry & employment research expert"
       },
-      "intro": "",
+      "intro": "专注中国企业全球化与工业化发展路径，具备企业国际化战略洞察能力。",
       "intro_en": "Focused on Chinese corporate globalization and industrialization pathways, with insight into corporate internationalization strategy.",
       "website": "",
       "linkedin": "",
@@ -611,7 +642,7 @@
         "name": "Li Guo",
         "role": "AI industry investment advisor"
       },
-      "intro": "",
+      "intro": "专注人形机器人、世界模型与AI投融资趋势，具备AI产业与人才投资洞察能力。",
       "intro_en": "Focused on humanoid robots, world models and AI investment trends, with insight into AI industry and talent investment.",
       "website": "",
       "linkedin": "",
@@ -646,7 +677,7 @@
         "name": "Chen Jiale",
         "role": "Low-altitude economy industry advisor"
       },
-      "intro": "",
+      "intro": "专注低空经济全球化与无人机产业出海，具备低空经济国际合作洞察能力。",
       "intro_en": "Focused on low-altitude economy globalization and drone-industry outbound, with insight into low-altitude economy international cooperation.",
       "website": "",
       "linkedin": "",
@@ -681,7 +712,7 @@
         "name": "Zhang Yali",
         "role": "Wealth allocation advisor"
       },
-      "intro": "",
+      "intro": "专注全球财富配置与家族财富传承，具备跨境资产与家族办公室服务实战能力。",
       "intro_en": "Focused on global wealth allocation and family wealth succession, with practical capability in cross-border assets and family-office services.",
       "website": "",
       "linkedin": "",
@@ -718,7 +749,7 @@
         "name": "Zhang Guanghui",
         "role": "Education globalization strategy advisor"
       },
-      "intro": "",
+      "intro": "中教易尔（上海）教育科技有限公司创始人，专注教育出海中亚实践与国际教育合作，任和君商学院出海班导师，推动国际教育合作与招",
       "intro_en": "Founder of Zhongjiao Yier (Shanghai) Education Technology; focused on education globalization practice in Central Asia and international education cooperation; mentor of the H&J Business School outbound program.",
       "website": "",
       "linkedin": "",
@@ -753,7 +784,7 @@
         "name": "Zhang Guo",
         "role": "H&J Consulting engagement partner"
       },
-      "intro": "",
+      "intro": "和君咨询业务合伙人、和君电力电气事业部副总经理，专注新能源与电力电气行业的战略规划、商业模式设计与企业数字化转型。",
       "intro_en": "Engagement partner at H&J Consulting and deputy GM of its Power & Electrical business unit; focused on strategy, business-model design and digital transformation for the new-energy and power-electrical sectors.",
       "website": "",
       "linkedin": "",
@@ -788,7 +819,7 @@
         "name": "Chen Junwen (Barley)",
         "role": "Foreign-trade marketing consultant & outbound practitioner"
       },
-      "intro": "",
+      "intro": "深圳狼磨牙营销咨询有限公司创始人，拥有25年外贸行业经历、10年外贸营销咨询经验，累计走访考察31个海外国家市场，长期帮",
       "intro_en": "Founder of Shenzhen Wolf Grinding Marketing Consulting; 25 years in foreign trade and 10 years in trade-marketing consulting; has visited 31 overseas markets and helps Chinese companies with outbound marketing.",
       "website": "",
       "linkedin": "",
@@ -830,7 +861,7 @@
     {
       "id": "ops-beijing",
       "name": "刘栗铭",
-      "role": "beijing 运营中心",
+      "role": "海鑫汇 · 北京运营中心负责人",
       "photo": "member/ops-beijing/beijing.webp",
       "url": "member/ops-beijing/index.html",
       "category": "GLOBAL OPERATIONS",
@@ -860,8 +891,8 @@
     },
     {
       "id": "ops-hangzhou",
-      "name": "杭州 运营中心",
-      "role": "hangzhou 运营中心",
+      "name": "Maggie 柯梦琪",
+      "role": "海鑫汇 · 杭州运营中心负责人",
       "photo": "member/ops-hangzhou/hangzhou.webp",
       "url": "member/ops-hangzhou/index.html",
       "category": "GLOBAL OPERATIONS",
@@ -892,7 +923,7 @@
     {
       "id": "ops-japan",
       "name": "名城悠真",
-      "role": "japan 运营中心",
+      "role": "海鑫汇 · 日本运营中心负责人",
       "photo": "member/ops-japan/tokyo.webp",
       "url": "member/ops-japan/index.html",
       "category": "GLOBAL OPERATIONS",
@@ -922,8 +953,8 @@
     },
     {
       "id": "ops-kazakhstan",
-      "name": "哈萨克斯坦 运营中心",
-      "role": "kazakhstan 运营中心",
+      "name": "武群威",
+      "role": "海鑫汇 · 中亚运营中心负责人",
       "photo": "member/ops-kazakhstan/图片4.webp",
       "url": "member/ops-kazakhstan/index.html",
       "category": "GLOBAL OPERATIONS",
@@ -954,7 +985,7 @@
     {
       "id": "ops-mena",
       "name": "孙圆儿",
-      "role": "mena 运营中心",
+      "role": "海鑫汇 · 中东运营中心负责人",
       "photo": "member/ops-mena/sun-yuaner.webp",
       "url": "member/ops-mena/index.html",
       "category": "GLOBAL OPERATIONS",
@@ -985,7 +1016,7 @@
     {
       "id": "ops-ningbo",
       "name": "Andy 张东裕",
-      "role": "ningbo 运营中心",
+      "role": "海鑫汇 · 宁波运营中心负责人",
       "photo": "member/ops-ningbo/ningbo.webp",
       "url": "member/ops-ningbo/index.html",
       "category": "GLOBAL OPERATIONS",
@@ -1015,8 +1046,8 @@
     },
     {
       "id": "ops-pakistan",
-      "name": "吕小明",
-      "role": "pakistan 运营中心",
+      "name": "吕晓明",
+      "role": "海鑫汇 · 巴基斯坦运营中心负责人",
       "photo": "member/ops-pakistan/吕晓明.webp",
       "url": "member/ops-pakistan/index.html",
       "category": "GLOBAL OPERATIONS",
@@ -1047,7 +1078,7 @@
     {
       "id": "ops-shenzhen",
       "name": "李妮芳",
-      "role": "shenzhen 运营中心",
+      "role": "海鑫汇 · 深圳运营中心负责人",
       "photo": "member/ops-shenzhen/linifang.png",
       "url": "member/ops-shenzhen/index.html",
       "category": "GLOBAL OPERATIONS",
@@ -1077,8 +1108,8 @@
     },
     {
       "id": "ops-singapore",
-      "name": "蔡慧敏",
-      "role": "singapore 运营中心",
+      "name": "Claudia 蔡慧敏",
+      "role": "海鑫汇 · 新加坡运营中心负责人",
       "photo": "member/ops-singapore/singapore.webp",
       "url": "member/ops-singapore/index.html",
       "category": "GLOBAL OPERATIONS",
@@ -1109,7 +1140,7 @@
     {
       "id": "ops-suzhou",
       "name": "于溪东",
-      "role": "suzhou 运营中心",
+      "role": "海鑫汇 · 苏州运营中心负责人",
       "photo": "member/ops-suzhou/suzhou.webp",
       "url": "member/ops-suzhou/index.html",
       "category": "GLOBAL OPERATIONS",
@@ -1140,7 +1171,7 @@
     {
       "id": "chi-wenjie",
       "name": "Helen 迟文劼",
-      "role": "chi-wenjie 运营中心",
+      "role": "海鑫汇 · 运营中心主任兼 CMO",
       "photo": "member/chi-wenjie/secretary-general.webp",
       "url": "member/chi-wenjie/index.html",
       "category": "GLOBAL OPERATIONS",
@@ -1171,7 +1202,7 @@
     {
       "id": "ops-us",
       "name": "刘昀",
-      "role": "us 运营中心",
+      "role": "海鑫汇 · 联合创始人 / 美国运营中心负责人",
       "photo": "member/ops-us/yun-liu.jpg",
       "url": "member/ops-us/index.html",
       "category": "GLOBAL OPERATIONS",
@@ -1202,7 +1233,7 @@
     {
       "id": "aidx-tech",
       "name": "AIDX Tech",
-      "role": "Dr. Jia · CEO",
+      "role": "Dr. Yifan Jia · Founder & CEO",
       "category": "GLOBAL MEMBERS",
       "memberType": "Corporate Member",
       "status": "Confirmed",
@@ -1215,27 +1246,26 @@
         "ai-digital"
       ],
       "capabilities": [
-        "founder-ceo",
-        "ai-solutions",
-        "technology-provider",
-        "business-development"
+        "ai-testing-assurance",
+        "ai-risk-assessment",
+        "technology-solutions"
       ],
-      "contact": "Dr. Jia",
-      "position": "CEO",
+      "contact": "Dr. Yifan Jia",
+      "position": "Founder & CEO",
       "photo": "",
       "url": "",
       "en": {
         "name": "AIDX Tech",
-        "role": "Dr. Jia · CEO"
+        "role": "Dr. Yifan Jia · Founder & CEO"
       },
-      "intro": "",
-      "intro_en": "",
+      "intro": "AIDX Tech 是一家总部位于新加坡的 AI 技术公司，聚焦 AI Security、AI Governance 与 AI Testing & Assurance。",
+      "intro_en": "AIDX Tech is a Singapore-based AI technology company focused on AI Security, AI Governance and AI Testing & Assurance.",
       "website": "",
       "linkedin": "",
       "updated": "2026-11-27",
       "subIndustries": [
         "AI Security",
-        "Trustworthy AI"
+        "AI Governance"
       ],
       "regionNotes": {
         "base": "Singapore",
@@ -1248,7 +1278,7 @@
     {
       "id": "bodynetic",
       "name": "Bodynetic",
-      "role": "Emile Dumont · Founder & CEO",
+      "role": "Emile Dumont · Co-Founder & CEO",
       "category": "GLOBAL MEMBERS",
       "memberType": "Corporate Member",
       "status": "Confirmed",
@@ -1261,24 +1291,26 @@
         "healthcare"
       ],
       "capabilities": [
-        "founder-ceo",
-        "research-innovation",
+        "digital-wellness-solutions",
+        "movement-science",
+        "wellness-programmes",
         "business-development"
       ],
       "contact": "Emile Dumont",
-      "position": "Founder & CEO",
+      "position": "Co-Founder & CEO",
       "photo": "",
       "url": "",
       "en": {
         "name": "Bodynetic",
-        "role": "Emile Dumont · Founder & CEO"
+        "role": "Emile Dumont · Co-Founder & CEO"
       },
-      "intro": "",
-      "intro_en": "",
+      "intro": "Bodynetic 是一家总部位于新加坡的健康科技公司，聚焦 Healthcare & Wellness、HealthTech 与 Digital Wellness。",
+      "intro_en": "Bodynetic is a Singapore-based health technology company focused on Healthcare & Wellness, HealthTech and Digital Wellness.",
       "website": "",
       "linkedin": "",
       "updated": "2026-11-27",
       "subIndustries": [
+        "Healthcare & Wellness",
         "HealthTech",
         "Digital Wellness"
       ],
@@ -1492,7 +1524,7 @@
       "short": "Hejun",
       "category": "STRATEGIC PARTNERS",
       "memberType": "Project Partner",
-      "status": "Pending Verification",
+      "status": "Project Partner",
       "base": "china",
       "coverage": [],
       "interest": [],
@@ -1510,11 +1542,12 @@
         "name": "Hejun Group / Hejun Consulting",
         "short": "Hejun"
       },
-      "intro": "",
-      "intro_en": "",
+      "intro": "和君集团 / 和君咨询与海鑫汇保持项目合作，相关报道见原始介绍。",
+      "intro_en": "Hejun Group / Hejun Consulting works with GTN on project cooperation. See the original coverage for details.",
       "website": "",
       "linkedin": "",
-      "updated": "2026-11-27"
+      "updated": "2026-11-27",
+      "detail": "global-network/strategic-partners/hejun/"
     },
     {
       "id": "wtc-singapore",
@@ -1522,7 +1555,7 @@
       "short": "WTC Singapore",
       "category": "STRATEGIC PARTNERS",
       "memberType": "Project Partner",
-      "status": "Pending Verification",
+      "status": "Project Partner",
       "base": "singapore",
       "coverage": [],
       "interest": [],
@@ -1539,11 +1572,12 @@
         "name": "World Trade Center Singapore",
         "short": "WTC Singapore"
       },
-      "intro": "",
-      "intro_en": "",
+      "intro": "World Trade Center Singapore 与海鑫汇保持项目合作，相关报道见原始介绍。",
+      "intro_en": "World Trade Center Singapore works with GTN on project cooperation. See the original coverage for details.",
       "website": "",
       "linkedin": "",
-      "updated": "2026-11-27"
+      "updated": "2026-11-27",
+      "detail": "global-network/strategic-partners/wtc-singapore/"
     },
     {
       "id": "uibe",
@@ -1551,7 +1585,7 @@
       "short": "UIBE",
       "category": "STRATEGIC PARTNERS",
       "memberType": "Project Partner",
-      "status": "Pending Verification",
+      "status": "Project Partner",
       "base": "china",
       "coverage": [],
       "interest": [],
@@ -1569,11 +1603,12 @@
         "name": "University of International Business and Economics",
         "short": "UIBE"
       },
-      "intro": "",
-      "intro_en": "",
+      "intro": "对外经济贸易大学与海鑫汇保持教育与研究合作，相关报道见原始介绍。",
+      "intro_en": "University of International Business and Economics works with GTN on education and research cooperation. See the original coverage for details.",
       "website": "",
       "linkedin": "",
-      "updated": "2026-11-27"
+      "updated": "2026-11-27",
+      "detail": "global-network/strategic-partners/uibe/"
     }
   ]
 }
