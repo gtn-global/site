@@ -312,36 +312,6 @@
       {
         "id": "project-execution",
         "en": "Project Execution"
-      },
-      {
-        "id": "ai-testing-assurance",
-        "en": "AI Testing & Assurance",
-        "cn": "AI 测试与保障"
-      },
-      {
-        "id": "ai-risk-assessment",
-        "en": "AI Risk Assessment",
-        "cn": "AI 风险评估"
-      },
-      {
-        "id": "technology-solutions",
-        "en": "Technology Solutions",
-        "cn": "技术解决方案"
-      },
-      {
-        "id": "digital-wellness-solutions",
-        "en": "Digital Wellness Solutions",
-        "cn": "数字健康解决方案"
-      },
-      {
-        "id": "movement-science",
-        "en": "Movement Science",
-        "cn": "运动科学"
-      },
-      {
-        "id": "wellness-programmes",
-        "en": "Wellness Programmes",
-        "cn": "健康项目"
       }
     ],
     "memberTypes": [
@@ -1239,17 +1209,11 @@
       "status": "Confirmed",
       "base": "singapore",
       "coverage": [],
-      "interest": [
-        "china"
-      ],
+      "interest": [],
       "industries": [
         "ai-digital"
       ],
-      "capabilities": [
-        "ai-testing-assurance",
-        "ai-risk-assessment",
-        "technology-solutions"
-      ],
+      "capabilities": [],
       "contact": "Dr. Yifan Jia",
       "position": "Founder & CEO",
       "photo": "",
@@ -1258,69 +1222,85 @@
         "name": "AIDX Tech",
         "role": "Dr. Yifan Jia · Founder & CEO"
       },
-      "intro": "AIDX Tech 是一家总部位于新加坡的 AI 技术公司，聚焦 AI Security、AI Governance 与 AI Testing & Assurance。",
-      "intro_en": "AIDX Tech is a Singapore-based AI technology company focused on AI Security, AI Governance and AI Testing & Assurance.",
-      "website": "",
+      "intro": "Turning AI governance into measurable assurance through independent third-party technical testing and monitoring of AI risks.",
+      "intro_en": "Turning AI governance into measurable assurance through independent third-party technical testing and monitoring of AI risks.",
+      "website": "https://aidxtech.com/",
       "linkedin": "",
       "updated": "2026-11-27",
-      "subIndustries": [
-        "AI Security",
-        "AI Governance"
-      ],
+      "subIndustries": [],
       "regionNotes": {
-        "base": "Singapore",
-        "interest": [
-          "China"
-        ]
+        "base": "Singapore"
       },
-      "detail": "global-network/members/aidx-tech/"
+      "detail": "global-network/members/aidx-tech/",
+      "verification": {
+        "confirmed": [
+          "company",
+          "website",
+          "base",
+          "industry",
+          "contact",
+          "position"
+        ],
+        "pending": [
+          "sub-industries",
+          "resource capabilities",
+          "market coverage",
+          "business description"
+        ]
+      }
     },
     {
       "id": "bodynetic",
       "name": "Bodynetic",
-      "role": "Emile Dumont · Co-Founder & CEO",
+      "role": "Emile Dumont · Founder & Director",
       "category": "GLOBAL MEMBERS",
       "memberType": "Corporate Member",
       "status": "Confirmed",
       "base": "singapore",
       "coverage": [],
-      "interest": [
-        "china"
-      ],
+      "interest": [],
       "industries": [
         "healthcare"
       ],
-      "capabilities": [
-        "digital-wellness-solutions",
-        "movement-science",
-        "wellness-programmes",
-        "business-development"
-      ],
+      "capabilities": [],
       "contact": "Emile Dumont",
-      "position": "Co-Founder & CEO",
+      "position": "Founder & Director",
       "photo": "",
       "url": "",
       "en": {
         "name": "Bodynetic",
-        "role": "Emile Dumont · Co-Founder & CEO"
+        "role": "Emile Dumont · Founder & Director"
       },
-      "intro": "Bodynetic 是一家总部位于新加坡的健康科技公司，聚焦 Healthcare & Wellness、HealthTech 与 Digital Wellness。",
-      "intro_en": "Bodynetic is a Singapore-based health technology company focused on Healthcare & Wellness, HealthTech and Digital Wellness.",
-      "website": "",
+      "intro": "EMPOWER WELLNESS, TRANSFORM LIVES. EXPERIENCE LIMITLESS FITNESS AND WELLNESS POSSIBILITIES TAILORED TO YOUR GOALS.",
+      "intro_en": "EMPOWER WELLNESS, TRANSFORM LIVES. EXPERIENCE LIMITLESS FITNESS AND WELLNESS POSSIBILITIES TAILORED TO YOUR GOALS.",
+      "website": "https://bodynetic.com/",
       "linkedin": "",
       "updated": "2026-11-27",
-      "subIndustries": [
-        "Healthcare & Wellness",
-        "HealthTech",
-        "Digital Wellness"
-      ],
+      "subIndustries": [],
       "regionNotes": {
-        "base": "Singapore",
-        "interest": [
-          "China"
+        "base": "Singapore"
+      },
+      "detail": "global-network/members/bodynetic/",
+      "operatingEntity": "The Posture Lab Pte. Ltd.",
+      "verification": {
+        "confirmed": [
+          "brand",
+          "operating entity",
+          "website",
+          "base",
+          "industry",
+          "contact"
+        ],
+        "pending": [
+          "final position confirmation",
+          "sub-industries",
+          "resource capabilities",
+          "market coverage",
+          "business description"
         ]
       },
-      "detail": "global-network/members/bodynetic/"
+      "positionNote": "Per public information; pending final confirmation by the individual.",
+      "positionNoteCn": "公开资料所示，待本人最终确认"
     },
     {
       "id": "dada-consultants",

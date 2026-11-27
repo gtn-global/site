@@ -244,6 +244,7 @@
 .hm-card{border:1px solid var(--rule,#e2ded5);padding:18px;background:#fff;}
 .hm-card h3{margin:0 0 4px;font-size:20px;display:inline-block;vertical-align:middle;}
 .hm-logo{width:46px;height:46px;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:var(--seal,#9a7b3f);color:#fff;font-weight:700;margin-right:12px;vertical-align:middle;}
+.hm-logo-text{width:auto;height:auto;min-height:30px;border-radius:4px;padding:4px 10px;font-size:12px;}
 .hm-meta{font-size:13px;color:var(--ink-soft,#5b6470);line-height:1.6;}
 .hm-tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0;}
 .hm-tags span{border:1px solid var(--rule,#e2ded5);padding:3px 8px;font-size:12px;}
@@ -926,7 +927,7 @@ box.innerHTML=list.map(function(p){
   var base=e(reg[p.base]||p.base||'');
   var inds=labels(p.industries,ind).concat(labels(p.subIndustries||[],{}));
   var caps=labels(p.capabilities,cap);
-  var logo=p.photo?'<img class="hm-logo" src="'+e(p.photo)+'" alt="">':'<span class="hm-logo">'+e(name.charAt(0))+'</span>';
+  var logo=p.photo?'<img class="hm-logo" src="'+e(p.photo)+'" alt="">':'';
   return '<article class="hm-card"><div>'+logo+'<h3>'+name+'</h3><p class="hm-meta">'+lead+'</p></div>'+
     '<div class="hm-tags">'+inds.concat(caps).map(function(t){return '<span>'+t+'</span>';}).join('')+'</div>'+
     '<p class="hm-meta">'+(isEn?'Base: ':'总部：')+base+'</p>'+

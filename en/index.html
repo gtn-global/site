@@ -253,6 +253,7 @@
 .hm-card{border:1px solid var(--rule,#e2ded5);padding:18px;background:#fff;}
 .hm-card h3{margin:0 0 4px;font-size:20px;display:inline-block;vertical-align:middle;}
 .hm-logo{width:46px;height:46px;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:var(--seal,#9a7b3f);color:#fff;font-weight:700;margin-right:12px;vertical-align:middle;}
+.hm-logo-text{width:auto;height:auto;min-height:30px;border-radius:4px;padding:4px 10px;font-size:12px;}
 .hm-meta{font-size:13px;color:var(--ink-soft,#5b6470);line-height:1.6;}
 .hm-tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0;}
 .hm-tags span{border:1px solid var(--rule,#e2ded5);padding:3px 8px;font-size:12px;}
@@ -377,9 +378,10 @@
   <div class="eyebrow">01 — WHO WE ARE</div>
   <div class="about-hero">
     <div class="about-hero-left">
-      <p class="about-bio">Gateway To New (GTN) is a Singapore-based platform connecting Chinese industries with global markets through research, business networks and cross-border partnerships.</p>
-      <p class="about-bio">We work with growth-oriented Chinese companies, typically with annual revenues of RMB 20 million to RMB 200 million, particularly in advanced manufacturing, technology and innovation-driven sectors. We collaborate with international trade organisations, industry associations, business networks, investors and local partners to exchange market intelligence, identify business opportunities and facilitate cross-border connections.</p>
-      <p class="about-bio">Through our network in China and internationally, GTN supports two-way market engagement — helping Chinese companies expand overseas while enabling international partners to explore opportunities in China and develop meaningful business collaborations.</p>
+      <p class="about-bio">Gateway To New (GTN) is a Singapore-based platform for international industry collaboration and global business growth, connecting China with markets and partners around the world.</p>
+      <p class="about-bio">Built on a global membership network, GTN brings together growth-oriented companies, technology innovators, industry organisations, investors and professional service partners from China, Singapore, ASEAN and other international markets, with a focus on artificial intelligence, digital technology, advanced manufacturing, new energy, healthcare and other innovation-driven sectors.</p>
+      <p class="about-bio">Through industry research, business exchanges, corporate visits, market matchmaking and international partnership networks, GTN connects businesses, technologies, capital, markets and industry resources across borders. It supports Chinese companies in expanding into Singapore, ASEAN and global markets, while helping companies from Singapore, ASEAN and around the world access opportunities in China, connect with Chinese customers, supply chains, technologies and business partners, and develop collaborations with international businesses.</p>
+      <p class="about-bio">GTN values innovation, industry relevance, market potential and a commitment to international collaboration — not revenue scale alone. Its mission is to turn global connections and resources into meaningful partnerships, business opportunities and sustainable growth.</p>
       <p class="about-bio"><strong>Connecting China with the World. Integrating Global Resources. Creating New Opportunities for Industry Collaboration.</strong></p>
     </div>
     <div class="about-hero-right">
@@ -820,7 +822,7 @@ box.innerHTML=list.map(function(p){
   var base=e(reg[p.base]||p.base||'');
   var inds=labels(p.industries,ind).concat(labels(p.subIndustries||[],{}));
   var caps=labels(p.capabilities,cap);
-  var logo=p.photo?'<img class="hm-logo" src="'+e(p.photo)+'" alt="">':'<span class="hm-logo">'+e(name.charAt(0))+'</span>';
+  var logo=p.photo?'<img class="hm-logo" src="'+e(p.photo)+'" alt="">':'';
   return '<article class="hm-card"><div>'+logo+'<h3>'+name+'</h3><p class="hm-meta">'+lead+'</p></div>'+
     '<div class="hm-tags">'+inds.concat(caps).map(function(t){return '<span>'+t+'</span>';}).join('')+'</div>'+
     '<p class="hm-meta">'+(isEn?'Base: ':'总部：')+base+'</p>'+
