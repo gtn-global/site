@@ -291,16 +291,16 @@ syncEventBreakdown();
 
 // ---- 统一 footer：内容只在这里定义一次，所有页面（含三级页）共用 ----
 const FOOTER_LINKS = [
-  { label: '产业出海研究报告', href: '07-research/reports/index.html' },
+  { label: '产业出海研究报告', href: 'research/reports/index.html' },
   { label: '出海日程', href: 'calendar.html' },
 
-  { label: '全球 CEO 中国行', href: '02-projects/ceo-tour/' },
-  { label: '常见问题', href: '01-about/faq/index.html' },
+  { label: '全球 CEO 中国行', href: 'programs/ceo-tour/' },
+  { label: '常见问题', href: 'about/faq/index.html' },
   { label: '专家顾问', href: 'advisors-index.html' },
-  { label: '战略合作伙伴与生态', href: '02-projects/partners/' },
+  { label: '战略合作伙伴与生态', href: 'programs/partners/' },
   { label: '全球生态', href: 'ecosystem-index.html' },
   { label: '出海调研', href: 'events-index.html' },
-  { label: '新闻报道', href: '05-ecosystem/news-index.html' }
+  { label: '新闻报道', href: 'partners/news-index.html' }
 ];
 
 function renderFooter(){
@@ -318,7 +318,7 @@ function renderFooter(){
   if(social.linkedin) extra += (extra ? '　' : '') + '领英：' + social.linkedin;
   const socialHtml = extra ? '<div class="footer-social">' + extra + '</div>' : '';
   root.innerHTML =
-    '<div class="footer-cta"><a class="btn-submit btn-seal" href="' + (document.documentElement.lang === 'en' ? prefix + '02-projects/project/en/' : prefix + '02-projects/project/index.html') + '">' + (document.documentElement.lang === 'en' ? 'Submit a project' : '提交出海项目') + '</a></div>' +
+    '<div class="footer-cta"><a class="btn-submit btn-seal" href="' + (document.documentElement.lang === 'en' ? prefix + 'programs/project/en/' : prefix + 'programs/project/index.html') + '">' + (document.documentElement.lang === 'en' ? 'Submit a project' : '提交出海项目') + '</a></div>' +
     '<div class="footer-brand">海鑫汇 Gateway To New（GTN）　gatewaytonew.com</div>' +
     '<nav class="footer-links">' + linksHtml + ' · <a href="' + prefix + 'privacy.html">隐私政策</a></nav>' +
     '<div class="footer-clock"><div class="desk-clock"></div></div>' +

@@ -76,6 +76,67 @@
 <body><header class="topbar"><div class="topbar-inner"><a href="../../en/index.html" class="wordmark"><img src="../../assets/img/logo-primary.svg" alt="GTN" class="logo-wordmark" fetchpriority="high"><span class="wm-text"><span class="sub">GATEWAY TO NEW</span></span></a><a href="../../en/index.html" class="subpage-back">&larr; Back to home</a></div></header>
 <div class="gn-page"><div class="gn-wrap"><div class="gn-crumb"><a href="../../en/index.html">Home</a> / Global Network</div></div></div>
 <section class="gn-hero"><div class="gn-wrap"><div class="gn-eyebrow">GLOBAL NETWORK</div><h1 class="gn-title">GLOBAL NETWORK</h1><p class="gn-sub">Connecting Global Businesses, Industry Expertise and Opportunities.</p><p class="gn-sub-en">Connecting Global Businesses, Industry Expertise and Opportunities.</p></div></section>
-<section class="gn-wrap"><div class="gn-cats"><a class="gn-cat" href="../../global-network/advisors/"><b>ADVISORS</b><span>ADVISORS</span></a><a class="gn-cat" href="../../global-network/members/"><b>GLOBAL MEMBERS</b><span>GLOBAL MEMBERS</span></a><a class="gn-cat" href="../../global-network/operations/"><b>GLOBAL OPERATIONS</b><span>GLOBAL OPERATIONS</span></a><a class="gn-cat" href="../../global-network/strategic-partners/"><b>STRATEGIC PARTNERS</b><span>STRATEGIC PARTNERS</span></a></div></section><footer class="footer" data-depth="2"></footer>
+<section class="gn-wrap"><div class="gn-cats"><a class="gn-cat" href="../../advisors/"><b>ADVISORS</b><span>ADVISORS</span></a><a class="gn-cat" href="../../members/"><b>GLOBAL MEMBERS</b><span>GLOBAL MEMBERS</span></a><a class="gn-cat" href="../../operations/"><b>GLOBAL OPERATIONS</b><span>GLOBAL OPERATIONS</span></a><a class="gn-cat" href="../../strategic-partners/"><b>STRATEGIC PARTNERS</b><span>STRATEGIC PARTNERS</span></a></div></section>
+<section class="section" id="home">
+  <div class="eyebrow">INDUSTRY × REGION</div>
+  <h1 class="headline">Industry × Region</h1>
+  <p class="subline">Industry and region, considered together.</p>
+  <p class="hero-en">Industries and regions, mapped together.</p>
+
+  <div class="home-selector" id="selector">
+    <div class="selector-row">
+      <span class="selector-lead">I work in</span>
+      <label class="selector-field">产业
+        <select id="selIndustry" class="selector-select"><option value="">Select industry</option></select>
+      </label>
+      <span class="selector-mid">, and want to enter</span>
+      <label class="selector-field">区域
+        <select id="selCountry" class="selector-select"><option value="">Select region</option></select>
+      </label>
+      <button type="button" id="selGo" class="btn-submit btn-seal">View →</button>
+    </div>
+    <p class="selector-hint">选完直接展开这一格的报告、往期考察、对口顾问、当地运营中心和下一次活动。</p>
+  </div>
+
+  <div class="worldmap" id="worldMap"></div>
+
+  <p class="hot-combos">Popular combinations:
+    <a href="../../research/matrix/auto-tech-europe/index.html">新能源车与智慧交通 × 欧洲</a> ·
+    <a href="../../research/matrix/new-energy-europe/index.html">新能源电力电气 × 欧洲</a> ·
+    <a href="../../research/matrix/ai-southeast-asia/index.html">人工智能 × 东南亚</a> ·
+    <a href="../../research/matrix/new-energy-middle-east/index.html">新能源电力电气 × 中东</a>
+  </p>
+
+  <div class="desk" id="decisionDesk" hidden>
+    <div class="desk-head">
+      <div>
+        <div class="desk-kicker">Decision desk · 决策台</div>
+        <h2 class="desk-title" id="deskTitle"></h2>
+        <div class="desk-summary" id="deskSummary"></div>
+      </div>
+      <button type="button" class="desk-close" id="deskClose">收起 ✕</button>
+    </div>
+    <div class="desk-grid">
+      <div class="desk-col desk-col--left" id="deskLeft"></div>
+      <div class="desk-col desk-col--right" id="deskRight"></div>
+    </div>
+    <div class="desk-foot" id="deskFoot"></div>
+  </div>
+
+  <div class="hero-cta">
+    <a class="btn-submit btn-seal" href="../../join/self-test/index.html">开始自测（免费 · 3 分钟）</a>
+    <a class="btn-outline" href="../../programs/project/index.html">我有一个出海项目，想聊聊</a>
+  </div>
+
+
+  <div class="industry-entry" id="industryEntry"></div>
+<footer class="footer" data-depth="2"></footer>
 <script src="../../script.js" defer></script>
+<script src="../../data/filters.js"></script>
+<script src="../../data/products.js"></script>
+<script src="../../data/calendar.js"></script>
+<script src="../../data/index.js"></script>
+<script src="../../data/map.js"></script>
+<script src="../../data/matrix.js"></script>
+<script>document.addEventListener("DOMContentLoaded",function(){var s=document.getElementById("selIndustry"),c=document.getElementById("selCountry"),g=document.getElementById("selGo");if(s&&window.GTN&&window.GTN.filters){var f=window.GTN.filters;Object.keys(f.industries||{}).forEach(function(k){var o=document.createElement("option");o.value=k;o.textContent=f.industries[k].cn||k;s.appendChild(o);});}if(c&&window.GTN&&window.GTN.map){var m=window.GTN.map;Object.keys(m.regions||{}).forEach(function(k){var o=document.createElement("option");o.value=k;o.textContent=m.regions[k].cn||k;c.appendChild(o);});}if(g)g.addEventListener("click",function(){var a=window.GTN&&window.GTN.matrix&&window.GTN.matrix.combos||[];var hit=a.find(function(x){return (!s.value||x.industry===s.value)&&(!c.value||x.region===c.value);});if(hit&&hit.url)location.href="../"+hit.url;});});</script>
 </body></html>

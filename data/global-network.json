@@ -135,6 +135,41 @@
           "Property Investment",
           "Infrastructure"
         ]
+      },
+      {
+        "id": "low-altitude-economy",
+        "en": "Low-altitude Economy",
+        "cn": "低空经济"
+      },
+      {
+        "id": "robotics",
+        "en": "Robotics",
+        "cn": "机器人"
+      },
+      {
+        "id": "international-trade",
+        "en": "International Trade",
+        "cn": "国际贸易"
+      },
+      {
+        "id": "legal-compliance",
+        "en": "Legal & Compliance",
+        "cn": "法律合规"
+      },
+      {
+        "id": "insurance",
+        "en": "Insurance",
+        "cn": "保险"
+      },
+      {
+        "id": "building-envelope",
+        "en": "Building Envelope & Insulation",
+        "cn": "建筑外装与高性能断热窗"
+      },
+      {
+        "id": "wealth-management",
+        "en": "Wealth Management",
+        "cn": "财富管理"
       }
     ],
     "regions": [
@@ -222,6 +257,21 @@
         "id": "cameroon",
         "en": "Cameroon",
         "cn": "喀麦隆"
+      },
+      {
+        "id": "united-arab-emirates",
+        "en": "United Arab Emirates",
+        "cn": "阿联酋"
+      },
+      {
+        "id": "qatar",
+        "en": "Qatar",
+        "cn": "卡塔尔"
+      },
+      {
+        "id": "oman",
+        "en": "Oman",
+        "cn": "阿曼"
       }
     ],
     "capabilities": [
@@ -344,18 +394,21 @@
     {
       "id": "wang-gaoge",
       "name": "王高歌",
-      "role": "企业全球化战略顾问",
-      "photo": "experts/wang-gaoge/adv-02.webp",
-      "url": "experts/wang-gaoge/index.html",
+      "role": "Industry Advisor",
+      "photo": "advisors/wang-gaoge/adv-02.webp",
+      "url": "advisors/wang-gaoge/index.html",
       "industries": [
-        "mobility"
+        "smart-manufacturing",
+        "mobility",
+        "robotics",
+        "low-altitude-economy"
       ],
       "countries": [],
       "regions": [],
       "one": "专注企业管理咨询与中国企业全球化，具备企业国际化战略与出海咨询服务能力。",
       "isLead": true,
       "category": "ADVISORS",
-      "memberType": "Advisor",
+      "memberType": "Industry Advisor",
       "status": "Active",
       "base": "",
       "coverage": [],
@@ -374,14 +427,19 @@
       "website": "",
       "linkedin": "",
       "updated": "2026-11-27",
-      "detail": "global-network/advisors/wang-gaoge/"
+      "detail": "/advisors/?profile=wang-gaoge",
+      "roleTags": [
+        "Industry Advisor"
+      ],
+      "pendingFields": [],
+      "detailEn": "/advisors/en/?profile=wang-gaoge"
     },
     {
       "id": "zhao-weidong",
       "name": "赵伟栋",
-      "role": "企业重组投资顾问",
-      "photo": "experts/zhao-weidong/adv-03.webp",
-      "url": "experts/zhao-weidong/index.html",
+      "role": "Investor",
+      "photo": "advisors/zhao-weidong/adv-03.webp",
+      "url": "advisors/zhao-weidong/index.html",
       "industries": [
         "finance"
       ],
@@ -390,7 +448,7 @@
       "one": "专注困境投资与价值创造，具备全球化投资与企业重组的实战能力。",
       "isLead": true,
       "category": "ADVISORS",
-      "memberType": "Advisor",
+      "memberType": "Investor",
       "status": "Active",
       "base": "",
       "coverage": [],
@@ -409,26 +467,35 @@
       "website": "",
       "linkedin": "",
       "updated": "2026-11-27",
-      "detail": "global-network/advisors/zhao-weidong/"
+      "detail": "/advisors/?profile=zhao-weidong",
+      "roleTags": [
+        "Investor"
+      ],
+      "pendingFields": [],
+      "detailEn": "/advisors/en/?profile=zhao-weidong"
     },
     {
       "id": "zhang-guosheng",
       "name": "张国胜",
       "role": "上市公司投资负责人",
-      "photo": "experts/zhang-guosheng/adv-04.webp",
-      "url": "experts/zhang-guosheng/index.html",
+      "photo": "members/zhang-guosheng/adv-04.webp",
+      "url": "members/zhang-guosheng/index.html",
       "industries": [
-        "new-energy"
+        "smart-manufacturing"
       ],
       "countries": [],
       "regions": [],
       "one": "专注制造业全球化与企业国际化，具备全球制造布局与供应链出海的实战能力。",
       "isLead": true,
-      "category": "ADVISORS",
+      "category": "GLOBAL MEMBERS",
       "memberType": "Advisor",
       "status": "Active",
       "base": "",
-      "coverage": [],
+      "coverage": [
+        "mexico",
+        "thailand",
+        "united-states"
+      ],
       "interest": [],
       "capabilities": [
         "industry-advisory",
@@ -444,14 +511,19 @@
       "website": "",
       "linkedin": "",
       "updated": "2026-11-27",
-      "detail": "global-network/advisors/zhang-guosheng/"
+      "detail": "/members/?profile=zhang-guosheng",
+      "company": "安洁科技",
+      "contact": "张国胜",
+      "position": "董事",
+      "pendingFields": [],
+      "detailEn": "/members/en/?profile=zhang-guosheng"
     },
     {
       "id": "zhang-le",
       "name": "张乐",
       "role": "上市公司营销总经理",
-      "photo": "experts/zhang-le/adv-05.webp",
-      "url": "experts/zhang-le/index.html",
+      "photo": "members/zhang-le/adv-05.webp",
+      "url": "members/zhang-le/index.html",
       "industries": [
         "ai-digital"
       ],
@@ -459,7 +531,7 @@
       "regions": [],
       "one": "专注跨境电商增长与企业出海，具备品牌全球化与海外营销的实战能力。",
       "isLead": true,
-      "category": "ADVISORS",
+      "category": "GLOBAL MEMBERS",
       "memberType": "Advisor",
       "status": "Active",
       "base": "",
@@ -479,14 +551,24 @@
       "website": "",
       "linkedin": "",
       "updated": "2026-11-27",
-      "detail": "global-network/advisors/zhang-le/"
+      "detail": "/members/?profile=zhang-le",
+      "company": "群核科技",
+      "contact": "张乐",
+      "position": "营销总经理",
+      "pendingFields": [
+        "产业",
+        "区域",
+        "细分类别",
+        "资源能力"
+      ],
+      "detailEn": "/members/en/?profile=zhang-le"
     },
     {
       "id": "tang-zhaobo",
       "name": "唐照波",
       "role": "上市公司董事会秘书",
-      "photo": "experts/tang-zhaobo/adv-06.webp",
-      "url": "experts/tang-zhaobo/index.html",
+      "photo": "members/tang-zhaobo/adv-06.webp",
+      "url": "members/tang-zhaobo/index.html",
       "industries": [
         "consumer"
       ],
@@ -494,7 +576,7 @@
       "regions": [],
       "one": "专注中国宠物品牌全球化与国际市场实践，具备宠物产业出海的实战经验。",
       "isLead": true,
-      "category": "ADVISORS",
+      "category": "GLOBAL MEMBERS",
       "memberType": "Advisor",
       "status": "Active",
       "base": "",
@@ -514,21 +596,32 @@
       "website": "",
       "linkedin": "",
       "updated": "2026-11-27",
-      "detail": "global-network/advisors/tang-zhaobo/"
+      "detail": "/members/?profile=tang-zhaobo",
+      "company": "佩蒂股份",
+      "contact": "唐照波",
+      "position": "",
+      "pendingFields": [
+        "职务",
+        "产业",
+        "区域",
+        "细分类别",
+        "资源能力"
+      ],
+      "detailEn": "/members/en/?profile=tang-zhaobo"
     },
     {
       "id": "tian-guo",
       "name": "田果",
-      "role": "上市公司董事",
-      "photo": "experts/tian-guo/adv-07.webp",
-      "url": "experts/tian-guo/index.html",
+      "role": "Investor",
+      "photo": "advisors/tian-guo/adv-07.webp",
+      "url": "advisors/tian-guo/index.html",
       "industries": [],
       "countries": [],
       "regions": [],
       "one": "专注AI时代硬科技全球化，具备中国科技企业出海与全球竞争洞察能力。",
       "isLead": false,
       "category": "ADVISORS",
-      "memberType": "Advisor",
+      "memberType": "Investor",
       "status": "Active",
       "base": "",
       "coverage": [],
@@ -547,14 +640,19 @@
       "website": "",
       "linkedin": "",
       "updated": "2026-11-27",
-      "detail": "global-network/advisors/tian-guo/"
+      "detail": "/advisors/?profile=tian-guo",
+      "roleTags": [
+        "Investor"
+      ],
+      "pendingFields": [],
+      "detailEn": "/advisors/en/?profile=tian-guo"
     },
     {
       "id": "zhang-chenggang",
       "name": "张成刚",
-      "role": "产业与就业研究专家",
-      "photo": "experts/zhang-chenggang/adv-08.webp",
-      "url": "experts/zhang-chenggang/index.html",
+      "role": "Industry Advisor",
+      "photo": "advisors/zhang-chenggang/adv-08.webp",
+      "url": "advisors/zhang-chenggang/index.html",
       "industries": [
         "education"
       ],
@@ -563,7 +661,7 @@
       "one": "专注中国企业全球化与工业化发展路径，具备企业国际化战略洞察能力。",
       "isLead": true,
       "category": "ADVISORS",
-      "memberType": "Advisor",
+      "memberType": "Industry Advisor",
       "status": "Active",
       "base": "",
       "coverage": [],
@@ -582,23 +680,29 @@
       "website": "",
       "linkedin": "",
       "updated": "2026-11-27",
-      "detail": "global-network/advisors/zhang-chenggang/"
+      "detail": "/advisors/?profile=zhang-chenggang",
+      "roleTags": [
+        "Industry Advisor"
+      ],
+      "pendingFields": [],
+      "detailEn": "/advisors/en/?profile=zhang-chenggang"
     },
     {
       "id": "li-guo",
       "name": "李果",
-      "role": "AI产业投资顾问",
-      "photo": "experts/li-guo/adv-09.webp",
-      "url": "experts/li-guo/index.html",
+      "role": "Industry Advisor",
+      "photo": "advisors/li-guo/adv-09.webp",
+      "url": "advisors/li-guo/index.html",
       "industries": [
-        "ai-digital"
+        "ai-digital",
+        "robotics"
       ],
       "countries": [],
       "regions": [],
       "one": "专注人形机器人、世界模型与AI投融资趋势，具备AI产业与人才投资洞察能力。",
       "isLead": true,
       "category": "ADVISORS",
-      "memberType": "Advisor",
+      "memberType": "Industry Advisor",
       "status": "Active",
       "base": "",
       "coverage": [],
@@ -617,23 +721,29 @@
       "website": "",
       "linkedin": "",
       "updated": "2026-11-27",
-      "detail": "global-network/advisors/li-guo/"
+      "detail": "/advisors/?profile=li-guo",
+      "roleTags": [
+        "Industry Advisor"
+      ],
+      "pendingFields": [],
+      "detailEn": "/advisors/en/?profile=li-guo"
     },
     {
       "id": "chen-jiale",
       "name": "陈佳乐",
-      "role": "低空经济产业顾问",
-      "photo": "experts/chen-jiale/adv-10.webp",
-      "url": "experts/chen-jiale/index.html",
+      "role": "Industry Advisor",
+      "photo": "members/chen-jiale/adv-10.webp",
+      "url": "members/chen-jiale/index.html",
       "industries": [
+        "low-altitude-economy",
         "mobility"
       ],
       "countries": [],
       "regions": [],
       "one": "专注低空经济全球化与无人机产业出海，具备低空经济国际合作洞察能力。",
       "isLead": true,
-      "category": "ADVISORS",
-      "memberType": "Advisor",
+      "category": "GLOBAL MEMBERS",
+      "memberType": "Industry Advisor",
       "status": "Active",
       "base": "",
       "coverage": [],
@@ -652,23 +762,29 @@
       "website": "",
       "linkedin": "",
       "updated": "2026-11-27",
-      "detail": "global-network/advisors/chen-jiale/"
+      "detail": "/members/?profile=chen-jiale",
+      "roleTags": [
+        "Industry Advisor"
+      ],
+      "pendingFields": [],
+      "detailEn": "/members/en/?profile=chen-jiale"
     },
     {
       "id": "zhang-yali",
       "name": "张雅莉",
-      "role": "财富配置顾问",
-      "photo": "experts/zhang-yali/adv-11.webp",
-      "url": "experts/zhang-yali/index.html",
+      "role": "Investment Advisor",
+      "photo": "advisors/zhang-yali/adv-11.webp",
+      "url": "advisors/zhang-yali/index.html",
       "industries": [
-        "finance"
+        "finance",
+        "wealth-management"
       ],
       "countries": [],
       "regions": [],
       "one": "专注全球财富配置与家族财富传承，具备跨境资产与家族办公室服务实战能力。",
       "isLead": true,
       "category": "ADVISORS",
-      "memberType": "Advisor",
+      "memberType": "Investment Advisor",
       "status": "Active",
       "base": "",
       "coverage": [],
@@ -687,14 +803,19 @@
       "website": "",
       "linkedin": "",
       "updated": "2026-11-27",
-      "detail": "global-network/advisors/zhang-yali/"
+      "detail": "/advisors/?profile=zhang-yali",
+      "roleTags": [
+        "Investment Advisor"
+      ],
+      "pendingFields": [],
+      "detailEn": "/advisors/en/?profile=zhang-yali"
     },
     {
       "id": "zhang-guanghui",
       "name": "张光辉",
-      "role": "教育出海战略顾问",
-      "photo": "experts/zhang-guanghui/adv-01.webp",
-      "url": "experts/zhang-guanghui/index.html",
+      "role": "Industry Advisor",
+      "photo": "members/zhang-guanghui/adv-01.webp",
+      "url": "members/zhang-guanghui/index.html",
       "industries": [
         "education"
       ],
@@ -704,11 +825,13 @@
       "regions": [],
       "one": "中教易尔（上海）教育科技有限公司创始人，专注教育出海中亚实践与国际教育合作，任和君商学院出海班导师，推动国际教育合作与招",
       "isLead": true,
-      "category": "ADVISORS",
-      "memberType": "Advisor",
+      "category": "GLOBAL MEMBERS",
+      "memberType": "Industry Advisor",
       "status": "Active",
       "base": "kazakhstan",
-      "coverage": [],
+      "coverage": [
+        "kazakhstan"
+      ],
       "interest": [],
       "capabilities": [
         "industry-advisory",
@@ -724,14 +847,22 @@
       "website": "",
       "linkedin": "",
       "updated": "2026-11-27",
-      "detail": "global-network/advisors/zhang-guanghui/"
+      "detail": "/members/?profile=zhang-guanghui",
+      "roleTags": [
+        "Industry Advisor"
+      ],
+      "pendingFields": [],
+      "regionNotes": {
+        "coverage": "业务覆盖：哈萨克斯坦及中亚教育市场"
+      },
+      "detailEn": "/members/en/?profile=zhang-guanghui"
     },
     {
       "id": "zhang-guo",
       "name": "张果",
-      "role": "和君咨询业务合伙人",
-      "photo": "experts/zhang-guo/zhangguo.jpg",
-      "url": "experts/zhang-guo/index.html",
+      "role": "Industry Advisor",
+      "photo": "advisors/zhang-guo/zhangguo.jpg",
+      "url": "advisors/zhang-guo/index.html",
       "industries": [
         "new-energy"
       ],
@@ -740,7 +871,7 @@
       "one": "和君咨询业务合伙人、和君电力电气事业部副总经理，专注新能源与电力电气行业的战略规划、商业模式设计与企业数字化转型。",
       "isLead": true,
       "category": "ADVISORS",
-      "memberType": "Advisor",
+      "memberType": "Industry Advisor",
       "status": "Active",
       "base": "",
       "coverage": [],
@@ -759,23 +890,28 @@
       "website": "",
       "linkedin": "",
       "updated": "2026-11-27",
-      "detail": "global-network/advisors/zhang-guo/"
+      "detail": "/advisors/?profile=zhang-guo",
+      "roleTags": [
+        "Industry Advisor"
+      ],
+      "pendingFields": [],
+      "detailEn": "/advisors/en/?profile=zhang-guo"
     },
     {
       "id": "chen-junwen",
       "name": "陈俊文（大麦哥）",
-      "role": "外贸营销咨询与企业出海实践者",
-      "photo": "experts/chen-junwen/chen-junwen.webp",
-      "url": "experts/chen-junwen/index.html",
+      "role": "Industry Advisor",
+      "photo": "advisors/chen-junwen/chen-junwen.webp",
+      "url": "advisors/chen-junwen/index.html",
       "industries": [
-        "education"
+        "international-trade"
       ],
       "countries": [],
       "regions": [],
       "one": "深圳狼磨牙营销咨询有限公司创始人，拥有25年外贸行业经历、10年外贸营销咨询经验，累计走访考察31个海外国家市场，长期帮",
       "isLead": false,
       "category": "ADVISORS",
-      "memberType": "Advisor",
+      "memberType": "Industry Advisor",
       "status": "Active",
       "base": "",
       "coverage": [],
@@ -794,14 +930,19 @@
       "website": "",
       "linkedin": "",
       "updated": "2026-11-27",
-      "detail": "global-network/advisors/chen-junwen/"
+      "detail": "/advisors/?profile=chen-junwen",
+      "roleTags": [
+        "Industry Advisor"
+      ],
+      "pendingFields": [],
+      "detailEn": "/advisors/en/?profile=chen-junwen"
     },
     {
       "id": "donglixin",
       "name": "董立鑫",
-      "role": "Founder & CEO, Gateway To New (GTN)",
-      "photo": "experts/donglixin/donglixin.webp",
-      "url": "experts/donglixin/index.html",
+      "role": "Founder & CEO · Global Leadership",
+      "photo": "operations/donglixin/donglixin.webp",
+      "url": "operations/donglixin/index.html",
       "category": "GLOBAL OPERATIONS",
       "memberType": "Global Leadership",
       "status": "Active",
@@ -826,14 +967,22 @@
       "website": "",
       "linkedin": "",
       "updated": "2026-11-27",
-      "detail": "global-network/operations/donglixin/"
+      "detail": "/operations/?profile=donglixin",
+      "roleTags": [
+        "Global Leadership",
+        "Founder & CEO"
+      ],
+      "city": "",
+      "isLead": true,
+      "detailEn": "/operations/en/?profile=donglixin",
+      "pendingFields": []
     },
     {
       "id": "ops-beijing",
       "name": "刘栗铭",
-      "role": "海鑫汇 · 北京运营中心负责人",
-      "photo": "member/ops-beijing/beijing.webp",
-      "url": "member/ops-beijing/index.html",
+      "role": "运营中心负责人",
+      "photo": "operations/ops-beijing/beijing.webp",
+      "url": "operations/ops-beijing/index.html",
       "category": "GLOBAL OPERATIONS",
       "memberType": "Operations",
       "status": "Active",
@@ -857,14 +1006,20 @@
       "website": "",
       "linkedin": "",
       "updated": "2026-11-27",
-      "detail": "global-network/operations/ops-beijing/"
+      "detail": "/operations/?profile=ops-beijing",
+      "city": "北京",
+      "roleTags": [
+        "Local Operations"
+      ],
+      "detailEn": "/operations/en/?profile=ops-beijing",
+      "pendingFields": []
     },
     {
       "id": "ops-hangzhou",
       "name": "Maggie 柯梦琪",
-      "role": "海鑫汇 · 杭州运营中心负责人",
-      "photo": "member/ops-hangzhou/hangzhou.webp",
-      "url": "member/ops-hangzhou/index.html",
+      "role": "运营中心负责人",
+      "photo": "operations/ops-hangzhou/hangzhou.webp",
+      "url": "operations/ops-hangzhou/index.html",
       "category": "GLOBAL OPERATIONS",
       "memberType": "Operations",
       "status": "Active",
@@ -888,22 +1043,29 @@
       "website": "",
       "linkedin": "",
       "updated": "2026-11-27",
-      "detail": "global-network/operations/ops-hangzhou/"
+      "detail": "/operations/?profile=ops-hangzhou",
+      "city": "杭州",
+      "roleTags": [
+        "Local Operations"
+      ],
+      "detailEn": "/operations/en/?profile=ops-hangzhou",
+      "pendingFields": []
     },
     {
       "id": "ops-japan",
       "name": "名城悠真",
       "role": "海鑫汇 · 日本运营中心负责人",
-      "photo": "member/ops-japan/tokyo.webp",
-      "url": "member/ops-japan/index.html",
-      "category": "GLOBAL OPERATIONS",
+      "photo": "members/ops-japan/tokyo.webp",
+      "url": "members/ops-japan/index.html",
+      "category": "GLOBAL MEMBERS",
       "memberType": "Operations",
       "status": "Active",
       "base": "japan",
       "coverage": [],
       "interest": [],
       "industries": [
-        "trade-services"
+        "insurance",
+        "building-envelope"
       ],
       "capabilities": [
         "local-operations",
@@ -919,17 +1081,22 @@
       "website": "",
       "linkedin": "",
       "updated": "2026-11-27",
-      "detail": "global-network/operations/ops-japan/"
+      "detail": "/members/?profile=ops-japan",
+      "company": "株式会社 NSR；Atlas Alloy Technology 株式会社",
+      "contact": "名城悠真",
+      "position": "董事长兼 CEO",
+      "pendingFields": [],
+      "detailEn": "/members/en/?profile=ops-japan"
     },
     {
       "id": "ops-kazakhstan",
       "name": "武群威",
-      "role": "海鑫汇 · 中亚运营中心负责人",
-      "photo": "member/ops-kazakhstan/图片4.webp",
-      "url": "member/ops-kazakhstan/index.html",
+      "role": "运营中心负责人",
+      "photo": "operations/ops-kazakhstan/图片4.webp",
+      "url": "operations/ops-kazakhstan/index.html",
       "category": "GLOBAL OPERATIONS",
       "memberType": "Operations",
-      "status": "Active",
+      "status": "Pending Verification",
       "base": "kazakhstan",
       "coverage": [],
       "interest": [],
@@ -950,22 +1117,36 @@
       "website": "",
       "linkedin": "",
       "updated": "2026-11-27",
-      "detail": "global-network/operations/ops-kazakhstan/"
+      "detail": "/operations/?profile=ops-kazakhstan",
+      "city": "中亚",
+      "roleTags": [
+        "Local Operations"
+      ],
+      "pendingFields": [
+        "正式任职与 GTN 合作关系"
+      ],
+      "detailEn": "/operations/en/?profile=ops-kazakhstan"
     },
     {
       "id": "ops-mena",
       "name": "孙圆儿",
-      "role": "海鑫汇 · 中东运营中心负责人",
-      "photo": "member/ops-mena/sun-yuaner.webp",
-      "url": "member/ops-mena/index.html",
-      "category": "GLOBAL OPERATIONS",
-      "memberType": "Operations",
+      "role": "Industry Advisor",
+      "photo": "advisors/ops-mena/sun-yuaner.webp",
+      "url": "advisors/ops-mena/index.html",
+      "category": "ADVISORS",
+      "memberType": "Industry Advisor",
       "status": "Active",
       "base": "",
-      "coverage": [],
+      "coverage": [
+        "united-arab-emirates",
+        "saudi-arabia",
+        "qatar",
+        "oman"
+      ],
       "interest": [],
       "industries": [
-        "trade-services"
+        "legal-compliance",
+        "international-trade"
       ],
       "capabilities": [
         "local-operations",
@@ -981,14 +1162,22 @@
       "website": "",
       "linkedin": "",
       "updated": "2026-11-27",
-      "detail": "global-network/operations/ops-mena/"
+      "detail": "/advisors/?profile=ops-mena",
+      "roleTags": [
+        "Industry Advisor"
+      ],
+      "pendingFields": [],
+      "regionNotes": {
+        "coverage": "业务覆盖：阿联酋、沙特、卡塔尔、阿曼"
+      },
+      "detailEn": "/advisors/en/?profile=ops-mena"
     },
     {
       "id": "ops-ningbo",
       "name": "Andy 张东裕",
-      "role": "海鑫汇 · 宁波运营中心负责人",
-      "photo": "member/ops-ningbo/ningbo.webp",
-      "url": "member/ops-ningbo/index.html",
+      "role": "运营中心负责人",
+      "photo": "operations/ops-ningbo/ningbo.webp",
+      "url": "operations/ops-ningbo/index.html",
       "category": "GLOBAL OPERATIONS",
       "memberType": "Operations",
       "status": "Active",
@@ -1012,15 +1201,21 @@
       "website": "",
       "linkedin": "",
       "updated": "2026-11-27",
-      "detail": "global-network/operations/ops-ningbo/"
+      "detail": "/operations/?profile=ops-ningbo",
+      "city": "宁波",
+      "roleTags": [
+        "Local Operations"
+      ],
+      "detailEn": "/operations/en/?profile=ops-ningbo",
+      "pendingFields": []
     },
     {
       "id": "ops-pakistan",
       "name": "吕晓明",
       "role": "海鑫汇 · 巴基斯坦运营中心负责人",
-      "photo": "member/ops-pakistan/吕晓明.webp",
-      "url": "member/ops-pakistan/index.html",
-      "category": "GLOBAL OPERATIONS",
+      "photo": "members/ops-pakistan/吕晓明.webp",
+      "url": "members/ops-pakistan/index.html",
+      "category": "GLOBAL MEMBERS",
       "memberType": "Operations",
       "status": "Active",
       "base": "pakistan",
@@ -1043,14 +1238,23 @@
       "website": "",
       "linkedin": "",
       "updated": "2026-11-27",
-      "detail": "global-network/operations/ops-pakistan/"
+      "detail": "/members/?profile=ops-pakistan",
+      "company": "LandMall",
+      "contact": "吕晓明",
+      "position": "Founder & CEO",
+      "pendingFields": [
+        "产业方向",
+        "细分类别",
+        "资源能力"
+      ],
+      "detailEn": "/members/en/?profile=ops-pakistan"
     },
     {
       "id": "ops-shenzhen",
       "name": "李妮芳",
-      "role": "海鑫汇 · 深圳运营中心负责人",
-      "photo": "member/ops-shenzhen/linifang.png",
-      "url": "member/ops-shenzhen/index.html",
+      "role": "运营中心负责人",
+      "photo": "operations/ops-shenzhen/linifang.png",
+      "url": "operations/ops-shenzhen/index.html",
       "category": "GLOBAL OPERATIONS",
       "memberType": "Operations",
       "status": "Active",
@@ -1074,17 +1278,23 @@
       "website": "",
       "linkedin": "",
       "updated": "2026-11-27",
-      "detail": "global-network/operations/ops-shenzhen/"
+      "detail": "/operations/?profile=ops-shenzhen",
+      "city": "深圳",
+      "roleTags": [
+        "Local Operations"
+      ],
+      "detailEn": "/operations/en/?profile=ops-shenzhen",
+      "pendingFields": []
     },
     {
       "id": "ops-singapore",
       "name": "Claudia 蔡慧敏",
-      "role": "海鑫汇 · 新加坡运营中心负责人",
-      "photo": "member/ops-singapore/singapore.webp",
-      "url": "member/ops-singapore/index.html",
+      "role": "运营中心负责人",
+      "photo": "operations/ops-singapore/singapore.webp",
+      "url": "operations/ops-singapore/index.html",
       "category": "GLOBAL OPERATIONS",
       "memberType": "Operations",
-      "status": "Active",
+      "status": "Pending Verification",
       "base": "singapore",
       "coverage": [],
       "interest": [],
@@ -1105,14 +1315,22 @@
       "website": "",
       "linkedin": "",
       "updated": "2026-11-27",
-      "detail": "global-network/operations/ops-singapore/"
+      "detail": "/operations/?profile=ops-singapore",
+      "city": "新加坡",
+      "roleTags": [
+        "Local Operations"
+      ],
+      "pendingFields": [
+        "正式任职与 GTN 合作关系"
+      ],
+      "detailEn": "/operations/en/?profile=ops-singapore"
     },
     {
       "id": "ops-suzhou",
       "name": "于溪东",
-      "role": "海鑫汇 · 苏州运营中心负责人",
-      "photo": "member/ops-suzhou/suzhou.webp",
-      "url": "member/ops-suzhou/index.html",
+      "role": "运营中心负责人",
+      "photo": "operations/ops-suzhou/suzhou.webp",
+      "url": "operations/ops-suzhou/index.html",
       "category": "GLOBAL OPERATIONS",
       "memberType": "Operations",
       "status": "Active",
@@ -1136,19 +1354,28 @@
       "website": "",
       "linkedin": "",
       "updated": "2026-11-27",
-      "detail": "global-network/operations/ops-suzhou/"
+      "detail": "/operations/?profile=ops-suzhou",
+      "city": "苏州",
+      "roleTags": [
+        "Local Operations"
+      ],
+      "detailEn": "/operations/en/?profile=ops-suzhou",
+      "pendingFields": []
     },
     {
       "id": "chi-wenjie",
       "name": "Helen 迟文劼",
-      "role": "海鑫汇 · 运营中心主任兼 CMO",
-      "photo": "member/chi-wenjie/secretary-general.webp",
-      "url": "member/chi-wenjie/index.html",
-      "category": "GLOBAL OPERATIONS",
-      "memberType": "Operations",
+      "role": "Industry Advisor",
+      "photo": "advisors/chi-wenjie/secretary-general.webp",
+      "url": "advisors/chi-wenjie/index.html",
+      "category": "ADVISORS",
+      "memberType": "Industry Advisor",
       "status": "Active",
       "base": "china",
-      "coverage": [],
+      "coverage": [
+        "germany",
+        "united-kingdom"
+      ],
       "interest": [],
       "industries": [
         "trade-services"
@@ -1167,22 +1394,30 @@
       "website": "",
       "linkedin": "",
       "updated": "2026-11-27",
-      "detail": "global-network/operations/chi-wenjie/"
+      "detail": "/advisors/?profile=chi-wenjie",
+      "roleTags": [
+        "Industry Advisor"
+      ],
+      "pendingFields": [],
+      "regionNotes": {
+        "coverage": "职业经验：德国、英国相关市场"
+      },
+      "detailEn": "/advisors/en/?profile=chi-wenjie"
     },
     {
       "id": "ops-us",
-      "name": "刘昀",
+      "name": "刘昀（Tom Liu）",
       "role": "海鑫汇 · 联合创始人 / 美国运营中心负责人",
-      "photo": "member/ops-us/yun-liu.jpg",
-      "url": "member/ops-us/index.html",
-      "category": "GLOBAL OPERATIONS",
+      "photo": "members/ops-us/yun-liu.jpg",
+      "url": "members/ops-us/index.html",
+      "category": "GLOBAL MEMBERS",
       "memberType": "Operations",
       "status": "Active",
       "base": "united-states",
       "coverage": [],
       "interest": [],
       "industries": [
-        "trade-services"
+        "international-trade"
       ],
       "capabilities": [
         "local-operations",
@@ -1198,7 +1433,12 @@
       "website": "",
       "linkedin": "",
       "updated": "2026-11-27",
-      "detail": "global-network/operations/ops-us/"
+      "detail": "/members/?profile=ops-us",
+      "company": "TECH010 LLC",
+      "contact": "刘昀（Tom Liu）",
+      "position": "Sales Lead / 业务负责人",
+      "pendingFields": [],
+      "detailEn": "/members/en/?profile=ops-us"
     },
     {
       "id": "aidx-tech",
@@ -1231,7 +1471,7 @@
       "regionNotes": {
         "base": "Singapore"
       },
-      "detail": "global-network/members/aidx-tech/",
+      "detail": "/members/?profile=aidx-tech",
       "verification": {
         "confirmed": [
           "company",
@@ -1247,7 +1487,14 @@
           "market coverage",
           "business description"
         ]
-      }
+      },
+      "company": "AIDX Tech",
+      "pendingFields": [
+        "细分类别",
+        "资源能力",
+        "市场覆盖"
+      ],
+      "detailEn": "/members/en/?profile=aidx-tech"
     },
     {
       "id": "bodynetic",
@@ -1264,7 +1511,7 @@
       ],
       "capabilities": [],
       "contact": "Emile Dumont",
-      "position": "Founder & Director",
+      "position": "Founder & CEO",
       "photo": "",
       "url": "",
       "en": {
@@ -1280,7 +1527,7 @@
       "regionNotes": {
         "base": "Singapore"
       },
-      "detail": "global-network/members/bodynetic/",
+      "detail": "/members/?profile=bodynetic",
       "operatingEntity": "The Posture Lab Pte. Ltd.",
       "verification": {
         "confirmed": [
@@ -1300,7 +1547,14 @@
         ]
       },
       "positionNote": "Per public information; pending final confirmation by the individual.",
-      "positionNoteCn": "公开资料所示，待本人最终确认"
+      "positionNoteCn": "公开资料所示，待本人最终确认",
+      "company": "Bodynetic",
+      "pendingFields": [
+        "细分类别",
+        "资源能力",
+        "市场覆盖"
+      ],
+      "detailEn": "/members/en/?profile=bodynetic"
     },
     {
       "id": "dada-consultants",
@@ -1337,7 +1591,10 @@
       "subIndustries": [],
       "regionNotes": {
         "base": "Singapore"
-      }
+      },
+      "detail": "/members/?profile=dada-consultants",
+      "detailEn": "/members/en/?profile=dada-consultants",
+      "pendingFields": []
     },
     {
       "id": "haohaoguo-realty",
@@ -1372,7 +1629,10 @@
       "subIndustries": [],
       "regionNotes": {
         "base": "Singapore"
-      }
+      },
+      "detail": "/members/?profile=haohaoguo-realty",
+      "detailEn": "/members/en/?profile=haohaoguo-realty",
+      "pendingFields": []
     },
     {
       "id": "anext-bank",
@@ -1402,7 +1662,10 @@
       "intro_en": "",
       "website": "",
       "linkedin": "",
-      "updated": "2026-11-27"
+      "updated": "2026-11-27",
+      "detail": "/members/?profile=anext-bank",
+      "detailEn": "/members/en/?profile=anext-bank",
+      "pendingFields": []
     },
     {
       "id": "sph-media",
@@ -1432,7 +1695,10 @@
       "intro_en": "",
       "website": "",
       "linkedin": "",
-      "updated": "2026-11-27"
+      "updated": "2026-11-27",
+      "detail": "/members/?profile=sph-media",
+      "detailEn": "/members/en/?profile=sph-media",
+      "pendingFields": []
     },
     {
       "id": "ntu-alumni",
@@ -1462,7 +1728,10 @@
       "intro_en": "",
       "website": "",
       "linkedin": "",
-      "updated": "2026-11-27"
+      "updated": "2026-11-27",
+      "detail": "/members/?profile=ntu-alumni",
+      "detailEn": "/members/en/?profile=ntu-alumni",
+      "pendingFields": []
     },
     {
       "id": "itcc",
@@ -1484,7 +1753,7 @@
         "channel-partnerships",
         "government-relations"
       ],
-      "photo": "05-ecosystem/with-itcc.jpg",
+      "photo": "partners/with-itcc.jpg",
       "url": "events/media-14-itcc-mou/index.html",
       "en": {
         "name": "International Trade Club of Chicago",
@@ -1496,7 +1765,9 @@
       "website": "",
       "linkedin": "",
       "updated": "2026-11-27",
-      "detail": "global-network/strategic-partners/itcc/"
+      "detail": "/strategic-partners/?profile=itcc",
+      "detailEn": "/strategic-partners/en/?profile=itcc",
+      "pendingFields": []
     },
     {
       "id": "hejun",
@@ -1516,8 +1787,8 @@
         "strategic-advisory",
         "education-training"
       ],
-      "photo": "05-ecosystem/with-hejun-consulting.webp",
-      "url": "05-ecosystem/news-index.html#hejun",
+      "photo": "partners/with-hejun-consulting.webp",
+      "url": "partners/news-index.html#hejun",
       "en": {
         "name": "Hejun Group / Hejun Consulting",
         "short": "Hejun"
@@ -1527,7 +1798,9 @@
       "website": "",
       "linkedin": "",
       "updated": "2026-11-27",
-      "detail": "global-network/strategic-partners/hejun/"
+      "detail": "/strategic-partners/?profile=hejun",
+      "detailEn": "/strategic-partners/en/?profile=hejun",
+      "pendingFields": []
     },
     {
       "id": "wtc-singapore",
@@ -1546,8 +1819,8 @@
         "market-access",
         "channel-partnerships"
       ],
-      "photo": "05-ecosystem/with-WTC-Singapore.webp",
-      "url": "05-ecosystem/news-index.html#wtca",
+      "photo": "partners/with-WTC-Singapore.webp",
+      "url": "partners/news-index.html#wtca",
       "en": {
         "name": "World Trade Center Singapore",
         "short": "WTC Singapore"
@@ -1557,7 +1830,9 @@
       "website": "",
       "linkedin": "",
       "updated": "2026-11-27",
-      "detail": "global-network/strategic-partners/wtc-singapore/"
+      "detail": "/strategic-partners/?profile=wtc-singapore",
+      "detailEn": "/strategic-partners/en/?profile=wtc-singapore",
+      "pendingFields": []
     },
     {
       "id": "uibe",
@@ -1577,8 +1852,8 @@
         "education-training",
         "research-innovation"
       ],
-      "photo": "05-ecosystem/with-uibe-sie.webp",
-      "url": "05-ecosystem/news-index.html#academic",
+      "photo": "partners/with-uibe-sie.webp",
+      "url": "partners/news-index.html#academic",
       "en": {
         "name": "University of International Business and Economics",
         "short": "UIBE"
@@ -1588,7 +1863,59 @@
       "website": "",
       "linkedin": "",
       "updated": "2026-11-27",
-      "detail": "global-network/strategic-partners/uibe/"
+      "detail": "/strategic-partners/?profile=uibe",
+      "detailEn": "/strategic-partners/en/?profile=uibe",
+      "pendingFields": []
+    },
+    {
+      "id": "li-xuehui",
+      "name": "李雪辉",
+      "role": "",
+      "category": "GLOBAL MEMBERS",
+      "memberType": "Corporate Member",
+      "status": "Pending Verification",
+      "industries": [],
+      "capabilities": [],
+      "base": "",
+      "coverage": [],
+      "interest": [],
+      "intro": "",
+      "intro_en": "",
+      "website": "",
+      "pendingFields": [
+        "姓名",
+        "公司",
+        "职务",
+        "产业",
+        "区域"
+      ],
+      "detail": "/members/?profile=li-xuehui",
+      "detailEn": "/members/en/?profile=li-xuehui"
+    },
+    {
+      "id": "han-bin",
+      "name": "Dr. Han Bin",
+      "role": "",
+      "category": "GLOBAL MEMBERS",
+      "memberType": "Corporate Member",
+      "status": "Pending Verification",
+      "industries": [],
+      "capabilities": [],
+      "base": "",
+      "coverage": [],
+      "interest": [],
+      "intro": "",
+      "intro_en": "",
+      "website": "",
+      "pendingFields": [
+        "姓名",
+        "公司",
+        "职务",
+        "产业",
+        "区域"
+      ],
+      "detail": "/members/?profile=han-bin",
+      "detailEn": "/members/en/?profile=han-bin"
     }
   ]
 }
