@@ -1648,7 +1648,7 @@ p,.lede,.subline,.rc-desc,.faq-item p,.desk-meta,.desk-adv-one,.region-card-meta
 .hot-combos a{color:var(--seal);text-decoration:none;margin:0 2px;}
 .hot-combos a:hover{text-decoration:underline;}
 
-/* ============ 导航重构（8 项一级 + 下拉 + 移动端抽屉） ============ */
+/* ============ 导航重构（5 项一级 + CTA + 下拉 + 移动端抽屉） ============ */
 /* 锚点避让：固定导航 sticky 后不遮挡区块标题 */
 section[id]{scroll-margin-top:96px;}
 .nav-toggle{display:none;background:none;border:1px solid var(--rule);border-radius:4px;width:40px;height:34px;cursor:pointer;padding:0 9px;flex-direction:column;justify-content:center;gap:4px;}
@@ -1658,13 +1658,19 @@ section[id]{scroll-margin-top:96px;}
 .nav-top{text-decoration:none;color:var(--ink-soft);transition:color .2s;text-align:center;white-space:nowrap;}
 .nav-caret{background:none;border:0;color:var(--ink-faint);font-size:10px;line-height:1;cursor:pointer;padding:0 0 0 4px;display:none;}
 .nav-drop{display:none;}
+.nav-cta{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;padding:7px 15px;background:var(--seal);border:1px solid var(--seal);color:#fff!important;text-decoration:none;line-height:1.25;white-space:nowrap;transition:background .2s,color .2s;}
+.nav-cta:hover{background:transparent;color:var(--seal)!important;}
+.nav-cta .en{display:block;font-family:'IBM Plex Mono',monospace;font-size:8px;letter-spacing:1px;opacity:.8;margin-top:2px;}
+.topbar-inner>.lang-switch.inline{margin-left:0;}
 
 @media(min-width:901px){
-  .nav-links{display:flex;align-items:center;gap:20px;font-size:13px;flex-wrap:nowrap;}
+  .nav-links{display:flex;align-items:center;gap:20px;font-size:13px;flex-wrap:nowrap;margin-left:auto;}
   .nav-links .nav-top .en{display:block;font-family:'IBM Plex Mono',monospace;font-size:8.5px;letter-spacing:1px;color:var(--ink-faint);margin-top:1px;text-align:center;}
   .nav-top:hover,.nav-item.is-active>.nav-row>.nav-top{color:var(--seal);}
   .nav-item.is-active>.nav-row>.nav-top .en{color:var(--seal);opacity:.7;}
+  .nav-more>.nav-row>.nav-caret{display:inline-flex;padding-left:4px;}
   .nav-drop{position:absolute;top:100%;left:50%;transform:translateX(-50%);min-width:212px;background:var(--paper,#fff);border:1px solid var(--rule);box-shadow:0 14px 30px rgba(30,37,48,.13);padding:18px 0 8px;margin-top:0;z-index:80;}
+  .nav-more .nav-drop{min-width:250px;max-height:70vh;overflow-y:auto;}
   .nav-item:hover>.nav-drop,.nav-item:focus-within>.nav-drop{display:block;}
   .nav-drop .drop-group{display:block;font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:1.2px;color:var(--ink-faint);padding:8px 18px 4px;}
   .nav-drop a{display:block;padding:7px 18px;font-size:13px;color:var(--ink-soft);text-decoration:none;white-space:nowrap;line-height:1.45;}
@@ -1679,12 +1685,17 @@ section[id]{scroll-margin-top:96px;}
   .nav-item>.nav-row{display:flex;align-items:center;justify-content:space-between;width:100%;}
   .nav-links .nav-top{padding:11px 2px;font-size:14px;color:var(--ink);text-decoration:none;text-align:left;}
   .nav-links .nav-top .en{display:none;}
+  .nav-links .nav-cta{margin:12px 2px 4px;align-self:stretch;}
+  .nav-cta .en{display:none;}
   .nav-caret{display:inline-flex;width:36px;height:36px;align-items:center;justify-content:center;font-size:12px;color:var(--ink-soft);}
   .nav-drop{flex-direction:column;padding:0 0 8px 10px;}
   .nav-drop.open{display:flex;}
   .nav-drop .drop-group{padding:6px 2px 2px;}
   .nav-drop a{padding:8px 2px;font-size:13px;color:var(--ink-soft);text-decoration:none;white-space:normal;}
 }
+
+/* 手机端顶栏竖排后更高，锚点跳转需多留空间，避免标题被吸顶导航盖住 */
+@media(max-width:640px){section[id]{scroll-margin-top:130px;}}
 
 /* ============ events-index 战略伙伴子分类 ============ */
 .sub-cat{margin-top:22px;}
@@ -1695,3 +1706,62 @@ section[id]{scroll-margin-top:96px;}
 
 /* 首页首屏"产业与区域"大标题与 section 标题字号统一为 32px */
 #home .headline{font-size:32px!important;}
+
+/* ============ 新版统一 Footer：深墨底 / 金米配色 / 顶部双栏 + 下方品牌与导航 ============ */
+.footer{
+  background:var(--dark);
+  color:#EDE7D8;
+  text-align:left;
+  font-size:13px;
+  line-height:1.7;
+  padding:64px 28px 30px;
+  border-top:1px solid rgba(201,162,39,.35);
+}
+.footer a{color:inherit;text-decoration:none;transition:color .2s;}
+.footer a:hover{color:var(--gold-line);}
+
+.ft-top{display:flex;gap:48px;justify-content:space-between;flex-wrap:wrap;max-width:1120px;margin:0 auto;}
+.ft-top-col{flex:1 1 300px;}
+.ft-sub-col{flex:1 1 360px;}
+.ft-h{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:2px;color:var(--gold-line);margin-bottom:18px;text-transform:uppercase;}
+.ft-social{display:flex;gap:12px 24px;flex-wrap:wrap;font-size:13px;color:rgba(237,231,216,.78);}
+.ft-social a{border-bottom:1px solid rgba(201,162,39,.4);padding-bottom:2px;}
+.ft-social-empty{opacity:.55;font-style:italic;}
+.ft-sub{display:flex;gap:10px;flex-wrap:wrap;align-items:center;position:relative;}
+.ft-sub input{flex:1 1 220px;min-width:0;background:transparent;border:1px solid rgba(237,231,216,.28);color:#EDE7D8;padding:11px 14px;font-size:13px;font-family:inherit;outline:none;}
+.ft-sub input::placeholder{color:rgba(237,231,216,.42);}
+.ft-sub input:focus{border-color:var(--gold-line);}
+.ft-sub button{background:var(--gold-line);color:#171B22;border:0;padding:11px 20px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:1.5px;cursor:pointer;font-weight:600;}
+.ft-sub button:hover{background:#E0BC36;}
+.ft-sub-msg{flex:1 1 100%;font-size:11.5px;color:var(--gold-line);min-height:1em;}
+
+.ft-rule{max-width:1120px;margin:44px auto 36px;height:1px;background:rgba(237,231,216,.14);}
+
+.ft-main{display:flex;gap:56px;justify-content:space-between;flex-wrap:wrap;max-width:1120px;margin:0 auto;}
+.ft-brand{display:flex;flex-direction:column;gap:14px;flex:0 1 260px;}
+.ft-brand img{width:180px;height:auto;filter:brightness(0) invert(1);opacity:.9;}
+.ft-copy{font-size:11.5px;color:rgba(237,231,216,.5);letter-spacing:.4px;line-height:1.8;}
+.ft-nav{display:flex;gap:56px;flex:1 1 420px;justify-content:flex-end;}
+.ft-nav-col{display:flex;flex-direction:column;gap:11px;min-width:120px;}
+.ft-nav-col a{font-size:12.5px;color:rgba(237,231,216,.82);}
+.ft-nav-col a:hover{color:var(--gold-line);}
+
+.footer .footer-clock{max-width:1120px;margin:36px auto 0;justify-content:flex-start;}
+.footer .footer-clock .desk-clock{justify-content:flex-start;color:rgba(237,231,216,.45);}
+.footer .footer-clock .desk-clock span b,.footer .footer-clock .clk-label{color:rgba(237,231,216,.7);}
+.footer .footer-note{max-width:1120px;margin:14px auto 0;text-align:left;color:rgba(237,231,216,.38);font-size:11px;opacity:1;}
+
+@media (max-width:760px){
+  .footer{padding:44px 20px 26px;}
+  .ft-top{gap:32px;}
+  .ft-main{gap:32px;}
+  .ft-nav{justify-content:flex-start;flex-wrap:wrap;gap:32px;}
+  .ft-brand{flex:1 1 100%;}
+}
+
+/* 公众号二维码悬停浮层 */
+.ft-qr-hover{position:relative;display:inline-flex;}
+.ft-qr-pop{position:absolute;bottom:calc(100% + 10px);left:0;display:none;flex-direction:column;align-items:center;gap:6px;padding:12px;background:#fff;border-radius:6px;box-shadow:0 10px 34px rgba(0,0,0,.4);z-index:30;}
+.ft-qr-hover:hover .ft-qr-pop,.ft-qr-hover:focus-within .ft-qr-pop{display:flex;}
+.ft-qr-pop img{width:140px;height:140px;object-fit:contain;display:block;}
+.ft-qr-pop em{font-style:normal;font-size:11px;color:#333;white-space:nowrap;}

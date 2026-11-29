@@ -15,5 +15,6 @@ Allow: /
 
 User-agent: *
 Allow: /
+Disallow: /tools/
 
 Sitemap: https://gatewaytonew.com/sitemap.xml

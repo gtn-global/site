@@ -224,7 +224,7 @@ if(document.fonts && document.fonts.ready){
 // ===== 统计数字 count-up 增长动画（参考 startupalliance 效果） =====
 // 进入视口时，数字从 0 滚动增长到 data-count 目标值，停留在该值。
 (function() {
-  var line = document.querySelector('.stat-line');
+  var line = document.querySelector('.stat-line') || document.querySelector('.stat-row');
   if (!line) return;
   var nums = line.querySelectorAll('.stat-count');
   if (!nums.length) return;
@@ -291,41 +291,80 @@ syncEventBreakdown();
 
 // ---- 统一 footer：内容只在这里定义一次，所有页面（含三级页）共用 ----
 const FOOTER_LINKS = [
-  { label: '产业出海研究报告', href: 'research/reports/index.html' },
-  { label: '出海日程', href: 'calendar.html' },
+  { label: '产业出海研究报告', en: 'Industry Research Reports', href: 'research/reports/index.html' },
+  { label: '出海日程', en: 'Global Events', href: 'calendar.html' },
 
-  { label: '全球 CEO 中国行', href: 'programs/ceo-tour/' },
-  { label: '常见问题', href: 'about/faq/index.html' },
-  { label: '专家顾问', href: 'advisors-index.html' },
-  { label: '战略合作伙伴与生态', href: 'programs/partners/' },
-  { label: '全球生态', href: 'ecosystem-index.html' },
-  { label: '出海调研', href: 'events-index.html' },
-  { label: '新闻报道', href: 'partners/news-index.html' }
+  { label: '全球 CEO 中国行', en: 'Global CEO China Tour', href: 'programs/ceo-tour/' },
+  { label: '常见问题', en: 'FAQ', href: 'about/faq/index.html' },
+  { label: '专家顾问', en: 'Expert Advisors', href: 'advisors-index.html' },
+  { label: '战略合作伙伴与生态', en: 'Strategic Partners and Ecosystem', href: 'strategic-partners/' },
+  { label: '全球生态', en: 'Global Ecosystem', href: 'ecosystem-index.html' },
+  { label: '出海调研', en: 'Global Field Research', href: 'events-index.html' },
+  { label: '新闻报道', en: 'News and Insights', href: 'partners/news-index.html' }
+];
+const FOOTER_SOCIAL = [
+  { label: '关注公众号', en: 'Follow Our WeChat', url: 'https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzkyODczNTkxMQ==#wechat_redirect', qr: 'wechat-qr.png' },
+  { label: 'LinkedIn', en: 'LinkedIn', url: 'https://www.linkedin.com/company/gatewaytonew' },
+  { label: 'X', en: 'X', url: 'https://x.com/BruceDongGTN' },
+  { label: '今日头条', en: 'Toutiao', url: 'https://www.toutiao.com/c/user/token/CibxivXEaZigI2NJ8r3tA3uAWYIM3aZ4EQ4JEzXwbKKUTdE6I155QxpJCjwAAAAAAAAAAAAAUTILED_ohvvdiGwnoXm82vAm4t7JNr450RXl_NXAor76KZlseEQsJiLaIYRWC2ktuYYQ1vWiDhjDxYPqBCIBA49HIOo=/?enter_from=mp_profile' },
+  { label: '知乎', en: 'Zhihu', url: 'https://www.zhihu.com/people/dong-li-xin-52' }
 ];
 
 function renderFooter(){
   const root = document.querySelector('.footer');
   if(!root) return;
-  const depth = parseInt(root.dataset.depth || '0', 10);
+  let depth = parseInt(root.dataset.depth || '0', 10);
+  const sc = document.currentScript;
+  if(sc && sc.src){
+    const base = sc.src.replace(/\\/g,'/').replace(/script\.js(\?.*)?$/,'');
+    const here = location.href.split(/[?#]/)[0].replace(/\\/g,'/');
+    if(here.indexOf(base) === 0) depth = ((here.slice(base.length)).match(/\//g) || []).length;
+  }
   const prefix = '../'.repeat(depth);
-  const linksHtml = FOOTER_LINKS.map(l =>
-    '<a href="' + prefix + l.href + '">' + l.label + '</a>'
-  ).join(' · ');
+  const en = document.documentElement.lang === 'en';
   const social = (window.GTN && window.GTN.social) || {};
-  const fl = (social.friendlyLinks || []).filter(x => x && x.label && x.url);
-  let extra = fl.map(x => '<a href="' + x.url + '" target="_blank" rel="noopener">' + x.label + '</a>').join(' · ');
-  if(social.wechat) extra += (extra ? '<br>' : '') + '公众号：' + social.wechat;
-  if(social.linkedin) extra += (extra ? '　' : '') + '领英：' + social.linkedin;
-  const socialHtml = extra ? '<div class="footer-social">' + extra + '</div>' : '';
+
+  const socialItems = FOOTER_SOCIAL.map(x => {
+    const label = (en && x.en) ? x.en : x.label;
+    const link = '<a href="' + x.url.replace(/&/g,'&amp;') + '" target="_blank" rel="noopener">' + label + ' ↗</a>';
+    if(!x.qr) return link;
+    return '<span class="ft-qr-hover">' + link +
+      '<span class="ft-qr-pop"><img src="' + prefix + 'assets/img/' + x.qr + '" alt="' + (en ? 'WeChat Official Account QR Code' : '微信公众号二维码') + '">' +
+      '<em>' + (en ? 'Scan with WeChat' : '微信扫一扫关注') + '</em></span></span>';
+  });
+
+  const colA = FOOTER_LINKS.slice(0, 5).map(l =>
+    '<a href="' + prefix + l.href + '">' + (en ? l.en : l.label) + '</a>').join('');
+  const colB = FOOTER_LINKS.slice(5).map(l =>
+    '<a href="' + prefix + l.href + '">' + (en ? l.en : l.label) + '</a>').join('');
+  const extra = (social.friendlyLinks || []).filter(x => x && x.label && x.url)
+    .map(x => '<a href="' + x.url + '" target="_blank" rel="noopener">' + x.label + '</a>').join(' · ');
+
   root.innerHTML =
-    '<div class="footer-cta"><a class="btn-submit btn-seal" href="' + (document.documentElement.lang === 'en' ? prefix + 'programs/project/en/' : prefix + 'programs/project/index.html') + '">' + (document.documentElement.lang === 'en' ? 'Submit a project' : '提交出海项目') + '</a></div>' +
-    '<div class="footer-brand">海鑫汇 Gateway To New（GTN）　gatewaytonew.com</div>' +
-    '<nav class="footer-links">' + linksHtml + ' · <a href="' + prefix + 'privacy.html">隐私政策</a></nav>' +
-    '<div class="footer-clock"><div class="desk-clock"></div></div>' +
-    socialHtml +
-    '<div class="footer-note">全球覆盖图为示意图，不作地理或边界依据。</div>';
+    '<div class="ft-top">' +
+      '<div class="ft-top-col">' +
+        '<div class="ft-h">' + (en ? 'STAY CONNECTED' : '保持连接') + '</div>' +
+        '<div class="ft-social">' + socialItems.join('') + '</div>' +
+      '</div>' +
+      '<div class="ft-top-col ft-sub-col">' +
+        '<div class="ft-h">' + (en ? 'SIGN-UP FOR UPDATES' : '订阅更新') + '</div>' +
+        '<form class="ft-sub" onsubmit="return false;">' +
+          '<input type="email" placeholder="' + (en ? 'YOUR EMAIL HERE' : '输入你的邮箱') + '" aria-label="' + (en ? 'Email' : '邮箱') + '">' +
+          '<button type="submit" onclick="this.parentNode.querySelector(\'.ft-sub-msg\').textContent=\'' + (en ? 'Subscription coming soon' : '订阅功能即将开放') + '\';">' + (en ? 'SUBSCRIBE' : '订阅') + '</button>' +
+          '<span class="ft-sub-msg"></span>' +
+        '</form>' +
+      '</div>' +
+    '</div>' +
+    '<div class="ft-rule"></div>' +
+    '<div class="ft-main">' +
+      '<div class="ft-brand">' +
+        '<a href="' + prefix + 'index.html"><img src="' + prefix + 'assets/img/logo-primary.svg" alt="' + (en ? 'Gateway To New (GTN)' : '海鑫汇 Gateway To New') + '"></a>' +
+        '<div class="ft-copy">© 2026 Gateway To New (GTN)<br>All rights reserved.</div>' +
+      '</div>' +
+      '<nav class="ft-nav"><div class="ft-nav-col">' + colA + '</div><div class="ft-nav-col">' + colB + '<a href="' + prefix + 'privacy.html">' + (en ? 'Privacy Policy' : '隐私政策') + '</a></div></nav>' +
+    '</div>';
   const ab = document.getElementById('aboutSocial');
-  if(ab){ ab.innerHTML = extra || '友情链接与社媒账号待公布。'; }
+  if(ab){ ab.innerHTML = extra || (en ? 'Friendly links and social channels coming soon.' : '友情链接与社媒账号待公布。'); }
 }
 renderFooter();
 renderClocks();

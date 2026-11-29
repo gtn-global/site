@@ -1,4 +1,4 @@
-/* GTN Global Network — scoped visual system for /global-network/ pages and detail pages */
+/* GTN Global Network — scoped visual system for network hub pages and detail pages */
 /* 仅作用于带 .gtn-network-page 的列表页与带 .gn-page 的档案详情页，不覆盖官网全局样式 */
 
 .gtn-network-page{--fs-h1:32px;}
@@ -20,7 +20,7 @@
 .gtn-network-page .gn-sub{font-size:17px;line-height:1.6;color:var(--ink);margin:0 0 6px;}
 .gtn-network-page .gn-sub-en{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.5px;color:var(--ink-soft);margin:0;}
 
-/* category hub cards (global-network/index.html) */
+/* category hub cards (ecosystem-index.html) */
 .gtn-network-page .gn-cats,
 .gn-page .gn-cats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:28px 0 40px;}
 .gtn-network-page .gn-cat,

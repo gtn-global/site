@@ -87,3 +87,9 @@ preview/
 
 # 未压缩源视频：超 Cloudflare Pages 25MiB 单文件上限，不部署（仅本地保留，线上用 vedio-compressed.mp4）
 /01-about/vedio.mp4
+
+# 第三轮整理：内部目录与备份不发布
+_archive/
+docs/
+brand/gallery/vedio.mp4
+brand/gallery/海鑫汇第二届年会.mp4
