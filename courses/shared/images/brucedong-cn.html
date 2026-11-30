@@ -1,126 +1,482 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>董立鑫 Bruce Dong - 企业全球化战略与国际商业专家</title>
-<style>
-:root{--primary-blue:#091a34;--accent-gold:#d4b074;--text-dark:#333;--text-gray:#666;--bg-light:#f8f9fa;--border-color:#e0e0e0}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:#f0f2f5;color:var(--text-dark);line-height:1.5}
-.container{max-width:1000px;margin:0 auto;background:#fff}
-.hero{position:relative;background:var(--primary-blue);display:flex;justify-content:space-between;padding:40px 0 40px 50px;overflow:hidden;min-height:380px}
-.hero::after{content:'';position:absolute;top:0;right:0;bottom:0;width:45%;background:#e5e5e5;clip-path:polygon(20% 0,100% 0,100% 100%,0 100%);z-index:1}
-.hero-content{z-index:2;flex:1;color:#fff;padding-top:10px}
-.hero-subtitle{color:var(--accent-gold);font-size:20px;font-weight:bold;margin-bottom:10px;letter-spacing:2px}
-.hero-name{font-size:64px;font-weight:bold;line-height:1.1;margin-bottom:10px}
-.hero-nickname{color:var(--accent-gold);font-size:28px;font-weight:bold;margin-bottom:20px}
-.hero-title{font-size:20px;font-weight:bold;margin-bottom:15px}
-.hero-desc{font-size:14px;line-height:1.8;color:#d1d5db;max-width:450px}
-.hero-image{z-index:2;position:relative;width:40%;display:flex;align-items:flex-end;justify-content:center}
-.hero-image img{max-width:100%;height:auto;margin-bottom:-40px}
-.stats{background:var(--primary-blue);border-top:1px solid rgba(255,255,255,.1);display:flex;justify-content:space-around;padding:25px 0;color:#fff;position:relative;z-index:3}
-.stat-item{text-align:center;flex:1;border-right:1px solid rgba(255,255,255,.2)}
-.stat-item:last-child{border-right:none}
-.stat-number{font-size:32px;font-weight:bold;color:var(--accent-gold);margin-bottom:5px}
-.stat-number span{font-size:20px}
-.stat-label{font-size:14px;color:#d1d5db}
-.section{padding:40px 50px}
-.section-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:25px}
-.section-title-wrap{display:flex;align-items:center}
-.section-title-wrap::before{content:'';display:inline-block;width:4px;height:24px;background:var(--accent-gold);margin-right:12px}
-.section-title{font-size:24px;font-weight:bold;color:var(--primary-blue)}
-.section-extra{color:var(--text-gray);font-size:14px}
-.business-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.business-card{border:1px solid var(--border-color);border-radius:4px;padding:20px;background:#fff}
-.business-card h3{font-size:18px;color:var(--primary-blue);margin-bottom:15px}
-.business-card p{font-size:14px;color:var(--text-gray);line-height:1.6;margin-bottom:15px}
-.business-card .tags{font-size:13px;color:var(--primary-blue);font-weight:500}
-.courses-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
-.course-item{border:1px solid var(--border-color);padding:20px;border-radius:4px}
-.course-item h3{font-size:18px;color:var(--primary-blue);margin-bottom:10px}
-.course-item p{font-size:14px;color:var(--text-gray)}
-.scenes-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.scene-item{text-align:center}
-.scene-item img{width:100%;height:200px;object-fit:cover;border-radius:4px;margin-bottom:10px;background:#eee}
-.scene-caption{font-size:14px;font-weight:bold;color:var(--primary-blue)}
-.footer{background:var(--primary-blue);color:#fff;padding:40px 50px;display:flex;justify-content:space-between;align-items:center}
-.footer-left h3{font-size:24px;color:var(--accent-gold);margin-bottom:15px}
-.footer-left p{font-size:15px;color:#d1d5db}
-.footer-right{font-size:15px;line-height:1.8;text-align:left}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>董立鑫 Bruce Dong - 企业全球化战略与国际商业专家</title>
+    <style>
+        :root {
+            --primary-blue: #091a34;
+            --accent-gold: #d4b074;
+            --text-dark: #333333;
+            --text-gray: #666666;
+            --bg-light: #f8f9fa;
+            --border-color: #e0e0e0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+            background-color: #f0f2f5;
+            color: var(--text-dark);
+            line-height: 1.5;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        /* 顶部区域 */
+        .hero {
+            position: relative;
+            background-color: var(--primary-blue);
+            padding: 30px 0 0 50px;
+            overflow: hidden;
+            min-height: 320px;
+        }
+
+        /* 金色斜线：垫在照片下方，照片左缘内缩露出金线 */
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            width: 45%;
+            background-color: var(--accent-gold);
+            clip-path: polygon(20% 0, 100% 0, 100% 100%, 0% 100%);
+            z-index: 1;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            width: 52%;
+            color: #ffffff;
+            padding-top: 10px;
+        }
+
+        .hero-subtitle {
+            color: var(--accent-gold);
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+        }
+
+        .hero-name {
+            font-size: 56px;
+            font-weight: bold;
+            line-height: 1.1;
+            margin-bottom: 8px;
+            letter-spacing: 3px;
+        }
+
+        .hero-nickname {
+            color: var(--accent-gold);
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 14px;
+        }
+
+        .hero-title {
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 12px;
+        }
+
+        .hero-desc {
+            font-size: 13px;
+            line-height: 1.7;
+            color: #d1d5db;
+            max-width: 460px;
+        }
+
+        .hero-image {
+            z-index: 2;
+            position: absolute;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            width: 45%;
+        }
+
+        /* 照片自身裁成斜切四边形并满幅填入，左缘内缩 0.7%（约 3px）露出金线 */
+        .hero-image img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center top;
+            clip-path: polygon(20.7% 0, 100% 0, 100% 100%, 0.7% 100%);
+        }
+
+        /* 数据统计栏 */
+        .stats {
+            background-color: var(--primary-blue);
+            border-top: 1px solid rgba(255,255,255,0.1);
+            display: flex;
+            justify-content: space-around;
+            padding: 18px 0;
+            color: #ffffff;
+            position: relative;
+            z-index: 3;
+        }
+
+        .stat-item {
+            text-align: center;
+            flex: 1;
+            border-right: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .stat-item:last-child {
+            border-right: none;
+        }
+
+        .stat-number {
+            font-size: 30px;
+            font-weight: bold;
+            color: var(--accent-gold);
+            margin-bottom: 4px;
+        }
+
+        .stat-number span {
+            font-size: 20px;
+        }
+
+        .stat-label {
+            font-size: 14px;
+            color: #d1d5db;
+        }
+
+        /* 公共区块样式 */
+        .section {
+            padding: 28px 50px;
+        }
+
+        .section-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 18px;
+        }
+
+        .section-title-wrap {
+            display: flex;
+            align-items: center;
+        }
+
+        .section-title-wrap::before {
+            content: '';
+            display: inline-block;
+            width: 4px;
+            height: 24px;
+            background-color: var(--accent-gold);
+            margin-right: 12px;
+        }
+
+        .section-title {
+            font-size: 24px;
+            font-weight: bold;
+            color: var(--primary-blue);
+        }
+
+        .section-extra {
+            color: var(--text-gray);
+            font-size: 14px;
+        }
+
+        /* 核心业务 */
+        .business-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .business-card {
+            border: 1px solid var(--border-color);
+            border-radius: 4px;
+            padding: 16px;
+            background-color: #f5f7fa;
+            transition: box-shadow 0.3s;
+        }
+
+        .business-card h3 {
+            font-size: 16px;
+            color: var(--primary-blue);
+            margin-bottom: 10px;
+        }
+
+        .business-card p {
+            font-size: 13px;
+            color: var(--text-gray);
+            line-height: 1.6;
+            margin-bottom: 10px;
+        }
+
+        .business-card .tags {
+            font-size: 13px;
+            color: var(--primary-blue);
+            font-weight: 500;
+        }
+
+        /* 课程体系 */
+        .courses-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .course-item {
+            border: 1px solid var(--border-color);
+            padding: 16px 20px;
+            border-radius: 4px;
+            background-color: #ffffff;
+        }
+
+        .course-item h3 {
+            font-size: 18px;
+            color: var(--primary-blue);
+            margin-bottom: 10px;
+        }
+
+        .course-item p {
+            font-size: 14px;
+            color: var(--text-gray);
+        }
+
+        /* 实战现场 */
+        .scenes-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .scene-item {
+            text-align: center;
+        }
+
+        .scene-item img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 4px;
+            margin-bottom: 10px;
+            background-color: #eee;
+        }
+
+        .scene-caption {
+            font-size: 14px;
+            font-weight: bold;
+            color: var(--primary-blue);
+        }
+
+        /* 底部合作洽谈 */
+        .footer {
+            background-color: var(--primary-blue);
+            color: #ffffff;
+            padding: 28px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .footer-left h3 {
+            font-size: 24px;
+            color: var(--accent-gold);
+            margin-bottom: 15px;
+        }
+
+        .footer-left p {
+            font-size: 15px;
+            color: #d1d5db;
+        }
+
+        .footer-right {
+            font-size: 15px;
+            line-height: 1.8;
+            text-align: left;
+        }
+
+        .footer-right span {
+            margin-right: 10px;
+        }
+
+        /* 响应式调整 */
+        @media (max-width: 768px) {
+            .hero {
+                padding: 30px 20px 0;
+            }
+            .hero::after {
+                display: none;
+            }
+            .hero-content {
+                width: 100%;
+            }
+            .hero-image {
+                position: relative;
+                width: 100%;
+                height: 300px;
+                margin-top: 20px;
+            }
+            .hero-image img {
+                clip-path: none;
+                border-radius: 8px;
+            }
+            .stats {
+                flex-wrap: wrap;
+            }
+            .stat-item {
+                width: 50%;
+                margin-bottom: 15px;
+                border-right: none;
+            }
+            .business-grid, .courses-grid, .scenes-grid {
+                grid-template-columns: 1fr;
+            }
+            .footer {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 20px;
+            }
+            .section {
+                padding: 30px 20px;
+            }
+        }
+    </style>
 </head>
 <body>
+
 <div class="container">
-  <header class="hero">
-    <div class="hero-content">
-      <div class="hero-subtitle">— 海鑫汇导师</div>
-      <div class="hero-name">董立鑫</div>
-      <div class="hero-nickname">Bruce Dong</div>
-      <div class="hero-title">企业全球化战略与国际商业专家</div>
-      <div class="hero-desc">兼具德国跨国企业经营管理、中国企业战略咨询、互联网数字商业及国际商业平台建设经验，长期参与中国企业全球化战略、海外市场进入与跨境产业合作，推动市场机会转化为数据与 AI 驱动的可执行、可持续国际业务。</div>
+    <header class="hero">
+        <div class="hero-content">
+            <div class="hero-subtitle">— 海鑫汇导师</div>
+            <div class="hero-name">董立鑫</div>
+            <div class="hero-nickname">Bruce Dong</div>
+            <div class="hero-title">企业全球化战略与国际商业专家</div>
+            <div class="hero-desc">
+                兼具德国跨国企业经营管理、中国企业战略咨询、<br>
+                互联网数字商业及国际商业平台建设经验，长期参与<br>
+                中国企业全球化战略与跨境产业合作。
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="../../brucedong/images/image%20(1).jpg" alt="董立鑫">
+        </div>
+    </header>
+
+    <div class="stats">
+        <div class="stat-item">
+            <div class="stat-number">20<span>年</span></div>
+            <div class="stat-label">全球商业与企业经营实践</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number">6<span>门</span></div>
+            <div class="stat-label">企业全球化主讲课程</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number">5<span>大</span></div>
+            <div class="stat-label">出海生命周期模块</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number">1<span>套</span></div>
+            <div class="stat-label">基础能力基座</div>
+        </div>
     </div>
-    <div class="hero-image"><img src="../../brucedong/images/avatar.jpg" alt="董立鑫"></div>
-  </header>
 
-  <div class="stats">
-    <div class="stat-item"><div class="stat-number">20<span>年</span></div><div class="stat-label">全球商业与企业经营实践</div></div>
-    <div class="stat-item"><div class="stat-number">6<span>门</span></div><div class="stat-label">企业全球化主讲课程</div></div>
-    <div class="stat-item"><div class="stat-number">5<span>大</span></div><div class="stat-label">出海生命周期模块</div></div>
-    <div class="stat-item"><div class="stat-number">1<span>套</span></div><div class="stat-label">基础能力基座</div></div>
-  </div>
+    <section class="section">
+        <div class="section-header">
+            <div class="section-title-wrap">
+                <div class="section-title">核心业务</div>
+            </div>
+        </div>
+        <div class="business-grid">
+            <div class="business-card">
+                <h3>企业全球化战略</h3>
+                <p>参与中国企业战略规划、产业研究与全球化项目。</p>
+                <div class="tags">全球化决策 · 市场选择 · 路径与风险防控</div>
+            </div>
+            <div class="business-card">
+                <h3>跨国企业经营管理</h3>
+                <p>德国跨国企业经营管理、亚太市场业务与企业本地化运营经验。</p>
+                <div class="tags">跨文化经营 · 市场拓展 · 本地化运营</div>
+            </div>
+            <div class="business-card">
+                <h3>国际商业合作</h3>
+                <p>连接企业、资本、产业与创新资源，推动跨区域商业联系。</p>
+                <div class="tags">跨境产业合作 · 国际商业网络 · 生态连接</div>
+            </div>
+        </div>
+    </section>
 
-  <section class="section">
-    <div class="section-header"><div class="section-title-wrap"><div class="section-title">核心业务</div></div></div>
-    <div class="business-grid">
-      <div class="business-card">
-        <h3>企业全球化战略</h3>
-        <p>参与中国企业战略规划、产业研究与全球化项目。</p>
-        <div class="tags">全球化决策 · 市场选择 · 路径与风险防控</div>
-      </div>
-      <div class="business-card">
-        <h3>跨国企业经营管理</h3>
-        <p>德国跨国企业经营管理、亚太市场业务与企业本地化运营经验。</p>
-        <div class="tags">跨文化经营 · 市场拓展 · 本地化运营</div>
-      </div>
-      <div class="business-card">
-        <h3>国际商业合作</h3>
-        <p>连接企业、资本、产业与创新资源，推动跨区域商业联系。</p>
-        <div class="tags">跨境产业合作 · 国际商业网络 · 生态连接</div>
-      </div>
-    </div>
-  </section>
+    <section class="section" style="padding-top: 0;">
+        <div class="section-header">
+            <div class="section-title-wrap">
+                <div class="section-title">四大课程体系</div>
+            </div>
+            <div class="section-extra">6 门主讲课程</div>
+        </div>
+        <div class="courses-grid">
+            <div class="course-item">
+                <h3>出海决策与市场选择</h3>
+                <p>该不该出海 · 出海选哪里 · AI 市场研究</p>
+            </div>
+            <div class="course-item">
+                <h3>路径设计与落地</h3>
+                <p>出海怎么走 · 风险防控 · 首批客户 · AI 获客</p>
+            </div>
+            <div class="course-item">
+                <h3>组织与持续经营</h3>
+                <p>出海怎么站稳 · 团队经营 · AI 协同 · 经营复盘</p>
+            </div>
+            <div class="course-item">
+                <h3>制造企业出海</h3>
+                <p>供应链与交付 · 海外制造园区 · AI 供应链</p>
+            </div>
+        </div>
+    </section>
 
-  <section class="section" style="padding-top:0">
-    <div class="section-header"><div class="section-title-wrap"><div class="section-title">主讲课程</div></div><div class="section-extra">企业全球化战略与落地</div></div>
-    <div class="courses-grid">
-      <div class="course-item"><h3>该不该出海</h3><p>全球化决策 · AI 时代的决策</p></div>
-      <div class="course-item"><h3>出海选哪里</h3><p>数据与市场选择 · AI 市场研究</p></div>
-      <div class="course-item"><h3>出海怎么走</h3><p>路径与风险防控 · AI 风控</p></div>
-      <div class="course-item"><h3>出海怎么落地</h3><p>首批客户 · AI 获客</p></div>
-      <div class="course-item"><h3>出海怎么站稳</h3><p>团队与经营 · AI 协同</p></div>
-      <div class="course-item"><h3>制造企业出海</h3><p>供应链与交付 · AI 供应链</p></div>
-    </div>
-  </section>
+    <section class="section" style="padding-top: 0;">
+        <div class="section-header">
+            <div class="section-title-wrap">
+                <div class="section-title">实战现场</div>
+            </div>
+        </div>
+        <div class="scenes-grid">
+            <div class="scene-item">
+                <img src="../../brucedong/images/photo1.jpg" alt="授课照片 1">
+                <div class="scene-caption">授课现场</div>
+            </div>
+            <div class="scene-item">
+                <img src="../../brucedong/images/photo2.jpg" alt="授课照片 2">
+                <div class="scene-caption">授课现场</div>
+            </div>
+            <div class="scene-item">
+                <img src="../../brucedong/images/photo3.jpg" alt="授课照片 3">
+                <div class="scene-caption">授课现场</div>
+            </div>
+        </div>
+    </section>
 
-  <section class="section" style="padding-top:0">
-    <div class="section-header"><div class="section-title-wrap"><div class="section-title">授课形式</div></div></div>
-    <p style="font-size:14px;color:var(--text-gray)">企业高管专题培训、企业定制内训、主题演讲、高管研修、案例研讨与战略工作坊。</p>
-  </section>
-
-  <section class="section" style="padding-top:0">
-    <div class="section-header"><div class="section-title-wrap"><div class="section-title">实战现场</div></div></div>
-    <div class="scenes-grid">
-      <div class="scene-item"><img src="../../brucedong/images/photo1.jpg" alt="授课照片 1"><div class="scene-caption">授课现场</div></div>
-      <div class="scene-item"><img src="../../brucedong/images/photo2.jpg" alt="授课照片 2"><div class="scene-caption">授课现场</div></div>
-      <div class="scene-item"><img src="../../brucedong/images/photo3.jpg" alt="授课照片 3"><div class="scene-caption">授课现场</div></div>
-    </div>
-  </section>
-
-  <footer class="footer">
-    <div class="footer-left"><h3>合作洽谈</h3><p>企业高管专题培训 · 企业定制内训 · 主题演讲 · 高管研修</p></div>
-    <div class="footer-right">适用对象：企业 · 园区 · 政府（均为组织企业参加）</div>
-  </footer>
+    <footer class="footer">
+        <div class="footer-left">
+            <h3>合作洽谈</h3>
+            <p>高管专题培训 · 定制内训 · 主题演讲 · 高管研修 · 案例研讨</p>
+        </div>
+        <div class="footer-right">
+            <div><span>适用对象</span>企业 · 园区 · 政府（均为组织企业参加）</div>
+            <div><span>邮箱</span>gatewaytonew@gmail.com</div>
+        </div>
+    </footer>
 </div>
+
 </body>
 </html>

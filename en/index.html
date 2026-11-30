@@ -3,19 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Gateway To New · Global Chinese-Speaking Entrepreneurs Club</title>
+<title>Gateway To New · A Global Club for Chinese-Speaking Entrepreneurs</title>
 <meta name="description" content="Gateway To New (GTN) is a Singapore-based club connecting Chinese-speaking entrepreneurs around the world.">
 <link rel="icon" href="/favicon.ico" type="image/x-icon">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://gatewaytonew.com/">
-<meta property="og:title" content="Gateway To New · Global Chinese-Speaking Entrepreneurs Club">
+<meta property="og:title" content="Gateway To New · A Global Club for Chinese-Speaking Entrepreneurs">
 <meta property="og:description" content="Gateway To New (GTN) is a Singapore-based club connecting Chinese-speaking entrepreneurs around the world.">
 <meta property="og:image" content="https://gatewaytonew.com/assets/img/og-image.webp">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Gateway To New · Global Chinese-Speaking Entrepreneurs Club">
+<meta property="og:image:alt" content="Gateway To New · A Global Club for Chinese-Speaking Entrepreneurs">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Gateway To New · Global Chinese-Speaking Entrepreneurs Club">
+<meta name="twitter:title" content="Gateway To New · A Global Club for Chinese-Speaking Entrepreneurs">
 <meta name="twitter:description" content="Gateway To New (GTN) is a Singapore-based club connecting Chinese-speaking entrepreneurs around the world.">
 <meta name="twitter:image" content="https://gatewaytonew.com/assets/img/og-image.webp">
 <meta property="og:site_name" content="Gateway To New (GTN)">
@@ -148,21 +148,6 @@
 .about-links{margin-top:10px;font-size:var(--fs-small);}
 .about-links a{color:var(--seal);text-decoration:none;margin-right:16px;}
 .about-social{margin-top:8px;font-size:var(--fs-small);color:var(--ink-faint);}
-/* 01 WHO WE ARE 首屏：左文 + 右横置圆角方形视频（上下与左栏对齐） */
-.about-hero{display:flex;gap:48px;align-items:flex-end;margin-top:4px;}
-.about-hero-left{flex:1 1 54%;min-width:0;}
-.about-hero-right{flex:1 1 46%;display:flex;flex-direction:column;align-items:center;gap:14px;}
-.about-gif{display:block;width:100%;max-width:600px;margin-bottom:0;}
-.about-gif img{display:block;width:100%;height:auto;background:transparent;}
-.about-video{width:100%;aspect-ratio:16/10;border-radius:16px;overflow:hidden;border:1px solid var(--rule);background:#0d1526;box-shadow:0 10px 30px rgba(10,31,68,.14);}
-.about-video video{width:100%;height:100%;object-fit:cover;display:block;}
-.about-cta{display:inline-flex;align-items:center;gap:14px;background:var(--seal);color:#fff;text-decoration:none;padding:10px 24px;border-radius:999px;font-weight:700;margin-top:6px;}
-.about-cta .en{font-size:12px;opacity:.9;font-weight:600;letter-spacing:.5px;}
-.about-cta .arrow{font-size:18px;}
-@media(max-width:760px){
-  .about-hero{flex-direction:column-reverse;gap:24px;}
-  .about-video{height:auto;aspect-ratio:16/10;}
-}
 .lang-switch{right:calc((100% - 1120px)/2);margin-left:0;display:inline-flex;align-items:center;gap:8px;font-family:'IBM Plex Mono',monospace;font-size:16px;letter-spacing:1.5px;color:var(--ink-faint);flex:0 0 auto;}.lang-switch a{color:var(--ink-soft);text-decoration:none;padding:6px 4px;}.lang-switch a:hover{color:var(--seal);}.lang-switch b{color:var(--seal);padding:6px 4px;}
 
 /* ===== GTN HOME 2026 — six sections ===== */
@@ -172,10 +157,10 @@
 .hm-eyebrow{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:2px;color:var(--brass);margin-bottom:16px;}
 .hm-h2{font-family:'Noto Serif SC',serif;font-size:34px;line-height:1.3;margin:0 0 12px;color:var(--ink);}
 .hm-lede{font-size:16px;line-height:1.85;color:var(--ink-soft);max-width:860px;margin:0 0 24px;}
-.hm-hero{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;}
-.hm-hero-media{position:relative;aspect-ratio:4/3;border-radius:8px;overflow:hidden;background:#0d1a24;}
-.hm-hero-media video,.hm-hero-media img{width:100%;height:100%;object-fit:cover;}
-.hm-hero-media img.hm-gif{position:absolute;inset:auto 16px 16px auto;width:140px;height:auto;background:rgba(255,255,255,.9);border-radius:4px;}
+.hm-intro{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:start;margin-top:28px;}
+.hm-intro p{margin:0;}
+.hm-intro-lead{font-family:'Noto Serif SC',serif;font-size:21px;line-height:1.75;color:var(--ink);font-weight:600;padding-left:20px;border-left:3px solid var(--brass);}
+.hm-intro-body{font-size:15px;line-height:1.95;color:var(--ink-soft);}
 .hm-gallery-bento{display:grid;grid-template-columns:2.05fr 1fr 1fr 1fr;grid-template-rows:repeat(3,minmax(0,1fr));grid-template-areas:"video portrait quote quote" "text wide wide side" "text crowd stage side2";gap:10px;height:clamp(520px,54vw,720px);}
 .hm-gallery-bento .gb-video{grid-area:video;}
 .hm-gallery-bento .gb-portrait{grid-area:portrait;}
@@ -273,7 +258,7 @@
 .hm-intent-chips label{border:1px solid var(--rule);border-radius:999px;padding:8px 14px;font-size:13px;cursor:pointer;}
 .hm-intent-chips input{accent-color:var(--seal);}
 @media(max-width:900px){
-  .hm-hero{grid-template-columns:1fr;gap:24px;}
+  .hm-intro{grid-template-columns:1fr;gap:22px;}
   .hm-partners,.hm-join-grid{grid-template-columns:1fr 1fr;}
   .hm-adv-grid,.hm-ops-grid{grid-template-columns:repeat(3,1fr);}
   .hm-stats{grid-template-columns:1fr 1fr;}
@@ -480,7 +465,7 @@
 <body>
 <header class="topbar">
   <div class="topbar-inner">
-    <a href="../index.html" class="wordmark"><img src="../assets/img/logo-primary.svg" alt="海鑫汇" class="logo-wordmark" fetchpriority="high"><span class="wm-text"><span class="sub">GATEWAY TO NEW</span><span class="slogan">GLOBAL CHINESE-SPEAKING ENTREPRENEURS CLUB</span></span></a>
+    <a href="../index.html" class="wordmark"><img src="../assets/img/logo-primary.svg" alt="海鑫汇" class="logo-wordmark" fetchpriority="high"><span class="wm-text"><span class="sub">GATEWAY TO NEW</span><span class="slogan">A GLOBAL CLUB FOR CHINESE-SPEAKING ENTREPRENEURS</span></span></a>
     <div class="lang-switch inline" aria-label="Language"><a class="lang-link" href="../index.html" hreflang="zh-CN" lang="zh-CN">CN</a><span class="lang-sep">|</span><b class="lang-current" aria-current="true">EN</b></div>
     <button type="button" class="nav-toggle" aria-label="打开导航菜单" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span></button>
     <nav class="nav-links" id="primary-nav">
@@ -546,13 +531,10 @@
 <main class="home-2026">
 <section class="hm-section" id="about"><div class="hm-wrap">
   <div class="hm-eyebrow">SEE YOU AT GTN</div>
-  <h1 class="hm-h2">Gateway To New · Global Chinese-Speaking Entrepreneurs Club</h1>
-  <div class="hm-hero">
-    <div>
-      <p class="hm-lede"><strong>Gateway To New (GTN) is a Singapore-based club connecting Chinese-speaking entrepreneurs around the world. It brings together entrepreneurs from Chinese communities worldwide, international business leaders who conduct business in Chinese, and leaders of innovative Chinese companies with global ambitions.</strong></p>
-      <p class="hm-lede">At the heart of GTN is a curated network of entrepreneurs, industry advisors, investors and regional partners. Through entrepreneur gatherings, industry roundtables, business forums, corporate visits, listed-company study programmes and industry research, GTN creates opportunities for members to exchange insights, share resources and build meaningful business relationships. The club helps members broaden their global perspectives, better understand international markets, develop cross-border connections and explore new business opportunities, while building a global network of Chinese-speaking entrepreneurs.</p>
-    </div>
-    <div class="hm-hero-media"><video src="../brand/gallery/vedio-compressed.mp4" autoplay muted loop playsinline></video><img class="hm-gif" src="../about/slogen.gif" alt="连接中国优势，GLOBALLY"></div>
+  <h1 class="hm-h2">Gateway To New · A Global Club for Chinese-Speaking Entrepreneurs</h1>
+  <div class="hm-intro">
+    <p class="hm-intro-lead"><strong>Gateway To New (GTN) is a Singapore-based club connecting Chinese-speaking entrepreneurs around the world. It brings together entrepreneurs from Chinese communities worldwide, international business leaders who conduct business in Chinese, and leaders of innovative Chinese companies with global ambitions.</strong></p>
+    <p class="hm-intro-body">At the heart of GTN is a curated network of entrepreneurs, industry advisors, investors and regional partners. Through entrepreneur gatherings, industry roundtables, business forums, corporate visits, listed-company visits and industry research, GTN creates opportunities for members to exchange insights, share resources and build meaningful business relationships. The club helps members broaden their global perspectives, better understand international markets, develop cross-border connections and explore new business opportunities, while building a global network of Chinese-speaking entrepreneurs.</p>
   </div>
 </div></section>
 
@@ -564,18 +546,18 @@
     </div>
     <div class="gb-card gb-portrait">
       <img src="../brand/gallery/王明夫.webp" alt="Wang Mingfu" loading="lazy" style="object-position:35% center;">
-      <div class="gb-tag"><b>HEJUN GROUP</b><span>Chairman · Founder of Hejun Town</span></div>
+      <div class="gb-tag"><b>HEJUN GROUP</b><span>Chairman</span></div>
     </div>
     <div class="gb-card gb-quote">
       <img src="../brand/gallery/大合影.webp" alt="GTN global network" loading="lazy">
-      <div class="gb-tag"><b>GTN GLOBAL NETWORK</b><span>Connecting Chinese-speaking entrepreneurs worldwide</span></div>
+      <div class="gb-tag"><b>GLOBAL NETWORK</b><span>Connecting Chinese-speaking entrepreneurs around the world</span></div>
     </div>
     <div class="gb-text">
       <div class="hm-eyebrow">MORE THAN JUST A CLUB</div>
       <h2>Bringing Global Entrepreneurs Together, Face to Face.</h2>
       <p style="margin-bottom:12px;">Across borders and industries, trust is built through meaningful conversations, while lasting connections create opportunities for collaboration.</p>
       <p style="margin-bottom:12px;">Chinese-speaking founders running businesses in Singapore, Berlin and Chicago; chairpersons and general managers leading companies in advanced manufacturing and technology innovation in China; and advisors and investors with expertise in industries, capital and talent — all come together through GTN to connect, exchange insights and build meaningful relationships.</p>
-      <p>Through private member gatherings, corporate visits, GTN Global Trips and the Global CEO China Tour, members meet face to face to exchange perspectives on industry trends, investment opportunities, market expansion and real business challenges. Through these ongoing interactions, they build cross-border trust and explore new opportunities for business collaboration.</p>
+      <p>Through private member gatherings, corporate visits, GTN Global Study Tours and the Global CEO China Tour, members meet face to face to exchange perspectives on industry trends, investment opportunities, market expansion and real business challenges. Through these ongoing interactions, they build cross-border trust and explore new opportunities for business collaboration.</p>
     </div>
     <div class="gb-card gb-wide">
       <img src="../brand/gallery/曹曦夏雪瑛吴斗刘京利张光辉.webp" alt="Cao Xi, Xia Xueying, Wu Dou, Liu Jingli and Zhang Guanghui" loading="lazy" style="object-position:35% center;">
@@ -583,19 +565,19 @@
     </div>
     <div class="gb-card gb-side">
       <img src="../brand/gallery/张乐.webp" alt="Zhang Le" loading="lazy" style="object-position:42% center;">
-      <div class="gb-tag"><b>HANGZHOU SIX LITTLE DRAGONS · MANYCORE TECH</b><span>Head of E-commerce Marketing · Zhang Le</span></div>
+      <div class="gb-tag"><b>MANYCORE TECH<br>One of Hangzhou's Leading Tech Startups</b><span>Head of E-commerce Marketing</span></div>
     </div>
     <div class="gb-card gb-crowd">
       <img src="../brand/gallery/刘琳陈佳乐.webp" alt="Liu Lin" loading="lazy">
-      <div class="gb-tag"><b>UIBE SHENZHEN RESEARCH INSTITUTE</b><span>Executive Dean · Liu Lin</span></div>
+      <div class="gb-tag"><b>UIBE SHENZHEN</b><span>Executive Dean · Liu Lin</span></div>
     </div>
     <div class="gb-card gb-stage">
       <img src="../brand/gallery/朱小兰.webp" alt="Zhu Xiaolan" loading="lazy" style="object-position:38% center;">
-      <div class="gb-tag"><b>SINGAPORE WORLD TRADE CENTRE</b><span>Chief Representative &amp; CEO · Advisory Council Chair</span></div>
+      <div class="gb-tag"><b>WTC SINGAPORE</b><span>Chief Representative &amp; CEO</span></div>
     </div>
     <div class="gb-card gb-side2">
       <img src="../brand/gallery/魏文清.webp" alt="Wei Wenqing" loading="lazy">
-      <div class="gb-tag"><b>CHINA AUTOMOTIVE INDUSTRY ASSOCIATION</b><span>Executive Vice Secretary-General · Wei Wenqing</span></div>
+      <div class="gb-tag"><b>CHINA ASSOCIATION OF AUTOMOBILE MANUFACTURERS (CAAM)</b><span>Executive Deputy Secretary-General · Wei Wenqing</span></div>
     </div>
   </div>
 </div></section>
@@ -618,10 +600,10 @@
   <p class="lede-line">From international business exploration and industry engagement to a global network of entrepreneurs, advisors and business partners, GTN continues to connect businesses and industry resources across markets.</p>
 
   <div class="stat-row">
-    <div class="cell"><b>70+</b><span>Activity &amp; Practice Records</span></div>
+    <div class="cell"><b>70+</b><span>Events &amp; Industry Activities</span></div>
     <div class="cell"><b>20+</b><span>Countries &amp; Regions</span></div>
-    <div class="cell"><b>1000+</b><span>Engagements</span></div>
-    <div class="cell"><b>100+</b><span>C-level Entrepreneur Members</span></div>
+    <div class="cell"><b>1,000+</b><span>Business Engagements</span></div>
+    <div class="cell"><b>100+</b><span>Entrepreneur Members in C-suite Roles</span></div>
   </div>
 
   <div class="tri-track">
@@ -646,12 +628,12 @@
       <img src="../events/visit-40-2026-indonesia/wtca-apc.webp" alt="Overseas Industry Visits · Indonesia" loading="lazy">
       <div class="meta"><h4>Overseas Industry Visits · Indonesia</h4><div class="p ind-cols">
         <div>Artificial Intelligence<br>Robotics<br>Smart Manufacturing<br>New Energy<br>Consumer Brands<br>Cross-border E-commerce</div>
-        <div>Semiconductors<br>New Energy Vehicles<br>Low-altitude Economy<br>New Materials<br>Power and Electrical Equipment<br>Healthcare</div>
+        <div>Semiconductors<br>New Energy Vehicles<br>Low-altitude Economy<br>New Materials<br>New Energy Power<br>Healthcare</div>
       </div></div>
     </div>
   </div>
 
-  <div class="hm-eyebrow" style="margin-top:42px;">TWO-WAY GLOBAL CONNECTION</div>
+  <div class="hm-eyebrow" style="margin-top:42px;">TWO-WAY BUSINESS CONNECTIONS</div>
   <div class="marquee-pair">
     <div class="mq-lane left"><div class="mq-track">
       <img src="../brand/webp-flag/visit-01-2012-roto-stuttgart-germany-flag.webp" alt="Germany visit" loading="lazy"><img src="../brand/webp-flag/visit-02-2012-cologne-heidelberg-germany-flag.webp" alt="Germany visit" loading="lazy"><img src="../brand/webp-flag/visit-06-2014-stuttgart-germany-flag.webp" alt="Germany visit" loading="lazy"><img src="../brand/webp-flag/visit-07-2015-brussels-belgium-flag.webp" alt="Belgium visit" loading="lazy"><img src="../brand/webp-flag/visit-07-2015-brussels-belgium2-flag.webp" alt="Belgium visit" loading="lazy"><img src="../brand/webp-flag/visit-11-2015-okinawa-japan-flag.webp" alt="Japan visit" loading="lazy"><img src="../brand/webp-flag/visit-12-2016-nuremberg-germany-flag.webp" alt="Germany visit" loading="lazy"><img src="../brand/webp-flag/visit-14-2016-bosch-stuttgart-germany-flag.webp" alt="Germany visit" loading="lazy"><img src="../brand/webp-flag/visit-16-2016-roto-stuttgart-germany-flag.webp" alt="Germany visit" loading="lazy"><img src="../brand/webp-flag/visit-18-2017-vienna-austria-flag.webp" alt="Austria visit" loading="lazy"><img src="../brand/webp-flag/visit-23-2017-bratislava-slovakia-flag.webp" alt="Slovakia visit" loading="lazy"><img src="../brand/webp-flag/visit-26-2018-nuremberg-germany-flag.webp" alt="Germany visit" loading="lazy"><img src="../brand/webp-flag/visit-28-2018-stuttgart-germany-flag.webp" alt="Germany visit" loading="lazy"><img src="../brand/webp-flag/visit-30-2025-hochiminh-vietnam-flag.webp" alt="Vietnam visit" loading="lazy"><img src="../brand/webp-flag/visit-31-2025-tiktok-kuala-lumpur-malaysia-flag.webp" alt="Malaysia visit" loading="lazy"><img src="../brand/webp-flag/visit-32-2025-johor-malaysia-flag.webp" alt="Malaysia visit" loading="lazy"><img src="../brand/webp-flag/visit-33-2025-beyondsoft-singapore-flag.webp" alt="Singapore visit" loading="lazy"><img src="../brand/webp-flag/visit-34-2025-coohom-bangkok-thailand01-hero-flag.webp" alt="Thailand visit" loading="lazy"><img src="../brand/webp-flag/visit-34-2025-coohom-bangkok-thailand02-flag.webp" alt="Thailand visit" loading="lazy"><img src="../brand/webp-flag/印尼-flag.webp" alt="Indonesia visit" loading="lazy"><img src="../brand/webp-flag/印尼2-flag.webp" alt="Indonesia visit" loading="lazy"><img src="../brand/webp-flag/印尼3-flag.webp" alt="Indonesia visit" loading="lazy"><img src="../brand/webp-flag/新加坡1-flag.webp" alt="Singapore visit" loading="lazy"><img src="../brand/webp-flag/新加坡2-flag.webp" alt="Singapore visit" loading="lazy">
@@ -665,8 +647,8 @@
   <a class="bridge" href="../events-index.html"><span>Chinese Enterprises</span><i>←→</i><span>GTN Singapore</span><i>←→</i><span>Global Businesses &amp; Markets</span></a>
 
   <div class="two-way">
-    <div class="card"><div class="idx">01 — GO OUT</div><h3>EXPAND INTERNATIONALLY</h3><p>Connect with global industry resources. Explore overseas markets, visit local businesses and industrial ecosystems, and build relationships with potential international partners.</p><div class="links"><a class="hm-link" href="../programs/global-trip/index.html">GTN GLOBAL TRIP →</a><a class="hm-link" href="../research/markets/index.html">COUNTRY MARKET INSIGHTS →</a></div></div>
-    <div class="card"><div class="idx">02 — COME IN</div><h3>CONNECT WITH CHINA</h3><p>Connect international entrepreneurs and businesses with China. Explore Chinese innovation, advanced manufacturing and industry ecosystems, and discover opportunities through corporate visits and business exchanges.</p><div class="links"><a class="hm-link" href="../programs/ceo-tour/index.html">GLOBAL CEO CHINA TOUR →</a><a class="hm-link" href="../brand/evidence/ceo-tour/index.html">CORPORATE VISITS &amp; STUDY TOURS →</a></div></div>
+    <div class="card"><div class="idx">01 — GO GLOBAL</div><h3>EXPAND INTERNATIONALLY</h3><p>Connect with global industry resources. Explore overseas markets, visit local businesses and explore industry ecosystems, and build relationships with potential international partners.</p><div class="links"><a class="hm-link" href="../programs/global-trip/index.html">GTN GLOBAL STUDY TOURS →</a><a class="hm-link" href="../research/markets/index.html">COUNTRY MARKET INSIGHTS →</a></div></div>
+    <div class="card"><div class="idx">02 — EXPLORE CHINA</div><h3>CONNECT WITH CHINA</h3><p>Connect international entrepreneurs and businesses with China. Explore Chinese innovation, advanced manufacturing and industry ecosystems, and discover opportunities through corporate visits and business exchanges.</p><div class="links"><a class="hm-link" href="../programs/ceo-tour/index.html">GLOBAL CEO CHINA TOUR →</a><a class="hm-link" href="../brand/evidence/ceo-tour/index.html">CORPORATE VISITS &amp; STUDY TOURS →</a></div></div>
   </div>
 
 </div></section>
@@ -676,11 +658,11 @@
   <h2 class="hm-h2">GLOBAL NETWORK 全球网络</h2>
 
   <h3 style="font-size:20px;margin:30px 0 6px;">ADVISORS 产业顾问</h3>
-  <p class="hm-lede">Industry advisors from listed companies, cross-border investment and frontline industry practice</p>
+  <p class="hm-lede">Industry advisors with experience at listed companies, in cross-border investment and across key industries</p>
   <div class="hm-adv-grid" id="hmAdvisors"></div>
 
   <h3 style="font-size:20px;margin:44px 0 6px;">GLOBAL OPERATIONS 全球运营</h3>
-  <p class="hm-lede">Local execution, with people on the ground.</p>
+  <p class="hm-lede">Local Expertise and On-the-Ground Support</p>
   <div class="hm-ops-grid" id="hmOps"></div>
 
   <h3 style="font-size:20px;margin:44px 0 6px;">STRATEGIC PARTNERS 战略合作伙伴</h3>
@@ -696,10 +678,10 @@
 
     <div class="feature-item">
       <div class="fx-media"><img src="../research/reports/researchreport/researchreport_launch_bg_v2.webp" alt="Industry &amp; Market Reports" loading="lazy"></div>
-      <div><div class="tag">RESEARCH &amp; INSIGHTS</div><h3>Industry &amp; Market Insights</h3><div class="sub">Understand the market. Discover the opportunity.</div><p>Explore industry trends, country-specific market insights and international business cases across AI, advanced manufacturing, new energy and healthcare, covering markets such as Singapore, Berlin, ASEAN, Europe and the US, helping businesses better understand markets and identify global opportunities.</p><a class="btn-gold" href="../research/reports/index.html">Explore Research →</a></div>
+      <div><div class="tag">RESEARCH &amp; INSIGHTS</div><h3>Industry &amp; Market Insights</h3><div class="sub">Understand the market. Discover the opportunity.</div><p>Explore industry trends, country-specific market insights and international business case studies across AI, advanced manufacturing, new energy and healthcare, covering markets including Singapore, ASEAN, Europe and the United States, helping businesses better understand markets and identify global opportunities.</p><a class="btn-gold" href="../research/reports/index.html">Explore Research →</a></div>
     </div>
     <div class="feature-item">
-      <div class="fx-media"><img src="../images/photo1.jpg" alt="Grow with GTN" loading="lazy"></div>
+      <div class="fx-media"><img src="../images/footprints-collage.webp" alt="Grow with GTN" loading="lazy"></div>
       <div><div class="tag">GROW WITH GTN</div><h3>Global Expansion &amp; Growth Support</h3><div class="sub">Beyond entering global markets, build the capabilities for sustainable growth.</div><p>For growth-oriented companies with global business revenue of approximately SGD 4 million to SGD 40 million (approximately RMB 20 million to RMB 200 million), and their founders, chairpersons and senior decision-makers.</p><p style="margin-top:10px;">Focusing on overseas market expansion, customer and channel development, key account management, marketing systems and team capabilities, GTN brings together experienced mentors, industry advisors and cross-border entrepreneurs to help businesses strengthen overseas operations and turn global growth strategies into action.</p><a class="btn-gold" href="../courses/index.html">Explore Training →</a></div>
     </div>
   </div>
@@ -708,7 +690,7 @@
 <section class="hm-section" id="join"><div class="hm-wrap">
   <div class="hm-eyebrow">JOIN US</div>
   <h2 class="hm-h2">JOIN GTN</h2>
-  <p class="hm-lede">You do not need to choose a product first. Just tell us where you stand.</p>
+  <p class="hm-lede">Not sure where to start? Tell us what you're looking for.</p>
   <form id="hmJoinForm" class="contact-form" style="max-width:620px;margin-top:20px;">
     <div class="hm-intent-chips">
       <label><input type="checkbox" name="intent" value="Looking for capital"> Looking for capital</label>
@@ -719,7 +701,7 @@
     <div class="form-grid">
       <div class="field"><label>Name (optional)</label><input type="text" name="name"></div>
       <div class="field"><label>Company (optional)</label><input type="text" name="company"></div>
-      <div class="field full"><label>Contact (required)</label><input type="text" name="contact" required></div>
+      <div class="field full"><label>Contact Details (Required)</label><input type="text" name="contact" required></div>
       <div class="field full"><label class="consent"><input type="checkbox" name="consent" required> I have read and agree to the <a href="../privacy.html" target="_blank" rel="noopener">Privacy Policy</a></label></div>
     </div>
     <div class="form-submit"><button type="submit" class="btn-submit btn-seal">Submit</button></div>
@@ -729,7 +711,7 @@
     <div class="hm-join-card"><h4>Still exploring</h4><a href="../diagnose/ready-to-go-global/index.html">Global readiness self-test　Learn more →</a><a href="../research/reports/index.html">Industry research reports　Learn more →</a></div>
     <div class="hm-join-card"><h4>Want to learn</h4><a href="../programs/featured/chuhaiban/index.html">Hejun Business School programme　Learn more →</a><a href="../courses/chenjunwen/index.html">Export growth programme　Learn more →</a></div>
     <div class="hm-join-card"><h4>Want to join the circle</h4><a href="../programs/closed-door/index.html">Industry Research &amp; Matchmaking　Past events →</a><a href="../events-index.html">GTN Talk　Past events →</a></div>
-    <div class="hm-join-card"><h4>Want to see in person</h4><a href="../programs/global-trip/index.html">GTN Global Trip　Past events →</a><a href="../programs/ceo-tour/index.html">Global CEO China Tour　Past events →</a></div>
+    <div class="hm-join-card"><h4>Want to see in person</h4><a href="../programs/global-trip/index.html">GTN Global Study Tours　Past events →</a><a href="../programs/ceo-tour/index.html">Global CEO China Tour　Past events →</a></div>
   </div>
 </div></section>
 </main>
@@ -747,7 +729,7 @@
       <input type="hidden" name="source" id="intentSource">
       <div class="field"><label for="intentName">Name (optional)</label><input type="text" name="name" id="intentName" placeholder="您的称呼"></div>
       <div class="field"><label for="intentCompany">Company (optional)</label><input type="text" name="company" id="intentCompany" placeholder="公司名称"></div>
-      <div class="field full"><label for="intentContact">联系方式 Contact（必填）</label><input type="text" name="contact" id="intentContact" placeholder="手机号或微信号" required></div>
+      <div class="field full"><label for="intentContact">联系方式 Contact（必填）</label><input type="text" name="contact" id="intentContact" placeholder="Email, Phone, WhatsApp or WeChat" required></div>
       <div class="field full"><label class="consent"><input type="checkbox" id="intentConsent" required> I have read and agree to the <a href="../privacy.html" target="_blank" rel="noopener">Privacy Policy</a></label></div>
       <div class="form-submit"><button type="submit" class="btn-submit btn-seal">Submit</button></div>
       <p class="form-error" id="intentError" hidden></p>
@@ -818,7 +800,7 @@ if(ob){ob.innerHTML=O.map(function(p){var inner=p.photo?'<img src="../'+e(p.phot
 var P=(window.GTN&&window.GTN.partners&&window.GTN.partners.items||[]).filter(function(p){return p.publicStatus==='Active'||p.publicStatus==='Confirmed';});
 var pb=document.getElementById('hmPartners');
 if(pb){pb.innerHTML=P.map(function(p){var logo=p.logo?'<img src="../'+e(p.logo)+'" alt="'+e(p.name)+'">':'';
-  var target=p.id==='hejun'?'../programs/featured/chuhaiban/index.html':'../strategic-partners/'+p.id+'.html';
+  var target=p.link?'../'+p.link:(p.id==='hejun'?'../programs/featured/chuhaiban/index.html':'../strategic-partners/'+p.id+'.html');
   return '<a class="hm-partner" href="'+e(target)+'">'+logo+'<h4>'+e(L==='en'?p.name:p.nameCn||p.name)+'</h4><div class="st">'+e(L==='en'?p.statusEn:p.status)+'</div></a>';}).join('');}
 /* join form */
 var jf=document.getElementById('hmJoinForm');if(jf){jf.addEventListener('submit',function(ev){ev.preventDefault();var f=this;if(f.dataset.busy)return;f.dataset.busy='1';var intents=Array.prototype.slice.call(f.querySelectorAll('[name=intent]:checked')).map(function(x){return x.value;}).join('、');

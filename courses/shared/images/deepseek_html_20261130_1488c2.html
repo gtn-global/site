@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>陈俊文 - 外贸营销管理专家</title>
+    <style>
+        :root {
+            --primary-blue: #091a34; /* 深蓝色背景 */
+            --accent-gold: #d4b074; /* 金色文字/线条 */
+            --text-dark: #333333;
+            --text-gray: #666666;
+            --bg-light: #f8f9fa;
+            --border-color: #e0e0e0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+            background-color: #f0f2f5;
+            color: var(--text-dark);
+            line-height: 1.5;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        /* 顶部区域 */
+        .hero {
+            position: relative;
+            background-color: var(--primary-blue);
+            display: flex;
+            justify-content: space-between;
+            padding: 40px 0 40px 50px;
+            overflow: hidden;
+            min-height: 380px;
+        }
+
+        /* 模拟右侧斜切背景 */
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            width: 45%;
+            background-color: #e5e5e5;
+            clip-path: polygon(20% 0, 100% 0, 100% 100%, 0% 100%);
+            z-index: 1;
+        }
+
+        .hero-content {
+            z-index: 2;
+            flex: 1;
+            color: #ffffff;
+            padding-top: 10px;
+        }
+
+        .hero-subtitle {
+            color: var(--accent-gold);
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+        }
+
+        .hero-name {
+            font-size: 64px;
+            font-weight: bold;
+            line-height: 1.1;
+            margin-bottom: 10px;
+            letter-spacing: 4px;
+        }
+
+        .hero-nickname {
+            color: var(--accent-gold);
+            font-size: 28px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .hero-title {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .hero-desc {
+            font-size: 14px;
+            line-height: 1.8;
+            color: #d1d5db;
+            max-width: 450px;
+        }
+
+        .hero-image {
+            z-index: 2;
+            position: relative;
+            width: 40%;
+            display: flex;
+            align-items: flex-end;
+            justify-content: center;
+        }
+
+        .hero-image img {
+            max-width: 100%;
+            height: auto;
+            object-fit: cover;
+            /* 由于使用了占位图，调整一下比例和位置 */
+            margin-bottom: -40px; 
+        }
+
+        /* 数据统计栏 */
+        .stats {
+            background-color: var(--primary-blue);
+            border-top: 1px solid rgba(255,255,255,0.1);
+            display: flex;
+            justify-content: space-around;
+            padding: 25px 0;
+            color: #ffffff;
+            position: relative;
+            z-index: 3;
+        }
+
+        .stat-item {
+            text-align: center;
+            flex: 1;
+            border-right: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .stat-item:last-child {
+            border-right: none;
+        }
+
+        .stat-number {
+            font-size: 32px;
+            font-weight: bold;
+            color: var(--accent-gold);
+            margin-bottom: 5px;
+        }
+
+        .stat-number span {
+            font-size: 20px;
+        }
+
+        .stat-label {
+            font-size: 14px;
+            color: #d1d5db;
+        }
+
+        /* 公共区块样式 */
+        .section {
+            padding: 40px 50px;
+        }
+
+        .section-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 25px;
+        }
+
+        .section-title-wrap {
+            display: flex;
+            align-items: center;
+        }
+
+        .section-title-wrap::before {
+            content: '';
+            display: inline-block;
+            width: 4px;
+            height: 24px;
+            background-color: var(--accent-gold);
+            margin-right: 12px;
+        }
+
+        .section-title {
+            font-size: 24px;
+            font-weight: bold;
+            color: var(--primary-blue);
+        }
+
+        .section-extra {
+            color: var(--text-gray);
+            font-size: 14px;
+        }
+
+        /* 核心业务 */
+        .business-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .business-card {
+            border: 1px solid var(--border-color);
+            border-radius: 4px;
+            padding: 20px;
+            background-color: #ffffff;
+            transition: box-shadow 0.3s;
+        }
+
+        .business-card h3 {
+            font-size: 18px;
+            color: var(--primary-blue);
+            margin-bottom: 15px;
+        }
+
+        .business-card p {
+            font-size: 14px;
+            color: var(--text-gray);
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        .business-card .tags {
+            font-size: 13px;
+            color: var(--primary-blue);
+            font-weight: 500;
+        }
+
+        /* 课程体系 */
+        .courses-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .course-item {
+            border: 1px solid var(--border-color);
+            padding: 20px;
+            border-radius: 4px;
+        }
+
+        .course-item h3 {
+            font-size: 18px;
+            color: var(--primary-blue);
+            margin-bottom: 10px;
+        }
+
+        .course-item p {
+            font-size: 14px;
+            color: var(--text-gray);
+        }
+
+        /* 实战现场 */
+        .scenes-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .scene-item {
+            text-align: center;
+        }
+
+        .scene-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 4px;
+            margin-bottom: 10px;
+            background-color: #eee; /* 占位图加载前的背景色 */
+        }
+
+        .scene-caption {
+            font-size: 14px;
+            font-weight: bold;
+            color: var(--primary-blue);
+        }
+
+        /* 底部合作洽谈 */
+        .footer {
+            background-color: var(--primary-blue);
+            color: #ffffff;
+            padding: 40px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .footer-left h3 {
+            font-size: 24px;
+            color: var(--accent-gold);
+            margin-bottom: 15px;
+        }
+
+        .footer-left p {
+            font-size: 15px;
+            color: #d1d5db;
+        }
+
+        .footer-right {
+            font-size: 15px;
+            line-height: 1.8;
+            text-align: left;
+        }
+        
+        .footer-right span {
+            margin-right: 10px;
+        }
+
+        /* 响应式调整 */
+        @media (max-width: 768px) {
+            .hero {
+                padding: 30px 20px;
+                flex-direction: column;
+            }
+            .hero::after {
+                display: none;
+            }
+            .hero-image {
+                width: 100%;
+                margin-top: 20px;
+            }
+            .hero-image img {
+                margin-bottom: 0;
+                border-radius: 8px;
+            }
+            .stats {
+                flex-wrap: wrap;
+            }
+            .stat-item {
+                width: 50%;
+                margin-bottom: 15px;
+                border-right: none;
+            }
+            .business-grid, .courses-grid, .scenes-grid {
+                grid-template-columns: 1fr;
+            }
+            .footer {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 20px;
+            }
+            .section {
+                padding: 30px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- 顶部信息区 -->
+    <header class="hero">
+        <div class="hero-content">
+            <div class="hero-subtitle">— 海鑫汇导师</div>
+            <div class="hero-name">陈俊文</div>
+            <div class="hero-nickname">大麦哥</div>
+            <div class="hero-title">外贸营销管理专家</div>
+            <div class="hero-desc">
+                外贸狼磨牙辅导体系创始人。<br>
+                从一线业务员起步，创业做到上亿元营业额，<br>
+                后转入企业咨询，把一线经验转化为<br>
+                团队可标准化复制的体系。
+            </div>
+        </div>
+        <div class="hero-image">
+            <!-- 使用占位图代替人物照片 -->
+            <img src="https://via.placeholder.com/400x500/e0e0e0/999999?text=Person+Photo" alt="陈俊文">
+        </div>
+    </header>
+
+    <!-- 数据统计条 -->
+    <div class="stats">
+        <div class="stat-item">
+            <div class="stat-number">25<span>年</span></div>
+            <div class="stat-label">外贸营销管理实战</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number">31<span>国</span></div>
+            <div class="stat-label">海外市场实地考察</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number">780<span>+</span></div>
+            <div class="stat-label">累计授课场次</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number">1000<span>+</span></div>
+            <div class="stat-label">实操辅导外贸企业</div>
+        </div>
+    </div>
+
+    <!-- 核心业务 -->
+    <section class="section">
+        <div class="section-header">
+            <div class="section-title-wrap">
+                <div class="section-title">核心业务</div>
+            </div>
+        </div>
+        <div class="business-grid">
+            <div class="business-card">
+                <h3>企业经营咨询</h3>
+                <p>面向外贸工厂与贸易公司，梳理市场、产品、客户和团队经营重点。</p>
+                <div class="tags">年度经营规划 · 选品策略 · 营销管理</div>
+            </div>
+            <div class="business-card">
+                <h3>实战课程与内训</h3>
+                <p>结合企业案例训练业务团队，配套表格、话术和检查清单。</p>
+                <div class="tags">公开课 · 定制内训 · 团队辅导</div>
+            </div>
+            <div class="business-card">
+                <h3>海外考察与展会陪跑</h3>
+                <p>走访目标市场，辅导展前邀约、现场洽谈和展后跟进。</p>
+                <div class="tags">市场走访 · 展会辅导 · 渠道开发</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 四大课程体系 -->
+    <section class="section" style="padding-top: 0;">
+        <div class="section-header">
+            <div class="section-title-wrap">
+                <div class="section-title">四大课程体系</div>
+            </div>
+            <div class="section-extra">17门精品课程</div>
+        </div>
+        <div class="courses-grid">
+            <div class="course-item">
+                <h3>公司战略与经营</h3>
+                <p>年度经营规划 · 战略落地 · 外贸选品</p>
+            </div>
+            <div class="course-item">
+                <h3>市场营销与客户运营</h3>
+                <p>海外市场布局 · 客户全周期经营</p>
+            </div>
+            <div class="course-item">
+                <h3>业务谈判与成交</h3>
+                <p>大客户成交 · 谈判攻防 · 展会与海外地推</p>
+            </div>
+            <div class="course-item">
+                <h3>组织与团队管理</h3>
+                <p>团队管理 · 经营复盘 · AI组织进化</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 实战现场 -->
+    <section class="section" style="padding-top: 0;">
+        <div class="section-header">
+            <div class="section-title-wrap">
+                <div class="section-title">实战现场</div>
+            </div>
+        </div>
+        <div class="scenes-grid">
+            <div class="scene-item">
+                <img src="https://via.placeholder.com/300x200/cccccc/666666?text=Course+Scene" alt="《展必赢》课程现场">
+                <div class="scene-caption">《展必赢》课程现场</div>
+            </div>
+            <div class="scene-item">
+                <img src="https://via.placeholder.com/300x200/cccccc/666666?text=Exhibition+Scene" alt="印尼展会实战辅导">
+                <div class="scene-caption">印尼展会实战辅导</div>
+            </div>
+            <div class="scene-item">
+                <img src="https://via.placeholder.com/300x200/cccccc/666666?text=Group+Photo" alt="狼磨牙第39期毕业合影">
+                <div class="scene-caption">狼磨牙第39期毕业合影</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 底部联系方式 -->
+    <footer class="footer">
+        <div class="footer-left">
+            <h3>合作洽谈</h3>
+            <p>企业咨询 · 课程定制 · 海外考察 · 展会陪跑</p>
+        </div>
+        <div class="footer-right">
+            <div><span>手机 / 微信</span> 13826577033</div>
+            <div><span>视频号</span> 大麦哥出海圈</div>
+        </div>
+    </footer>
+</div>
+
+</body>
+</html>

@@ -22,6 +22,7 @@
 .cj-band:first-of-type{border-top:0;}
 .cj-inner{padding-top:64px;padding-bottom:64px;}
 .cj-back{margin-left:auto;}
+.lang-switch{right:calc((100% - 1120px)/2);margin-left:0;display:inline-flex;align-items:center;gap:8px;font-family:'IBM Plex Mono',monospace;font-size:16px;letter-spacing:1.5px;color:var(--ink-faint);flex:0 0 auto;}.lang-switch a{color:var(--ink-soft);text-decoration:none;padding:6px 4px;}.lang-switch a:hover{color:var(--seal);}.lang-switch b{color:var(--seal);padding:6px 4px;}
 .cj-hero-grid>*{min-width:0;}
 .cj-h2{font-family:'Noto Serif SC',serif;font-weight:600;font-size:clamp(24px,3vw,34px);line-height:1.35;margin:0 0 14px;color:var(--ink);}
 .cj-intro{color:var(--ink-soft);font-size:15px;max-width:52em;margin:0 0 34px;line-height:1.85;}
@@ -169,9 +170,8 @@ body{overflow-x:hidden;}
 
 <header class="topbar">
   <div class="topbar-inner">
-    <a href="../index.html" class="wordmark"><img src="../assets/img/logo-primary.svg" alt="海鑫汇" class="logo-wordmark"><span class="wm-text"><span class="sub">GATEWAY TO NEW</span><span class="slogan">汇聚中国优势，链接全球机遇</span></span></a>
-    <a class="subpage-back cj-back" href="../index.html">&larr; 返回首页 <span class="en">BACK</span></a>
-    <a class="subpage-back" href="en/index.html">English</a>
+    <a href="../index.html" class="wordmark"><img src="../assets/img/logo-primary.svg" alt="海鑫汇" class="logo-wordmark" fetchpriority="high"><span class="wm-text"><span class="sub">GATEWAY TO NEW</span><span class="slogan">全球华语企业家俱乐部</span></span></a>
+    <div class="lang-switch inline" aria-label="Language"><b class="lang-current" aria-current="true">CN</b><span class="lang-sep">|</span><a class="lang-link" href="en/index.html" hreflang="en" lang="en">EN</a></div>
   </div>
 </header>
 
@@ -205,7 +205,7 @@ body{overflow-x:hidden;}
       </a>
 
       <a class="cj-hub-card" href="brucedong/index.html">
-        <img src="shared/images/brucedong-cn.png" alt="董立鑫 Bruce Dong，企业全球化战略与国际商业专家" loading="lazy" width="2160" height="4385">
+        <img src="shared/images/brucedong-cn.png" alt="董立鑫 Bruce Dong，企业全球化战略与国际商业专家" loading="lazy" width="2160" height="4040">
         <div class="cj-hub-card-body">
           <h3>董立鑫 Bruce Dong</h3>
           <p class="cj-hub-role">企业全球化战略与国际商业专家</p>

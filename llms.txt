@@ -51,7 +51,6 @@
 ## 核心页面
 
 - [常见问题 FAQ｜海鑫汇 GTN](https://gatewaytonew.com/about/faq/)：海鑫汇 GTN 常见问题：是否承诺成交、活动收费、创始人身份披露、GatewayToNew CEO tour 是什么。另附出海前先问自己的四个问题。
-- [关于海鑫汇｜Gateway To New (GTN)](https://gatewaytonew.com/about/)：海鑫汇 Gateway To New（GTN）——连接中国优势，走向全球。专家网络、产业网络与知识中枢。
 - [全球 CEO 中国行（来华产业考察）｜海鑫汇 GTN](https://gatewaytonew.com/programs/ceo-tour/)：全球 CEO 中国行邀请外国企业家来华做产业考察，每期聚焦一个产业、一个来源国或地区，为期 3–4 天。面向有真实出口能力的中国企业征集参访企业，人工筛选后确认对接服务内容与费用。
 - [产业研究与对接｜海鑫汇 GTN](https://gatewaytonew.com/programs/closed-door/)：产业研究与对接
 - [海鑫汇·出海沙龙 场次模板 | 海鑫汇 Gateway To New](https://gatewaytonew.com/programs/closed-door/%E5%87%BA%E6%B5%B7%E6%B2%99%E9%BE%99_%E5%9C%BA%E6%AC%A1%E6%A8%A1%E6%9D%BF_%E6%B5%B7%E6%8A%A5.html)：海鑫汇 Gateway To New (GTN) 出海沙龙场次海报模板，用于发布单场闭门沙龙的主题、嘉宾、时间与报名信息。

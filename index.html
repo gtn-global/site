@@ -148,21 +148,6 @@
 .about-links{margin-top:10px;font-size:var(--fs-small);}
 .about-links a{color:var(--seal);text-decoration:none;margin-right:16px;}
 .about-social{margin-top:8px;font-size:var(--fs-small);color:var(--ink-faint);}
-/* 01 WHO WE ARE 首屏：左文 + 右横置圆角方形视频（上下与左栏对齐） */
-.about-hero{display:flex;gap:48px;align-items:flex-end;margin-top:4px;}
-.about-hero-left{flex:1 1 54%;min-width:0;}
-.about-hero-right{flex:1 1 46%;display:flex;flex-direction:column;align-items:center;gap:14px;}
-.about-gif{display:block;width:100%;max-width:600px;margin-bottom:0;}
-.about-gif img{display:block;width:100%;height:auto;background:transparent;}
-.about-video{width:100%;aspect-ratio:16/10;border-radius:16px;overflow:hidden;border:1px solid var(--rule);background:#0d1526;box-shadow:0 10px 30px rgba(10,31,68,.14);}
-.about-video video{width:100%;height:100%;object-fit:cover;display:block;}
-.about-cta{display:inline-flex;align-items:center;gap:14px;background:var(--seal);color:#fff;text-decoration:none;padding:10px 24px;border-radius:999px;font-weight:700;margin-top:6px;}
-.about-cta .en{font-size:12px;opacity:.9;font-weight:600;letter-spacing:.5px;}
-.about-cta .arrow{font-size:18px;}
-@media(max-width:760px){
-  .about-hero{flex-direction:column-reverse;gap:24px;}
-  .about-video{height:auto;aspect-ratio:16/10;}
-}
 .lang-switch{right:calc((100% - 1120px)/2);margin-left:0;display:inline-flex;align-items:center;gap:8px;font-family:'IBM Plex Mono',monospace;font-size:16px;letter-spacing:1.5px;color:var(--ink-faint);flex:0 0 auto;}.lang-switch a{color:var(--ink-soft);text-decoration:none;padding:6px 4px;}.lang-switch a:hover{color:var(--seal);}.lang-switch b{color:var(--seal);padding:6px 4px;}
 
 /* ===== GTN HOME 2026 — six sections ===== */
@@ -172,10 +157,10 @@
 .hm-eyebrow{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:2px;color:var(--brass);margin-bottom:16px;}
 .hm-h2{font-family:'Noto Serif SC',serif;font-size:34px;line-height:1.3;margin:0 0 12px;color:var(--ink);}
 .hm-lede{font-size:16px;line-height:1.85;color:var(--ink-soft);max-width:860px;margin:0 0 24px;}
-.hm-hero{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;}
-.hm-hero-media{position:relative;aspect-ratio:4/3;border-radius:8px;overflow:hidden;background:#0d1a24;}
-.hm-hero-media video,.hm-hero-media img{width:100%;height:100%;object-fit:cover;}
-.hm-hero-media img.hm-gif{position:absolute;inset:auto 16px 16px auto;width:140px;height:auto;background:rgba(255,255,255,.9);border-radius:4px;}
+.hm-intro{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:start;margin-top:28px;}
+.hm-intro p{margin:0;}
+.hm-intro-lead{font-family:'Noto Serif SC',serif;font-size:21px;line-height:1.75;color:var(--ink);font-weight:600;padding-left:20px;border-left:3px solid var(--brass);}
+.hm-intro-body{font-size:15px;line-height:1.95;color:var(--ink-soft);}
 .hm-gallery-bento{display:grid;grid-template-columns:2.05fr 1fr 1fr 1fr;grid-template-rows:repeat(3,minmax(0,1fr));grid-template-areas:"video portrait quote quote" "text wide wide side" "text crowd stage side2";gap:10px;height:clamp(520px,54vw,720px);}
 .hm-gallery-bento .gb-video{grid-area:video;}
 .hm-gallery-bento .gb-portrait{grid-area:portrait;}
@@ -274,7 +259,7 @@
 .hm-intent-chips label{border:1px solid var(--rule);border-radius:999px;padding:8px 14px;font-size:13px;cursor:pointer;}
 .hm-intent-chips input{accent-color:var(--seal);}
 @media(max-width:900px){
-  .hm-hero{grid-template-columns:1fr;gap:24px;}
+  .hm-intro{grid-template-columns:1fr;gap:22px;}
   .hm-partners,.hm-join-grid{grid-template-columns:1fr 1fr;}
   .hm-adv-grid,.hm-ops-grid{grid-template-columns:repeat(3,1fr);}
   .hm-stats{grid-template-columns:1fr 1fr;}
@@ -556,12 +541,9 @@
 <section class="hm-section" id="about"><div class="hm-wrap">
   <div class="hm-eyebrow">SEE YOU AT GTN</div>
   <h1 class="hm-h2">海鑫汇全球华语企业家俱乐部</h1>
-  <div class="hm-hero">
-    <div>
-      <p class="hm-lede"><strong>海鑫汇（Gateway To New，简称 GTN）是一家立足新加坡、连接全球的华语企业家俱乐部，致力于汇聚来自世界各地的华人、华侨、华裔企业家，以及以中文开展商务交流的国际企业家，同时连接具有国际化发展潜力的中国创新型企业负责人。</strong></p>
-      <p class="hm-lede">GTN 以企业家会员为核心，汇聚全球产业顾问、投资人及区域合作伙伴，通过企业家交流、产业沙龙、主题论坛、企业参访、上市公司研学及产业研究等活动，为会员创造交流学习、资源共享与商业合作的机会。GTN 帮助会员拓展国际视野、了解全球市场、建立跨区域商业联系、发掘新的合作机会，共同构建一个连接全球市场的华语企业家网络。</p>
-    </div>
-    <div class="hm-hero-media"><video src="brand/gallery/vedio-compressed.mp4" autoplay muted loop playsinline></video><img class="hm-gif" src="about/slogen.webp" alt="连接中国优势，GLOBALLY"></div>
+  <div class="hm-intro">
+    <p class="hm-intro-lead"><strong>海鑫汇（Gateway To New，简称 GTN）是一家立足新加坡、连接全球的华语企业家俱乐部，致力于汇聚来自世界各地的华人、华侨、华裔企业家，以及以中文开展商务交流的国际企业家，同时连接具有国际化发展潜力的中国创新型企业负责人。</strong></p>
+    <p class="hm-intro-body">GTN 以企业家会员为核心，汇聚全球产业顾问、投资人及区域合作伙伴，通过企业家交流、产业沙龙、主题论坛、企业参访、上市公司研学及产业研究等活动，为会员创造交流学习、资源共享与商业合作的机会。GTN 帮助会员拓展国际视野、了解全球市场、建立跨区域商业联系、发掘新的合作机会，共同构建一个连接全球市场的华语企业家网络。</p>
   </div>
 </div></section>
 
@@ -577,7 +559,7 @@
     </div>
     <div class="gb-card gb-quote">
       <img src="brand/gallery/大合影.webp" alt="海鑫汇全球网络" loading="lazy">
-      <div class="gb-tag"><b>海鑫汇全球网络</b><span>连接中国优势，走向全球</span></div>
+      <div class="gb-tag"><b>全球网络</b><span>连接中国优势，走向全球</span></div>
     </div>
     <div class="gb-text">
       <div class="hm-eyebrow">MORE THAN JUST A CLUB</div>
@@ -719,7 +701,7 @@
       <div><div class="tag">RESEARCH &amp; INSIGHTS</div><h3>先看懂产业与市场，再寻找全球商业机会。</h3><div class="sub">Understand the market. Discover the opportunity.</div><p>围绕人工智能、先进制造、新能源、大健康等重点产业，以及新加坡、柏林、东盟、欧美等国际市场，持续发布产业研究报告、国别市场洞察和企业出海案例。</p><a class="btn-gold" href="research/reports/index.html">查看研究报告 →</a></div>
     </div>
     <div class="feature-item">
-      <div class="fx-media"><img src="images/photo1.webp" alt="出海增长陪伴" loading="lazy"></div>
+      <div class="fx-media"><img src="images/footprints-collage.webp" alt="出海增长陪伴" loading="lazy"></div>
       <div><div class="tag">GROW WITH GTN</div><h3>出海增长陪伴</h3><div class="sub">不止于进入海外市场，更要建立持续增长的业务能力。</div><p>面向全球业务额约为新币400万至4,000万（约人民币2,000万至2亿元）的成长型企业及其创始人、董事长和核心经营决策者。</p><p style="margin-top:10px;">聚焦海外市场布局、客户与渠道开发、大客户经营、营销体系及团队建设，GTN 汇聚实战导师、产业顾问与跨境企业家资源，通过实战学习、经验交流和商业连接，帮助企业明确出海路径、提升海外经营能力，推动国际化战略落地。</p><a class="btn-gold" href="courses/index.html">了解出海增长项目 →</a></div>
     </div>
   </div>
@@ -747,7 +729,7 @@
   </form>
   <div class="hm-join-grid">
     <div class="hm-join-card"><h4>还没想清楚</h4><a href="diagnose/ready-to-go-global/index.html">出海自测　了解详情 →</a><a href="research/reports/index.html">产业出海研究报告　了解详情 →</a></div>
-    <div class="hm-join-card"><h4>想学明白</h4><a href="programs/featured/chuhaiban/index.html">和君商学院出海班　了解详情 →</a><a href="courses/chenjunwen/index.html">外贸业绩增长密码　了解详情 →</a></div>
+    <div class="hm-join-card"><h4>想学明白</h4><a href="programs/featured/chuhaiban/index.html">和君商学院出海班　了解详情 →</a><a href="courses/index.html">出海增长陪伴　了解详情 →</a></div>
     <div class="hm-join-card"><h4>想进圈子</h4><a href="programs/closed-door/index.html">产业研究与对接　查看往期 →</a><a href="events-index.html">海鑫汇 Talk　查看往期 →</a></div>
     <div class="hm-join-card"><h4>想亲眼去看</h4><a href="programs/global-trip/index.html">海鑫汇全球行　查看往期 →</a><a href="programs/ceo-tour/index.html">全球 CEO 中国行　查看往期 →</a></div>
   </div>
@@ -838,7 +820,7 @@ if(ob){ob.innerHTML=O.map(function(p){var inner=p.photo?'<img src="'+e(p.photo)+
 var P=(window.GTN&&window.GTN.partners&&window.GTN.partners.items||[]).filter(function(p){return p.publicStatus==='Active'||p.publicStatus==='Confirmed';});
 var pb=document.getElementById('hmPartners');
 if(pb){pb.innerHTML=P.map(function(p){var logo=p.logo?'<img src="'+e(p.logo)+'" alt="'+e(p.name)+'">':'';
-  var target=p.id==='hejun'?'programs/featured/chuhaiban/index.html':'strategic-partners/'+p.id+'.html';
+  var target=p.link?p.link:(p.id==='hejun'?'programs/featured/chuhaiban/index.html':'strategic-partners/'+p.id+'.html');
   return '<a class="hm-partner" href="'+e(target)+'">'+logo+'<h4>'+e(L==='en'?p.name:p.nameCn||p.name)+'</h4><div class="st">'+e(L==='en'?p.statusEn:p.status)+'</div></a>';}).join('');}
 /* join form */
 var jf=document.getElementById('hmJoinForm');if(jf){jf.addEventListener('submit',function(ev){ev.preventDefault();var f=this;if(f.dataset.busy)return;f.dataset.busy='1';var intents=Array.prototype.slice.call(f.querySelectorAll('[name=intent]:checked')).map(function(x){return x.value;}).join('、');

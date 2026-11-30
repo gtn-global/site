@@ -146,7 +146,7 @@ https://www.gatewaytonew.com/*    https://gatewaytonew.com/:splat    301
 /global-network/operations/*  /operations/:splat  301
 /global-network/partners/*  /strategic-partners/:splat  301
 /global-network/en/*  /en/:splat  301
-/01-about/  /about/ 301
+/01-about/  /#about 301
 /01-about/*  /about/:splat 301
 /02-projects/  /programs/ 301
 /02-projects/*  /programs/:splat 301
