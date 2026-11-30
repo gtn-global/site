@@ -755,7 +755,7 @@ var mb=document.getElementById('hmMembers');
 if(mb){
   var one=M.map(function(p){
     var ph=p.photo?'<div class="sp-ph"><img src="../'+e(p.photo)+'" alt="'+e(p.name)+'" loading="lazy"></div>':'<div class="sp-ph">'+e((p.name||'?').slice(0,1))+'</div>';
-    return '<a class="sp-card" href="../'+e((p.detail||'#').replace(/^\//,''))+'"><div class="sp-dots"></div><div class="sp-txt"><p class="sp-nm">'+e(p.nameEn||p.name)+'</p><p class="sp-co">'+e(p.companyEn||p.company||'')+'</p><p class="sp-ro">'+e(p.roleEn||p.role||'')+'</p></div>'+ph+'</a>';
+    return '<a class="sp-card" href="'+e(({'yifan-jia':'https://gatewaytonew.com/members/yifan-jia/en/','emile-dumont':'https://gatewaytonew.com/members/emile-dumont/en/','liu-yun':'https://gatewaytonew.com/members/liu-yun/en/','lv-xiaoming':'https://gatewaytonew.com/members/lv-xiaoming/en/','nashiro-yuma':'https://gatewaytonew.com/members/nashiro-yuma/en/'})[p.id]||('../'+(p.detail||'#').replace(/^\//,'')))+'"><div class="sp-dots"></div><div class="sp-txt"><p class="sp-nm">'+e(p.nameEn||p.name)+'</p><p class="sp-co">'+e(p.companyEn||p.company||'')+'</p><p class="sp-ro">'+e(p.roleEn||p.role||'')+'</p></div>'+ph+'</a>';
   }).join('');
   mb.innerHTML=one+one;
 }
