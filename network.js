@@ -16,6 +16,8 @@ D.taxonomy.capabilities.forEach(function(x){cap[x.id]=x.en;});
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
 function base(p){return (p.base?String(p.base).split(';'):[]).filter(Boolean);}
 function tags(arr,cls){return (arr||[]).filter(Boolean).map(function(x){return '<span class="gn-tag '+cls+'">'+esc(x)+'</span>';}).join('');}
+var advisorEnUrls={"wang-gaoge":"https://gatewaytonew.com/advisors/wang-gaoge/en/","zhang-guo":"https://gatewaytonew.com/advisors/zhang-guo/en/","chen-junwen":"https://gatewaytonew.com/advisors/chen-junwen/en/","chi-wenjie":"https://gatewaytonew.com/advisors/chi-wenjie/en/","ops-mena":"https://gatewaytonew.com/advisors/sun-yuaner/en/","li-guo":"https://gatewaytonew.com/advisors/li-guo/en/","zhao-weidong":"https://gatewaytonew.com/advisors/zhao-weidong/en/","tian-guo":"https://gatewaytonew.com/advisors/tian-guo/en/","zhang-yali":"https://gatewaytonew.com/advisors/zhang-yali/en/","zhang-chenggang":"https://gatewaytonew.com/advisors/zhang-chenggang/en/"};
+function cardHref(p){if(lang==='en'&&cat==='ADVISORS'&&rootPrefix==='../../'&&advisorEnUrls[p.id])return advisorEnUrls[p.id];return '?profile='+encodeURIComponent(p.id);}
 function sect(title,lines){var a=(lines||[]).filter(function(x){return x!=null&&String(x).trim()!=='';});if(!a.length)return '';return '<div class="gn-sect"><h2>'+esc(title)+'</h2><p>'+a.map(esc).join(' · ')+'</p></div>';}
 
 var params=new URLSearchParams(location.search);
@@ -64,7 +66,7 @@ function render(){var q=state.q.toLowerCase().trim();var list=items.filter(funct
   if(!sel('memberType',[p.memberType]))return false;
   if(q){var hay=[p.name,p.role,p.id,p.memberType,(p.contact||''),(p.subIndustries||[]).join(' '),(p.en&&p.en.name||''),(p.en&&p.en.role||''),inds.map(function(i){return ind[i]+' '+i;}).join(' '),regs.map(function(i){return reg[i]+' '+i;}).join(' '),caps.map(function(i){return cap[i]+' '+i;}).join(' '),(p.intro||''),(p.intro_en||'')].join(' ').toLowerCase();if(hay.indexOf(q)<0)return false;}
   return true;});
-  grid.innerHTML=list.map(function(p){return '<a class="gn-card gtn-network-card" href="?profile='+encodeURIComponent(p.id)+'"><div class="gn-card-head">'+(p.photo?'<img class="gn-photo" src="'+esc(rootPrefix+p.photo)+'" alt="">':'')+'<div><h3>'+esc(lang==='en'&&p.en&&p.en.name?p.en.name:p.name)+'</h3><p class="gn-role">'+esc(lang==='en'&&p.en&&p.en.role?p.en.role:p.role)+'</p></div></div><div class="gn-tags gtn-network-tags">'+tags(p.industries,ind,'')+tags(base(p).concat(p.coverage||[]).slice(0,2),reg,'reg')+tags((p.capabilities||[]).slice(0,2),cap,'cap')+'</div></a>';}).join('');
+  grid.innerHTML=list.map(function(p){return '<a class="gn-card gtn-network-card" href="'+cardHref(p)+'"><div class="gn-card-head">'+(p.photo?'<img class="gn-photo" src="'+esc(rootPrefix+p.photo)+'" alt="">':'')+'<div><h3>'+esc(lang==='en'&&p.en&&p.en.name?p.en.name:p.name)+'</h3><p class="gn-role">'+esc(lang==='en'&&p.en&&p.en.role?p.en.role:p.role)+'</p></div></div><div class="gn-tags gtn-network-tags">'+tags(p.industries,ind,'')+tags(base(p).concat(p.coverage||[]).slice(0,2),reg,'reg')+tags((p.capabilities||[]).slice(0,2),cap,'cap')+'</div></a>';}).join('');
   var none=document.getElementById('gnNone');if(none)none.style.display=list.length?'none':'block';
   var c=document.getElementById('gnCount');if(c)c.textContent=list.length+(lang==='en'?' profiles found':' 条档案');
 }

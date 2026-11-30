@@ -779,7 +779,7 @@ var ab=document.getElementById('hmAdvisors');
 if(ab){ab.innerHTML=A.map(function(p){
   var PK=L==='en'?'en':'cn';var pills=p.pills.map(function(i){return '<span class="hm-pill">'+e(AP[PK][i]||i)+'</span>';}).join('');
   var inner=p.photo?'<img src="../'+e(p.photo)+'" alt="'+e(p.name)+'" loading="lazy">':'<div class="ph">'+e(p.name.slice(0,1))+'</div>';
-  var href='../'+(p.detail||'#').replace(/^\//,'').replace(/\/?$/,'/index.html');
+  var href=(L==='en'&&p.enUrl)?p.enUrl:'../'+(p.detail||'#').replace(/^\//,'').replace(/\/?$/,'/index.html');
   return '<a class="hm-adv" href="'+e(href)+'">'+inner+'<div class="nm">'+e(L==='en'?p.nameEn:p.name)+'</div><div class="hm-pills">'+pills+'</div></a>';
 }).join('');}
 /* advisors bottom sheet */
