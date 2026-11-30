@@ -91,8 +91,6 @@
 - [海鑫汇专家顾问网络 — 海鑫汇](https://gatewaytonew.com/advisors-index)：海鑫汇（海鑫汇 GTN，英文 Gateway To New）专家顾问网络——两期累计签约30+位产业专家与投资人，均为上市公司或知名企业高管，已获授权公开展示。Directory of 30+ signed advisors backing 海鑫汇 Gateway To New's outbound consulting practice.
 - [董立鑫 Bruce Dong｜企业全球化战略与国际商业专家](https://gatewaytonew.com/brucedong)：董立鑫（Bruce Dong），海鑫汇 Gateway To New (GTN) 创始人，具德国跨国企业经营管理、中国企业战略咨询、互联网数字商业及国际商业平台建设经验，长期参与中国企业全球化战略、海外市场进入与跨境产业合作。
 - [出海行程与活动日程｜海鑫汇 GTN](https://gatewaytonew.com/calendar)：海鑫汇 GTN 出海行程与活动日程：只显示确认过的条目，含时间、名称、类型、状态与报名方式。近期暂无确认日程时，可登记意向，有新日程第一时间通知。
-- [全球生态成员 · Global Ecosystem — 海鑫汇](https://gatewaytonew.com/ecosystem-index)：海鑫汇全球生态名录——覆盖日本、马来西亚、新加坡、哈萨克斯坦等地的国际留学生、海外渠道、商协会与运营团队。The Global Talent Ecosystem behind 海鑫汇, spanning talent, channels, and operators across multiple countries.
-- [Global Ecosystem Members — Gateway To New (GTN)](https://gatewaytonew.com/en/ecosystem-index.html)：GTN's global ecosystem directory: operations hubs, partners and program members across China, Japan, Singapore, Kazakhstan, the Middle East, Pakistan, the United States and Europe.
 - [Gateway To New (GTN) · Overseas Expansion Decision Desk](https://gatewaytonew.com/en/)：Gateway To New (GTN) connects China's companies and industry strengths with global business communities through industry insights, business connections, and cross-border collaboration.
 - [70+场活动全记录 · All 70+ Events — 海鑫汇](https://gatewaytonew.com/events-index)：海鑫汇 GTN 活动记录：产业研究与对接、海鑫汇 Talk、海鑫汇全球行、全球 CEO 中国行、战略合作伙伴与生态。
 - [Dialogue with the Maldives Ambassador | China–Maldives Business, Investment and Talent Exchange | Gateway To New](https://gatewaytonew.com/events/exchange-01-maldives/)：Gateway To New (GTN) founder and CEO Dong Lixin (Bruce Dong) in dialogue with the Ambassador of the Maldives — on China–Maldives business, investment and talent exchange.
@@ -219,8 +217,6 @@
 - [展会与海外地推系统｜陈俊文（大麦哥）精品课程 Ⅲ-05 / 17](https://gatewaytonew.com/courses/trade-show-field-marketing.html)：《展会与海外地推系统》：选展与目标设定、展前倒排计划、展中引流成交、展后跟进 SOP 与海外地推路线规划。
 - [外贸价值营销体系｜陈俊文（大麦哥）精品课程 Ⅲ-01 / 17](https://gatewaytonew.com/courses/value-marketing-system.html)：《外贸价值营销体系》：用价值语言替代比价话术，把产品、交付与服务拆成客户愿意付费的证据链。
 
-- [GLOBAL NETWORK 全球网络](https://gatewaytonew.com/ecosystem-index.html)：海鑫汇 GTN 全球网络：ADVISORS 产业顾问、GLOBAL MEMBERS 全球会员、GLOBAL OPERATIONS 全球运营、STRATEGIC PARTNERS 战略合作伙伴四大分类，支持按产业、国家与资源能力三维筛选。
-- [GLOBAL NETWORK](https://gatewaytonew.com/en/ecosystem-index.html)：GTN Global Network: Advisors, Global Members, Global Operations and Strategic Partners, searchable by industry, region and resource capability.
 - [ADVISORS 产业顾问](https://gatewaytonew.com/advisors/)：海鑫汇 GTN 全球网络 ADVISORS｜产业顾问，可按产业、国家／地区与资源能力筛选档案。
 - [ADVISORS](https://gatewaytonew.com/advisors/en/)：GTN Global Network ADVISORS: searchable profiles by industry, region and capability.
 - [GLOBAL MEMBERS 全球会员](https://gatewaytonew.com/members/)：海鑫汇 GTN 全球网络 GLOBAL MEMBERS｜全球会员，可按产业、国家／地区与资源能力筛选档案。

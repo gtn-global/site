@@ -298,7 +298,7 @@ const FOOTER_LINKS = [
   { label: '常见问题', en: 'FAQ', href: 'about/faq/index.html' },
   { label: '专家顾问', en: 'Expert Advisors', href: 'advisors-index.html' },
   { label: '战略合作伙伴与生态', en: 'Strategic Partners and Ecosystem', href: 'strategic-partners/' },
-  { label: '全球生态', en: 'Global Ecosystem', href: 'ecosystem-index.html' },
+  { label: '全球生态', en: 'Global Ecosystem', href: 'https://gatewaytonew.com/#network' },
   { label: '出海调研', en: 'Global Field Research', href: 'events-index.html' },
   { label: '新闻报道', en: 'News and Insights', href: 'partners/news-index.html' }
 ];
