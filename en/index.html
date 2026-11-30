@@ -499,7 +499,7 @@
           <a href="../programs/ceo-tour/index.html">Global CEO China Tour</a>
           <a href="../programs/closed-door/index.html">Closed-Door Industry Sessions</a>
           <a href="../programs/online-connect/index.html">Online Connections</a>
-          <a href="../courses/index.html">Export Growth Programme</a>
+          <a href="../courses/en/index.html">Export Growth Programme</a>
           <a href="../programs/featured/chuhaiban/index.html">Hejun Global Programme</a>
           <a href="../programs/project/index.html">Project Consultation</a>
         </div>
@@ -682,7 +682,7 @@
     </div>
     <div class="feature-item">
       <div class="fx-media"><img src="../images/footprints-collage.webp" alt="Grow with GTN" loading="lazy"></div>
-      <div><div class="tag">GROW WITH GTN</div><h3>Global Expansion &amp; Growth Support</h3><div class="sub">Beyond entering global markets, build the capabilities for sustainable growth.</div><p>For growth-oriented companies with global business revenue of approximately SGD 4 million to SGD 40 million (approximately RMB 20 million to RMB 200 million), and their founders, chairpersons and senior decision-makers.</p><p style="margin-top:10px;">Focusing on overseas market expansion, customer and channel development, key account management, marketing systems and team capabilities, GTN brings together experienced mentors, industry advisors and cross-border entrepreneurs to help businesses strengthen overseas operations and turn global growth strategies into action.</p><a class="btn-gold" href="../courses/index.html">Explore Training →</a></div>
+      <div><div class="tag">GROW WITH GTN</div><h3>Global Expansion &amp; Growth Support</h3><div class="sub">Beyond entering global markets, build the capabilities for sustainable growth.</div><p>For growth-oriented companies with global business revenue of approximately SGD 4 million to SGD 40 million (approximately RMB 20 million to RMB 200 million), and their founders, chairpersons and senior decision-makers.</p><p style="margin-top:10px;">Focusing on overseas market expansion, customer and channel development, key account management, marketing systems and team capabilities, GTN brings together experienced mentors, industry advisors and cross-border entrepreneurs to help businesses strengthen overseas operations and turn global growth strategies into action.</p><a class="btn-gold" href="../courses/en/index.html">Explore Training →</a></div>
     </div>
   </div>
 </div></section>
@@ -709,7 +709,7 @@
   </form>
   <div class="hm-join-grid">
     <div class="hm-join-card"><h4>Still exploring</h4><a href="../diagnose/ready-to-go-global/index.html">Global readiness self-test　Learn more →</a><a href="../research/reports/index.html">Industry research reports　Learn more →</a></div>
-    <div class="hm-join-card"><h4>Want to learn</h4><a href="../programs/featured/chuhaiban/index.html">Hejun Business School programme　Learn more →</a><a href="../courses/chenjunwen/index.html">Export growth programme　Learn more →</a></div>
+    <div class="hm-join-card"><h4>Want to learn</h4><a href="../programs/featured/chuhaiban/index.html">Hejun Business School programme　Learn more →</a><a href="../courses/en/index.html">Export growth programme　Learn more →</a></div>
     <div class="hm-join-card"><h4>Want to join the circle</h4><a href="../programs/closed-door/index.html">Industry Research &amp; Matchmaking　Past events →</a><a href="../events-index.html">GTN Talk　Past events →</a></div>
     <div class="hm-join-card"><h4>Want to see in person</h4><a href="../programs/global-trip/index.html">GTN Global Study Tours　Past events →</a><a href="../programs/ceo-tour/index.html">Global CEO China Tour　Past events →</a></div>
   </div>
@@ -755,7 +755,7 @@ var mb=document.getElementById('hmMembers');
 if(mb){
   var one=M.map(function(p){
     var ph=p.photo?'<div class="sp-ph"><img src="../'+e(p.photo)+'" alt="'+e(p.name)+'" loading="lazy"></div>':'<div class="sp-ph">'+e((p.name||'?').slice(0,1))+'</div>';
-    return '<a class="sp-card" href="'+e(({'yifan-jia':'https://gatewaytonew.com/members/yifan-jia/en/','emile-dumont':'https://gatewaytonew.com/members/emile-dumont/en/','liu-yun':'https://gatewaytonew.com/members/liu-yun/en/','lv-xiaoming':'https://gatewaytonew.com/members/lv-xiaoming/en/','nashiro-yuma':'https://gatewaytonew.com/members/nashiro-yuma/en/'})[p.id]||('../'+(p.detail||'#').replace(/^\//,'')))+'"><div class="sp-dots"></div><div class="sp-txt"><p class="sp-nm">'+e(p.nameEn||p.name)+'</p><p class="sp-co">'+e(p.companyEn||p.company||'')+'</p><p class="sp-ro">'+e(p.roleEn||p.role||'')+'</p></div>'+ph+'</a>';
+    return '<a class="sp-card" href="'+e(({'yifan-jia':'../members/yifan-jia/en/index.html','emile-dumont':'../members/emile-dumont/en/index.html','liu-yun':'../members/liu-yun/en/index.html','lv-xiaoming':'../members/lv-xiaoming/en/index.html','nashiro-yuma':'../members/nashiro-yuma/en/index.html'})[p.id]||('../'+(p.detail||'#').replace(/^\//,'')))+'"><div class="sp-dots"></div><div class="sp-txt"><p class="sp-nm">'+e(p.nameEn||p.name)+'</p><p class="sp-co">'+e(p.companyEn||p.company||'')+'</p><p class="sp-ro">'+e(p.roleEn||p.role||'')+'</p></div>'+ph+'</a>';
   }).join('');
   mb.innerHTML=one+one;
 }
@@ -790,7 +790,7 @@ backdrop.addEventListener('click',closeSheet);
 document.addEventListener('click',function(ev){var card=ev.target.closest('.hm-adv[data-i]');if(!card)return;var p=A[+card.getAttribute('data-i')];if(!p)return;var PK=L==='en'?'en':'cn';var pills=p.pills.map(function(i){return '<span class="hm-pill">'+e(AP[PK][i]||i)+'</span>';}).join('');
   var links=[兼顾课程(p)];sheet.innerHTML='<button type="button" class="intent-x" aria-label="关闭" style="float:right">✕</button><h3>'+e(L==='en'?p.nameEn:p.name)+'</h3><p class="role">'+e(L==='en'?p.role:p.roleCn)+'</p><div class="hm-pills" style="justify-content:flex-start">'+pills+'</div>'+(p.detail?'<p><a href="../'+e(p.detail)+'">'+(L==='en'?'View profile →':'View profile →')+'</a></p>':'')+links.join('');
   sheet.querySelector('.intent-x').addEventListener('click',closeSheet);sheet.classList.add('open');backdrop.classList.add('open');});
-function 兼顾课程(p){if(p.id==='donglixin')return '<p> <a href="../courses/">董立鑫 · 主讲课程 →</a></p>';if(p.id==='chen-junwen')return '<p><a href="../courses/">陈俊文 · 主讲课程 →</a></p>';return '';}
+function 兼顾课程(p){if(p.id==='donglixin')return '<p> <a href="../courses/en/index.html">董立鑫 · 主讲课程 →</a></p>';if(p.id==='chen-junwen')return '<p> <a href="../courses/en/index.html">陈俊文 · 主讲课程 →</a></p>';return '';}
 /* operations */
 var O=(window.GTN&&window.GTN.operations&&window.GTN.operations.items||[]);
 var ob=document.getElementById('hmOps');

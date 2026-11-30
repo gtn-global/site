@@ -46,8 +46,8 @@ body{background:#12100c;}
       <div class="nav-item"><span class="nav-row"><a href="../../en/index.html#about" class="nav-top">About GTN<span class="en">ABOUT</span></a></span></div>
       <div class="nav-item"><span class="nav-row"><a href="https://gatewaytonew.com/en/#network" class="nav-top">Global Network<span class="en">NETWORK</span></a></span></div>
       <div class="nav-item is-active"><span class="nav-row"><a href="./" class="nav-top">Global Members<span class="en">MEMBERS</span></a></span></div>
-      <div class="nav-item"><span class="nav-row"><a href="../../../advisors/en/" class="nav-top">Advisors<span class="en">ADVISORS</span></a></span></div>
-      <div class="nav-item"><span class="nav-row"><a href="../../../strategic-partners/en/" class="nav-top">Partners<span class="en">PARTNERS</span></a></span></div>
+      <div class="nav-item"><span class="nav-row"><a href="../../advisors/en/" class="nav-top">Advisors<span class="en">ADVISORS</span></a></span></div>
+      <div class="nav-item"><span class="nav-row"><a href="../../strategic-partners/en/" class="nav-top">Partners<span class="en">PARTNERS</span></a></span></div>
       <div class="nav-item"><span class="nav-row"><a href="../../en/index.html#stage" class="nav-top">Contact<span class="en">CONTACT</span></a></span></div>
     </nav>
   </div>
@@ -72,7 +72,7 @@ var items=(window.GTN&&window.GTN.members&&window.GTN.members.items||[]);
 box.innerHTML=items.map(function(p){
   var src=p.photo?(p.photo.indexOf('members/')===0?'../'+p.photo.slice(8):(p.photo.indexOf('advisors/')===0?'../../'+p.photo:p.photo)):'';
   var img=src?'<img src="'+e(src)+'" alt="'+e(p.name)+'" loading="lazy">':'<img src="" alt="" loading="lazy">';
-  var href=({'yifan-jia':'https://gatewaytonew.com/members/yifan-jia/en/','emile-dumont':'https://gatewaytonew.com/members/emile-dumont/en/','liu-yun':'https://gatewaytonew.com/members/liu-yun/en/','lv-xiaoming':'https://gatewaytonew.com/members/lv-xiaoming/en/','nashiro-yuma':'https://gatewaytonew.com/members/nashiro-yuma/en/'})[p.id]||(p.detail||'#').replace(/^\/members\//,'../');
+  var href=(p.detail||'#').replace(/^\/members\//,'../');
   return '<a class="spk-card" href="'+e(href)+'"><div class="spk-photo'+(src?'':' noimg')+'"><div class="spk-dots"></div>'+img+'<div class="spk-overlay"></div><div class="spk-text"><h3 class="spk-name">'+e(p.nameEn||p.name)+'</h3><div class="spk-company">'+e(p.companyEn||p.company||'')+'</div><div class="spk-role">'+e(p.roleEn||p.role||'')+'</div></div></div></a>';
 }).join('');
 var nav=document.getElementById('primary-nav'),toggle=document.querySelector('.nav-toggle');
