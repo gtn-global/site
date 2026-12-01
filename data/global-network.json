@@ -1763,6 +1763,59 @@
                          "detailEn":  "/members/en/?profile=bodynetic"
                      },
                      {
+                         "id":  "jonathan-cai",
+                         "name":  "Jonathan Cai",
+                         "role":  "DataRaccoon 联合创始人兼 CEO",
+                         "category":  "GLOBAL MEMBERS",
+                         "memberType":  "Corporate Member",
+                         "status":  "Confirmed",
+                         "base":  "singapore",
+                         "coverage":  [
+
+                                      ],
+                         "interest":  [
+
+                                      ],
+                         "industries":  [
+                                            "ai-digital",
+                                            "education"
+                                        ],
+                         "capabilities":  [
+                                              "founder-ceo",
+                                              "education-training",
+                                              "business-development"
+                                          ],
+                         "contact":  "Jonathan Cai",
+                         "position":  "联合创始人兼首席执行官",
+                         "photo":  "members/jonathan-cai/cutout.webp",
+                         "url":  "",
+                         "en":  {
+                                    "name":  "Jonathan Cai",
+                                    "role":  "Co-Founder & CEO of DataRaccoon"
+                                },
+                         "intro":  "DataRaccoon 是一家总部位于新加坡的 AI 科技与培训服务企业，专注于人工智能知识培训、企业 AI 能力建设及中小企业 AI 转型咨询。Jonathan Cai 拥有20余年互联网、大数据与人工智能产业经验，职业经历横跨硅谷、中国与新加坡。",
+                         "intro_en":  "DataRaccoon is a Singapore-based AI training and business transformation consultancy specialising in artificial intelligence education, corporate AI training and AI transformation consulting for SMEs. Jonathan Cai brings more than 20 years of experience across the internet, big data and artificial intelligence industries, spanning Silicon Valley, China and Singapore.",
+                         "website":  "",
+                         "linkedin":  "",
+                         "updated":  "2026-12-01",
+                         "subIndustries":  [
+                                               "AI Training",
+                                               "Business Transformation",
+                                               "AI Education",
+                                               "GEO"
+                                           ],
+                         "regionNotes":  {
+                                             "base":  "新加坡",
+                                             "experience":  "中国 · 国际科技与 AI 生态"
+                                         },
+                         "detail":  "/members/jonathan-cai/index.html",
+                         "detailEn":  "/members/jonathan-cai/en/index.html",
+                         "company":  "DataRaccoon",
+                         "pendingFields":  [
+
+                                           ]
+                     },
+                     {
                          "id":  "dada-consultants",
                          "name":  "DADA Consultants",
                          "role":  "Yijia Yuan（袁艺佳） · Founder",
