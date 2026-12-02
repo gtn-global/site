@@ -1,4 +1,4 @@
-﻿# 海鑫汇（海鑫汇 GTN · Gateway To New）
+# 海鑫汇（海鑫汇 GTN · Gateway To New）
 
 > 海鑫汇（英文 Gateway To New，简称 GTN），是面向中国企业出海的决策咨询与全球化人才服务机构。两期累计签约 30+ 位专家顾问，均为上市公司或知名企业高管，均已获公开展示授权。业务覆盖出海决策咨询、跨境电商、制造业全球化、AI 硬科技、低空经济、教育出海、投资与财富配置等领域。运营节点：哈萨克斯坦（KZ）· 新加坡（SG）· 德国（DE）。
 
@@ -52,8 +52,8 @@
 
 - [常见问题 FAQ｜海鑫汇 GTN](https://gatewaytonew.com/about/faq/)：海鑫汇 GTN 常见问题：是否承诺成交、活动收费、创始人身份披露、GatewayToNew CEO tour 是什么。另附出海前先问自己的四个问题。
 - [全球 CEO 中国行（来华产业考察）｜海鑫汇 GTN](https://gatewaytonew.com/programs/ceo-tour/)：全球 CEO 中国行邀请外国企业家来华做产业考察，每期聚焦一个产业、一个来源国或地区，为期 3–4 天。面向有真实出口能力的中国企业征集参访企业，人工筛选后确认对接服务内容与费用。
-- [产业研究与对接｜海鑫汇 GTN](https://gatewaytonew.com/programs/closed-door/)：产业研究与对接
-- [海鑫汇·出海沙龙 场次模板 | 海鑫汇 Gateway To New](https://gatewaytonew.com/programs/closed-door/%E5%87%BA%E6%B5%B7%E6%B2%99%E9%BE%99_%E5%9C%BA%E6%AC%A1%E6%A8%A1%E6%9D%BF_%E6%B5%B7%E6%8A%A5.html)：海鑫汇 Gateway To New (GTN) 出海沙龙场次海报模板，用于发布单场闭门沙龙的主题、嘉宾、时间与报名信息。
+- [产业研究与对接｜海鑫汇 GTN](https://gatewaytonew.com/programs/GTN%20Research/)：产业研究与对接
+- [海鑫汇·出海沙龙 场次模板 | 海鑫汇 Gateway To New](https://gatewaytonew.com/programs/GTN%20Research/%E5%87%BA%E6%B5%B7%E6%B2%99%E9%BE%99_%E5%9C%BA%E6%AC%A1%E6%A8%A1%E6%9D%BF_%E6%B5%B7%E6%8A%A5.html)：海鑫汇 Gateway To New (GTN) 出海沙龙场次海报模板，用于发布单场闭门沙龙的主题、嘉宾、时间与报名信息。
 - [和君商学院出海班（第 20 届）｜海鑫汇 GTN](https://gatewaytonew.com/programs/featured/chuhaiban/)：和君商学院出海班（第 20 届）
 - [和君商学院出海班 第20届 | 海鑫汇 Gateway To New](https://gatewaytonew.com/programs/featured/chuhaiban/%E5%92%8C%E5%90%9B%E5%95%86%E5%AD%A6%E9%99%A2%E5%87%BA%E6%B5%B7%E7%8F%AD_%E7%AC%AC20%E5%B1%8A_%E6%B5%B7%E6%8A%A5.html)：海鑫汇 Gateway To New (GTN) 与和君商学院合作的出海班第 20 届课程海报，以一年周期系统梳理企业出海所需知识与方法。
 - [海鑫汇精选｜海鑫汇 GTN](https://gatewaytonew.com/programs/featured/)：海鑫汇精选是海鑫汇筛选的出海学习与成长项目，帮助企业系统学习、少走弯路，涵盖和君商学院出海班、外贸业绩增长密码、出海决策陪跑与训练营等。

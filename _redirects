@@ -1,4 +1,4 @@
-﻿/faq    /about/faq/   301
+/faq    /about/faq/   301
 /faq.html    /about/faq/   301
 /club    /join/club/   301
 /club.html    /join/club/   301
@@ -81,7 +81,7 @@ https://www.gatewaytonew.com/*    https://gatewaytonew.com/:splat    301
 /CEO_tour/*    /programs/ceo-tour/:splat    301
 /CEO_tour_manual/*    /programs/ceo-tour/manual/:splat    301
 /p/ceo-tour/*   /programs/ceo-tour/:splat   301
-/p/closed-door/*   /programs/closed-door/:splat   301
+/p/closed-door/*   /programs/GTN%20Research/:splat   301
 /p/featured/*   /programs/featured/:splat   301
 /p/global-trip/*   /programs/global-trip/:splat   301
 /p/online-connect/*   /programs/online-connect/:splat   301

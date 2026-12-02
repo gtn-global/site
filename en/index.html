@@ -161,34 +161,81 @@
 .hm-intro p{margin:0;}
 .hm-intro-lead{font-family:'Noto Serif SC',serif;font-size:21px;line-height:1.75;color:var(--ink);font-weight:600;padding-left:20px;border-left:3px solid var(--brass);}
 .hm-intro-body{font-size:15px;line-height:1.95;color:var(--ink-soft);}
-.hm-gallery-bento{display:grid;grid-template-columns:2.05fr 1fr 1fr 1fr;grid-template-rows:repeat(3,minmax(0,1fr));grid-template-areas:"video portrait quote quote" "text wide wide side" "text crowd stage side2";gap:10px;height:clamp(520px,54vw,720px);}
-.hm-gallery-bento .gb-video{grid-area:video;}
-.hm-gallery-bento .gb-portrait{grid-area:portrait;}
-.hm-gallery-bento .gb-quote{grid-area:quote;}
-.hm-gallery-bento .gb-text{grid-area:text;}
-.hm-gallery-bento .gb-wide{grid-area:wide;}
-.hm-gallery-bento .gb-side{grid-area:side;}
-.hm-gallery-bento .gb-crowd{grid-area:crowd;}
-.hm-gallery-bento .gb-stage{grid-area:stage;}
-.hm-gallery-bento .gb-side2{grid-area:side2;}
-.gb-card{position:relative;overflow:hidden;background:#12212c;display:block;color:#fff;text-decoration:none;}
-.gb-card img,.gb-card video{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.92) contrast(1.02);}
-.gb-video video{position:absolute;inset:0;}
-.gb-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:52px;height:52px;border-radius:50%;border:1px solid rgba(255,255,255,.75);background:rgba(10,25,40,.55);color:#fff;font-size:17px;display:flex;align-items:center;justify-content:center;cursor:pointer;backdrop-filter:blur(4px);}
-.gb-tag{position:absolute;left:0;right:0;bottom:0;padding:24px 14px 12px;background:linear-gradient(transparent,rgba(0,0,0,.78));display:flex;flex-direction:column;gap:2px;}
-.gb-tag b{font-size:12px;letter-spacing:.6px;text-transform:uppercase;}
-.gb-tag span{font-size:11px;opacity:.82;}
-.gb-quote{padding:0;background:#12212c;display:block;border:none;}
-.gb-quote .q{font-family:Georgia,serif;font-size:54px;line-height:.7;color:var(--brass);}
-.gb-quote p{font-size:14px;line-height:1.65;margin:10px 0;color:#fff;}
-.gb-quote .by{font-size:11px;color:var(--brass);letter-spacing:.5px;}
-.gb-dots{display:flex;gap:6px;justify-content:flex-end;}
-.gb-dots i{width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,.3);}
-.gb-dots i.on{background:var(--brass);}
-.gb-text{display:flex;flex-direction:column;justify-content:center;padding-right:18px;}
-.gb-text .hm-eyebrow{margin-bottom:14px;}
-.gb-text h2{font-family:'Noto Serif SC',serif;font-size:clamp(22px,2.3vw,34px);line-height:1.32;color:var(--ink);margin:0 0 14px;}
-.gb-text p{font-size:13px;line-height:1.8;color:var(--ink-soft);margin:0;}
+/* MORE THAN JUST A CLUB — 局部版式重构，仅作用于 #gallery */
+#gallery .gb-statement{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:32px;align-items:center;margin-bottom:30px;}
+#gallery .gb-heading{min-width:0;}
+#gallery .gb-heading .hm-eyebrow{margin-bottom:14px;font-size:12px;letter-spacing:4px;}
+#gallery .gb-heading h2{font-family:'Noto Serif SC',serif;font-size:clamp(32px,3.7vw,52px);line-height:1.14;letter-spacing:-.02em;color:var(--ink);margin:0;font-weight:600;max-width:none;}
+#gallery .gb-heading h2 span{display:block;}
+#gallery .gb-heading h2 span:last-child{text-align:right;padding-left:0;}
+#gallery .gb-lede{font-size:15px;line-height:1.85;color:var(--ink-soft);margin:0;padding-left:18px;border-left:2px solid var(--brass);max-width:none;}
+#gallery .hm-gallery-bento{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-auto-rows:clamp(76px,7.1vw,112px);grid-template-areas:"video video video video video video video portrait portrait group group group" "video video video video video video video portrait portrait group group group" "video video video video video video video wide wide wide wide wide" "crowd crowd crowd crowd stage stage stage wide wide wide wide wide" "side side side side copy copy copy copy copy copy side2 side2" "side side side side copy copy copy copy copy copy side2 side2";gap:12px;}
+#gallery .gb-video{grid-area:video;}
+#gallery .gb-portrait{grid-area:portrait;}
+#gallery .gb-quote{grid-area:group;}
+#gallery .gb-copy{grid-area:copy;}
+#gallery .gb-wide{grid-area:wide;}
+#gallery .gb-side{grid-area:side;}
+#gallery .gb-crowd{grid-area:crowd;}
+#gallery .gb-stage{grid-area:stage;}
+#gallery .gb-side2{grid-area:side2;}
+#gallery .gb-card{position:relative;overflow:hidden;background:#12212c;display:block;color:#fff;text-decoration:none;min-width:0;min-height:0;}
+#gallery .gb-card::after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08);}
+#gallery .gb-card img,#gallery .gb-card video{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.94) contrast(1.03);}
+#gallery .gb-video video{position:absolute;inset:0;}
+#gallery .gb-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:64px;height:64px;border-radius:50%;border:1px solid rgba(255,255,255,.75);background:rgba(10,25,40,.55);color:#fff;font-size:19px;display:flex;align-items:center;justify-content:center;cursor:pointer;backdrop-filter:blur(4px);}
+#gallery .gb-tag{position:absolute;left:0;right:0;bottom:0;padding:30px 16px 14px;background:linear-gradient(transparent,rgba(0,0,0,.82));display:flex;flex-direction:column;gap:3px;}
+#gallery .gb-tag b{font-size:12px;letter-spacing:.8px;text-transform:uppercase;}
+#gallery .gb-tag span{font-size:11px;opacity:.84;}
+#gallery .gb-quote{padding:0;border:none;}
+#gallery .gb-copy{display:flex;flex-direction:column;justify-content:center;gap:14px;padding:22px 26px;background:var(--paper-alt);border:1px solid var(--rule);}
+#gallery .gb-copy p{font-size:14px;line-height:1.85;color:var(--ink-soft);margin:0;}
+#gallery .gb-year-stage{position:relative;margin-bottom:52px;}
+#gallery .gb-year-panel{position:absolute;inset:0;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .42s ease,visibility 0s linear .42s;}
+#gallery .gb-year-panel.is-active{position:relative;inset:auto;opacity:1;visibility:visible;pointer-events:auto;transition:opacity .42s ease,visibility 0s;}
+#gallery .gb-year-nav{position:absolute;left:50%;bottom:-59px;transform:translateX(-50%);z-index:5;display:flex;align-items:center;justify-content:center;gap:14px;padding:11px 20px;border:1px solid rgba(255,255,255,.16);border-radius:999px;background:#12212c;box-shadow:0 10px 30px rgba(18,33,44,.28);backdrop-filter:blur(6px);}
+#gallery .gb-year-btn{appearance:none;border:0;background:none;width:28px;height:28px;padding:0;margin:0;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;line-height:0;border-radius:50%;}
+#gallery .gb-year-btn i{display:block;width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.38);transition:transform .22s ease,background .22s ease,box-shadow .22s ease;flex:0 0 8px;}
+#gallery .gb-year-btn:hover i{background:rgba(255,255,255,.72);transform:scale(1.18);}
+#gallery .gb-year-btn.is-active i{background:#C9A227;transform:scale(1.7);box-shadow:0 0 0 5px rgba(201,162,39,.16);}
+#gallery .gb-year-btn:focus-visible{outline:2px solid #C9A227;outline-offset:4px;}
+#gallery .gb-year-panel[data-year="2024"] .hm-gallery-bento{grid-template-columns:2.05fr 1fr 1fr 1fr;grid-template-rows:repeat(3,minmax(0,1fr));grid-template-areas:"video group group group" "text audience audience speaker" "text round small1 small2";grid-auto-rows:auto;gap:10px;height:clamp(520px,54vw,720px);}
+#gallery .gb-year-panel[data-year="2024"] .gb-video{grid-area:video;}
+#gallery .gb-year-panel[data-year="2024"] .gb-g24-group{grid-area:group;}
+#gallery .gb-year-panel[data-year="2024"] .gb-g24-audience{grid-area:audience;}
+#gallery .gb-year-panel[data-year="2024"] .gb-g24-speaker{grid-area:speaker;}
+#gallery .gb-year-panel[data-year="2024"] .gb-g24-round{grid-area:round;}
+#gallery .gb-year-panel[data-year="2024"] .gb-g24-small1{grid-area:small1;}
+#gallery .gb-year-panel[data-year="2024"] .gb-g24-small2{grid-area:small2;}
+#gallery .gb-year-panel[data-year="2024"] .gb-text{grid-area:text;}
+#gallery .gb-year-panel[data-year="2024"] .gb-g24-small1 .gb-tag,#gallery .gb-year-panel[data-year="2024"] .gb-g24-small2 .gb-tag{padding:14px 8px 8px;}
+#gallery .gb-year-panel[data-year="2024"] .gb-g24-small1 .gb-tag b,#gallery .gb-year-panel[data-year="2024"] .gb-g24-small2 .gb-tag b{font-size:10px;}
+#gallery .gb-year-panel[data-year="2024"] .gb-g24-small1 .gb-tag span,#gallery .gb-year-panel[data-year="2024"] .gb-g24-small2 .gb-tag span{font-size:9px;}
+#gallery .gb-year-panel[data-year="2026"] .hm-gallery-bento{grid-template-columns:2.05fr 1fr 1fr 1fr;grid-template-rows:repeat(3,minmax(0,1fr));grid-template-areas:"hero singapore wtc wtc" "text chamber chamber jt" "text dinner tiny1 tiny2";grid-auto-rows:auto;gap:10px;height:clamp(520px,54vw,720px);}
+#gallery .gb-year-panel[data-year="2026"] .gb-g26-hero{grid-area:hero;}
+#gallery .gb-year-panel[data-year="2026"] .gb-g26-singapore{grid-area:singapore;}
+#gallery .gb-year-panel[data-year="2026"] .gb-g26-wtc{grid-area:wtc;}
+#gallery .gb-year-panel[data-year="2026"] .gb-g26-chamber{grid-area:chamber;}
+#gallery .gb-year-panel[data-year="2026"] .gb-g26-jt{grid-area:jt;}
+#gallery .gb-year-panel[data-year="2026"] .gb-g26-dinner{grid-area:dinner;}
+#gallery .gb-year-panel[data-year="2026"] .gb-g26-tiny1{grid-area:tiny1;}
+#gallery .gb-year-panel[data-year="2026"] .gb-g26-tiny2{grid-area:tiny2;}
+#gallery .gb-year-panel[data-year="2026"] .gb-text{grid-area:text;}
+#gallery .gb-year-panel[data-year="2026"] .gb-g26-tiny1 .gb-tag,#gallery .gb-year-panel[data-year="2026"] .gb-g26-tiny2 .gb-tag{padding:14px 8px 8px;}
+#gallery .gb-year-panel[data-year="2026"] .gb-g26-tiny1 .gb-tag b,#gallery .gb-year-panel[data-year="2026"] .gb-g26-tiny2 .gb-tag b{font-size:10px;}
+#gallery .gb-year-panel[data-year="2026"] .gb-g26-tiny1 .gb-tag span,#gallery .gb-year-panel[data-year="2026"] .gb-g26-tiny2 .gb-tag span{font-size:9px;}
+#gallery .gb-year-panel[data-year="2025"] .hm-gallery-bento{grid-template-columns:2.05fr 1fr 1fr 1fr;grid-template-rows:repeat(3,minmax(0,1fr));grid-template-areas:"video portrait quote quote" "text wide wide side" "text crowd stage side2";grid-auto-rows:auto;gap:10px;height:clamp(520px,54vw,720px);}
+#gallery .gb-year-panel[data-year="2025"] .gb-video{grid-area:video;}
+#gallery .gb-year-panel[data-year="2025"] .gb-portrait{grid-area:portrait;}
+#gallery .gb-year-panel[data-year="2025"] .gb-quote{grid-area:quote;}
+#gallery .gb-year-panel[data-year="2025"] .gb-text{grid-area:text;display:flex;flex-direction:column;justify-content:center;padding:28px 18px 0 0;}
+#gallery .gb-year-panel[data-year="2025"] .gb-text .hm-eyebrow{margin-bottom:14px;}
+#gallery .gb-year-panel[data-year="2025"] .gb-text h2{font-family:'Noto Serif SC',serif;font-size:clamp(22px,2.3vw,34px);line-height:1.32;color:var(--ink);margin:0 0 24px;}
+#gallery .gb-year-panel[data-year="2025"] .gb-text p{font-size:15px;line-height:1.8;color:var(--ink-soft);margin:0;}
+#gallery .gb-text{display:flex;flex-direction:column;justify-content:center;padding:28px 18px 0 0;}
+#gallery .gb-text .hm-eyebrow{margin-bottom:14px;}
+#gallery .gb-text h2{font-family:'Noto Serif SC',serif;font-size:clamp(22px,2.3vw,34px);line-height:1.32;color:var(--ink);margin:0 0 24px;}
+#gallery .gb-text p{font-size:15px;line-height:1.8;color:var(--ink-soft);margin:0;}
 #members{background:#12100c;border-top:none;padding:76px 0 60px;}
 #members .hm-wrap{max-width:none;padding:0;}
 .sp-head{text-align:center;max-width:820px;margin:0 auto 46px;padding:0 24px;}
@@ -263,21 +310,42 @@
   .hm-adv-grid,.hm-ops-grid{grid-template-columns:repeat(3,1fr);}
   .hm-stats{grid-template-columns:1fr 1fr;}
   .hm-tri,.hm-two{grid-template-columns:1fr;}
-  .hm-gallery-bento{grid-template-columns:1.6fr 1fr;grid-template-rows:auto;grid-template-areas:"text text" "video video" "portrait quote" "wide side" "crowd side2" "stage stage";height:auto;}
-  .gb-text{padding:0 0 10px;}
-  .gb-video{aspect-ratio:16/9;}
-  .gb-portrait,.gb-quote,.gb-side,.gb-side2{min-height:190px;}
-  .gb-wide{aspect-ratio:16/9;}
-  .gb-crowd{aspect-ratio:4/3;}
+  #gallery .gb-statement{grid-template-columns:1fr;gap:16px;margin-bottom:24px;}
+  #gallery .gb-lede{max-width:680px;}
+  #gallery .hm-gallery-bento{grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:auto;grid-template-areas:"video video video video" "video video video video" "portrait portrait group group" "wide wide wide wide" "crowd crowd stage stage" "side side side2 side2" "copy copy copy copy";gap:10px;}
+  #gallery .gb-year-panel[data-year="2025"] .hm-gallery-bento{grid-template-columns:1.6fr 1fr;grid-template-rows:auto;grid-template-areas:"text text" "video video" "portrait quote" "wide side" "crowd side2" "stage stage";height:auto;}
+  #gallery .gb-year-panel[data-year="2025"] .gb-text{padding:0 0 10px;}
+  #gallery .gb-video{aspect-ratio:16/9;}
+  #gallery .gb-portrait,#gallery .gb-quote,#gallery .gb-crowd,#gallery .gb-stage,#gallery .gb-side,#gallery .gb-side2{aspect-ratio:4/3;}
+  #gallery .gb-wide{aspect-ratio:16/7;}
+  #gallery .gb-copy{padding:20px 22px;}
+  #gallery .gb-year-panel[data-year="2024"] .hm-gallery-bento{grid-template-columns:1.6fr 1fr;grid-template-rows:auto;grid-template-areas:"text text" "video video" "group group" "audience speaker" "round small1" "small2 small2";height:auto;}
+  #gallery .gb-year-panel[data-year="2024"] .gb-g24-group{aspect-ratio:16/7;}
+  #gallery .gb-year-panel[data-year="2024"] .gb-g24-audience,#gallery .gb-year-panel[data-year="2024"] .gb-g24-speaker,#gallery .gb-year-panel[data-year="2024"] .gb-g24-round,#gallery .gb-year-panel[data-year="2024"] .gb-g24-small1,#gallery .gb-year-panel[data-year="2024"] .gb-g24-small2{aspect-ratio:4/3;}
+  #gallery .gb-year-panel[data-year="2026"] .hm-gallery-bento{grid-template-columns:1.6fr 1fr;grid-template-rows:auto;grid-template-areas:"text text" "video video" "singapore wtc" "chamber chamber" "jt jt" "dinner tiny1" "tiny2 tiny2";height:auto;}
+  #gallery .gb-year-panel[data-year="2026"] .gb-g26-hero{aspect-ratio:16/7;}
+  #gallery .gb-year-panel[data-year="2026"] .gb-g26-singapore,#gallery .gb-year-panel[data-year="2026"] .gb-g26-wtc,#gallery .gb-year-panel[data-year="2026"] .gb-g26-chamber,#gallery .gb-year-panel[data-year="2026"] .gb-g26-jt,#gallery .gb-year-panel[data-year="2026"] .gb-g26-dinner,#gallery .gb-year-panel[data-year="2026"] .gb-g26-tiny1,#gallery .gb-year-panel[data-year="2026"] .gb-g26-tiny2{aspect-ratio:4/3;}
+  #gallery .gb-year-stage{margin-bottom:48px;}
+  #gallery .gb-year-nav{bottom:-55px;}
 }
 @media(max-width:620px){
   .hm-section{padding:52px 0;}
   .hm-wrap{padding:0 18px;}
   .hm-h2{font-size:26px;}
-  .hm-gallery-bento{grid-template-columns:1fr;grid-template-areas:"text" "video" "portrait" "quote" "wide" "crowd" "side" "stage" "side2";}
-  .gb-video{aspect-ratio:16/10;}
-  .gb-portrait,.gb-quote{min-height:160px;}
-  .gb-wide,.gb-crowd,.gb-side,.gb-side2{aspect-ratio:16/10;}
+  #gallery .gb-heading h2{display:block;gap:0;}
+  #gallery .hm-gallery-bento{grid-template-columns:1fr;grid-template-areas:"video" "copy" "portrait" "group" "wide" "crowd" "stage" "side" "side2";gap:10px;}
+  #gallery .gb-year-panel[data-year="2025"] .hm-gallery-bento{grid-template-columns:1fr;grid-template-areas:"text" "video" "portrait" "quote" "wide" "crowd" "side" "stage" "side2";}
+  #gallery .gb-video{aspect-ratio:16/10;}
+  #gallery .gb-portrait,#gallery .gb-quote,#gallery .gb-wide,#gallery .gb-crowd,#gallery .gb-stage,#gallery .gb-side,#gallery .gb-side2{aspect-ratio:16/10;}
+  #gallery .gb-copy{padding:18px 20px;}
+  #gallery .gb-play{width:56px;height:56px;font-size:17px;}
+  #gallery .gb-year-panel[data-year="2024"] .hm-gallery-bento{grid-template-columns:1fr;grid-template-areas:"text" "video" "group" "audience" "speaker" "round" "small1" "small2";}
+  #gallery .gb-year-panel[data-year="2024"] .gb-g24-group,#gallery .gb-year-panel[data-year="2024"] .gb-g24-audience,#gallery .gb-year-panel[data-year="2024"] .gb-g24-speaker,#gallery .gb-year-panel[data-year="2024"] .gb-g24-round,#gallery .gb-year-panel[data-year="2024"] .gb-g24-small1,#gallery .gb-year-panel[data-year="2024"] .gb-g24-small2{aspect-ratio:16/10;}
+  #gallery .gb-year-panel[data-year="2026"] .hm-gallery-bento{grid-template-columns:1fr;grid-template-areas:"text" "video" "singapore" "wtc" "chamber" "jt" "dinner" "tiny1" "tiny2";}
+  #gallery .gb-year-panel[data-year="2026"] .gb-g26-hero,#gallery .gb-year-panel[data-year="2026"] .gb-g26-singapore,#gallery .gb-year-panel[data-year="2026"] .gb-g26-wtc,#gallery .gb-year-panel[data-year="2026"] .gb-g26-chamber,#gallery .gb-year-panel[data-year="2026"] .gb-g26-jt,#gallery .gb-year-panel[data-year="2026"] .gb-g26-dinner,#gallery .gb-year-panel[data-year="2026"] .gb-g26-tiny1,#gallery .gb-year-panel[data-year="2026"] .gb-g26-tiny2{aspect-ratio:16/10;}
+  #gallery .gb-year-stage{margin-bottom:44px;}
+  #gallery .gb-year-nav{bottom:-53px;gap:8px;padding:8px 14px;}
+  #gallery .gb-year-btn{width:36px;height:36px;}
   .sp-track{padding:0 18px 8px;}
   .sp-card{flex:0 0 82vw;}
   .sp-title em{display:block;}
@@ -497,7 +565,7 @@
           <a href="../programs/featured/index.html">GTN Featured</a>
           <a href="../programs/global-trip/index.html">GTN Global Study Tours</a>
           <a href="../programs/ceo-tour/index.html">Global CEO China Tour</a>
-          <a href="../programs/closed-door/index.html">Closed-Door Industry Sessions</a>
+          <a href="../programs/GTN%20Research/index.html">GTN Research</a>
           <a href="../programs/online-connect/index.html">Online Connections</a>
           <a href="../courses/en/index.html">Export Growth Programme</a>
           <a href="../programs/featured/chuhaiban/index.html">Hejun Global Programme</a>
@@ -516,7 +584,7 @@
           <a href="../diagnose/export-or-build/index.html">Export or Build</a>
           <a href="../diagnose/overseas-risks/index.html">Overseas Risks</a>
           <span class="drop-group">INDUSTRIES &amp; MARKETS</span>
-          <a href="../programs/closed-door/index.html">Industry × Region</a>
+          <a href="../programs/GTN%20Research/index.html">Industry × Region</a>
           <a href="../industries/ai-industry/index.html">AI</a>
           <a href="../industries/new-energy/index.html">New Energy</a>
           <a href="../industries/smart-manufacturing/index.html">Smart Manufacturing</a>
@@ -539,47 +607,173 @@
 </div></section>
 
 <section class="hm-section" id="gallery"><div class="hm-wrap">
-  <div class="hm-gallery-bento">
-    <div class="gb-card gb-video">
-      <video id="gbVideo" poster="../brand/gallery-2025/Mohammed Ibrahim.webp" playsinline preload="none"></video>
-      <button class="gb-play" type="button" aria-label="Play event video" onclick="var v=document.getElementById('gbVideo');v.src='../brand/gallery-2025/海鑫汇第二届年会-home-720p.mp4';v.controls=true;v.play();this.style.display='none';">▶</button>
+  <div class="gb-year-stage">
+    <div class="gb-year-panel is-active" data-year="2025" aria-hidden="false">
+      <div class="hm-gallery-bento">
+        <div class="gb-card gb-video">
+          <video id="gbVideo" poster="../brand/gallery-2025/Mohammed Ibrahim.webp" playsinline preload="none"></video>
+          <button class="gb-play" type="button" aria-label="Play event video" onclick="var v=document.getElementById('gbVideo');v.src='../brand/gallery-2025/海鑫汇第二届年会-home-720p.mp4';v.controls=true;v.play();this.style.display='none';">▶</button>
+        </div>
+        <div class="gb-card gb-portrait">
+          <img src="../brand/gallery-2025/王明夫.webp" alt="Wang Mingfu" loading="lazy" style="object-position:35% center;">
+          <div class="gb-tag"><b>HEJUN GROUP</b><span>Chairman · Founder of Hejun Town</span></div>
+        </div>
+        <div class="gb-card gb-quote">
+          <img src="../brand/gallery-2025/大合影.webp" alt="GTN global network" loading="lazy">
+          <div class="gb-tag"><b>GLOBAL NETWORK</b><span>Connecting China's strengths with the world</span></div>
+        </div>
+        <div class="gb-text">
+          <div class="hm-eyebrow">2025 — MORE THAN JUST A CLUB</div>
+          <h2>Bringing global entrepreneurs to the same table.</h2>
+          <p style="margin-bottom:12px;">GTN brings together Chinese-speaking founders in Singapore, Berlin, Chicago and beyond, business leaders in China’s advanced manufacturing and technology sectors, and advisers and investors across industry, capital and talent.</p>
+          <p>Through private member gatherings, company visits, GTN Global Journeys and the Global CEO China Tour, members exchange insights, build cross-border relationships and explore new business opportunities.</p>
+        </div>
+        <div class="gb-card gb-wide">
+          <img src="../brand/gallery-2025/曹曦夏雪瑛吴斗刘京利张光辉.webp" alt="Cao Xi, Xia Xueying, Wu Dou, Liu Jingli and Zhang Guanghui" loading="lazy" style="object-position:35% center;">
+          <div class="gb-tag"><b>EX-BYD · SUNWODA POWER · CAERI</b><span>Cao Xi · Xia Xueying · Wu Dou</span></div>
+        </div>
+        <div class="gb-card gb-side">
+          <img src="../brand/gallery-2025/张乐.webp" alt="Zhang Le" loading="lazy" style="object-position:42% center;">
+          <div class="gb-tag"><b>MANYCORE TECH<br>One of Hangzhou's Leading Tech Startups</b><span>Head of E-commerce Marketing · Zhang Le</span></div>
+        </div>
+        <div class="gb-card gb-crowd">
+          <img src="../brand/gallery-2025/刘琳陈佳乐.webp" alt="Liu Lin" loading="lazy">
+          <div class="gb-tag"><b>UIBE SHENZHEN</b><span>Executive Dean · Liu Lin</span></div>
+        </div>
+        <div class="gb-card gb-stage">
+          <img src="../brand/gallery-2025/朱小兰.webp" alt="Zhu Xiaolan" loading="lazy" style="object-position:38% center;">
+          <div class="gb-tag"><b>WTC SINGAPORE</b><span>Chief Representative &amp; CEO · Chair of Advisory Committee</span></div>
+        </div>
+        <div class="gb-card gb-side2">
+          <img src="../brand/gallery-2025/魏文清.webp" alt="Wei Wenqing" loading="lazy">
+          <div class="gb-tag"><b>CAAM</b><span>Executive Deputy Secretary-General · Wei Wenqing</span></div>
+        </div>
+      </div>
     </div>
-    <div class="gb-card gb-portrait">
-      <img src="../brand/gallery-2025/王明夫.webp" alt="Wang Mingfu" loading="lazy" style="object-position:35% center;">
-      <div class="gb-tag"><b>HEJUN GROUP</b><span>Chairman</span></div>
+
+    <div class="gb-year-panel" data-year="2024" aria-hidden="true">
+      <div class="hm-gallery-bento">
+        <div class="gb-card gb-video">
+          <video id="gbVideo2024" poster="../brand/gallery-2024/IMG_1301.JPG" playsinline preload="none"></video>
+          <button class="gb-play" type="button" aria-label="Play event video" onclick="var v=document.getElementById('gbVideo2024');v.src='../brand/gallery-2024/118_raw-home-1080p.mp4';v.controls=true;v.play();this.style.display='none';">▶</button>
+          <div class="gb-tag"><b>2024 EVENT FILM</b><span>Highlights from the summit</span></div>
+        </div>
+        <div class="gb-card gb-g24-group">
+          <img src="../brand/gallery-2024/5e6bf06a165bbeedeb799ecfb5b51104.JPG" alt="Nankang furniture study delegation at Hejun Town">
+          <div class="gb-tag"><b>NANKANG FURNITURE · STUDY DELEGATION</b><span>Group photo at Hejun Town</span></div>
+        </div>
+        <div class="gb-card gb-g24-audience">
+          <img src="../brand/gallery-2024/峰会1.jpg" alt="2024 Global Expansion Summit audience">
+          <div class="gb-tag"><b>2024 GLOBAL EXPANSION SUMMIT</b><span>Summit audience</span></div>
+        </div>
+        <div class="gb-text">
+          <div class="hm-eyebrow">2024 — OPENING THE WORLD</div>
+          <h2>Bringing diverse industries and global markets together.</h2>
+          <p style="margin-bottom:12px;">In 2024, GTN hosted its inaugural overseas expansion summit, bringing together Chinese manufacturing entrepreneurs, representatives from Manycore Tech and Coupang, industry associations, and guests from Thailand, Cameroon and Mexico.</p>
+          <p>Spanning manufacturing, technology, cross-border trade and international engineering, the summit marked the beginning of GTN’s global entrepreneur network.</p>
+        </div>
+        <div class="gb-card gb-g24-round">
+          <img src="../brand/gallery-2024/IMG_1303.JPG" alt="Roundtable dialogue">
+          <div class="gb-tag"><b>ROUND TABLE</b><span>Industry expansion dialogue</span></div>
+        </div>
+        <div class="gb-card gb-g24-speaker">
+          <img src="../brand/gallery-2024/IMG_1307.JPG" alt="Keynote speaker">
+          <div class="gb-tag"><b>KEYNOTE SESSION</b><span>Summit stage</span></div>
+        </div>
+        <div class="gb-card gb-g24-small1">
+          <img src="../brand/gallery-2024/cc50986dc18fd3798661a86c048cadaf.JPG" alt="Audience member taking notes">
+          <div class="gb-tag"><b>ON-SITE NOTES</b><span>Audience notes</span></div>
+        </div>
+        <div class="gb-card gb-g24-small2">
+          <img src="../brand/gallery-2024/IMG_1346.JPG" alt="Keynote speech at the summit">
+          <div class="gb-tag"><b>SUMMIT STAGE</b><span>Keynote speech</span></div>
+        </div>
+      </div>
     </div>
-    <div class="gb-card gb-quote">
-      <img src="../brand/gallery-2025/大合影.webp" alt="GTN global network" loading="lazy">
-      <div class="gb-tag"><b>GLOBAL NETWORK</b><span>Connecting Chinese-speaking entrepreneurs around the world</span></div>
+
+    <div class="gb-year-panel" data-year="2026" aria-hidden="true">
+      <div class="hm-gallery-bento">
+        <div class="gb-card gb-g26-hero">
+          <img src="../events/tour-10-linkedin/linkedin.webp" alt="GTN study tour group at LinkedIn Singapore">
+          <div class="gb-tag"><b>LINKEDIN SINGAPORE</b><span>Global professional network exchange</span></div>
+        </div>
+        <div class="gb-card gb-g26-singapore">
+          <img src="../brand/gallery-2026/新加坡2.webp" alt="Delegation at the Singapore Chinese Chamber of Commerce and Industry">
+          <div class="gb-tag"><b>SINGAPORE CHINESE CHAMBER OF COMMERCE AND INDUSTRY</b><span>Delegation group photo</span></div>
+        </div>
+        <div class="gb-card gb-g26-wtc">
+          <img src="../brand/gallery-2026/雅加达世贸.webp" alt="WTCA Asia Pacific Conference">
+          <div class="gb-tag"><b>WTCA ASIA PACIFIC CONFERENCE</b><span>Jakarta · Conference venue</span></div>
+        </div>
+        <div class="gb-card gb-g26-chamber">
+          <img src="../brand/gallery-2026/印尼极兔.webp" alt="Welcome to Indonesia entrepreneur group photo">
+          <div class="gb-tag"><b>WELCOME TO INDONESIA</b><span>Entrepreneur group photo</span></div>
+        </div>
+        <div class="gb-card gb-g26-jt">
+          <img src="../brand/gallery-2026/印尼上海总商会2.webp" alt="Roundtable at the Shanghai Chamber of Commerce in Indonesia">
+          <div class="gb-tag"><b>SHANGHAI CHAMBER OF COMMERCE IN INDONESIA</b><span>Roundtable exchange</span></div>
+        </div>
+        <div class="gb-text">
+          <div class="hm-eyebrow">2026 — CONNECTING GLOBAL NETWORKS</div>
+          <h2>Bringing global resources closer to entrepreneurs.</h2>
+          <p style="margin-bottom:12px;">In 2026, GTN joined the WTCA Asia Pacific Conference alongside the Heqinyi Specialized and Innovative Entrepreneurs Club and WTC Singapore. In Singapore, GTN also brought two international corporate members, AIDX and Bodynetic, together with entrepreneurs from China for face-to-face exchanges.</p>
+          <p>By connecting the global WTCA network with its international members, GTN is bringing international business resources closer to entrepreneurs and creating opportunities for cross-border collaboration.</p>
+        </div>
+        <div class="gb-card gb-g26-dinner">
+          <img src="../brand/gallery-2026/AIDX.webp" alt="AIDX member enterprise exchange">
+          <div class="gb-tag"><b>AIDX</b><span>Member enterprise exchange</span></div>
+        </div>
+        <div class="gb-card gb-g26-tiny1">
+          <img src="../brand/gallery-2026/Bodynetic .webp" alt="Bodynetic digital health exchange">
+          <div class="gb-tag"><b>BODYNETIC</b><span>Digital health exchange</span></div>
+        </div>
+        <div class="gb-card gb-g26-tiny2">
+          <img src="../brand/gallery-2026/印尼用友.webp" alt="Yonyou member enterprise exchange">
+          <div class="gb-tag"><b>YONYOU · MEMBER ENTERPRISE</b><span>On-site exchange</span></div>
+        </div>
+      </div>
     </div>
-    <div class="gb-text">
-      <div class="hm-eyebrow">MORE THAN JUST A CLUB</div>
-      <h2>Bringing Global Entrepreneurs Together, Face to Face.</h2>
-      <p style="margin-bottom:12px;">Across borders and industries, trust is built through meaningful conversations, while lasting connections create opportunities for collaboration.</p>
-      <p style="margin-bottom:12px;">Chinese-speaking founders running businesses in Singapore, Berlin and Chicago; chairpersons and general managers leading companies in advanced manufacturing and technology innovation in China; and advisors and investors with expertise in industries, capital and talent — all come together through GTN to connect, exchange insights and build meaningful relationships.</p>
-      <p>Through private member gatherings, corporate visits, GTN Global Study Tours and the Global CEO China Tour, members meet face to face to exchange perspectives on industry trends, investment opportunities, market expansion and real business challenges. Through these ongoing interactions, they build cross-border trust and explore new opportunities for business collaboration.</p>
-    </div>
-    <div class="gb-card gb-wide">
-      <img src="../brand/gallery-2025/曹曦夏雪瑛吴斗刘京利张光辉.webp" alt="Cao Xi, Xia Xueying, Wu Dou, Liu Jingli and Zhang Guanghui" loading="lazy" style="object-position:35% center;">
-      <div class="gb-tag"><b>EX-BYD · SUNWODA POWER · CAERI</b><span>Cao Xi · Xia Xueying · Wu Dou</span></div>
-    </div>
-    <div class="gb-card gb-side">
-      <img src="../brand/gallery-2025/张乐.webp" alt="Zhang Le" loading="lazy" style="object-position:42% center;">
-      <div class="gb-tag"><b>MANYCORE TECH<br>One of Hangzhou's Leading Tech Startups</b><span>Head of E-commerce Marketing</span></div>
-    </div>
-    <div class="gb-card gb-crowd">
-      <img src="../brand/gallery-2025/刘琳陈佳乐.webp" alt="Liu Lin" loading="lazy">
-      <div class="gb-tag"><b>UIBE SHENZHEN</b><span>Executive Dean · Liu Lin</span></div>
-    </div>
-    <div class="gb-card gb-stage">
-      <img src="../brand/gallery-2025/朱小兰.webp" alt="Zhu Xiaolan" loading="lazy" style="object-position:38% center;">
-      <div class="gb-tag"><b>WTC SINGAPORE</b><span>Chief Representative &amp; CEO</span></div>
-    </div>
-    <div class="gb-card gb-side2">
-      <img src="../brand/gallery-2025/魏文清.webp" alt="Wei Wenqing" loading="lazy">
-      <div class="gb-tag"><b>CHINA ASSOCIATION OF AUTOMOBILE MANUFACTURERS (CAAM)</b><span>Executive Deputy Secretary-General · Wei Wenqing</span></div>
+
+    <div class="gb-year-nav" role="group" aria-label="Year switcher">
+      <button type="button" class="gb-year-btn" data-year="2024" aria-label="2024" aria-pressed="false"><i></i></button>
+      <button type="button" class="gb-year-btn is-active" data-year="2025" aria-label="2025" aria-pressed="true"><i></i></button>
+      <button type="button" class="gb-year-btn" data-year="2026" aria-label="2026" aria-pressed="false"><i></i></button>
     </div>
   </div>
+  <script>
+  (function(){
+    var root=document.getElementById('gallery');
+    if(!root)return;
+    var panels=Array.prototype.slice.call(root.querySelectorAll('.gb-year-panel'));
+    var buttons=Array.prototype.slice.call(root.querySelectorAll('.gb-year-btn'));
+    function pauseOtherVideos(active){
+      panels.forEach(function(panel){
+        if(panel===active)return;
+        Array.prototype.forEach.call(panel.querySelectorAll('video'),function(v){if(!v.paused)v.pause();});
+      });
+    }
+    function show(year){
+      var active=null;
+      panels.forEach(function(panel){
+        var on=panel.getAttribute('data-year')===year;
+        panel.classList.toggle('is-active',on);
+        panel.setAttribute('aria-hidden',on?'false':'true');
+        if(on)active=panel;
+      });
+      buttons.forEach(function(btn){
+        var on=btn.getAttribute('data-year')===year;
+        btn.classList.toggle('is-active',on);
+        btn.setAttribute('aria-pressed',on?'true':'false');
+      });
+      if(active)pauseOtherVideos(active);
+    }
+    buttons.forEach(function(btn){
+      var year=btn.getAttribute('data-year');
+      btn.addEventListener('click',function(){show(year);});
+    });
+    show('2025');
+  })();
+  </script>
 </div></section>
 
 <section class="hm-section" id="members"><div class="hm-wrap">
@@ -710,7 +904,7 @@
   <div class="hm-join-grid">
     <div class="hm-join-card"><h4>Still exploring</h4><a href="../diagnose/ready-to-go-global/index.html">Global readiness self-test　Learn more →</a><a href="../research/reports/index.html">Industry research reports　Learn more →</a></div>
     <div class="hm-join-card"><h4>Want to learn</h4><a href="../programs/featured/chuhaiban/index.html">Hejun Business School programme　Learn more →</a><a href="../courses/en/index.html">Export growth programme　Learn more →</a></div>
-    <div class="hm-join-card"><h4>Want to join the circle</h4><a href="../programs/closed-door/index.html">Industry Research &amp; Matchmaking　Past events →</a><a href="../events-index.html">GTN Talk　Past events →</a></div>
+    <div class="hm-join-card"><h4>Want to join the circle</h4><a href="../programs/GTN%20Research/index.html">GTN Research　Past events →</a><a href="../events-index.html">GTN Talk　Past events →</a></div>
     <div class="hm-join-card"><h4>Want to see in person</h4><a href="../programs/global-trip/index.html">GTN Global Study Tours　Past events →</a><a href="../programs/ceo-tour/index.html">Global CEO China Tour　Past events →</a></div>
   </div>
 </div></section>
