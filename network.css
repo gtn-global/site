@@ -38,7 +38,7 @@
 .gtn-network-page .gn-search:focus,
 .gtn-network-page .gn-chip:focus-visible,
 .gtn-network-page .gn-reset:focus-visible,
-.gtn-network-page .gn-card:focus-visible{outline:none;border-color:var(--seal);box-shadow:0 0 0 3px rgba(167,43,35,.10);}
+.gtn-network-page .gn-card:focus-visible{outline:none;border-color:var(--seal);box-shadow:0 0 0 3px rgba(201,162,39,.10);}
 .gtn-network-page .gn-filter-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;}
 .gtn-network-page .gn-fgroup{min-width:0;}
 .gtn-network-page .gn-flabel{display:block;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:1px;color:var(--brass);margin-bottom:8px;}

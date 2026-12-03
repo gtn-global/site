@@ -161,6 +161,7 @@
 .hm-intro p{margin:0;}
 .hm-intro-lead{font-family:'Noto Serif SC',serif;font-size:21px;line-height:1.75;color:var(--ink);font-weight:600;padding-left:20px;border-left:3px solid var(--brass);}
 .hm-intro-body{font-size:15px;line-height:1.95;color:var(--ink-soft);}
+#about .hm-tags{grid-column:1/-1;margin-top:8px;}
 /* MORE THAN JUST A CLUB — 局部版式重构，仅作用于 #gallery */
 #gallery .gb-statement{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:32px;align-items:center;margin-bottom:30px;}
 #gallery .gb-heading{min-width:0;}
@@ -193,12 +194,15 @@
 #gallery .gb-year-stage{position:relative;margin-bottom:52px;}
 #gallery .gb-year-panel{position:absolute;inset:0;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .42s ease,visibility 0s linear .42s;}
 #gallery .gb-year-panel.is-active{position:relative;inset:auto;opacity:1;visibility:visible;pointer-events:auto;transition:opacity .42s ease,visibility 0s;}
-#gallery .gb-year-nav{position:absolute;left:50%;bottom:-59px;transform:translateX(-50%);z-index:5;display:flex;align-items:center;justify-content:center;gap:14px;padding:11px 20px;border:1px solid rgba(255,255,255,.16);border-radius:999px;background:#12212c;box-shadow:0 10px 30px rgba(18,33,44,.28);backdrop-filter:blur(6px);}
-#gallery .gb-year-btn{appearance:none;border:0;background:none;width:28px;height:28px;padding:0;margin:0;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;line-height:0;border-radius:50%;}
-#gallery .gb-year-btn i{display:block;width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.38);transition:transform .22s ease,background .22s ease,box-shadow .22s ease;flex:0 0 8px;}
-#gallery .gb-year-btn:hover i{background:rgba(255,255,255,.72);transform:scale(1.18);}
-#gallery .gb-year-btn.is-active i{background:#C9A227;transform:scale(1.7);box-shadow:0 0 0 5px rgba(201,162,39,.16);}
-#gallery .gb-year-btn:focus-visible{outline:2px solid #C9A227;outline-offset:4px;}
+#gallery .gb-year-nav{position:absolute;left:50%;bottom:-64px;transform:translateX(-50%);z-index:5;display:flex;align-items:center;gap:12px;width:min(620px,92%);}
+#gallery .gb-year-nav::before{content:"";position:absolute;left:0;right:0;top:6px;height:1px;background:var(--rule);}
+#gallery .gb-year-end{position:relative;z-index:1;flex:0 0 auto;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:1px;color:var(--ink-faint);background:var(--paper);padding:0 2px;}
+#gallery .gb-year-track{position:relative;flex:1 1 auto;display:flex;justify-content:space-around;align-items:flex-start;padding:0 8px;}
+#gallery .gb-year-btn{position:relative;z-index:1;appearance:none;border:0;background:none;width:40px;padding:0;margin:0;display:flex;flex-direction:column;align-items:center;gap:9px;cursor:pointer;line-height:1;}
+#gallery .gb-year-btn i{display:block;width:13px;height:13px;border-radius:50%;background:var(--paper);border:2px solid var(--rule);box-sizing:border-box;transition:transform .22s ease,background .22s ease,border-color .22s ease,box-shadow .22s ease;}
+#gallery .gb-year-btn:hover i{border-color:#C9A227;transform:scale(1.15);}
+#gallery .gb-year-btn.is-active i{background:#C9A227;border-color:#C9A227;transform:scale(1.25);box-shadow:0 0 0 4px rgba(201,162,39,.16);}
+#gallery .gb-year-btn:focus-visible{outline:2px solid #C9A227;outline-offset:6px;}
 #gallery .gb-year-panel[data-year="2024"] .hm-gallery-bento{grid-template-columns:2.05fr 1fr 1fr 1fr;grid-template-rows:repeat(3,minmax(0,1fr));grid-template-areas:"video group group group" "text audience audience speaker" "text round small1 small2";grid-auto-rows:auto;gap:10px;height:clamp(520px,54vw,720px);}
 #gallery .gb-year-panel[data-year="2024"] .gb-video{grid-area:video;}
 #gallery .gb-year-panel[data-year="2024"] .gb-g24-group{grid-area:group;}
@@ -344,8 +348,9 @@
   #gallery .gb-year-panel[data-year="2026"] .hm-gallery-bento{grid-template-columns:1fr;grid-template-areas:"text" "video" "singapore" "wtc" "chamber" "jt" "dinner" "tiny1" "tiny2";}
   #gallery .gb-year-panel[data-year="2026"] .gb-g26-hero,#gallery .gb-year-panel[data-year="2026"] .gb-g26-singapore,#gallery .gb-year-panel[data-year="2026"] .gb-g26-wtc,#gallery .gb-year-panel[data-year="2026"] .gb-g26-chamber,#gallery .gb-year-panel[data-year="2026"] .gb-g26-jt,#gallery .gb-year-panel[data-year="2026"] .gb-g26-dinner,#gallery .gb-year-panel[data-year="2026"] .gb-g26-tiny1,#gallery .gb-year-panel[data-year="2026"] .gb-g26-tiny2{aspect-ratio:16/10;}
   #gallery .gb-year-stage{margin-bottom:44px;}
-  #gallery .gb-year-nav{bottom:-53px;gap:8px;padding:8px 14px;}
-  #gallery .gb-year-btn{width:36px;height:36px;}
+  #gallery .gb-year-nav{bottom:-53px;gap:10px;width:calc(100% - 36px);}
+  #gallery .gb-year-end{font-size:10px;letter-spacing:1px;}
+  #gallery .gb-year-btn{width:32px;}
   .sp-track{padding:0 18px 8px;}
   .sp-card{flex:0 0 82vw;}
   .sp-title em{display:block;}
@@ -601,8 +606,9 @@
   <div class="hm-eyebrow">SEE YOU AT GTN</div>
   <h1 class="hm-h2">Gateway To New · A Global Club for Chinese-Speaking Entrepreneurs</h1>
   <div class="hm-intro">
-    <p class="hm-intro-lead"><strong>Gateway To New (GTN) is a Singapore-based club connecting Chinese-speaking entrepreneurs around the world. It brings together entrepreneurs from Chinese communities worldwide, international business leaders who conduct business in Chinese, and leaders of innovative Chinese companies with global ambitions.</strong></p>
-    <p class="hm-intro-body">At the heart of GTN is a curated network of entrepreneurs, industry advisors, investors and regional partners. Through entrepreneur gatherings, industry roundtables, business forums, corporate visits, listed-company visits and industry research, GTN creates opportunities for members to exchange insights, share resources and build meaningful business relationships. The club helps members broaden their global perspectives, better understand international markets, develop cross-border connections and explore new business opportunities, while building a global network of Chinese-speaking entrepreneurs.</p>
+    <p class="hm-intro-lead"><strong>Gateway To New (GTN), a global club for Chinese-speaking entrepreneurs, is based in Singapore. Centered on Chinese-speaking entrepreneurs, it connects business owners, industry partners and professionals from different countries, regions and industries.</strong></p>
+    <p class="hm-intro-body">Members use Chinese as their common business language, regardless of nationality or where their companies are registered. Through entrepreneur gatherings, industry visits, market research and cross-regional collaboration, GTN connects China, ASEAN and other international markets, fostering entrepreneur exchange, industry collaboration and multilateral business cooperation.</p>
+    <div class="hm-tags"><span>Chinese-Speaking Entrepreneurs</span><span>Industry &amp; Professional Resources</span><span>Investor Network</span><span>Cross-Regional Collaboration</span><span>International Business Exchange</span></div>
   </div>
 </div></section>
 
@@ -735,9 +741,13 @@
     </div>
 
     <div class="gb-year-nav" role="group" aria-label="Year switcher">
-      <button type="button" class="gb-year-btn" data-year="2024" aria-label="2024" aria-pressed="false"><i></i></button>
-      <button type="button" class="gb-year-btn is-active" data-year="2025" aria-label="2025" aria-pressed="true"><i></i></button>
-      <button type="button" class="gb-year-btn" data-year="2026" aria-label="2026" aria-pressed="false"><i></i></button>
+      <span class="gb-year-end">2012</span>
+      <div class="gb-year-track">
+        <button type="button" class="gb-year-btn" data-year="2024" aria-label="2024" aria-pressed="false"><i></i></button>
+        <button type="button" class="gb-year-btn is-active" data-year="2025" aria-label="2025" aria-pressed="true"><i></i></button>
+        <button type="button" class="gb-year-btn" data-year="2026" aria-label="2026" aria-pressed="false"><i></i></button>
+      </div>
+      <span class="gb-year-end">2026</span>
     </div>
   </div>
   <script>
@@ -865,6 +875,15 @@
 </div></section>
 
 <section class="hm-section" id="feature"><div class="hm-wrap">
+  <style>
+  #feature .v3-case-meta{display:flex;flex-wrap:wrap;gap:6px 18px;margin:12px 0;font-size:13px;color:var(--ink-soft,#4A5464);}
+  #feature .v3-case-meta b{color:var(--ink,#1E2530);font-weight:600;}
+  #feature .v3-by{display:flex;align-items:center;gap:12px;margin:14px 0;text-decoration:none;color:inherit;}
+  #feature .v3-by img{width:52px;height:52px;border-radius:50%;object-fit:cover;border:1px solid var(--rule,#E6E3DD);}
+  #feature .v3-by span{font-size:13px;line-height:1.5;color:var(--ink-soft,#4A5464);}
+  #feature .v3-by b{display:block;color:var(--ink,#1E2530);}
+  #feature .case-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;}
+  </style>
   <div class="feature">
     <div class="hm-eyebrow">RESEARCH &amp; PROGRAMMES</div>
     <h2>Research &amp; Programmes</h2>
@@ -873,6 +892,19 @@
     <div class="feature-item">
       <div class="fx-media"><img src="../research/reports/researchreport/researchreport_launch_bg_v2.webp" alt="Industry &amp; Market Reports" loading="lazy"></div>
       <div><div class="tag">RESEARCH &amp; INSIGHTS</div><h3>Industry &amp; Market Insights</h3><div class="sub">Understand the market. Discover the opportunity.</div><p>Explore industry trends, country-specific market insights and international business case studies across AI, advanced manufacturing, new energy and healthcare, covering markets including Singapore, ASEAN, Europe and the United States, helping businesses better understand markets and identify global opportunities.</p><a class="btn-gold" href="../research/reports/index.html">Explore Research →</a></div>
+    </div>
+    <div class="feature-item">
+      <div class="fx-media"><a href="../research/references/saudi-energy-procurement/index.html"><img src="../research/references/saudi-energy-procurement/saudi-energy-procurement.webp" alt="Saudi energy company business expansion" loading="lazy"></a></div>
+      <div>
+        <div class="tag">GTN ADVISOR CASE STUDY</div>
+        <div class="sub">Real people, concrete industry research, business practices and market connections.</div>
+        <h3>Saudi Power Sector Expansion: From Equipment Supply to EPC, Energy Procurement Opportunities and Supplier Registration Pathways</h3>
+        <div class="v3-case-meta"><span><b>Category</b> Energy &amp; Power · Regional Market Case Study</span><span><b>Industry</b> Energy · Power</span><span><b>Market</b> Saudi Arabia</span></div>
+        <p>An examination of Saudi Arabia's energy market, procurement opportunities, industry value chain and supplier registration process, offering insights into the local market and potential business opportunities.</p>
+        <p style="margin-top:10px;">Prepared by Sun Yuaner, a GTN Industry Advisor, based on publicly available third-party sources and market information.</p>
+        <a class="v3-by" href="../advisors/sun-yuaner/index.html"><img src="../advisors/sun-yuaner/sun-yuaner.webp" alt="Sun Yuaner" loading="lazy"><span><b>Sun Yuaner</b>GTN Industry Advisor · Middle East Operations</span></a>
+        <div class="case-actions"><a class="btn-gold" href="../research/references/saudi-energy-procurement/index.html">Read the full story →</a><a class="btn-gold" href="../cases/cases-index-en.html">View all cases →</a></div>
+      </div>
     </div>
     <div class="feature-item">
       <div class="fx-media"><img src="../brand/images/footprints-collage.webp" alt="Grow with GTN" loading="lazy"></div>

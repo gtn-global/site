@@ -297,13 +297,13 @@
       if(k===0) ctx.moveTo(px,py); else ctx.lineTo(px,py);
     }
     ctx.closePath();
-    ctx.fillStyle='rgba(167,43,35,0.18)';
-    ctx.strokeStyle='#A72B23'; ctx.lineWidth=2; ctx.fill(); ctx.stroke();
+    ctx.fillStyle='rgba(201,162,39,0.18)';
+    ctx.strokeStyle='#C9A227'; ctx.lineWidth=2; ctx.fill(); ctx.stroke();
     for(var m=0;m<N;m++){
       var ang3=-Math.PI/2 + m*2*Math.PI/N;
       var rrr=R*out[m].pct/100;
       var vx=cx+Math.cos(ang3)*rrr, vy=cy+Math.sin(ang3)*rrr;
-      ctx.beginPath(); ctx.arc(vx,vy,3,0,2*Math.PI); ctx.fillStyle='#A72B23'; ctx.fill();
+      ctx.beginPath(); ctx.arc(vx,vy,3,0,2*Math.PI); ctx.fillStyle='#C9A227'; ctx.fill();
     }
   }
 
