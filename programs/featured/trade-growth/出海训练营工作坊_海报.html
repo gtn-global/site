@@ -13,7 +13,7 @@
     }
 
     body {
-      background: #e8e4de;
+      background: var(--paper-alt);
       display: flex;
       justify-content: center;
       align-items: center;
@@ -26,10 +26,10 @@
     .poster {
       width: 1080px;
       height: 1440px;
-      background: #F8F5F0;
+      background: var(--paper);
       position: relative;
       overflow: hidden;
-      box-shadow: 0 12px 40px rgba(10, 31, 68, 0.12);
+      box-shadow: 0 12px 40px color-mix(in srgb, var(--dark) 12%, transparent);
       display: flex;
       flex-direction: column;
       padding: 64px 72px 48px;
@@ -39,7 +39,7 @@
     .brand-bar {
       font-size: 22px;
       font-weight: 500;
-      color: #0A1F44;
+      color: var(--dark);
       letter-spacing: 0.5px;
       margin-bottom: 56px;
     }
@@ -48,7 +48,7 @@
     .main-title {
       font-size: 72px;
       font-weight: 700;
-      color: #0A1F44;
+      color: var(--dark);
       line-height: 1.15;
       letter-spacing: 2px;
       margin-bottom: 20px;
@@ -58,7 +58,7 @@
     /* 一句话价值 */
     .value-line {
       font-size: 28px;
-      color: #4A5568;
+      color: var(--ink-soft);
       font-weight: 400;
       margin-bottom: 72px;
       letter-spacing: 0.5px;
@@ -83,14 +83,14 @@
       align-items: flex-start;
       margin-bottom: 28px;
       font-size: 26px;
-      color: #0A1F44;
+      color: var(--dark);
       line-height: 1.45;
     }
 
     .points li .dot {
       width: 18px;
       height: 18px;
-      background: #C9A227;
+      background: var(--seal);
       margin-right: 16px;
       margin-top: 8px;
       flex-shrink: 0;
@@ -107,7 +107,7 @@
 
     .geo .sq {
       position: absolute;
-      background: #0A1F44;
+      background: var(--dark);
     }
 
     .geo .sq1 { width: 88px; height: 88px; top: 0; left: 48px; }
@@ -115,11 +115,11 @@
     .geo .sq3 { width: 64px; height: 64px; top: 148px; left: 56px; }
     .geo .sq4 { width: 56px; height: 56px; top: 168px; left: 152px; }
     .geo .sq5 { width: 48px; height: 48px; top: 96px; left: 24px; }
-    .geo .gold { width: 52px; height: 52px; top: 16px; right: 16px; background: #C9A227; position: absolute; }
+    .geo .gold { width: 52px; height: 52px; top: 16px; right: 16px; background: var(--seal); position: absolute; }
 
     .geo .line {
       position: absolute;
-      background: #0A1F44;
+      background: var(--dark);
       opacity: 0.35;
     }
     .geo .l1 { width: 1px; height: 180px; top: 40px; left: 100px; }
@@ -129,7 +129,7 @@
     /* 分隔线 */
     .divider {
       height: 1px;
-      background: #0A1F44;
+      background: var(--dark);
       opacity: 0.25;
       margin-bottom: 40px;
     }
@@ -138,7 +138,7 @@
     .price-row {
       font-size: 30px;
       font-weight: 600;
-      color: #0A1F44;
+      color: var(--dark);
       letter-spacing: 0.5px;
       margin-bottom: 28px;
     }
@@ -146,7 +146,7 @@
     /* 行动区 */
     .cta {
       font-size: 26px;
-      color: #0A1F44;
+      color: var(--dark);
       margin-bottom: 48px;
     }
 
@@ -159,7 +159,7 @@
       right: 72px;
       bottom: 36px;
       font-size: 16px;
-      color: #6B7280;
+      color: var(--ink-soft);
       letter-spacing: 0.3px;
       text-align: left;
     }

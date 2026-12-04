@@ -7,13 +7,12 @@
 <meta name="description" content="A 7-day ASEAN entrepreneur delegation (18-24 November 2026) covering markets and industry in Jakarta, and regional headquarters and capital in Singapore, organised by World Trade Center Singapore.">
 <style>
 :root{
-  --blue:#16609f;
-  --navy:#0c2d50;
-  --orange:#f3711b;
-  --white:#ffffff;
+  --blue:var(--ink-faint);
+  --navy:var(--dark);
+  --orange:var(--seal);
 }
 *{box-sizing:border-box}
-body{margin:0;background:#e9edf2;font-family:Arial,"Helvetica Neue",Helvetica,sans-serif}
+body{margin:0;background:var(--paper-alt);font-family:Arial,"Helvetica Neue",Helvetica,sans-serif}
 .poster{max-width:845px;margin:0 auto;background:var(--navy);overflow:hidden}
 
 /* ── Top blue band ── */
@@ -29,32 +28,32 @@ body{margin:0;background:#e9edf2;font-family:Arial,"Helvetica Neue",Helvetica,sa
 .mid{background:var(--navy);padding:58px 44px 40px;display:flex;gap:36px;align-items:flex-start;flex-wrap:wrap}
 .mid .left{flex:1 1 340px;min-width:300px}
 .mid h2{margin:0 0 26px;color:var(--white);font-size:clamp(30px,5.4vw,46px);line-height:1.14;font-weight:800;letter-spacing:.01em}
-.mid p{margin:0;color:#c8d4e2;font-size:clamp(14px,2.2vw,18px);line-height:1.65;max-width:380px}
+.mid p{margin:0;color:var(--paper-alt);font-size:clamp(14px,2.2vw,18px);line-height:1.65;max-width:380px}
 .mid p b{color:var(--white)}
 
 .circle-wrap{flex:0 1 auto;position:relative;width:min(312px,80vw);margin:6px auto 30px}
 .circle-photo{width:100%;aspect-ratio:1/1;border-radius:50%;object-fit:cover;display:block}
 .ring{content:"";position:absolute;inset:-14px -14px -14px -14px;border:11px solid var(--orange);border-radius:50%;pointer-events:none}
-.conf-card{position:absolute;left:50%;bottom:-58px;transform:translateX(-50%);width:112%;background:var(--orange);color:var(--white);text-align:center;padding:16px 18px 14px;border-radius:4px;box-shadow:0 8px 22px rgba(0,0,0,.35)}
+.conf-card{position:absolute;left:50%;bottom:-58px;transform:translateX(-50%);width:112%;background:var(--orange);color:var(--white);text-align:center;padding:16px 18px 14px;border-radius:4px;box-shadow:0 8px 22px color-mix(in srgb, var(--dark) 35%, transparent)}
 .conf-card .t1{font-size:clamp(15px,2.6vw,20px);font-weight:700;line-height:1.3}
 .conf-card .t2{font-size:clamp(11px,1.9vw,14px);font-weight:700;margin-top:7px;letter-spacing:.03em}
 
 /* ── Feature bullets ── */
-.features{background:var(--navy);border-top:1px solid rgba(255,255,255,.25);margin:0 44px;padding:22px 0 34px;display:flex;flex-wrap:wrap;gap:12px 26px;justify-content:center}
+.features{background:var(--navy);border-top:1px solid color-mix(in srgb, var(--paper) 25%, transparent);margin:0 44px;padding:22px 0 34px;display:flex;flex-wrap:wrap;gap:12px 26px;justify-content:center}
 .features span{color:var(--white);font-weight:700;font-size:clamp(12px,1.9vw,15px);position:relative;padding-left:16px}
 .features span::before{content:"";position:absolute;left:0;top:50%;transform:translateY(-50%);width:8px;height:8px;border-radius:50%;background:var(--orange)}
 
 /* ── Bottom white strip ── */
 .facts{background:var(--white);display:flex;flex-wrap:wrap}
 .facts .cell{flex:1 1 0;min-width:220px;display:flex;align-items:center;justify-content:center;gap:12px;padding:22px 14px}
-.facts .cell+.cell{border-left:1px solid #d4d9df}
+.facts .cell+.cell{border-left:1px solid var(--rule)}
 .facts svg{width:30px;height:30px;flex:0 0 auto}
-.facts .txt{font-weight:800;color:#111;font-size:clamp(14px,2.2vw,18px);line-height:1.25;letter-spacing:.02em}
+.facts .txt{font-weight:800;color:var(--dark-2);font-size:clamp(14px,2.2vw,18px);line-height:1.25;letter-spacing:.02em}
 
 @media (max-width:640px){
   .mid{padding:44px 26px 36px}
   .features{margin:0 26px}
-  .facts .cell+.cell{border-left:none;border-top:1px solid #d4d9df}
+  .facts .cell+.cell{border-left:none;border-top:1px solid var(--rule)}
 }
 </style>
   <link rel="canonical" href="https://gatewaytonew.com/programs/global-trip/global-trip-2-en.html">
@@ -113,16 +112,16 @@ body{margin:0;background:#e9edf2;font-family:Arial,"Helvetica Neue",Helvetica,sa
   <!-- Bottom white strip -->
   <section class="facts">
     <div class="cell">
-      <svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="16" y1="2" x2="16" y2="6"/><rect x="7" y="13" width="4" height="4" fill="#111" stroke="none"/></svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="var(--dark-2)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="16" y1="2" x2="16" y2="6"/><rect x="7" y="13" width="4" height="4" fill="var(--dark-2)" stroke="none"/></svg>
       <div class="txt">NOVEMBER 18–24,<br>2026</div>
     </div>
     <div class="cell">
-      <svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="13" x2="15" y2="15"/><line x1="9" y1="2" x2="15" y2="2"/></svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="var(--dark-2)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="13" x2="15" y2="15"/><line x1="9" y1="2" x2="15" y2="2"/></svg>
       <div class="txt">7 DAYS<br>6 NIGHTS</div>
     </div>
     <div class="cell">
-      <svg viewBox="0 0 24 24" fill="#111"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
-      <div class="txt">JAKARTA &#8594;<br>SINGAPORE</div>
+      <svg viewBox="0 0 24 24" fill="var(--dark-2)"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+      <div class="txt">JAKARTA &color-mix(in srgb, var(--ink-soft) 27%, transparent);<br>SINGAPORE</div>
     </div>
   </section>
 

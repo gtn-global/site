@@ -7,11 +7,11 @@
 <meta name="description" content="2026 年 11 月 18 日至 24 日 ASEAN 企业家出海考察之旅：雅加达深入市场与产业一线，新加坡对接区域总部与资本，由世界贸易中心协会亚太网络与新加坡世贸中心组织。">
 <style>
 :root{
-  --bg:#0d1526; --bg2:#142038; --gold:#d9b877; --gold-soft:#b89a62; --text:#efe6d2; --muted:#c9bfa8;
-  --line:rgba(217,184,119,.55);
+  --bg:var(--dark) --bg2:var(--dark) --gold:var(--seal) --gold-soft:var(--seal) --text:var(--seal-soft) --muted:var(--paper-alt);
+  --line:color-mix(in srgb, var(--seal) 55%, transparent);
 }
 *{box-sizing:border-box}
-body{margin:0;background:radial-gradient(ellipse at top,#16233f 0%,var(--bg) 60%);color:var(--text);font-family:"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;line-height:1.6}
+body{margin:0;background:radial-gradient(ellipse at top,var(--dark) 0%,var(--bg) 60%);color:var(--text);font-family:"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;line-height:1.6}
 .poster{max-width:768px;margin:0 auto;padding:44px 28px 28px}
 header{text-align:center}
 h1{margin:0;font-size:clamp(30px,7vw,52px);font-weight:700;color:var(--gold);letter-spacing:.04em;font-family:"Songti SC","Noto Serif SC",serif}
@@ -19,7 +19,7 @@ h2.sub{margin:14px 0 6px;font-size:clamp(22px,5vw,36px);color:var(--gold);font-w
 .org{font-size:clamp(12px,2.6vw,17px);color:var(--gold-soft);margin:0}
 .date{font-size:clamp(20px,4.6vw,30px);color:var(--gold);margin:10px 0 18px;font-family:"Songti SC","Noto Serif SC",serif}
 .slogan{font-size:clamp(15px,3.3vw,21px);margin:0 0 18px}
-.badge{display:inline-block;background:linear-gradient(#ead7a8,#c9a96a);color:#2a2112;padding:6px 24px;border-radius:10px;font-size:clamp(14px,3.2vw,20px);font-weight:600}
+.badge{display:inline-block;background:linear-gradient(var(--seal),var(--seal));color:var(--brass);padding:6px 24px;border-radius:10px;font-size:clamp(14px,3.2vw,20px);font-weight:600}
 section.box{margin-top:26px;border:1px solid var(--line);border-radius:14px;padding:18px 22px 22px;position:relative}
 .box h3{margin:-34px auto 14px;width:max-content;max-width:90%;background:var(--bg);padding:0 14px;color:var(--gold);font-size:clamp(20px,4.2vw,28px);font-weight:600}
 .hl{display:grid;grid-template-columns:1fr 1fr;gap:10px 24px;list-style:none;margin:0;padding:0}
@@ -36,14 +36,14 @@ section.box{margin-top:26px;border:1px solid var(--line);border-radius:14px;padd
 .target p{margin:0 0 12px;font-size:clamp(16px,3.6vw,23px)}
 .tags{border-top:1px solid var(--line);padding-top:12px;font-size:clamp(12px,2.8vw,16px);color:var(--muted);display:flex;flex-wrap:wrap;justify-content:center;gap:4px 14px}
 .tags span+span::before{content:"|";margin-right:14px;color:var(--gold-soft)}
-.ticket{margin:26px 0 0;border:1px solid var(--line);border-radius:14px;background:linear-gradient(135deg,rgba(217,184,119,.14),rgba(217,184,119,.03));padding:22px 26px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.ticket{margin:26px 0 0;border:1px solid var(--line);border-radius:14px;background:linear-gradient(135deg,color-mix(in srgb, var(--seal) 14%, transparent),color-mix(in srgb, var(--seal) 3%, transparent));padding:22px 26px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .meta{display:flex;flex-direction:column;gap:6px}
 .meta b{font-weight:400;font-family:"Songti SC",serif;font-size:clamp(15px,3.4vw,21px);color:var(--gold)}
 .meta small{font-size:clamp(12px,2.8vw,16px);color:var(--muted)}
 .price{font-family:"Songti SC","Noto Serif SC",serif;font-size:clamp(34px,8vw,52px);font-weight:700;line-height:1.2;color:var(--gold)}
 .price small{font-size:.45em;font-weight:500;margin-left:6px;color:var(--gold-soft)}
 .qr{width:132px;flex:0 0 auto}
-.qr img{width:132px;height:132px;background:#fff;border:2px solid var(--gold-soft);border-radius:8px;object-fit:contain;padding:6px;display:block}
+.qr img{width:132px;height:132px;background:var(--paper);border:2px solid var(--gold-soft);border-radius:8px;object-fit:contain;padding:6px;display:block}
 </style>
   <link rel="canonical" href="https://gatewaytonew.com/programs/global-trip/global-trip-2.html">
   <meta property="og:type" content="website">

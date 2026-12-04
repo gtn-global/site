@@ -8,9 +8,8 @@
 <meta name="ai-header" content="这是海鑫汇 GTN「消费品牌出海」专题页面，面向消费电子、家居、美妆、食品、生活用品及新消费品牌等正在探索海外增长的企业。内容重点讨论品牌如何选择海外市场、理解当地消费者、进行产品与品牌本地化、建立线上线下渠道，并从短期销售增长逐步形成长期品牌资产。页面关注消费者需求、品牌定位、渠道建设、本地营销、用户运营和海外团队等问题，帮助中国消费品牌从产品卖到海外，进一步走向真正的品牌国际化。">
 <style>
   :root{
-    --paper:#FBFAF7; --paper-alt:#F4F2ED; --ink:#1E2530; --ink-soft:#5b6470;
-    --brass:#8A6D3B; --rule:#E2DED5; --maxw:860px;
-  }
+  --paper:#FFFFFF;
+}
   *{box-sizing:border-box;}
   html,body{margin:0;padding:0;}
   body{
@@ -38,17 +37,17 @@
   .person-row{display:flex;align-items:center;gap:12px;margin-top:12px;}
   .avatar{
     flex:0 0 auto;width:40px;height:40px;border-radius:50%;
-    background:var(--brass,#8A6D3B);color:#fff;
+    background:var(--brass);color:var(--paper);
     display:flex;align-items:center;justify-content:center;
     font-size:16px;font-family:'Noto Serif SC',serif;
   }
   .avatar-img{
     flex:0 0 auto;width:40px;height:40px;border-radius:50%;
-    object-fit:cover;display:block;background:var(--brass,#8A6D3B);
+    object-fit:cover;display:block;background:var(--brass);
   }
-  .person-link{display:flex;align-items:baseline;gap:8px;text-decoration:none;color:var(--ink,#1E2530);}
+  .person-link{display:flex;align-items:baseline;gap:8px;text-decoration:none;color:var(--ink);}
   .person-name{font-size:15px;font-weight:600;}
-  .person-tag{font-size:10px;letter-spacing:1px;color:var(--brass,#8A6D3B);}
+  .person-tag{font-size:10px;letter-spacing:1px;color:var(--brass);}
   h3{font-family:'Noto Serif SC',serif;font-size:17px;margin:30px 0 10px;color:var(--ink);}
   p{color:var(--ink-soft);}
   .footer{max-width:var(--maxw);margin:0 auto;padding:28px 24px 48px;font-size:12px;color:var(--ink-soft);text-align:center;border-top:1px solid var(--rule);}
@@ -56,15 +55,15 @@
   .br{display:block;font-size:17px;color:var(--ink-soft);font-weight:300;margin-top:6px;line-height:1.4;}
   h4.card-title{font-family:'Noto Serif SC',serif;font-size:15px;color:var(--brass);margin:0 0 8px;}
   .three-cards{display:flex;flex-wrap:wrap;gap:16px;margin:8px 0 18px;}
-  .three-cards .card{flex:1 1 220px;background:var(--paper-alt,#F4F2ED);border-radius:6px;padding:18px 20px;border-left:3px solid var(--brass,#8A6D3B);}
+  .three-cards .card{flex:1 1 220px;background:var(--paper-alt);border-radius:6px;padding:18px 20px;border-left:3px solid var(--brass);}
   .card p{font-size:14px;color:var(--ink-soft);line-height:1.75;margin:0;}
   .list{list-style:none;padding:0;margin:6px 0 18px;}
   .list li{position:relative;padding-left:18px;margin-bottom:10px;font-size:15px;color:var(--ink-soft);line-height:1.75;}
   .list li::before{content:'·';position:absolute;left:2px;top:0;color:var(--brass);font-weight:700;}
   .cta-card{
     max-width:760px;margin:32px 0 0;padding:24px 28px;
-    background:var(--paper-alt,#F4F2ED);border-radius:6px;
-    border-left:3px solid var(--brass,#8A6D3B);text-align:left;
+    background:var(--paper-alt);border-radius:6px;
+    border-left:3px solid var(--brass);text-align:left;
   }
   .cta-card p{font-size:14px;color:var(--ink-soft);line-height:1.8;margin:0;}
   .cta-card strong{color:var(--ink);}
@@ -73,9 +72,9 @@
   .pill-wrap{display:flex;gap:5px;white-space:nowrap;}
   .pill{
     font-size:10px;letter-spacing:0.5px;
-    color:var(--brass,#8A6D3B);background:rgba(138,109,59,.06);
+    color:var(--brass);background:color-mix(in srgb, var(--seal) 6%, transparent);
     padding:3px 9px;border-radius:2px;
-    border:1px solid rgba(138,109,59,.15);
+    border:1px solid color-mix(in srgb, var(--seal) 15%, transparent);
     white-space:nowrap;
   }
   @media (max-width:600px){
@@ -137,11 +136,11 @@
 
   <div class="detail-block reveal" style="max-width:760px;margin:36px 0 0;text-align:left;">
 
-    <h3 style="font-family:'Noto Serif SC',serif;font-size:17px;margin:30px 0 10px;color:var(--ink,#1E2530);">01 企业面临的问题</h3>
-    <p style="color:var(--ink-soft,#5b6470);line-height:1.9;">过去，中国消费企业进入海外市场，很多时候从一笔订单开始：找到经销商、进驻电商或参加展会，产品就能出现在消费者面前。但卖出去与真正进入一个市场是两回事。一个品牌要长期发展，需要消费者认识它、理解它、信任它，并愿意复购与推荐。</p>
-    <p style="color:var(--ink-soft,#5b6470);line-height:1.9;">中国消费市场多年发展催生了成熟的产品、供应链与品牌能力。从消费电子、家居、美妆到食品与新消费品牌，中国企业把越来越多的产品带向全球。海外市场意味着新的消费者与增长空间，但关键问题是：为什么当地消费者要选择你的品牌？这个问题决定了品牌国际化能否持续。</p>
+    <h3 style="font-family:'Noto Serif SC',serif;font-size:17px;margin:30px 0 10px;color:var(--ink);">01 企业面临的问题</h3>
+    <p style="color:var(--ink-soft);line-height:1.9;">过去，中国消费企业进入海外市场，很多时候从一笔订单开始：找到经销商、进驻电商或参加展会，产品就能出现在消费者面前。但卖出去与真正进入一个市场是两回事。一个品牌要长期发展，需要消费者认识它、理解它、信任它，并愿意复购与推荐。</p>
+    <p style="color:var(--ink-soft);line-height:1.9;">中国消费市场多年发展催生了成熟的产品、供应链与品牌能力。从消费电子、家居、美妆到食品与新消费品牌，中国企业把越来越多的产品带向全球。海外市场意味着新的消费者与增长空间，但关键问题是：为什么当地消费者要选择你的品牌？这个问题决定了品牌国际化能否持续。</p>
 
-    <h3 style="font-family:'Noto Serif SC',serif;font-size:17px;margin:30px 0 10px;color:var(--ink,#1E2530);">02 出海过程中的三个关键变化</h3>
+    <h3 style="font-family:'Noto Serif SC',serif;font-size:17px;margin:30px 0 10px;color:var(--ink);">02 出海过程中的三个关键变化</h3>
     <div class="three-cards">
       <div class="card">
         <h4 class="card-title">从产品销售转向品牌认知</h4>
@@ -157,8 +156,8 @@
       </div>
     </div>
 
-    <h3 style="font-family:'Noto Serif SC',serif;font-size:17px;margin:30px 0 10px;color:var(--brass,#8A6D3B);">03 GTN 判断框架</h3>
-    <p style="color:var(--ink-soft,#5b6470);line-height:1.9;">GTN 更关注品牌"进入市场以后怎么办"。围绕消费品牌出海的核心决策，GTN 帮助企业逐层回答：</p>
+    <h3 style="font-family:'Noto Serif SC',serif;font-size:17px;margin:30px 0 10px;color:var(--brass);">03 GTN 判断框架</h3>
+    <p style="color:var(--ink-soft);line-height:1.9;">GTN 更关注品牌"进入市场以后怎么办"。围绕消费品牌出海的核心决策，GTN 帮助企业逐层回答：</p>
     <ul class="list">
       <li>哪个市场适合？判断市场规模、竞争格局与品牌匹配度</li>
       <li>当地消费者需要什么？文化、审美、购买习惯与渠道偏好差异需深度理解</li>
@@ -167,11 +166,11 @@
       <li>如何从进入一个市场扩展到整个区域？单一市场站稳后如何布局周边</li>
       <li>如何把海外业务从销售转化为品牌资产？让一次次交易沉淀为长期认知与关系</li>
     </ul>
-    <p style="color:var(--ink-soft,#5b6470);line-height:1.9;">中国品牌的优势已不仅是供应链与成本，越来越多企业具备产品创新、设计、研发、内容营销与品牌运营能力。从"中国制造"走向"中国品牌"，需要升级的是全球运营能力——消费者理解、产品本地化、渠道建设、品牌传播与用户运营。当这些能力形成，品牌才真正拥有自己的海外市场。</p>
+    <p style="color:var(--ink-soft);line-height:1.9;">中国品牌的优势已不仅是供应链与成本，越来越多企业具备产品创新、设计、研发、内容营销与品牌运营能力。从"中国制造"走向"中国品牌"，需要升级的是全球运营能力——消费者理解、产品本地化、渠道建设、品牌传播与用户运营。当这些能力形成，品牌才真正拥有自己的海外市场。</p>
 
 
 
-    <h3 style="font-family:'Noto Serif SC',serif;font-size:17px;margin:30px 0 10px;color:var(--ink,#1E2530);">04 相关专家</h3>
+    <h3 style="font-family:'Noto Serif SC',serif;font-size:17px;margin:30px 0 10px;color:var(--ink);">04 相关专家</h3>
     <div class="person-row">
       <img class="avatar-img" src="../../members/zhang-le/adv-05.webp" alt="张乐">
       <a href="../../members/zhang-le/index.html" class="person-link">
@@ -212,7 +211,7 @@
       </div>
     </div>
 
-    <h3 style="font-family:'Noto Serif SC',serif;font-size:17px;margin:30px 0 10px;color:var(--ink,#1E2530);">05 相关运营中心</h3>
+    <h3 style="font-family:'Noto Serif SC',serif;font-size:17px;margin:30px 0 10px;color:var(--ink);">05 相关运营中心</h3>
     <div class="person-row">
       <img class="avatar-img" src="../../advisors/chi-wenjie/secretary-general.webp" alt="Helen 迟文劼 运营中心">
       <a href="../../advisors/chi-wenjie/index.html" class="person-link">
@@ -249,7 +248,7 @@
       </a>
     </div>
 
-    <h3 style="font-family:'Noto Serif SC',serif;font-size:17px;margin:30px 0 10px;color:var(--ink,#1E2530);">06 相关案例</h3>
+    <h3 style="font-family:'Noto Serif SC',serif;font-size:17px;margin:30px 0 10px;color:var(--ink);">06 相关案例</h3>
     <div class="person-row">
       <a href="../../events/tour-01-peidi/index.html" class="person-link">
         <span class="person-name">走进佩蒂股份（300673.SZ）中国宠物食品龙头全球化布局考察｜海鑫汇企业游学</span>

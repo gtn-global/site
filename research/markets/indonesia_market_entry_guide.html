@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>印度尼西亚市场进入指南 | Indonesia Market Entry Guide</title>
+  <style>
+    :root {
+      --navy: #0b1f33;
+      --teal: #0d4f6b;
+      --accent: #c9a227;
+      --light: #f4f7fa;
+      --card-bg: rgba(255, 255, 255, 0.95);
+      --text-dark: #1a2a3a;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+      background: linear-gradient(135deg, #0b1f33 0%, #0d4f6b 60%, #163d52 100%);
+      color: #fff;
+      min-height: 100vh;
+      line-height: 1.5;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 32px 24px 48px;
+    }
+
+    /* Header */
+    header {
+      text-align: center;
+      margin-bottom: 36px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid rgba(201, 162, 39, 0.35);
+    }
+
+    .main-title-cn {
+      font-size: 2.4rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      color: #fff;
+      margin-bottom: 6px;
+    }
+
+    .main-title-en {
+      font-size: 1.55rem;
+      font-weight: 600;
+      letter-spacing: 3px;
+      color: var(--accent);
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+
+    .subtitle-cn {
+      font-size: 1.1rem;
+      color: #d0e0ef;
+      margin-bottom: 4px;
+    }
+
+    .subtitle-en {
+      font-size: 0.95rem;
+      color: #a8c0d4;
+    }
+
+    /* Visual + Map area */
+    .hero {
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      gap: 28px;
+      margin-bottom: 36px;
+      align-items: stretch;
+    }
+
+    .map-panel {
+      background: linear-gradient(160deg, rgba(13, 79, 107, 0.7), rgba(11, 31, 51, 0.9));
+      border-radius: 16px;
+      padding: 24px;
+      border: 1px solid rgba(201, 162, 39, 0.25);
+      position: relative;
+      overflow: hidden;
+      min-height: 340px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .map-panel::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at 30% 40%, rgba(201, 162, 39, 0.08), transparent 60%);
+      pointer-events: none;
+    }
+
+    .archipelago-label {
+      font-size: 0.85rem;
+      letter-spacing: 1px;
+      color: var(--accent);
+      text-transform: uppercase;
+      margin-bottom: 12px;
+      font-weight: 600;
+    }
+
+    .map-visual {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    /* Simple CSS archipelago representation */
+    .islands {
+      width: 100%;
+      max-width: 420px;
+      height: 220px;
+      position: relative;
+    }
+
+    .island {
+      position: absolute;
+      background: linear-gradient(145deg, #1a6b8a, #0d4f6b);
+      border: 1px solid rgba(201, 162, 39, 0.4);
+      border-radius: 40% 60% 50% 50%;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+
+    .i1 { width: 95px; height: 38px; top: 30px; left: 20px; border-radius: 50% 40% 60% 40%; } /* Sumatra */
+    .i2 { width: 130px; height: 48px; top: 70px; left: 110px; border-radius: 45% 55% 40% 60%; } /* Java */
+    .i3 { width: 70px; height: 32px; top: 50px; left: 250px; } /* Kalimantan part */
+    .i4 { width: 85px; height: 55px; top: 20px; left: 290px; border-radius: 50% 50% 40% 60%; } /* Sulawesi */
+    .i5 { width: 55px; height: 28px; top: 110px; left: 300px; } /* smaller */
+    .i6 { width: 100px; height: 40px; top: 145px; left: 180px; border-radius: 40% 60% 50% 50%; } /* lower */
+
+    .city-tag {
+      position: absolute;
+      background: var(--accent);
+      color: #0b1f33;
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+
+    .tag-jakarta { top: 95px; left: 145px; }
+    .tag-surabaya { top: 125px; left: 220px; }
+    .tag-batam { top: 55px; left: 95px; }
+
+    .skyline-note {
+      font-size: 0.8rem;
+      color: #a8c0d4;
+      margin-top: 12px;
+      text-align: center;
+    }
+
+    /* Scene cards */
+    .scenes {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .scene-card {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 10px;
+      padding: 14px 12px;
+      text-align: center;
+      font-size: 0.82rem;
+      color: #d0e0ef;
+    }
+
+    .scene-card strong {
+      display: block;
+      color: var(--accent);
+      font-size: 0.9rem;
+      margin-bottom: 4px;
+    }
+
+    /* Modules */
+    .modules {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 16px;
+      margin-bottom: 36px;
+    }
+
+    .module {
+      background: var(--card-bg);
+      color: var(--text-dark);
+      border-radius: 12px;
+      padding: 18px 14px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+      border-top: 3px solid var(--accent);
+      display: flex;
+      flex-direction: column;
+      min-height: 180px;
+    }
+
+    .module-header {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--teal);
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .module-header-en {
+      font-size: 0.75rem;
+      color: #5a7a90;
+      margin-bottom: 10px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .module-body-cn {
+      font-size: 0.88rem;
+      color: #1a2a3a;
+      margin-bottom: 8px;
+      flex: 1;
+    }
+
+    .module-body-en {
+      font-size: 0.78rem;
+      color: #4a6070;
+      line-height: 1.45;
+    }
+
+    .icon {
+      width: 18px;
+      height: 18px;
+      background: var(--accent);
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.7rem;
+      color: #0b1f33;
+      font-weight: 700;
+    }
+
+    /* Bottom statement */
+    .bottom-bar {
+      background: linear-gradient(90deg, rgba(201, 162, 39, 0.15), rgba(201, 162, 39, 0.05));
+      border: 1px solid rgba(201, 162, 39, 0.4);
+      border-radius: 12px;
+      padding: 20px 28px;
+      text-align: center;
+    }
+
+    .bottom-cn {
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: #fff;
+      margin-bottom: 6px;
+    }
+
+    .bottom-en {
+      font-size: 0.95rem;
+      color: var(--accent);
+      letter-spacing: 0.5px;
+    }
+
+    /* Responsive */
+    @media (max-width: 1100px) {
+      .modules {
+        grid-template-columns: repeat(3, 1fr);
+      }
+      .hero {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 700px) {
+      .modules {
+        grid-template-columns: 1fr;
+      }
+      .main-title-cn { font-size: 1.8rem; }
+      .main-title-en { font-size: 1.2rem; }
+      .scenes { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header>
+      <h1 class="main-title-cn">印度尼西亚市场进入指南</h1>
+      <div class="main-title-en">INDONESIA MARKET ENTRY GUIDE</div>
+      <p class="subtitle-cn">探索东南亚最大经济体的市场机会与商业连接</p>
+      <p class="subtitle-en">Exploring Market Opportunities and Business Connections in Southeast Asia's Largest Economy</p>
+    </header>
+
+    <!-- Hero: Map + Scenes -->
+    <section class="hero">
+      <div class="map-panel">
+        <div class="archipelago-label">Indonesian Archipelago · 群岛市场结构</div>
+        <div class="map-visual">
+          <div class="islands">
+            <div class="island i1"></div>
+            <div class="island i2"></div>
+            <div class="island i3"></div>
+            <div class="island i4"></div>
+            <div class="island i5"></div>
+            <div class="island i6"></div>
+            <span class="city-tag tag-jakarta">Jakarta</span>
+            <span class="city-tag tag-surabaya">Surabaya</span>
+            <span class="city-tag tag-batam">Batam</span>
+          </div>
+        </div>
+        <p class="skyline-note">Jakarta Skyline · Port & Industrial Hubs · Regional Diversity</p>
+      </div>
+
+      <div class="scenes">
+        <div class="scene-card">
+          <strong>港口物流</strong>
+          Port & Logistics<br>Container terminals, shipping lanes
+        </div>
+        <div class="scene-card">
+          <strong>制造业</strong>
+          Manufacturing<br>Industrial production & supply chains
+        </div>
+        <div class="scene-card">
+          <strong>能源转型</strong>
+          Energy Transition<br>Renewables & infrastructure
+        </div>
+        <div class="scene-card">
+          <strong>商务交流</strong>
+          Business Engagement<br>Partnerships & local networks
+        </div>
+      </div>
+    </section>
+
+    <!-- Five Modules -->
+    <section class="modules">
+      <article class="module">
+        <div class="module-header">
+          <span class="icon">1</span> 市场概况
+        </div>
+        <div class="module-header-en">Market Overview</div>
+        <div class="module-body-cn">印度尼西亚：东南亚重要经济与产业市场</div>
+        <div class="module-body-en">Indonesia: A Major Economic and Industrial Market in Southeast Asia</div>
+      </article>
+
+      <article class="module">
+        <div class="module-header">
+          <span class="icon">2</span> 市场机会
+        </div>
+        <div class="module-header-en">Market Opportunities</div>
+        <div class="module-body-cn">关注基础设施、能源转型、制造业、数字经济及消费市场</div>
+        <div class="module-body-en">Opportunities in Infrastructure, Energy Transition, Manufacturing, Digital Economy and Consumer Markets</div>
+      </article>
+
+      <article class="module">
+        <div class="module-header">
+          <span class="icon">3</span> 重点区域
+        </div>
+        <div class="module-header-en">Key Regions</div>
+        <div class="module-body-cn">雅加达及周边经济圈、巴淡岛、泗水等重点商业与产业区域</div>
+        <div class="module-body-en">Key Business and Industrial Hubs: Greater Jakarta, Batam and Surabaya</div>
+      </article>
+
+      <article class="module">
+        <div class="module-header">
+          <span class="icon">4</span> 进入路径
+        </div>
+        <div class="module-header-en">Entry Pathway</div>
+        <div class="module-body-cn">市场研究 → 本地伙伴识别 → 企业交流 → 商务考察 → 合作机会跟进</div>
+        <div class="module-body-en">Market Research → Local Partner Mapping → Business Engagement → Market Visits → Opportunity Follow-up</div>
+      </article>
+
+      <article class="module">
+        <div class="module-header">
+          <span class="icon">5</span> 关键考量
+        </div>
+        <div class="module-header-en">Key Considerations</div>
+        <div class="module-body-cn">法规与许可、本地合作伙伴、市场准入、税务及运营环境</div>
+        <div class="module-body-en">Regulations and Licensing, Local Partnerships, Market Access, Taxation and Operating Environment</div>
+      </article>
+    </section>
+
+    <!-- Bottom Statement -->
+    <footer class="bottom-bar">
+      <p class="bottom-cn">从市场认知到本地连接，建立进入印度尼西亚市场的清晰路径。</p>
+      <p class="bottom-en">From Market Understanding to Local Connections — Building a Clear Pathway into Indonesia.</p>
+    </footer>
+  </div>
+</body>
+</html>

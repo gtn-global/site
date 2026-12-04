@@ -89,11 +89,11 @@
 @media(max-width:640px){.channel-links{grid-template-columns:1fr;}}
 /* 06 TRACK RECORD：圆圈入口（实心圆 + 同色半圈圆弧，上下交替） */
 .tr-circles{display:flex;justify-content:center;flex-wrap:wrap;gap:36px;margin-top:26px;padding:26px 0;}
-.tr-circle{position:relative;display:flex;align-items:center;justify-content:center;text-align:center;aspect-ratio:1;width:clamp(150px,15vw,184px);border-radius:50%;background:linear-gradient(150deg,color-mix(in srgb,var(--c) 78%,#fff),var(--c));color:#fff;font-weight:700;font-size:clamp(17px,1.7vw,21px);line-height:1.3;padding:16px;text-decoration:none;transition:transform .25s ease,box-shadow .25s ease;}
+.tr-circle{position:relative;display:flex;align-items:center;justify-content:center;text-align:center;aspect-ratio:1;width:clamp(150px,15vw,184px);border-radius:50%;background:linear-gradient(150deg,color-mix(in srgb,var(--c) 78%,var(--paper)),var(--c));color:var(--paper);font-weight:700;font-size:clamp(17px,1.7vw,21px);line-height:1.3;padding:16px;text-decoration:none;transition:transform .25s ease,box-shadow .25s ease;}
 .tr-circle::after{content:"";position:absolute;inset:-18px;border-radius:50%;border:7px solid var(--c);pointer-events:none;}
 .tr-circle:nth-child(odd)::after{clip-path:inset(50% 0 0 0);}
 .tr-circle:nth-child(even)::after{clip-path:inset(0 0 50% 0);}
-.tr-circle:hover{transform:translateY(-4px);box-shadow:0 6px 18px rgba(30,37,48,.18),0 12px 32px rgba(30,37,48,.12);}
+.tr-circle:hover{transform:translateY(-4px);box-shadow:0 6px 18px color-mix(in srgb, var(--ink) 18%, transparent),0 12px 32px color-mix(in srgb, var(--ink) 12%, transparent);}
 @media(min-width:768px) and (max-width:1099px){
   .tr-circles{max-width:660px;margin-left:auto;margin-right:auto;}
   .tr-circle{width:min(190px,calc((100% - 72px)/3));}
@@ -111,7 +111,7 @@
 .report-card .rc-note{font-size:11px;color:var(--ink-faint);margin-bottom:10px;}
 .report-card .rc-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;}
 .rc-act{font:inherit;font-size:var(--fs-small);font-weight:600;color:var(--brass);background:none;border:1px solid var(--seal);border-radius:8px;padding:6px 12px;cursor:pointer;text-decoration:none;display:inline-block;}
-.rc-act:hover{background:var(--seal);color:#fff;}
+.rc-act:hover{background:var(--seal);color:var(--dark);}
 .report-sub{font-size:11px;color:var(--ink-faint);margin-top:8px;}
 @media(max-width:900px){.report-grid{grid-template-columns:1fr;}}
 /* 日历紧凑列表 */
@@ -180,12 +180,12 @@
 #gallery .gb-crowd{grid-area:crowd;}
 #gallery .gb-stage{grid-area:stage;}
 #gallery .gb-side2{grid-area:side2;}
-#gallery .gb-card{position:relative;overflow:hidden;background:#0F1B2B;display:block;color:#fff;text-decoration:none;min-width:0;min-height:0;}
-#gallery .gb-card::after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08);}
+#gallery .gb-card{position:relative;overflow:hidden;background:var(--dark);display:block;color:var(--paper);text-decoration:none;min-width:0;min-height:0;}
+#gallery .gb-card::after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 0 1px color-mix(in srgb, var(--paper) 8%, transparent);}
 #gallery .gb-card img,#gallery .gb-card video{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.94) contrast(1.03);}
 #gallery .gb-video video{position:absolute;inset:0;}
-#gallery .gb-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:64px;height:64px;border-radius:50%;border:1px solid rgba(255,255,255,.75);background:rgba(10,25,40,.55);color:#fff;font-size:19px;display:flex;align-items:center;justify-content:center;cursor:pointer;backdrop-filter:blur(4px);}
-#gallery .gb-tag{position:absolute;left:0;right:0;bottom:0;padding:30px 16px 14px;background:linear-gradient(transparent,rgba(0,0,0,.82));display:flex;flex-direction:column;gap:3px;}
+#gallery .gb-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:64px;height:64px;border-radius:50%;border:1px solid color-mix(in srgb, var(--paper) 75%, transparent);background:color-mix(in srgb, var(--dark) 55%, transparent);color:var(--paper);font-size:19px;display:flex;align-items:center;justify-content:center;cursor:pointer;backdrop-filter:blur(4px);}
+#gallery .gb-tag{position:absolute;left:0;right:0;bottom:0;padding:30px 16px 14px;background:linear-gradient(transparent,color-mix(in srgb, var(--dark) 82%, transparent));display:flex;flex-direction:column;gap:3px;}
 #gallery .gb-tag b{font-size:12px;letter-spacing:.8px;text-transform:uppercase;}
 #gallery .gb-tag span{font-size:11px;opacity:.84;}
 #gallery .gb-quote{padding:0;border:none;}
@@ -200,9 +200,9 @@
 #gallery .gb-year-track{position:relative;flex:1 1 auto;display:flex;justify-content:space-around;align-items:flex-start;padding:0 8px;}
 #gallery .gb-year-btn{position:relative;z-index:1;appearance:none;border:0;background:none;width:40px;padding:0;margin:0;display:flex;flex-direction:column;align-items:center;gap:9px;cursor:pointer;line-height:1;}
 #gallery .gb-year-btn i{display:block;width:13px;height:13px;border-radius:50%;background:var(--paper);border:2px solid var(--rule);box-sizing:border-box;transition:transform .22s ease,background .22s ease,border-color .22s ease,box-shadow .22s ease;}
-#gallery .gb-year-btn:hover i{border-color:#C9A227;transform:scale(1.15);}
-#gallery .gb-year-btn.is-active i{background:#C9A227;border-color:#C9A227;transform:scale(1.25);box-shadow:0 0 0 4px rgba(201,162,39,.16);}
-#gallery .gb-year-btn:focus-visible{outline:2px solid #C9A227;outline-offset:6px;}
+#gallery .gb-year-btn:hover i{border-color:var(--seal);transform:scale(1.15);}
+#gallery .gb-year-btn.is-active i{background:var(--seal);border-color:var(--seal);transform:scale(1.25);box-shadow:0 0 0 4px color-mix(in srgb, var(--seal) 16%, transparent);}
+#gallery .gb-year-btn:focus-visible{outline:2px solid var(--seal);outline-offset:6px;}
 #gallery .gb-year-panel[data-year="2024"] .hm-gallery-bento{grid-template-columns:2.05fr 1fr 1fr 1fr;grid-template-rows:repeat(3,minmax(0,1fr));grid-template-areas:"video group group group" "text audience audience speaker" "text round small1 small2";grid-auto-rows:auto;gap:10px;height:clamp(520px,54vw,720px);}
 #gallery .gb-year-panel[data-year="2024"] .gb-video{grid-area:video;}
 #gallery .gb-year-panel[data-year="2024"] .gb-g24-group{grid-area:group;}
@@ -240,30 +240,30 @@
 #gallery .gb-text .hm-eyebrow{margin-bottom:14px;}
 #gallery .gb-text h2{font-family:'Noto Serif SC',serif;font-size:clamp(22px,2.3vw,34px);line-height:1.32;color:var(--ink);margin:0 0 24px;}
 #gallery .gb-text p{font-size:15px;line-height:1.8;color:var(--ink-soft);margin:0;}
-#members{background:#0F1B2B;border-top:none;padding:76px 0 60px;}
+#members{background:var(--dark);border-top:none;padding:76px 0 60px;}
 #members .hm-wrap{max-width:none;padding:0;}
 .sp-head{text-align:center;max-width:820px;margin:0 auto 46px;padding:0 24px;}
-.sp-tag{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:3px;color:#C9A227;text-transform:uppercase;margin-bottom:16px;}
-.sp-title{font-size:clamp(28px,4vw,52px);line-height:1.14;font-weight:800;color:#F5EFDD;text-transform:uppercase;margin:0 0 26px;letter-spacing:.5px;}
-.sp-title em{font-style:normal;color:#C9A227;}
-.sp-btn{display:inline-flex;align-items:center;justify-content:center;background:#8A6D3B;color:#fff;text-decoration:none;font-size:13px;font-weight:600;letter-spacing:.5px;padding:12px 22px;border-radius:4px;text-transform:uppercase;}
-.sp-btn:hover{background:#C9A227;}
+.sp-tag{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:3px;color:var(--seal);text-transform:uppercase;margin-bottom:16px;}
+.sp-title{font-size:clamp(28px,4vw,52px);line-height:1.14;font-weight:800;color:var(--cream);text-transform:uppercase;margin:0 0 26px;letter-spacing:.5px;}
+.sp-title em{font-style:normal;color:var(--seal);}
+.sp-btn{display:inline-flex;align-items:center;justify-content:center;background:var(--seal);color:var(--dark);text-decoration:none;font-size:13px;font-weight:600;letter-spacing:.5px;padding:12px 22px;border-radius:4px;text-transform:uppercase;}
+.sp-btn:hover{background:var(--seal);}
 .sp-track{overflow:hidden;padding:0 28px 8px;}
 .sp-track-inner{display:flex;gap:14px;will-change:transform;}
-.sp-card{flex:0 0 300px;position:relative;display:block;text-decoration:none;color:#fff;aspect-ratio:378/250;border-radius:8px;background:#172638;border:1px solid rgba(201,162,39,.18);overflow:hidden;padding:22px;scroll-snap-align:center;transition:.2s;}
-.sp-card:hover{border-color:rgba(201,162,39,.6);transform:translateY(-3px);}
+.sp-card{flex:0 0 300px;position:relative;display:block;text-decoration:none;color:var(--paper);aspect-ratio:378/250;border-radius:8px;background:var(--dark);border:1px solid color-mix(in srgb, var(--seal) 18%, transparent);overflow:hidden;padding:22px;scroll-snap-align:center;transition:.2s;}
+.sp-card:hover{border-color:color-mix(in srgb, var(--seal) 60%, transparent);transform:translateY(-3px);}
 .sp-card .sp-txt{position:relative;z-index:3;max-width:66%;display:flex;flex-direction:column;gap:4px;text-transform:uppercase;}
-.sp-card .sp-nm{font-size:18px;font-weight:800;line-height:1.12;margin:0;color:#F5EFDD;text-transform:uppercase;}
-.sp-card .sp-co{font-size:12px;font-weight:700;color:#fff;margin:0;}
-.sp-card .sp-ro{font-size:10px;color:#C9A227;margin:0;line-height:1.35;}
-.sp-card .sp-ph{position:absolute;z-index:2;aspect-ratio:1;height:90%;bottom:0;right:-11%;display:flex;align-items:center;justify-content:center;background:linear-gradient(145deg,#2c281f,#17140f);font-size:54px;font-weight:700;color:#8A6D3B;}
+.sp-card .sp-nm{font-size:18px;font-weight:800;line-height:1.12;margin:0;color:var(--cream);text-transform:uppercase;}
+.sp-card .sp-co{font-size:12px;font-weight:700;color:var(--paper);margin:0;}
+.sp-card .sp-ro{font-size:10px;color:var(--seal);margin:0;line-height:1.35;}
+.sp-card .sp-ph{position:absolute;z-index:2;aspect-ratio:1;height:90%;bottom:0;right:-11%;display:flex;align-items:center;justify-content:center;background:linear-gradient(145deg,var(--dark-2),var(--seal));font-size:54px;font-weight:700;color:var(--seal);}
 .sp-card .sp-ph img{width:100%;height:100%;object-fit:cover;filter:saturate(.9);}
-.sp-card .sp-dots{position:absolute;z-index:1;inset:0;background-image:radial-gradient(circle,rgba(201,162,39,.42) 1px,transparent 1.2px);background-size:8px 8px;background-position:100% 100%;-webkit-mask-image:linear-gradient(90deg,transparent 20%,#000 100%);mask-image:linear-gradient(90deg,transparent 20%,#000 100%);}
+.sp-card .sp-dots{position:absolute;z-index:1;inset:0;background-image:radial-gradient(circle,color-mix(in srgb, var(--seal) 42%, transparent) 1px,transparent 1.2px);background-size:8px 8px;background-position:100% 100%;-webkit-mask-image:linear-gradient(90deg,transparent 20%,var(--dark) 100%);mask-image:linear-gradient(90deg,transparent 20%,var(--dark) 100%);}
 .sp-nav{display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap;margin:30px 24px 0;}
-.sp-nav button{width:38px;height:38px;border-radius:50%;border:2px solid transparent;padding:0;background:#2c281f;overflow:hidden;cursor:pointer;transition:.2s;}
-.sp-nav button.on{border-color:#C9A227;box-shadow:0 0 0 2px rgba(201,162,39,.3);}
+.sp-nav button{width:38px;height:38px;border-radius:50%;border:2px solid transparent;padding:0;background:var(--dark-2);overflow:hidden;cursor:pointer;transition:.2s;}
+.sp-nav button.on{border-color:var(--seal);box-shadow:0 0 0 2px color-mix(in srgb, var(--seal) 30%, transparent);}
 .sp-nav img{width:100%;height:100%;object-fit:cover;display:block;}
-.sp-more{text-align:center;font-size:11px;letter-spacing:2px;color:#C9A227;margin-top:18px;text-transform:uppercase;}
+.sp-more{text-align:center;font-size:11px;letter-spacing:2px;color:var(--seal);margin-top:18px;text-transform:uppercase;}
 .hm-link{color:var(--brass);font-size:14px;text-decoration:none;font-weight:600;}
 .hm-more{font-size:13px;color:var(--ink-faint);letter-spacing:1px;}
 .hm-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:24px 0;}
@@ -279,7 +279,7 @@
 .hm-two h3{font-family:'IBM Plex Mono',monospace;font-size:20px;color:var(--brass);margin:0 0 10px;}
 .hm-adv-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:18px;margin-top:24px;}
 .hm-adv{text-align:center;cursor:pointer;text-decoration:none;}
-.hm-adv img,.hm-adv .ph{width:88px;height:88px;border-radius:50%;object-fit:cover;margin:0 auto 10px;display:flex;align-items:center;justify-content:center;background:#e8e4db;color:#7a6a4a;font-size:32px;}
+.hm-adv img,.hm-adv .ph{width:88px;height:88px;border-radius:50%;object-fit:cover;margin:0 auto 10px;display:flex;align-items:center;justify-content:center;background:var(--paper-alt);color:var(--brass);font-size:32px;}
 .hm-adv .nm{font-size:14px;font-weight:600;color:var(--ink);margin-bottom:6px;}
 .hm-adv .hm-pills{display:flex;flex-direction:column;align-items:center;gap:2px;}
 .hm-adv .hm-pill{font-size:11px;padding:0;background:none;border-radius:0;color:var(--ink-faint);white-space:nowrap;line-height:1.5;}
@@ -289,20 +289,20 @@
 .hm-adv-toggle{display:block;margin:26px auto 0;padding:10px 26px;background:transparent;border:1px solid var(--rule);border-radius:999px;color:var(--ink-soft);font-size:13px;cursor:pointer;transition:border-color .2s,color .2s;}
 .hm-adv-toggle:hover{border-color:var(--seal);color:var(--brass);}
 .hm-pills{display:flex;flex-wrap:wrap;gap:5px;justify-content:center;}
-.hm-pill{font-size:11px;padding:3px 8px;border-radius:999px;background:var(--gold-bg);color:var(--brass);white-space:nowrap;}
-.hm-pill.reg{background:#E9F0F2;color:#3E616B;}
+.hm-pill{font-size:11px;padding:3px 8px;border-radius:999px;background:var(--seal-soft);color:var(--brass);white-space:nowrap;}
+.hm-pill.reg{background:var(--paper-alt);color:var(--ink-faint);}
 .hm-ops-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:18px;margin-top:24px;}
 .hm-partners{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:24px;}
-.hm-partner{border:1px solid var(--rule);border-radius:8px;padding:18px;text-align:center;background:#fff;text-decoration:none;display:block;}
+.hm-partner{border:1px solid var(--rule);border-radius:8px;padding:18px;text-align:center;background:var(--paper);text-decoration:none;display:block;}
 .hm-partner img{max-height:56px;max-width:100%;object-fit:contain;margin-bottom:12px;}
 .hm-partner h4{font-size:15px;margin:0 0 6px;color:var(--ink);}
 .hm-partner .st{font-size:12px;color:var(--brass);}
-.hm-sheet{position:fixed;inset:auto 0 0 0;background:#fff;border-radius:18px 18px 0 0;box-shadow:0 -8px 40px rgba(0,0,0,.2);z-index:9999;padding:24px 24px 40px;transform:translateY(110%);transition:.28s;}
+.hm-sheet{position:fixed;inset:auto 0 0 0;background:var(--paper);border-radius:18px 18px 0 0;box-shadow:0 -8px 40px color-mix(in srgb, var(--dark) 20%, transparent);z-index:9999;padding:24px 24px 40px;transform:translateY(110%);transition:.28s;}
 .hm-sheet.open{transform:translateY(0);}
 .hm-sheet h3{margin:0 0 6px;font-size:22px;color:var(--ink);}
 .hm-sheet .role{font-size:13px;color:var(--ink-soft);margin-bottom:14px;}
 .hm-sheet a{color:var(--brass);font-size:14px;}
-.hm-backdrop{position:fixed;inset:0;background:rgba(10,20,30,.45);z-index:9998;display:none;}
+.hm-backdrop{position:fixed;inset:0;background:color-mix(in srgb, var(--dark) 45%, transparent);z-index:9998;display:none;}
 .hm-backdrop.open{display:block;}
 .hm-join-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:24px;}
 .hm-join-card{border:1px solid var(--rule);border-radius:8px;padding:20px;background:var(--paper-alt);}
@@ -377,25 +377,100 @@
 #join .join-side .btn-outline{box-sizing:border-box;width:100%;justify-content:center;}
 @media(max-width:900px){#join .join-grid{grid-template-columns:1fr;gap:24px;}}
 @media(max-width:620px){#join .join-side{padding:20px;}}
-  #connected .programmes-block{margin-top:34px;border-top:1px solid rgba(201,162,39,.25);padding-top:24px;}
-  #connected .programmes-note{font-size:13px;line-height:1.7;color:rgba(245,239,221,.68);margin:0 0 20px;}
+  #connected .programmes-block{margin-top:34px;border-top:1px solid color-mix(in srgb, var(--seal) 25%, transparent);padding-top:24px;}
+  #connected .programmes-note{font-size:13px;line-height:1.7;color:var(--cream-soft);margin:0 0 20px;}
   #connected .programme-group{display:grid;grid-template-columns:180px minmax(0,1fr);gap:24px;align-items:start;margin-top:24px;}
-  #connected .programme-group h3{font-family:'Noto Serif SC',serif;font-size:18px;line-height:1.4;color:#C9A227;margin:0;padding-top:14px;}
+  #connected .programme-group h3{font-family:'Noto Serif SC',serif;font-size:18px;line-height:1.4;color:var(--seal);margin:0;padding-top:14px;}
   #connected .programme-grid{display:block;}
-  #connected .programme-card{display:grid;grid-template-columns:minmax(160px,.7fr) minmax(0,1.3fr);gap:4px 20px;align-items:start;border:0;border-top:1px solid rgba(201,162,39,.25);border-radius:0;background:transparent;padding:14px 0;transition:background .2s;}
-  #connected .programme-card:hover{background:#172638;}
-  #connected .programme-card:last-child{border-bottom:1px solid rgba(201,162,39,.25);}
-  #connected .programme-card h4{grid-column:1;grid-row:1;font-family:'Noto Serif SC',serif;font-size:16px;line-height:1.5;color:#F5EFDD;margin:0;}
-  #connected .programme-card p{grid-column:2;grid-row:1;font-size:13.5px;line-height:1.75;color:rgba(245,239,221,.72);margin:0;}
-  #connected .programme-status{grid-column:2;grid-row:2;justify-self:start;margin-top:4px;font-size:11px;letter-spacing:.5px;color:#C9A227;}
+  #connected .programme-card{display:grid;grid-template-columns:minmax(160px,.7fr) minmax(0,1.3fr);gap:4px 20px;align-items:start;border:0;border-top:1px solid color-mix(in srgb, var(--seal) 25%, transparent);border-radius:0;background:transparent;padding:14px 0;transition:background .2s;}
+  #connected .programme-card:hover{background:var(--dark);}
+  #connected .programme-card:last-child{border-bottom:1px solid color-mix(in srgb, var(--seal) 25%, transparent);}
+  #connected .programme-card h4{grid-column:1;grid-row:1;font-family:'Noto Serif SC',serif;font-size:16px;line-height:1.5;color:var(--cream);margin:0;}
+  #connected .programme-card p{grid-column:2;grid-row:1;font-size:13.5px;line-height:1.75;color:var(--cream-soft);margin:0;}
+  #connected .programme-status{grid-column:2;grid-row:2;justify-self:start;margin-top:4px;font-size:11px;letter-spacing:.5px;color:var(--ink-faint);border:1px solid var(--rule);background:var(--paper-alt);}
   #connected .programme-links{grid-column:2;grid-row:2;display:flex;flex-wrap:wrap;gap:12px;margin-top:4px;}
-  #connected .programme-links a{font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:#C9A227;text-decoration:none;border-bottom:1px solid rgba(201,162,39,.35);padding-bottom:2px;}
-  #connected .programme-links a:hover{border-color:#C9A227;}
+  #connected .programme-links a{font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:var(--seal);text-decoration:none;border-bottom:1px solid color-mix(in srgb, var(--seal) 35%, transparent);padding-bottom:2px;}
+  #connected .programme-links a:hover{border-color:var(--seal);}
   @media(max-width:900px){#connected .programme-group{grid-template-columns:1fr;gap:10px;}#connected .programme-group h3{padding-top:0;}#connected .programme-card{grid-template-columns:1fr;}#connected .programme-card h4,#connected .programme-card p,#connected .programme-status,#connected .programme-links{grid-column:1;grid-row:auto;}#connected .programme-status,#connected .programme-links{margin-top:8px;}}
 #network .net-cats{justify-content:flex-start;margin:18px 0 4px;gap:8px;}
 #network .net-cats a{text-decoration:none;}
 #network .net-cats a:hover{background:var(--seal-soft);}
 #network .net-cats .hm-pill{font-size:13px;padding:6px 12px;}
+
+/* ===== synced layout styles from zh ===== */
+/* WHAT WE DO — 套用 GLOBAL NETWORK 资源版式：编号列表 + 圆形轨道关系图 */
+#feature{background:var(--paper);border-top:1px solid var(--rule);padding:84px 0 88px;}
+#feature .hm-eyebrow{color:var(--brass);letter-spacing:2.2px;font-family:'IBM Plex Mono',monospace;font-size:11px;text-transform:uppercase;margin-bottom:13px;}
+#feature .hm-h2{color:var(--ink);font-size:clamp(28px,3.1vw,42px);}
+#feature .lede-line{color:var(--ink-soft);margin:14px 0 0;}
+.feature-res-layout{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(380px,.95fr);gap:48px;align-items:center;margin-top:34px;}
+.feature-res-list{margin-top:22px;border-top:1px solid color-mix(in srgb, var(--seal) 25%, transparent);}
+.feature-res-row{display:grid;grid-template-columns:38px minmax(0,1fr);gap:12px;padding:15px 0;border-bottom:1px solid color-mix(in srgb, var(--seal) 22%, transparent);}
+.feature-res-row .no{font:11px 'IBM Plex Mono',monospace;color:var(--seal);padding-top:4px;}
+.feature-res-row h3{font:500 18px/1.4 'Noto Serif SC',serif;color:var(--ink);margin:0;}
+.feature-res-row p{font-size:12.5px;line-height:1.75;color:var(--ink-soft);margin:6px 0 0;}
+.feature-orbit-wrap{display:flex;align-items:center;justify-content:center;min-height:440px;}
+.feature-orbit{position:relative;width:min(420px,82vw);aspect-ratio:1;border:1px solid color-mix(in srgb, var(--seal) 48%, transparent);border-radius:50%;background:radial-gradient(circle at center,color-mix(in srgb, var(--seal) 9%, transparent),color-mix(in srgb, var(--seal) 2%, transparent) 48%,transparent 70%);}
+.feature-orbit:before,.feature-orbit:after{content:"";position:absolute;border:1px solid color-mix(in srgb, var(--seal) 22%, transparent);border-radius:50%;inset:12%;}
+.feature-orbit:after{inset:25%;border-style:dashed;}
+.feature-orbit-center{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:124px;height:124px;border-radius:50%;background:var(--seal);color:var(--brass);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:0 0 0 12px color-mix(in srgb, var(--seal) 8%, transparent);z-index:2;}
+.feature-orbit-center b{font:700 27px 'Noto Serif SC',serif;letter-spacing:1px;}
+.feature-orbit-center span{font:9px 'IBM Plex Mono',monospace;letter-spacing:1.4px;margin-top:3px;}
+.feature-orbit-node{position:absolute;width:84px;height:84px;border-radius:50%;border:1px solid color-mix(in srgb, var(--seal) 75%, transparent);background:var(--dark-2);color:var(--cream);display:flex;align-items:center;justify-content:center;text-align:center;font:500 12px/1.4 'Noto Serif SC',serif;padding:8px;z-index:3;box-shadow:0 5px 20px color-mix(in srgb, var(--dark) 22%, transparent);}
+.feature-orbit-node:before{content:"";position:absolute;width:7px;height:7px;border-radius:50%;background:var(--seal);top:7px;right:10px;box-shadow:0 0 0 4px color-mix(in srgb, var(--seal) 12%, transparent);}
+.feature-orbit-node.n1{left:50%;top:-4%;transform:translateX(-50%);}
+.feature-orbit-node.n2{right:3%;top:20%;}
+.feature-orbit-node.n3{right:3%;bottom:17%;}
+.feature-orbit-node.n4{left:50%;bottom:-4%;transform:translateX(-50%);}
+.feature-orbit-node.n5{left:3%;bottom:17%;}
+.feature-orbit-node.n6{left:3%;top:20%;}
+.feature-headline{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;margin:44px 0 6px;}
+.feature-headline .feature-subhead{margin:0;flex:0 0 auto;font-size:20px;color:var(--ink);padding-left:12px;border-left:2px solid var(--seal);}
+.feature-sublede{margin:0;color:var(--ink-soft);font-size:15px;line-height:1.8;max-width:820px;}
+#feature .net-subhead{color:var(--ink);}
+@media(max-width:900px){.feature-res-layout{grid-template-columns:1fr;gap:32px;}.feature-orbit-wrap{min-height:auto;}}
+.insights-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:24px;}
+.insight-card{border:0;border-top:2px solid var(--brass);border-radius:0;background:transparent;padding:18px 0 0;}
+.insight-card img{width:100%;aspect-ratio:16/8;object-fit:cover;display:block;margin-bottom:16px;}
+.insight-body{padding:0;}
+.insight-body h3{font-family:'Noto Serif SC',serif;font-size:20px;margin:0 0 10px;color:var(--ink);}
+.insight-body .insight-tag{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:2px;color:var(--brass);display:block;margin-bottom:8px;}
+.insight-body p{font-size:14px;line-height:1.8;color:var(--ink-soft);margin:0 0 16px;}
+.insight-body .insight-note{font-size:12.5px;color:var(--ink-faint);line-height:1.7;border-left:2px solid var(--rule);padding-left:14px;margin:0 0 16px;}
+/* JOIN — 套用 v4 的 BECOME PART / CONNECT WITH GTN 版式 */
+#join{background:var(--dark);color:var(--cream);border-top:none;padding:84px 0;}
+#join .join-grid{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:start;}
+#join .join-main .hm-eyebrow{color:var(--seal);letter-spacing:2.2px;font-family:'IBM Plex Mono',monospace;font-size:11px;text-transform:uppercase;margin-bottom:13px;}
+#join .join-main .hm-h2{color:var(--cream);font-size:clamp(32px,4vw,52px);margin-bottom:0;}
+#join .join-main .hm-lede{color:var(--cream-soft);margin:14px 0 22px;}
+#join .join-points{list-style:none;margin:24px 0 0;padding:0;border-top:1px solid color-mix(in srgb, var(--seal) 30%, transparent);}
+#join .join-points li{padding:13px 0;border-bottom:1px solid color-mix(in srgb, var(--seal) 22%, transparent);font:500 16px/1.5 'Noto Serif SC',serif;color:var(--cream);}
+#join .join-nav-note{font-size:13px;line-height:1.8;color:var(--brass);margin-top:22px;}
+#join .join-side{border:1px solid color-mix(in srgb, var(--seal) 35%, transparent);background:var(--dark-2);padding:24px;border-radius:0;}
+#join .join-side .hm-eyebrow{color:var(--seal);letter-spacing:2.2px;font-family:'IBM Plex Mono',monospace;font-size:11px;text-transform:uppercase;margin-bottom:13px;}
+#join .join-side h3{font:500 24px 'Noto Serif SC',serif;color:var(--cream);margin:0 0 12px;}
+#join .join-side label{color:var(--cream-soft)!important;}
+#join .join-side input[type=text]{width:100%;background:var(--paper);color:var(--ink);}
+#join .join-side .consent{color:var(--cream-soft)!important;}
+#join .join-side .v3-jtype label{display:inline-flex;align-items:center;gap:6px;color:var(--cream);}
+#join .join-side .form-submit{margin-top:18px;}
+#join .join-side .form-ok{font-size:13px;color:var(--brass);margin-top:12px;}
+#join .join-side .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+#join .join-side .field{display:flex;flex-direction:column;gap:6px;}
+#join .join-side .field.full{grid-column:1/-1;}
+#join .join-side .form-grid input[type=text]{padding:10px 12px;border:1px solid var(--rule);font:14px 'Noto Sans SC',sans-serif;}
+#join .join-side .consent{display:flex;align-items:center;gap:7px;font-size:12px;}
+#join .join-side .consent a{color:var(--brass);}
+#join .join-side .btn-seal{background:var(--seal);color:var(--brass);border:0;padding:12px 22px;cursor:pointer;}
+#join .join-side .btn-seal:hover{background:var(--seal);}
+#join .join-side .v3-jtype{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;margin:6px 0 14px;}
+#join .join-side .v3-jtype input{display:none;}
+@media(max-width:900px){#join .join-grid{grid-template-columns:1fr;gap:24px;}}
+@media(max-width:640px){#join .join-side .form-grid{grid-template-columns:1fr;}}
+#network{background:var(--dark);border-top:none;padding-top:8px;}
+#network .hm-eyebrow,#network .hm-h2{color:var(--cream);}
+/* #network 五类网络资源分类 */
+/* ===== end synced ===== */
 </style>
 
 <link rel="canonical" href="https://gatewaytonew.com/en/">
@@ -473,34 +548,34 @@
 </script>
 <style>
 .hm-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:18px;}
-.hm-card{border:1px solid var(--rule,#e2ded5);padding:18px;background:#fff;}
+.hm-card{border:1px solid var(--rule);padding:18px;background:var(--paper);}
 .hm-card h3{margin:0 0 4px;font-size:20px;display:inline-block;vertical-align:middle;}
-.hm-logo{width:46px;height:46px;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:var(--seal,#9a7b3f);color:#fff;font-weight:700;margin-right:12px;vertical-align:middle;}
+.hm-logo{width:46px;height:46px;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:var(--seal);color:var(--dark);font-weight:700;margin-right:12px;vertical-align:middle;}
 .hm-logo-text{width:auto;height:auto;min-height:30px;border-radius:4px;padding:4px 10px;font-size:12px;}
-.hm-meta{font-size:13px;color:var(--ink-soft,#5b6470);line-height:1.6;}
+.hm-meta{font-size:13px;color:var(--ink-soft);line-height:1.6;}
 .hm-tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0;}
-.hm-tags span{border:1px solid var(--rule,#e2ded5);padding:3px 8px;font-size:12px;}
+.hm-tags span{border:1px solid var(--rule);padding:3px 8px;font-size:12px;}
 .hm-card a{font-weight:700;text-decoration:none;}
 @media(max-width:760px){.hm-grid{grid-template-columns:1fr;}}
 /* === OUR TRACK RECORD / TWO-WAY / FEATURED (2026 rewrite) === */
-#connected .hm-eyebrow{color:var(--seal,#8A6D3B);letter-spacing:2px;}
+#connected .hm-eyebrow{color:var(--seal);letter-spacing:2px;}
 #connected .hm-h2{font-size:clamp(26px,2.6vw,40px);line-height:1.3;}
-.lede-line{max-width:880px;margin:14px 0 30px;font-size:15px;line-height:1.8;color:var(--ink-soft,#5b6470);}
-.rec-sub{font-size:12px;letter-spacing:2px;color:var(--seal,#8A6D3B);margin-bottom:8px;font-weight:700;}
+.lede-line{max-width:880px;margin:14px 0 30px;font-size:15px;line-height:1.8;color:var(--ink-soft);}
+.rec-sub{font-size:12px;letter-spacing:2px;color:var(--seal);margin-bottom:8px;font-weight:700;}
 .stat-row{display:grid;grid-template-columns:repeat(4,1fr);margin:30px 0 38px;border-top:1px solid var(--brass);border-bottom:1px solid var(--rule);}
 .stat-row .cell{position:relative;border:0;padding:26px 18px;text-align:center;}
 .stat-row .cell+.cell::before{content:'';position:absolute;left:0;top:26%;bottom:26%;width:1px;background:var(--rule);}
 .stat-row .cell b{display:block;font-family:'Noto Serif SC',serif;font-size:42px;line-height:1.1;color:var(--brass);letter-spacing:.5px;}
 .stat-row .cell > span{display:block;margin-top:10px;font-size:12.5px;letter-spacing:.5px;color:var(--ink-soft);}
 .tri-track{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:20px;}
-.tri-card{border:1px solid var(--rule,#e2ded5);border-radius:10px;overflow:hidden;background:var(--paper,#fff);}
+.tri-card{border:1px solid var(--rule);border-radius:10px;overflow:hidden;background:var(--paper);}
 .tri-card img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;}
 .tri-card .meta{padding:14px 16px 18px;}
 .tri-card h4{margin:0 0 8px;font-size:16px;line-height:1.4;text-align:center;white-space:nowrap;}
-.tri-card .p{font-size:12px;line-height:1.65;color:var(--ink-soft,#5b6470);}
-.tri-card .pending{font-size:12px;color:var(--seal,#8A6D3B);padding:14px 16px;min-height:120px;display:flex;align-items:center;justify-content:center;text-align:center;background:var(--paper-alt,#f5f2ea);}
+.tri-card .p{font-size:12px;line-height:1.65;color:var(--ink-soft);}
+.tri-card .pending{font-size:12px;color:var(--seal);padding:14px 16px;min-height:120px;display:flex;align-items:center;justify-content:center;text-align:center;background:var(--paper-alt);}
 .marquee-pair{display:grid;gap:14px;margin:36px 0 22px;}
-.mq-lane{overflow:hidden;border-radius:8px;background:#0F1B2B;}
+.mq-lane{overflow:hidden;border-radius:8px;background:var(--dark);}
 .mq-track{display:flex;width:max-content;gap:0;padding:8px 0;animation:mqLeft 180s linear infinite;}
 .mq-lane.right .mq-track{animation:mqRight 60s linear infinite;}
 .mq-lane:hover .mq-track{animation-play-state:paused;}
@@ -508,69 +583,69 @@
 @keyframes mqLeft{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @keyframes mqRight{from{transform:translateX(-50%)}to{transform:translateX(0)}}
 @media(prefers-reduced-motion:reduce){.mq-track{animation:none!important;overflow-x:auto;}}
-.bridge{position:relative;display:grid;grid-template-columns:1fr auto 1fr auto 1fr;align-items:center;gap:18px;margin:8px 0 28px;padding:36px 40px;background:var(--ink);border-top:1px solid var(--brass);border-bottom:1px solid rgba(138,109,59,.45);color:#fff;text-decoration:none;transition:background .25s;}
-.bridge:hover{background:#161e29;}
-.bridge::after{content:'View past events →';position:absolute;top:12px;right:20px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:1.5px;color:#C9A227;opacity:0;transform:translateY(-4px);transition:opacity .25s,transform .25s;pointer-events:none;}
+.bridge{position:relative;display:grid;grid-template-columns:1fr auto 1fr auto 1fr;align-items:center;gap:18px;margin:8px 0 28px;padding:36px 40px;background:var(--ink);border-top:1px solid var(--brass);border-bottom:1px solid color-mix(in srgb, var(--seal) 45%, transparent);color:var(--paper);text-decoration:none;transition:background .25s;}
+.bridge:hover{background:var(--dark-2);}
+.bridge::after{content:'View past events →';position:absolute;top:12px;right:20px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:1.5px;color:var(--seal);opacity:0;transform:translateY(-4px);transition:opacity .25s,transform .25s;pointer-events:none;}
 .bridge:hover::after{opacity:1;transform:translateY(0);}
 .bridge span{font-family:'Noto Serif SC',serif;font-size:clamp(20px,2.4vw,30px);font-weight:500;letter-spacing:1px;line-height:1.35;text-align:center;transition:color .25s;}
-.bridge:hover span{color:#E0B84F;}
-.bridge i{font-style:normal;font-family:'IBM Plex Mono',monospace;font-size:26px;color:#C9A227;text-align:center;transition:transform .25s,color .25s;}
-.bridge:hover i:first-of-type{transform:translateX(-8px);color:#E0B84F;}
-.bridge:hover i:last-of-type{transform:translateX(8px);color:#E0B84F;}
+.bridge:hover span{color:var(--seal);}
+.bridge i{font-style:normal;font-family:'IBM Plex Mono',monospace;font-size:26px;color:var(--seal);text-align:center;transition:transform .25s,color .25s;}
+.bridge:hover i:first-of-type{transform:translateX(-8px);color:var(--seal);}
+.bridge:hover i:last-of-type{transform:translateX(8px);color:var(--seal);}
 .two-way{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:26px;}
-.two-way .card{position:relative;display:flex;flex-direction:column;border:1px solid rgba(138,109,59,.35);border-radius:2px;padding:38px 36px 30px;background:var(--paper,#fff);overflow:hidden;}
-.two-way .idx{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:3px;color:var(--brass);margin-bottom:14px;}
+.two-way .card{position:relative;display:flex;flex-direction:column;border:1px solid color-mix(in srgb, var(--seal) 35%, transparent);border-radius:2px;padding:38px 36px 30px;background:var(--paper);overflow:hidden;}
+.two-way .idx{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:3px;color:var(--seal);margin-bottom:14px;}
 .two-way h3{margin:0 0 18px;font-family:'Noto Serif SC',serif;font-size:clamp(24px,2.6vw,34px);font-weight:500;line-height:1.35;}
 .two-way p{font-size:14px;line-height:1.9;min-height:80px;margin-bottom:8px;}
 .two-way .links{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:auto;}
 .two-way .links .hm-link{text-align:center;}
 .feature{margin-top:0;border-top:0;padding-top:0;}
 .feature h2{font-size:clamp(26px,2.6vw,40px);margin:0 0 10px;}
-.feature-item{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center;padding:36px 0;border-bottom:1px solid var(--rule,#e2ded5);}
+.feature-item{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center;padding:36px 0;border-bottom:1px solid var(--rule);}
 .feature-item:nth-child(even) .fx-media{order:2;}
-.feature-item .tag{font-size:11px;letter-spacing:2px;color:var(--seal,#8A6D3B);font-weight:700;}
+.feature-item .tag{font-size:11px;letter-spacing:2px;color:var(--seal);font-weight:700;}
 .feature-item h3{font-size:clamp(22px,2.2vw,32px);line-height:1.35;margin:12px 0 8px;}
-.feature-item .sub{font-size:13px;color:var(--seal,#8A6D3B);margin-bottom:14px;}
-.feature-item p{font-size:14px;line-height:1.8;color:var(--ink-soft,#5b6470);}
-.feature-item img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;border:1px solid var(--rule,#e2ded5);}
-.btn-gold{display:inline-flex;align-items:center;justify-content:center;background:#8A6D3B;color:#fff;text-decoration:none;padding:11px 20px;border-radius:4px;font-size:13px;margin-top:12px;}
-.btn-gold:hover{background:#C9A227;}
+.feature-item .sub{font-size:13px;color:var(--seal);margin-bottom:14px;}
+.feature-item p{font-size:14px;line-height:1.8;color:var(--ink-soft);}
+.feature-item img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;border:1px solid var(--rule);}
+.btn-gold{display:inline-flex;align-items:center;justify-content:center;background:var(--seal);color:var(--dark);text-decoration:none;padding:11px 20px;border-radius:4px;font-size:13px;margin-top:12px;}
+.btn-gold:hover{background:var(--seal);}
 /* #connected 深色沉浸版：与中文版一致 */
-#connected{background:#0F1B2B;border-top:none;padding:84px 0 72px;}
-#connected .hm-eyebrow{color:#C9A227;}
-#connected .hm-h2{color:#F5EFDD;font-size:clamp(30px,3.2vw,48px);letter-spacing:.5px;}
-#connected .rec-sub{color:#C9A227;}
-#connected .lede-line{color:rgba(245,239,221,.66);}
-#connected .stat-row{margin:34px 0 40px;background:#F5EFDD;border:0;border-radius:4px;padding:10px 0;}
-#connected .stat-row .cell+.cell::before{background:rgba(138,109,59,.25);}
-#connected .stat-row .cell b{color:#1E2530;}
-#connected .stat-row .cell > span{color:#8A6D3B;letter-spacing:1px;}
-#connected .tri-card{background:#172638;border-color:rgba(201,162,39,.2);}
-#connected .tri-card h4{color:#F5EFDD;}
-#connected .tri-card .p{color:rgba(245,239,221,.6);}
+#connected{background:var(--dark);border-top:none;padding:84px 0 72px;}
+#connected .hm-eyebrow{color:var(--seal);}
+#connected .hm-h2{color:var(--cream);font-size:clamp(30px,3.2vw,48px);letter-spacing:.5px;}
+#connected .rec-sub{color:var(--seal);}
+#connected .lede-line{color:var(--cream-soft);}
+#connected .stat-row{margin:34px 0 40px;background:var(--paper-alt);border:0;border-radius:4px;padding:10px 0;}
+#connected .stat-row .cell+.cell::before{background:color-mix(in srgb, var(--seal) 25%, transparent);}
+#connected .stat-row .cell b{color:var(--ink);}
+#connected .stat-row .cell > span{color:var(--brass);letter-spacing:1px;}
+#connected .tri-card{background:var(--dark);border-color:color-mix(in srgb, var(--seal) 20%, transparent);}
+#connected .tri-card h4{color:var(--cream);}
+#connected .tri-card .p{color:color-mix(in srgb, var(--cream) 60%, transparent);}
 .brand-list{display:grid;grid-template-columns:repeat(3,1fr);gap:10px 8px;margin-top:8px;}
 .brand{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:11.5px;line-height:1.4;min-width:0;text-align:center;}
-.brand:not(:nth-child(3n+1)){border-left:1px solid rgba(201,162,39,.22);}
-.brand b{font-weight:500;color:#F5EFDD;white-space:nowrap;}
-.brand em{font-style:normal;font-family:'IBM Plex Mono',monospace;font-size:9.5px;color:#C9A227;letter-spacing:.2px;}
+.brand:not(:nth-child(3n+1)){border-left:1px solid color-mix(in srgb, var(--seal) 22%, transparent);}
+.brand b{font-weight:500;color:var(--cream);white-space:nowrap;}
+.brand em{font-style:normal;font-family:'IBM Plex Mono',monospace;font-size:9.5px;color:var(--seal);letter-spacing:.2px;}
 .ind-cols{display:grid;grid-template-columns:1fr 1fr;gap:12px;text-align:left;}
 .ind-cols > div{text-align:left;}
-#connected .hm-lede{color:rgba(245,239,221,.66);}
-#connected .bridge{background:#172638;border-top-color:#C9A227;border-bottom-color:rgba(201,162,39,.3);}
-#connected .bridge:hover{background:#221e16;}
-#connected .two-way .card{background:#172638;border-color:rgba(201,162,39,.22);}
-#connected .two-way .idx{color:#C9A227;}
-#connected .two-way h3{color:#F5EFDD;}
-#connected .two-way p{color:rgba(245,239,221,.68);}
-#connected .two-way .links{border-top:1px solid rgba(201,162,39,.2);padding-top:18px;}
-#connected .two-way .links .hm-link{border:1px solid rgba(201,162,39,.45);color:#F5EFDD;padding:10px 12px;transition:.25s;}
-#connected .two-way .links .hm-link:hover{background:#C9A227;border-color:#C9A227;color:#0F1B2B;}
+#connected .hm-lede{color:var(--cream-soft);}
+#connected .bridge{background:var(--dark);border-top-color:var(--seal);border-bottom-color:color-mix(in srgb, var(--seal) 30%, transparent);}
+#connected .bridge:hover{background:var(--seal);}
+#connected .two-way .card{background:var(--dark);border-color:color-mix(in srgb, var(--seal) 22%, transparent);}
+#connected .two-way .idx{color:var(--seal);}
+#connected .two-way h3{color:var(--cream);}
+#connected .two-way p{color:var(--cream-soft);}
+#connected .two-way .links{border-top:1px solid color-mix(in srgb, var(--seal) 20%, transparent);padding-top:18px;}
+#connected .two-way .links .hm-link{border:1px solid color-mix(in srgb, var(--seal) 45%, transparent);color:var(--cream);padding:10px 12px;transition:.25s;}
+#connected .two-way .links .hm-link:hover{background:var(--seal);border-color:var(--seal);color:var(--dark);}
 @media(max-width:760px){.stat-row{grid-template-columns:repeat(2,1fr)}.tri-track,.two-way,.feature-item{grid-template-columns:1fr}.feature-item:nth-child(even) .fx-media{order:0}.mq-track img{width:150px;height:100px}.bridge{grid-template-columns:1fr;gap:6px;padding:28px 20px}.bridge i{font-size:20px}.two-way .card{padding:30px 22px 26px}}
 .gtn-v31-hero,.gtn-v31-about{box-sizing:border-box;}
 .gtn-v31-hero *,.gtn-v31-about *{box-sizing:border-box;}
 .gtn-v31-hero{position:relative;overflow:hidden;color:var(--ink);background:var(--paper);isolation:isolate;}
-.gtn-v31-hero::before{content:"";position:absolute;z-index:-2;inset:0;background:radial-gradient(ellipse at 79% 44%,rgba(138,109,59,.07),transparent 34%),radial-gradient(ellipse at 70% 90%,rgba(201,162,39,.05),transparent 35%),linear-gradient(115deg,#FFFFFF 4%,#F7F6F3 59%,#FFFFFF 100%);}
-.gtn-v31-hero::after{content:"";position:absolute;z-index:-1;inset:0;opacity:.5;background-image:linear-gradient(rgba(138,109,59,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(138,109,59,.07) 1px,transparent 1px);background-size:72px 72px;-webkit-mask-image:linear-gradient(90deg,transparent,black 60%);mask-image:linear-gradient(90deg,transparent,black 60%);}
+.gtn-v31-hero::before{content:"";position:absolute;z-index:-2;inset:0;background:radial-gradient(ellipse at 79% 44%,color-mix(in srgb, var(--seal) 7%, transparent),transparent 34%),radial-gradient(ellipse at 70% 90%,color-mix(in srgb, var(--seal) 5%, transparent),transparent 35%),linear-gradient(115deg,var(--paper) 4%,var(--paper-alt) 59%,var(--paper) 100%);}
+.gtn-v31-hero::after{content:"";position:absolute;z-index:-1;inset:0;opacity:.5;background-image:linear-gradient(color-mix(in srgb, var(--seal) 7%, transparent) 1px,transparent 1px),linear-gradient(90deg,color-mix(in srgb, var(--seal) 7%, transparent) 1px,transparent 1px);background-size:72px 72px;-webkit-mask-image:linear-gradient(90deg,transparent,black 60%);mask-image:linear-gradient(90deg,transparent,black 60%);}
 .gtn-v31 .v31-container,.gtn-v31-hero .v31-container,.gtn-v31-about .v31-container{width:min(1180px,calc(100% - 48px));margin-inline:auto;}
 .gtn-v31-hero .v31-inner{position:relative;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:40px;padding:88px 0 110px;min-height:670px;}
 .gtn-v31-hero .v31-copy{max-width:680px;}
@@ -581,14 +656,14 @@
 .gtn-v31-hero .v31-sub{max-width:590px;margin:28px 0 0;color:var(--ink-soft);font-family:'Noto Sans SC',sans-serif;font-size:15px;line-height:1.85;}
 .gtn-v31-hero .v31-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px;}
 .gtn-v31-hero .v31-visual{position:relative;display:flex;align-items:center;justify-content:center;min-height:420px;}
-.gtn-v31-hero .v31-orbit{position:relative;width:min(410px,100%);aspect-ratio:1;border:1px solid rgba(138,109,59,.28);border-radius:50%;}
-.gtn-v31-hero .v31-orbit::before,.gtn-v31-hero .v31-orbit::after{content:"";position:absolute;inset:11%;border:1px solid rgba(138,109,59,.2);border-radius:50%;transform:rotateX(68deg) rotate(-25deg);}
+.gtn-v31-hero .v31-orbit{position:relative;width:min(410px,100%);aspect-ratio:1;border:1px solid color-mix(in srgb, var(--seal) 28%, transparent);border-radius:50%;}
+.gtn-v31-hero .v31-orbit::before,.gtn-v31-hero .v31-orbit::after{content:"";position:absolute;inset:11%;border:1px solid color-mix(in srgb, var(--seal) 20%, transparent);border-radius:50%;transform:rotateX(68deg) rotate(-25deg);}
 .gtn-v31-hero .v31-orbit::after{inset:1%;transform:rotateX(68deg) rotate(54deg);}
-.gtn-v31-hero .v31-orbit-center{position:absolute;inset:31%;display:grid;place-items:center;border:1px solid rgba(138,109,59,.4);border-radius:50%;background:radial-gradient(circle,rgba(251,243,217,.85),rgba(255,255,255,.35) 72%);text-align:center;}
+.gtn-v31-hero .v31-orbit-center{position:absolute;inset:31%;display:grid;place-items:center;border:1px solid color-mix(in srgb, var(--seal) 40%, transparent);border-radius:50%;background:radial-gradient(circle,color-mix(in srgb, var(--seal-soft) 85%, transparent),color-mix(in srgb, var(--paper) 35%, transparent) 72%);text-align:center;}
 .gtn-v31-hero .v31-orbit-center strong{display:block;color:var(--brass);font-family:'Noto Serif SC',serif;font-size:43px;font-weight:500;letter-spacing:-.08em;}
 .gtn-v31-hero .v31-orbit-center small{color:var(--ink-soft);font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.18em;}
 .gtn-v31-hero .v31-node{position:absolute;display:flex;align-items:center;gap:8px;color:var(--ink-soft);font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.08em;}
-.gtn-v31-hero .v31-node::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--brass);box-shadow:0 0 12px rgba(138,109,59,.35);}
+.gtn-v31-hero .v31-node::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--brass);box-shadow:0 0 12px color-mix(in srgb, var(--seal) 35%, transparent);}
 .gtn-v31-hero .v31-node.n1{top:6%;left:43%;}.gtn-v31-hero .v31-node.n2{top:30%;right:-8%;}.gtn-v31-hero .v31-node.n3{right:3%;bottom:21%;}.gtn-v31-hero .v31-node.n4{bottom:7%;left:39%;}.gtn-v31-hero .v31-node.n5{left:-6%;bottom:28%;}.gtn-v31-hero .v31-node.n6{top:25%;left:-5%;}
 .gtn-v31-hero .v31-hero-note{position:absolute;right:-4px;bottom:2px;color:var(--ink-faint);font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.16em;writing-mode:vertical-rl;}
 .gtn-v31-hero .v31-bottom{position:absolute;right:0;bottom:0;left:0;border-top:1px solid var(--rule);}
@@ -617,62 +692,50 @@
     <div class="lang-switch inline" aria-label="Language"><a class="lang-link" href="../index.html" hreflang="zh-CN" lang="zh-CN">CN</a><span class="lang-sep">|</span><b class="lang-current" aria-current="true">EN</b></div>
     <button type="button" class="nav-toggle" aria-label="打开导航菜单" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span></button>
     <nav class="nav-links" id="primary-nav">
-      <div class="nav-item"><span class="nav-row"><a href="#about" class="nav-top">About GTN<span class="en">ABOUT</span></a><button type="button" class="nav-caret" aria-expanded="false" aria-label="Expand About GTN menu">▾</button></span>
+      <div class="nav-item"><span class="nav-row"><a href="#about" class="nav-top">About</a><button type="button" class="nav-caret" aria-expanded="false" aria-label="Expand About menu">▾</button></span>
         <div class="nav-drop">
-          <span class="drop-group">ABOUT GTN</span>
+          <span class="drop-group">ABOUT</span>
           <a href="#about">Who We Are</a>
-          <a href="../events-index.html">Field Notes</a>
+          <a href="#connected">Activities &amp; Collaborations</a>
+          <a href="#gallery">Our Journey</a>
         </div>
       </div>
-
-      <div class="nav-item"><span class="nav-row"><a href="https://gatewaytonew.com/#network" class="nav-top">Global Network<span class="en">NETWORK</span></a><button type="button" class="nav-caret" aria-expanded="false" aria-label="Expand Global Network menu">▾</button></span>
+      <div class="nav-item"><span class="nav-row"><a href="#network" class="nav-top">Network</a><button type="button" class="nav-caret" aria-expanded="false" aria-label="Expand Network menu">▾</button></span>
         <div class="nav-drop">
-          <span class="drop-group">GLOBAL NETWORK</span>
-          <a href="https://gatewaytonew.com/#network">Network Overview</a>
-          <a href="../advisors/">Advisors</a>
-          <a href="../members/">Global Members</a>
-          <a href="../operations/">Global Operations</a>
-          <a href="../strategic-partners/">Strategic Partners</a>
-          <a href="../strategic-partners/news/">Partner News</a>
+          <span class="drop-group">NETWORK</span>
+          <a href="#network">Network Overview</a>
+          <a href="#feature">Industry Advisors</a>
+          <a href="#feature">Regional Partners</a>
+          <a href="../strategic-partners/index.html">Institutional Partners</a>
         </div>
       </div>
-
-      <div class="nav-item"><span class="nav-row"><a href="../events-index.html" class="nav-top">Programs<span class="en">PROGRAMS</span></a><button type="button" class="nav-caret" aria-expanded="false" aria-label="Expand Programs menu">▾</button></span>
+      <div class="nav-item"><span class="nav-row"><a href="../members/en/all.html" class="nav-top">Members</a></span></div>
+      <div class="nav-item"><span class="nav-row"><a href="#feature" class="nav-top">What We Do</a><button type="button" class="nav-caret" aria-expanded="false" aria-label="Expand What We Do menu">▾</button></span>
         <div class="nav-drop">
-          <span class="drop-group">PROGRAMS &amp; ACTIVITIES</span>
-          <a href="../calendar.html">Upcoming Events</a>
-          <a href="../events-index.html">Past Events</a>
-          <a href="../programs/featured/index.html">GTN Featured</a>
+          <span class="drop-group">WHAT WE DO</span>
+          <a href="#feature">Programme Directions</a>
+          <a href="../what-we-do/index.html#structured">Structured Programmes</a>
+          <a href="../what-we-do/index.html#engagement">Industry &amp; Business Exchange</a>
           <a href="../programs/global-trip/index.html">GTN Global Study Tours</a>
           <a href="../programs/ceo-tour/index.html">Global CEO China Tour</a>
-          <a href="../programs/GTN%20Research/index.html">GTN Research</a>
           <a href="../programs/online-connect/index.html">Online Connections</a>
+          <a href="../programs/GTN%20Research/index.html">Industry Roundtables</a>
+          <a href="../calendar.html">Upcoming Events</a>
           <a href="../courses/en/index.html">Export Growth Programme</a>
           <a href="../programs/featured/chuhaiban/index.html">Hejun Global Programme</a>
           <a href="../programs/project/index.html">Project Consultation</a>
+          <a href="../what-we-do/index.html">Explore Programmes →</a>
         </div>
       </div>
-
-      <div class="nav-item nav-more"><span class="nav-row"><span class="nav-top">Research &amp; Insights<span class="en">RESEARCH</span></span><button type="button" class="nav-caret" aria-expanded="false" aria-label="Expand Research &amp; Insights menu">▾</button></span>
+      <div class="nav-item nav-more"><span class="nav-row"><span class="nav-top">Insights</span><button type="button" class="nav-caret" aria-expanded="false" aria-label="Expand Insights menu">▾</button></span>
         <div class="nav-drop">
-          <span class="drop-group">RESEARCH &amp; INSIGHTS</span>
-          <a href="../research/reports/index.html">Research Reports</a>
+          <span class="drop-group">INSIGHTS</span>
+          <a href="#insights">Industry Research</a>
+          <a href="../research/reports/index.html">All Research Reports</a>
           <a href="../research/markets/index.html">Regional Markets</a>
-          <a href="../join/self-test/index.html">Decision Self-Assessment</a>
-          <a href="../diagnose/ready-to-go-global/index.html">Readiness Self-Assessment</a>
-          <a href="../diagnose/first-market/index.html">First Market</a>
-          <a href="../diagnose/export-or-build/index.html">Export or Build</a>
-          <a href="../diagnose/overseas-risks/index.html">Overseas Risks</a>
-          <span class="drop-group">INDUSTRIES &amp; MARKETS</span>
-          <a href="../programs/GTN%20Research/index.html">Industry × Region</a>
-          <a href="../industries/ai-industry/index.html">AI</a>
-          <a href="../industries/new-energy/index.html">New Energy</a>
-          <a href="../industries/smart-manufacturing/index.html">Smart Manufacturing</a>
-          <a href="../industries/consumer-brands/index.html">Consumer Brands</a>
         </div>
       </div>
-
-      <a class="nav-cta" href="#join">APPLY TO JOIN</a>
+      <a class="nav-cta" href="#join">Apply</a>
     </nav>
   </div>
 </header>
@@ -698,14 +761,72 @@
 
 <section class="gtn-v31-about" id="about"><div class="v31-container">
   <div class="v31-inner">
-    <div class="v31-aside"><p class="v31-eyebrow">Who We Are</p><h2>Based in Singapore,<br>building a <em>global Chinese-speaking</em><br>entrepreneur network.</h2></div>
+    <div class="v31-aside"><p class="v31-eyebrow">Who We Are</p><h2>Entrepreneur at the core,<br>connecting cross-regional<br>business networks.</h2></div>
     <div class="v31-content">
-      <p class="v31-lead">Gateway To New (GTN), a global club for Chinese-speaking entrepreneurs, is based in Singapore. Centered on Chinese-speaking entrepreneurs, it connects business owners, industry partners and professionals from different countries, regions and industries.</p>
-      <p>Members use Chinese as their common business language, regardless of nationality or where their companies are registered. Through entrepreneur gatherings, industry visits, market research and cross-regional collaboration, GTN connects China, ASEAN and other international markets, fostering entrepreneur exchange, industry collaboration and multilateral business cooperation.</p>
+      <p class="v31-lead">The Global Chinese Entrepreneurs Club of Gateway To New is a cross-regional network centered on entrepreneurs, with Chinese as its common business language.</p>
+      <p>Members come from different countries, regions and industries, engaging in ongoing exchange around business growth, international markets and industrial collaboration. Through member activities, company visits, thematic programmes and international exchange, GTN helps entrepreneurs from different markets build connections and discover collaboration opportunities around real business issues.</p>
       <div class="v31-rule"></div>
-      <div class="v31-tagline"><span class="v31-tag">Chinese-Speaking Entrepreneurs</span><span class="v31-tag">Industry &amp; Professional Resources</span><span class="v31-tag">Investor Network</span><span class="v31-tag">Cross-Regional Collaboration</span><span class="v31-tag">International Business Exchange</span></div>
+      <div class="v31-tagline"><span class="v31-tag">Chinese-Speaking Entrepreneurs</span><span class="v31-tag">Industry Advisors &amp; Professionals</span><span class="v31-tag">Cross-Regional Programmes</span><span class="v31-tag">International Business Exchange</span></div>
     </div>
   </div>
+</div></section>
+
+<section class="hm-section" id="connected"><div class="hm-wrap">
+  <div class="hm-eyebrow">Activities &amp; Collaborations</div>
+  <div class="rec-sub">FOUNDING TEAM GLOBAL EXPERIENCE SINCE 2012 · GTN FOUNDED IN 2024</div>
+  <h2 class="hm-h2">Cross-Regional Activities &amp; Collaboration Records.</h2>
+  <p class="lede-line">GTN carries out ongoing work in company visits, international business exchange, overseas tours, industry research and institutional collaboration. Below are activities, research and collaboration records already completed.</p>
+<div class="stat-row">
+    <div class="cell"><b>70+</b><span>Events &amp; Industry Activities</span></div>
+    <div class="cell"><b>20+</b><span>Countries &amp; Regions</span></div>
+    <div class="cell"><b>1,000+</b><span>Business Engagements</span></div>
+    <div class="cell"><b>100+</b><span>Entrepreneur Members in C-suite Roles</span></div>
+  </div>
+
+  <div class="tri-track">
+    <div class="tri-card">
+      <img src="../brand/RECORD/visit-33-2025-beyondsoft-singapore.webp" alt="Corporate Visits · Singapore" loading="lazy">
+      <div class="meta meta-brands"><h4>Corporate Visits · Singapore</h4><div class="brand-list">
+        <span class="brand"><b>Beyondsoft</b><em>002649.SZ</em></span><span class="brand"><b>Yonyou</b><em>600588.SH</em></span><span class="brand"><b>JD.com</b><em>NASDAQ: JD</em></span>
+        <span class="brand"><b>Peidi</b><em>300673.SZ</em></span><span class="brand"><b>Manycore</b><em>00068.HK</em></span><span class="brand"><b>Neway Valve</b><em>603699.SH</em></span>
+        <span class="brand"><b>Z.AI</b><em>02513.HK</em></span><span class="brand"><b>J&amp;T Express</b><em>01519.HK</em></span><span class="brand"><b>LinkedIn</b><em>Microsoft</em></span>
+      </div></div>
+    </div>
+    <div class="tri-card">
+      <img src="../brand/RECORD/jmj-signing.webp" alt="Business Exchange · Cameroon" loading="lazy">
+      <div class="meta meta-brands"><h4>Business Exchange · Cameroon</h4><div class="brand-list country-list country-list--wide">
+        <span class="brand"><b>United States</b></span><span class="brand"><b>France</b></span><span class="brand"><b>Mexico</b></span><span class="brand"><b>Cameroon</b></span>
+        <span class="brand"><b>Singapore</b></span><span class="brand"><b>Malaysia</b></span><span class="brand"><b>Thailand</b></span><span class="brand"><b>Vietnam</b></span>
+        <span class="brand"><b>Philippines</b></span><span class="brand"><b>Finland</b></span>
+        <span class="brand"><b>Germany</b></span><span class="brand"><b>Japan</b></span><span class="brand"><b>South Korea</b></span><span class="brand"><b>Netherlands</b></span>
+        <span class="brand"><b>Belgium</b></span><span class="brand"><b>Indonesia</b></span><span class="brand"><b>Kazakhstan</b></span><span class="brand"><b>Hungary</b></span>
+        <span class="brand"><b>Czech Republic</b></span><span class="brand"><b>Slovakia</b></span>
+      </div></div>
+    </div>
+    <div class="tri-card">
+      <img src="../brand/RECORD/wtca-apc.webp" alt="Overseas Industry Visits · Indonesia" loading="lazy">
+      <div class="meta"><h4>Overseas Industry Visits · Indonesia</h4><div class="p ind-cols">
+        <div>Artificial Intelligence<br>Semiconductors<br>Robotics<br>Smart Hardware<br>Smart Manufacturing<br>New Energy Vehicles</div>
+        <div>Low-altitude Economy<br>New Materials<br>Power &amp; Electrical<br>New Energy<br>Infrastructure<br>Consumer Brands</div>
+        <div>Cross-border E-commerce<br>Healthcare</div>
+      </div></div>
+    </div>
+  </div></div></section>
+
+<section class="hm-section" id="network"><div class="hm-wrap">
+  <div class="hm-eyebrow">Global Network</div>
+  <h2 class="hm-h2">Entrepreneurs at the core, bringing together industry advisors and regional partners.</h2>
+</div></section>
+
+<section class="hm-section" id="members"><div class="hm-wrap">
+  <div class="sp-head">
+    <div class="sp-tag">OUR MEMBERS</div>
+    <h2 class="sp-title">THE DECISION MAKERS.<br><em>IN ONE ROOM.</em></h2>
+    <a class="sp-btn" href="../members/en/all.html">SEE MORE MEMBERS</a>
+  </div>
+  <div class="sp-track"><div class="sp-track-inner" id="hmMembers"></div></div>
+  <div class="sp-nav" id="hmNav"></div>
+  <div class="sp-more">AND MANY MORE</div>
 </div></section>
 
 <section class="hm-section" id="gallery"><div class="hm-wrap">
@@ -818,8 +939,7 @@
         <div class="gb-text">
           <div class="hm-eyebrow">2026 — CONNECTING GLOBAL NETWORKS</div>
           <h2>Bringing global resources closer to entrepreneurs.</h2>
-          <p style="margin-bottom:12px;">In 2026, GTN joined the WTCA Asia Pacific Conference alongside the Heqinyi Specialized and Innovative Entrepreneurs Club and WTC Singapore. In Singapore, GTN also brought two international corporate members, AIDX and Bodynetic, together with entrepreneurs from China for face-to-face exchanges.</p>
-          <p>By connecting the global WTCA network with its international members, GTN is bringing international business resources closer to entrepreneurs and creating opportunities for cross-border collaboration.</p>
+          <p>In 2026, GTN joined the WTCA Asia Pacific Conference alongside the Heqinyi Specialized and Innovative Entrepreneurs Club and WTC Singapore. In Singapore, GTN organised face-to-face exchanges between two international corporate members, AIDX and Bodynetic, and representatives of Chinese specialized and innovative enterprises. The programme focused on company introductions, industry needs and cross-regional collaboration, laying a basis for further exchange.</p>
         </div>
         <div class="gb-card gb-g26-dinner">
           <img src="../brand/gallery-2026/AIDX.webp" alt="AIDX member enterprise exchange">
@@ -882,223 +1002,91 @@
   </script>
 </div></section>
 
-<section class="hm-section" id="members"><div class="hm-wrap">
-  <div class="sp-head">
-    <div class="sp-tag">OUR MEMBERS</div>
-    <h2 class="sp-title">THE DECISION MAKERS.<br><em>IN ONE ROOM.</em></h2>
-    <a class="sp-btn" href="../members/en/all.html">SEE MORE MEMBERS</a>
-  </div>
-  <div class="sp-track"><div class="sp-track-inner" id="hmMembers"></div></div>
-  <div class="sp-nav" id="hmNav"></div>
-  <div class="sp-more">AND MANY MORE</div>
-</div></section>
-
-<section class="hm-section" id="connected"><div class="hm-wrap">
-  <div class="hm-eyebrow">OUR TRACK RECORD / Global Experience</div>
-  <div class="rec-sub">GLOBAL EXPERIENCE SINCE 2012 · GTN FOUNDED IN 2024</div>
-  <h2 class="hm-h2">International Experience Since 2012. GTN Founded in 2024.</h2>
-  <p class="lede-line">From international business exploration and industry engagement to a global network of entrepreneurs, advisors and business partners, GTN continues to connect businesses and industry resources across markets.</p>
-
-  <div class="stat-row">
-    <div class="cell"><b>70+</b><span>Events &amp; Industry Activities</span></div>
-    <div class="cell"><b>20+</b><span>Countries &amp; Regions</span></div>
-    <div class="cell"><b>1,000+</b><span>Business Engagements</span></div>
-    <div class="cell"><b>100+</b><span>Entrepreneur Members in C-suite Roles</span></div>
+<section class="hm-section" id="feature"><div class="hm-wrap">
+  <div class="hm-eyebrow">What We Do</div>
+  <h2 class="hm-h2">Connecting markets, enterprises and industry resources for cross-regional collaboration.</h2>
+  <p class="lede-line">Based in Singapore, GTN initiates and organises entrepreneur programmes, international business activities and industry exchange initiatives around global entrepreneur exchange, international market exploration and cross-regional industrial collaboration. Through ongoing programme practice, we connect enterprises, industry institutions and international partners.</p>
+<div class="marquee-pair">
+    <div class="mq-lane left"><div class="mq-track"><img src="../brand/expand/104 小_横版16x9.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/expand/20df2211c3f92d004949076119c35c7c_横版16x9.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/expand/client-05_横版16x9.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/expand/client-11_横版16x9.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/expand/client-16_横版16x9.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/expand/client-18_横版16x9.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/expand/client-22_横版16x9.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/expand/client-28_横版16x9.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/expand/client-29_横版16x9.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/expand/fbc5d97a8fb64f6460c74aad6973cacd_横版16x9.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/expand/IMG_9318 小_横版16x9.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/expand/IMG_9366 小_横版16x9.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/expand/IMG_9368 小_横版16x9.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/expand/IMG_9762 小_横版16x9.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/expand/IMG_9865 小_横版16x9.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/expand/qN5xK_横版16x9.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/expand/wtca3_横版16x9.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/expand/京东的合影_横版16x9.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/expand/伊拉克IMG_8588_横版16x9.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/expand/博彦科技2_横版16x9.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/expand/印尼极兔_横版16x9.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/expand/印尼雅加达世贸2_横版16x9.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/expand/印尼雅加达世贸3_横版16x9.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/expand/喀麦隆10_横版16x9.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/expand/图片2圆桌嘉宾合影_横版16x9.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/expand/墨西哥_横版16x9.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/expand/授课照片 8_横版16x9.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/expand/新加坡ESG_横版16x9.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/expand/新加坡陈海泉_横版16x9.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/expand/柏林驻华联络处2_横版16x9.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/expand/菲律宾2025格伦·佩尼亚兰达_横版16x9.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/expand/菲律宾2026格伦·佩尼亚兰达_横版16x9.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/expand/萨尔瓦多_横版16x9.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/expand/葡萄牙伯纳德Bernardo_横版16x9.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/expand/韩国汉拿山2_横版16x9.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/expand/马尔代夫法泽尔·纳吉布_横版16x9.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/expand/马来西亚吉隆坡_横版16x9.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/expand/104 小_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/20df2211c3f92d004949076119c35c7c_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/client-05_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/client-11_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/client-16_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/client-18_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/client-22_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/client-28_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/client-29_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/fbc5d97a8fb64f6460c74aad6973cacd_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/IMG_9318 小_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/IMG_9366 小_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/IMG_9368 小_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/IMG_9762 小_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/IMG_9865 小_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/qN5xK_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/wtca3_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/京东的合影_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/伊拉克IMG_8588_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/博彦科技2_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/印尼极兔_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/印尼雅加达世贸2_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/印尼雅加达世贸3_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/喀麦隆10_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/图片2圆桌嘉宾合影_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/墨西哥_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/授课照片 8_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/新加坡ESG_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/新加坡陈海泉_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/柏林驻华联络处2_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/菲律宾2025格伦·佩尼亚兰达_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/菲律宾2026格伦·佩尼亚兰达_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/萨尔瓦多_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/葡萄牙伯纳德Bernardo_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/韩国汉拿山2_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/马尔代夫法泽尔·纳吉布_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/马来西亚吉隆坡_横版16x9.webp" alt="" aria-hidden="true"></div></div>
+    <div class="mq-lane right"><div class="mq-track"><img src="../brand/carousel/carousel-01.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/carousel/carousel-02.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/carousel/carousel-03.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/carousel/carousel-04.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/carousel/carousel-05.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/carousel/carousel-06.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/carousel/carousel-07.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/carousel/carousel-08.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/carousel/carousel-09.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/carousel/carousel-10.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/carousel/carousel-11.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/carousel/carousel-12.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/carousel/carousel-13.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/carousel/carousel-14.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/carousel/carousel-15.webp" alt="GTN international exchange activity" loading="lazy"><img src="../brand/carousel/carousel-01.webp" alt="" aria-hidden="true" loading="lazy"><img src="../brand/carousel/carousel-02.webp" alt="" aria-hidden="true" loading="lazy"><img src="../brand/carousel/carousel-03.webp" alt="" aria-hidden="true" loading="lazy"><img src="../brand/carousel/carousel-04.webp" alt="" aria-hidden="true" loading="lazy"><img src="../brand/carousel/carousel-05.webp" alt="" aria-hidden="true" loading="lazy"><img src="../brand/carousel/carousel-06.webp" alt="" aria-hidden="true" loading="lazy"><img src="../brand/carousel/carousel-07.webp" alt="" aria-hidden="true" loading="lazy"><img src="../brand/carousel/carousel-08.webp" alt="" aria-hidden="true" loading="lazy"><img src="../brand/carousel/carousel-09.webp" alt="" aria-hidden="true" loading="lazy"><img src="../brand/carousel/carousel-10.webp" alt="" aria-hidden="true" loading="lazy"><img src="../brand/carousel/carousel-11.webp" alt="" aria-hidden="true" loading="lazy"><img src="../brand/carousel/carousel-12.webp" alt="" aria-hidden="true" loading="lazy"><img src="../brand/carousel/carousel-13.webp" alt="" aria-hidden="true" loading="lazy"><img src="../brand/carousel/carousel-14.webp" alt="" aria-hidden="true" loading="lazy"><img src="../brand/carousel/carousel-15.webp" alt="" aria-hidden="true" loading="lazy"></div></div>
   </div>
 
-  <div class="tri-track">
-    <div class="tri-card">
-      <img src="../brand/RECORD/visit-33-2025-beyondsoft-singapore.webp" alt="Corporate Visits · Singapore" loading="lazy">
-      <div class="meta meta-brands"><h4>Corporate Visits · Singapore</h4><div class="brand-list">
-        <span class="brand"><b>Beyondsoft</b><em>002649.SZ</em></span><span class="brand"><b>Yonyou</b><em>600588.SH</em></span><span class="brand"><b>JD.com</b><em>NASDAQ: JD</em></span>
-        <span class="brand"><b>Peidi</b><em>300673.SZ</em></span><span class="brand"><b>Manycore</b><em>00068.HK</em></span><span class="brand"><b>Neway Valve</b><em>603699.SH</em></span>
-        <span class="brand"><b>Z.AI</b><em>02513.HK</em></span><span class="brand"><b>J&amp;T Express</b><em>01519.HK</em></span><span class="brand"><b>LinkedIn</b><em>Microsoft</em></span>
-      </div></div>
-    </div>
-    <div class="tri-card">
-      <img src="../brand/RECORD/jmj-signing.webp" alt="Business Exchange · Cameroon" loading="lazy">
-      <div class="meta meta-brands"><h4>Business Exchange · Cameroon</h4><div class="brand-list country-list country-list--wide">
-        <span class="brand"><b>United States</b></span><span class="brand"><b>France</b></span><span class="brand"><b>Mexico</b></span><span class="brand"><b>Cameroon</b></span>
-        <span class="brand"><b>Singapore</b></span><span class="brand"><b>Malaysia</b></span><span class="brand"><b>Thailand</b></span><span class="brand"><b>Vietnam</b></span>
-        <span class="brand"><b>Philippines</b></span><span class="brand"><b>Finland</b></span>
-        <span class="brand"><b>Germany</b></span><span class="brand"><b>Japan</b></span><span class="brand"><b>South Korea</b></span><span class="brand"><b>Netherlands</b></span>
-        <span class="brand"><b>Belgium</b></span><span class="brand"><b>Indonesia</b></span><span class="brand"><b>Kazakhstan</b></span><span class="brand"><b>Hungary</b></span>
-        <span class="brand"><b>Czech Republic</b></span><span class="brand"><b>Slovakia</b></span>
-      </div></div>
-    </div>
-    <div class="tri-card">
-      <img src="../brand/RECORD/wtca-apc.webp" alt="Overseas Industry Visits · Indonesia" loading="lazy">
-      <div class="meta"><h4>Overseas Industry Visits · Indonesia</h4><div class="p ind-cols">
-        <div>Artificial Intelligence<br>Semiconductors<br>Robotics<br>Smart Hardware<br>Smart Manufacturing<br>New Energy Vehicles</div>
-        <div>Low-altitude Economy<br>New Materials<br>Power &amp; Electrical<br>New Energy<br>Infrastructure<br>Consumer Brands</div>
-        <div>Cross-border E-commerce<br>Healthcare</div>
-      </div></div>
-    </div>
-  </div>
 
-  <div class="hm-eyebrow" style="margin-top:42px;">TWO-WAY GLOBAL CONNECTION</div>
-  <div class="marquee-pair">
-    <div class="mq-lane left"><div class="mq-track">
-      <img src="../brand/expand/104 小_横版16x9.webp" alt="GTN international event 01" loading="lazy"><img src="../brand/expand/20df2211c3f92d004949076119c35c7c_横版16x9.webp" alt="GTN international event 02" loading="lazy"><img src="../brand/expand/client-05_横版16x9.webp" alt="GTN international event 03" loading="lazy"><img src="../brand/expand/client-11_横版16x9.webp" alt="GTN international event 04" loading="lazy"><img src="../brand/expand/client-16_横版16x9.webp" alt="GTN international event 05" loading="lazy"><img src="../brand/expand/client-18_横版16x9.webp" alt="GTN international event 06" loading="lazy"><img src="../brand/expand/client-22_横版16x9.webp" alt="GTN international event 07" loading="lazy"><img src="../brand/expand/client-28_横版16x9.webp" alt="GTN international event 08" loading="lazy"><img src="../brand/expand/client-29_横版16x9.webp" alt="GTN international event 09" loading="lazy"><img src="../brand/expand/fbc5d97a8fb64f6460c74aad6973cacd_横版16x9.webp" alt="GTN international event 10" loading="lazy"><img src="../brand/expand/IMG_9318 小_横版16x9.webp" alt="GTN international event 11" loading="lazy"><img src="../brand/expand/IMG_9366 小_横版16x9.webp" alt="GTN international event 12" loading="lazy"><img src="../brand/expand/IMG_9368 小_横版16x9.webp" alt="GTN international event 13" loading="lazy"><img src="../brand/expand/IMG_9762 小_横版16x9.webp" alt="GTN international event 14" loading="lazy"><img src="../brand/expand/IMG_9865 小_横版16x9.webp" alt="GTN international event 15" loading="lazy"><img src="../brand/expand/qN5xK_横版16x9.webp" alt="GTN international event 16" loading="lazy"><img src="../brand/expand/wtca3_横版16x9.webp" alt="GTN international event 17" loading="lazy"><img src="../brand/expand/京东的合影_横版16x9.webp" alt="GTN international event 18" loading="lazy"><img src="../brand/expand/伊拉克IMG_8588_横版16x9.webp" alt="GTN international event 19" loading="lazy"><img src="../brand/expand/博彦科技2_横版16x9.webp" alt="GTN international event 20" loading="lazy"><img src="../brand/expand/印尼极兔_横版16x9.webp" alt="GTN international event 21" loading="lazy"><img src="../brand/expand/印尼雅加达世贸2_横版16x9.webp" alt="GTN international event 22" loading="lazy"><img src="../brand/expand/印尼雅加达世贸3_横版16x9.webp" alt="GTN international event 23" loading="lazy"><img src="../brand/expand/喀麦隆10_横版16x9.webp" alt="GTN international event 24" loading="lazy"><img src="../brand/expand/图片2圆桌嘉宾合影_横版16x9.webp" alt="GTN international event 25" loading="lazy"><img src="../brand/expand/墨西哥_横版16x9.webp" alt="GTN international event 26" loading="lazy"><img src="../brand/expand/授课照片 8_横版16x9.webp" alt="GTN international event 27" loading="lazy"><img src="../brand/expand/新加坡ESG_横版16x9.webp" alt="GTN international event 28" loading="lazy"><img src="../brand/expand/新加坡陈海泉_横版16x9.webp" alt="GTN international event 29" loading="lazy"><img src="../brand/expand/柏林驻华联络处2_横版16x9.webp" alt="GTN international event 30" loading="lazy"><img src="../brand/expand/菲律宾2025格伦·佩尼亚兰达_横版16x9.webp" alt="GTN international event 31" loading="lazy"><img src="../brand/expand/菲律宾2026格伦·佩尼亚兰达_横版16x9.webp" alt="GTN international event 32" loading="lazy"><img src="../brand/expand/萨尔瓦多_横版16x9.webp" alt="GTN international event 33" loading="lazy"><img src="../brand/expand/葡萄牙伯纳德Bernardo_横版16x9.webp" alt="GTN international event 34" loading="lazy"><img src="../brand/expand/韩国汉拿山2_横版16x9.webp" alt="GTN international event 35" loading="lazy"><img src="../brand/expand/马尔代夫法泽尔·纳吉布_横版16x9.webp" alt="GTN international event 36" loading="lazy"><img src="../brand/expand/马来西亚吉隆坡_横版16x9.webp" alt="GTN international event 37" loading="lazy">
-      <img src="../brand/expand/104 小_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/20df2211c3f92d004949076119c35c7c_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/client-05_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/client-11_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/client-16_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/client-18_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/client-22_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/client-28_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/client-29_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/fbc5d97a8fb64f6460c74aad6973cacd_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/IMG_9318 小_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/IMG_9366 小_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/IMG_9368 小_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/IMG_9762 小_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/IMG_9865 小_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/qN5xK_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/wtca3_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/京东的合影_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/伊拉克IMG_8588_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/博彦科技2_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/印尼极兔_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/印尼雅加达世贸2_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/印尼雅加达世贸3_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/喀麦隆10_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/图片2圆桌嘉宾合影_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/墨西哥_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/授课照片 8_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/新加坡ESG_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/新加坡陈海泉_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/柏林驻华联络处2_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/菲律宾2025格伦·佩尼亚兰达_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/菲律宾2026格伦·佩尼亚兰达_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/萨尔瓦多_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/葡萄牙伯纳德Bernardo_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/韩国汉拿山2_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/马尔代夫法泽尔·纳吉布_横版16x9.webp" alt="" aria-hidden="true"><img src="../brand/expand/马来西亚吉隆坡_横版16x9.webp" alt="" aria-hidden="true">
-    </div></div>
-    <div class="mq-lane right"><div class="mq-track">
-      <img src="../brand/carousel/carousel-01.webp" alt="GTN international event 01" loading="lazy"><img src="../brand/carousel/carousel-02.jpg" alt="GTN international event 02" loading="lazy"><img src="../brand/carousel/carousel-03.jpg" alt="GTN international event 03" loading="lazy"><img src="../brand/carousel/carousel-04.webp" alt="GTN international event 04" loading="lazy"><img src="../brand/carousel/carousel-05.jpg" alt="GTN international event 05" loading="lazy"><img src="../brand/carousel/carousel-06.webp" alt="GTN international event 06" loading="lazy"><img src="../brand/carousel/carousel-07.webp" alt="GTN international event 07" loading="lazy"><img src="../brand/carousel/carousel-08.webp" alt="GTN international event 08" loading="lazy"><img src="../brand/carousel/carousel-09.webp" alt="GTN international event 09" loading="lazy"><img src="../brand/carousel/carousel-10.webp" alt="GTN international event 10" loading="lazy"><img src="../brand/carousel/carousel-11.webp" alt="GTN international event 11" loading="lazy"><img src="../brand/carousel/carousel-12.webp" alt="GTN international event 12" loading="lazy"><img src="../brand/carousel/carousel-13.webp" alt="GTN international event 13" loading="lazy"><img src="../brand/carousel/carousel-14.webp" alt="GTN international event 14" loading="lazy"><img src="../brand/carousel/carousel-15.webp" alt="GTN international event 15" loading="lazy">
-      <img src="../brand/carousel/carousel-01.webp" alt="" aria-hidden="true"><img src="../brand/carousel/carousel-02.jpg" alt="" aria-hidden="true"><img src="../brand/carousel/carousel-03.jpg" alt="" aria-hidden="true"><img src="../brand/carousel/carousel-04.webp" alt="" aria-hidden="true"><img src="../brand/carousel/carousel-05.jpg" alt="" aria-hidden="true"><img src="../brand/carousel/carousel-06.webp" alt="" aria-hidden="true"><img src="../brand/carousel/carousel-07.webp" alt="" aria-hidden="true"><img src="../brand/carousel/carousel-08.webp" alt="" aria-hidden="true"><img src="../brand/carousel/carousel-09.webp" alt="" aria-hidden="true"><img src="../brand/carousel/carousel-10.webp" alt="" aria-hidden="true"><img src="../brand/carousel/carousel-11.webp" alt="" aria-hidden="true"><img src="../brand/carousel/carousel-12.webp" alt="" aria-hidden="true"><img src="../brand/carousel/carousel-13.webp" alt="" aria-hidden="true"><img src="../brand/carousel/carousel-14.webp" alt="" aria-hidden="true"><img src="../brand/carousel/carousel-15.webp" alt="" aria-hidden="true">
-    </div></div>
-  </div>
-  <div class="programmes-block">
-    <p class="programmes-note">Structured programmes and exchange activities are presented separately; programmes still under design are clearly marked.</p>
-
-    <div class="programme-group">
-      <h3>Structured Programmes</h3>
-      <div class="programme-grid">
-        <div class="programme-card">
-          <h4>International Market Expansion</h4>
-          <p>Company needs assessment, market research, target partner identification, business matchmaking and follow-up.</p>
-          <span class="programme-status">Programme design in progress</span>
-        </div>
-        <div class="programme-card">
-          <h4>Customised Company Programmes</h4>
-          <p>Research, exchange or market expansion programmes tailored to the specific objectives of a company or partner organisation; client business information is not disclosed.</p>
-          <div class="programme-links"><a href="../programs/project/index.html">Discuss an overseas project →</a></div>
-        </div>
-        <div class="programme-card">
-          <h4>Company Capability Building</h4>
-          <p>Courses and ongoing development programmes for growing-company executives.</p>
-          <div class="programme-links"><a href="../courses/index.html">Overseas Growth Programme →</a><a href="../programs/featured/chuhaiban/index.html">Hejun Global Programme →</a></div>
-        </div>
+  <div class="feature-res-layout">
+    <div>
+      <div class="feature-res-list">
+        <div class="feature-res-row"><div class="no">01</div><div><h3>Singapore Enterprise Internationalisation</h3><p>Supporting the international development of Singapore enterprises through industry exchange, company visits and market exploration across China, ASEAN and other key markets, helping them understand local industries, business opportunities and potential partners, and expand cross-regional business connections.</p></div></div>
+        <div class="feature-res-row"><div class="no">02</div><div><h3>International Enterprises Connecting to Singapore</h3><p>Responding to international interest in Singapore and ASEAN through briefings on the Singapore business environment, exchanges with local companies and industry institutions, company visits and business tours, helping international enterprises connect with Singapore's local business and industry networks.</p></div></div>
+        <div class="feature-res-row"><div class="no">03</div><div><h3>Cross-Regional Industrial Collaboration</h3><p>Organising thematic seminars, industry tours and project exchanges for enterprises, advisors, professionals and partner institutions from different countries and regions around key industries and specific collaboration topics, fostering cross-regional industrial links and exploring multi-party opportunities.</p></div></div>
+        <div class="feature-res-row"><div class="no">04</div><div><h3>International Entrepreneur Exchange &amp; Visits</h3><p>Leveraging GTN's global entrepreneur network to organise international entrepreneur exchanges, company visits, business delegations and thematic forums, helping entrepreneurs, enterprise representatives and institutions from different countries and regions build connections and sustain ongoing cross-regional exchange.</p></div></div>
       </div>
+      <a class="btn-gold wd-detail-btn" href="../what-we-do/index.html">Explore programmes →</a>
     </div>
-
-    <div class="programme-group">
-      <h3>Industry &amp; Business Exchange</h3>
-      <div class="programme-grid">
-        <div class="programme-card">
-          <h4>Market Exploration &amp; Business Visits</h4>
-          <p>Company visits, industry tours and local market exchange. This is market exploration; orders are not guaranteed and these are not government-backed official programmes.</p>
-          <div class="programme-links"><a href="../programs/global-trip/index.html">GTN Global Study Tours →</a><a href="../programs/ceo-tour/index.html">Global CEO China Tour →</a></div>
-        </div>
-        <div class="programme-card">
-          <h4>Business Matchmaking</h4>
-          <p>Based on specific company needs, we identify potential customers, channel partners and industry partners, and arrange business meetings.</p>
-          <div class="programme-links"><a href="../programs/online-connect/index.html">Online Connections →</a></div>
-        </div>
-        <div class="programme-card">
-          <h4>Industry Forums &amp; Roundtables</h4>
-          <p>Industry forums, entrepreneur exchange and themed roundtables, with a focus on agenda setting and participant composition.</p>
-          <div class="programme-links"><a href="../programs/GTN%20Research/index.html">Industry Roundtables →</a><a href="../calendar.html">Upcoming Events →</a></div>
-        </div>
+    <div class="feature-orbit-wrap" aria-label="GTN Global Network">
+      <div class="feature-orbit">
+        <div class="feature-orbit-center"><b>GTN</b><span>GLOBAL NETWORK</span></div>
+        <div class="feature-orbit-node n1">Entrepre-<br>neurs</div>
+        <div class="feature-orbit-node n2">Industry<br>Advisors</div>
+        <div class="feature-orbit-node n3">Regional<br>Partners</div>
+        <div class="feature-orbit-node n4">Investor<br>Network</div>
+        <div class="feature-orbit-node n5">Institution<br>Links</div>
+        <div class="feature-orbit-node n6">Research &amp;<br>Insights</div>
       </div>
     </div>
   </div>
 
-</div></section>
-
-<section class="hm-section" id="network"><div class="hm-wrap">
-  <div class="hm-eyebrow">GLOBAL NETWORK 全球网络</div>
-  <h2 class="hm-h2">GLOBAL NETWORK 全球网络</h2>
-  <div class="hm-pills net-cats" aria-label="Global Network Categories">
-    <a class="hm-pill" href="../members/index.html">Chinese-Speaking Entrepreneurs</a>
-    <a class="hm-pill" href="../advisors/index.html">Industry Advisors &amp; Professionals</a>
-    <a class="hm-pill" href="../strategic-partners/index.html">Regional Partners</a>
-    <span class="hm-pill">Investors &amp; Capital Resources</span>
-    <a class="hm-pill" href="../research/reports/index.html">Industry Research &amp; Insights</a>
-  </div>
-
-  <h3 style="font-size:20px;margin:30px 0 6px;">ADVISORS 产业顾问</h3>
-  <p class="hm-lede">Industry advisors with experience at listed companies, in cross-border investment and across key industries</p>
+  <div class="feature-headline"><h3 id="advisors" class="feature-subhead">Industry Advisors &amp; Professionals</h3><p class="feature-sublede">Connecting industry advisors and professionals from listed companies, cross-border investment and frontline industries.</p></div>
   <div class="hm-adv-grid" id="hmAdvisors"></div>
   <div class="hm-adv-more" id="hmAdvisorsMore"></div>
   <button type="button" class="hm-adv-toggle" id="hmAdvToggle" aria-expanded="false" aria-controls="hmAdvisorsMore">Show more advisors ↓</button>
 
-  <h3 style="font-size:20px;margin:44px 0 6px;">GLOBAL OPERATIONS 全球运营</h3>
-  <p class="hm-lede">Local Expertise and On-the-Ground Support</p>
+  <div class="feature-headline"><h3 id="operations" class="feature-subhead">Global Regional Partners</h3><p class="feature-sublede">Connecting regional operations partners familiar with local markets, languages and industries, as well as international institutions collaborating with GTN.</p></div>
   <div class="hm-ops-grid" id="hmOps"></div>
 
-  <h3 style="font-size:20px;margin:44px 0 6px;">STRATEGIC PARTNERS 战略合作伙伴</h3>
-  <p class="hm-lede">Connecting global institutions and building a shared ecosystem.</p>
-  <div class="hm-partners" id="hmPartners"></div>
 </div></section>
 
-<section class="hm-section" id="feature"><div class="hm-wrap">
-  <style>
-  #feature .wd-tabs{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 18px;}
-  #feature .wd-tab{appearance:none;border:1px solid var(--rule,rgba(201,162,39,.25));background:var(--paper,#0F1B2B);color:var(--ink,#F5EFDD);border-radius:12px;padding:10px 14px;display:flex;align-items:center;gap:10px;min-width:196px;flex:1 1 196px;text-align:left;cursor:pointer;transition:background .2s,border-color .2s,color .2s,box-shadow .2s;}
-  #feature .wd-tab:hover{border-color:var(--brass,#C9A227);background:var(--paper-alt,#172638);}
-  #feature .wd-tab[aria-pressed="true"]{background:var(--ink,#F5EFDD);border-color:var(--brass,#C9A227);color:var(--paper,#0F1B2B);box-shadow:0 6px 18px rgba(0,0,0,.25);}
-  #feature .wd-body{min-width:0;display:flex;flex-direction:column;gap:2px;}
-  #feature .wd-name{font-family:'Noto Serif SC',serif;font-size:15px;line-height:1.35;font-weight:600;}
-  #feature .wd-hint{font-size:11.5px;line-height:1.45;color:var(--ink-soft,rgba(245,239,221,.72));}
-  #feature .wd-tab[aria-pressed="true"] .wd-hint{color:rgba(255,255,255,.72);}
-  #feature .wd-arrow{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--brass,#C9A227);margin-left:auto;transition:transform .2s;}
-  #feature .wd-tab[aria-pressed="true"] .wd-arrow{transform:translateX(3px);}
-  @media(max-width:620px){#feature .wd-tab{flex:1 1 100%;min-width:0;}#feature .wd-hint{font-size:11px;}}
-  #feature .v3-case-meta{display:flex;flex-wrap:wrap;gap:6px 18px;margin:12px 0;font-size:13px;color:var(--ink-soft,#4A5464);}
-  #feature .v3-case-meta b{color:var(--ink,#1E2530);font-weight:600;}
-  #feature .v3-by{display:flex;align-items:center;gap:12px;margin:14px 0;text-decoration:none;color:inherit;}
-  #feature .v3-by img{width:52px;height:52px;border-radius:50%;object-fit:cover;border:1px solid var(--rule,#E6E3DD);}
-  #feature .v3-by span{font-size:13px;line-height:1.5;color:var(--ink-soft,#4A5464);}
-  #feature .v3-by b{display:block;color:var(--ink,#1E2530);}
-  #feature .case-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;}
-  </style>
-  <div class="feature">
-    <div class="hm-eyebrow">WHAT WE DO</div>
-    <h2>What We Do</h2>
-    <p class="lede-line">Through industry research, market insights, first-hand field visits and international exchange, we help entrepreneurs broaden their global perspective, understand target markets and build cross-regional business connections.</p>
-
-    <div class="wd-tabs" aria-label="What We Do">
-      <button type="button" class="wd-tab" aria-pressed="true"><span class="wd-body"><span class="wd-name">Industry Research &amp; Insights</span><span class="wd-hint">Industry research · Target market assessment · Needs diagnosis</span></span><span class="wd-arrow">→</span></button>
-      <button type="button" class="wd-tab" aria-pressed="false"><span class="wd-body"><span class="wd-name">Market Exploration</span><span class="wd-hint">Target market visits · Company visits · Market validation</span></span><span class="wd-arrow">→</span></button>
-      <button type="button" class="wd-tab" aria-pressed="false"><span class="wd-body"><span class="wd-name">Business Matchmaking</span><span class="wd-hint">Identify customers, channels and industry partners; arrange business meetings</span></span><span class="wd-arrow">→</span></button>
-      <button type="button" class="wd-tab" aria-pressed="false"><span class="wd-body"><span class="wd-name">Industry Exchange</span><span class="wd-hint">Entrepreneur exchange · Industry roundtables · Company visits</span></span><span class="wd-arrow">→</span></button>
-      <button type="button" class="wd-tab" aria-pressed="false"><span class="wd-body"><span class="wd-name">Programme Design &amp; Delivery</span><span class="wd-hint">Company recruitment · Expert participation · Delivery and follow-up</span></span><span class="wd-arrow">→</span></button>
-    </div>
-
+<section class="hm-section" id="insights"><div class="hm-wrap">
+  <div class="hm-eyebrow">Industry Insights &amp; Market Intelligence</div>
+  <h2 class="hm-h2">Building ongoing industry research and market intelligence.</h2>
+  <p class="lede-line">Published research and market information under continuous review.</p>
+  <div class="insights-feature">
     <div class="feature-item">
-      <div class="fx-media"><img src="../research/reports/researchreport/researchreport_launch_bg_v2.webp" alt="Industry &amp; Market Reports" loading="lazy"></div>
-      <div><div class="tag">RESEARCH &amp; INSIGHTS</div><h3>Industry &amp; Market Insights</h3><div class="sub">Understand the market. Discover the opportunity.</div><p>Explore industry trends, country-specific market insights and international business case studies across AI, advanced manufacturing, new energy and healthcare, covering markets including Singapore, ASEAN, Europe and the United States, helping businesses better understand markets and identify global opportunities.</p><a class="btn-gold" href="../research/reports/index.html">Explore Research →</a></div>
+      <div class="fx-media"><a href="../research/reports/index.html"><img src="../research/reports/researchreport/researchreport_launch_bg_v2.webp" alt="Industry research report launch" loading="lazy"></a></div>
+      <div><div class="tag">RESEARCH REPORTS</div><h3>Understand industries and markets before exploring global opportunities.</h3><p>Ongoing industry research and company globalisation case studies across AI, advanced manufacturing, new energy and healthcare.</p><a class="btn-gold" href="../research/reports/index.html">Explore research →</a></div>
     </div>
     <div class="feature-item">
-      <div class="fx-media"><a href="../research/references/saudi-energy-procurement/index.html"><img src="../research/references/saudi-energy-procurement/saudi-energy-procurement.webp" alt="Saudi energy company business expansion" loading="lazy"></a></div>
-      <div>
-        <div class="tag">GTN ADVISOR CASE STUDY</div>
-        <div class="sub">Real people, concrete industry research, business practices and market connections.</div>
-        <h3>Saudi Power Sector Expansion: From Equipment Supply to EPC, Energy Procurement Opportunities and Supplier Registration Pathways</h3>
-        <div class="v3-case-meta"><span><b>Category</b> Energy &amp; Power · Regional Market Case Study</span><span><b>Industry</b> Energy · Power</span><span><b>Market</b> Saudi Arabia</span></div>
-        <p>An examination of Saudi Arabia's energy market, procurement opportunities, industry value chain and supplier registration process, offering insights into the local market and potential business opportunities.</p>
-        <p style="margin-top:10px;">Prepared by Sun Yuaner, a GTN Industry Advisor, based on publicly available third-party sources and market information.</p>
-        <a class="v3-by" href="../advisors/sun-yuaner/index.html"><img src="../advisors/sun-yuaner/sun-yuaner.webp" alt="Sun Yuaner" loading="lazy"><span><b>Sun Yuaner</b>GTN Industry Advisor · Middle East Operations</span></a>
-        <div class="case-actions"><a class="btn-gold" href="../research/references/saudi-energy-procurement/index.html">Read the full story →</a><a class="btn-gold" href="../cases/cases-index-en.html">View all cases →</a></div>
-      </div>
+      <div class="fx-media"><a href="../research/markets/index.html"><img src="../research/markets/市场进入报告-新加坡.jpg" alt="Singapore market entry report" loading="lazy"></a></div>
+      <div><div class="tag">MARKET INTELLIGENCE</div><h3>Ongoing intelligence on business environments and industries in key markets.</h3><p class="insight-note">Singapore · ASEAN · Middle East · Europe</p><p>Continuously compiling business environment, industry structure, policy information, market trends and cross-regional collaboration opportunities for market exploration and business matchmaking.</p><a class="btn-gold" href="../research/markets/index.html">Explore markets →</a></div>
     </div>
     <div class="feature-item">
-      <div class="fx-media"><img src="../brand/images/footprints-collage.webp" alt="Grow with GTN" loading="lazy"></div>
-      <div><div class="tag">GROW WITH GTN</div><h3>Global Expansion &amp; Growth Support</h3><div class="sub">Beyond entering global markets, build the capabilities for sustainable growth.</div><p>For growth-oriented companies with global business revenue of approximately SGD 4 million to SGD 40 million (approximately RMB 20 million to RMB 200 million), and their founders, chairpersons and senior decision-makers.</p><p style="margin-top:10px;">Focusing on overseas market expansion, customer and channel development, key account management, marketing systems and team capabilities, GTN brings together experienced mentors, industry advisors and cross-border entrepreneurs to help businesses strengthen overseas operations and turn global growth strategies into action.</p><a class="btn-gold" href="../courses/en/index.html">Explore Training →</a></div>
+      <div class="fx-media"><a href="../courses/en/index.html"><img src="../brand/images/footprints-collage.webp" alt="Global Expansion &amp; Growth Support" loading="lazy"></a></div>
+      <div><div class="tag">GROW WITH GTN</div><h3>Beyond entering global markets, build the capabilities for sustainable growth.</h3><p>For growth-oriented companies with global business revenue of approximately SGD 4 million to SGD 40 million (approximately RMB 20 million to RMB 200 million), and their founders, chairpersons and senior decision-makers.</p><p>Focusing on overseas market expansion, customer and channel development, key account management, marketing systems and team capabilities, GTN brings together experienced mentors, industry advisors and cross-border entrepreneurs to help businesses strengthen overseas operations and turn global growth strategies into action.</p><a class="btn-gold" href="../courses/en/index.html">Explore Training →</a></div>
     </div>
   </div>
-  <script>
-  (function(){
-    var root=document.getElementById('feature');
-    if(!root)return;
-    var tabs=Array.prototype.slice.call(root.querySelectorAll('.wd-tab'));
-    tabs.forEach(function(tab){tab.addEventListener('click',function(){tabs.forEach(function(t){t.setAttribute('aria-pressed',t===tab?'true':'false');});});});
-  })();
-  </script>
 </div></section>
-
 <section class="hm-section" id="join"><div class="hm-wrap">
   <div class="join-grid">
     <div class="join-main">
-      <div class="hm-eyebrow">Become Part of GTN</div>
-      <h2 class="hm-h2">Connecting entrepreneurs who speak the same language into a larger network.</h2>
-      <p class="hm-lede">Gateway To New welcomes Chinese-speaking entrepreneurs worldwide who value open exchange, respect collaboration and are willing to take part in cross-regional connections. Our members come from different countries, regions and industries, and the club values long-term relationships and genuine participation.</p>
-      <a class="btn-seal" href="https://mp.weixin.qq.com/mp/profile_ext?action=home&amp;__biz=MzkyODczNTkxMQ==#wechat_redirect" target="_blank" rel="noopener">Learn how to apply ↗</a>
+      <div class="hm-eyebrow">BECOME PART OF GTN</div>
+      <h2 class="hm-h2">Become part of a global Chinese entrepreneur network</h2>
+      <p class="hm-lede">Join GTN to connect with entrepreneurs from different countries, industries and markets, and take part in industry activities, company visits and cross-regional collaboration.</p>
+      <ul class="join-points"><li>Chinese entrepreneur exchange and member activities</li><li>Industry forums, thematic seminars and company visits</li><li>International tours and cross-regional business exchange</li><li>Connections with advisors, regional partners and institutional networks</li></ul>
+      <p class="join-nav-note">Membership is open to entrepreneurs with hands-on decision-making experience who are engaged in business growth and international exchange.</p>
     </div>
     <aside class="join-side">
-      <h3>Join Gateway To New</h3>
-      <p>To apply for membership, please contact the secretariat through GTN's official channels. We will learn more about your company background, region, industry and intended participation.</p>
-      <a class="btn-outline" href="mailto:gatewaytonew@gmail.com">Contact the club secretariat →</a>
+      <div class="hm-eyebrow">CONNECT WITH GTN</div>
+      <h3>Membership &amp; Institutional Enquiries</h3>
+      <form id="hmJoinForm" class="contact-form">
+        <div class="v3-jtype" role="radiogroup" aria-label="Enquiry type"><label><input type="radio" name="jtype" value="Membership enquiry" checked> Membership enquiry</label><label><input type="radio" name="jtype" value="Business project enquiry"> Business project enquiry</label><label><input type="radio" name="jtype" value="Institutional collaboration"> Institutional collaboration</label></div>
+        <div class="form-grid">
+          <div class="field"><label for="joinName">Name</label><input id="joinName" type="text" name="name" placeholder="Your name"></div>
+          <div class="field"><label for="joinCompany">Company / Institution</label><input id="joinCompany" type="text" name="company" placeholder="Company or institution name"></div>
+          <div class="field full"><label for="joinContact">Contact (required)</label><input id="joinContact" type="text" name="contact" placeholder="Email, phone or WeChat" required></div>
+          <div class="field full"><label class="consent"><input type="checkbox" name="consent" required> I have read and agree to the <a href="../privacy.html" target="_blank" rel="noopener">Privacy Policy</a></label></div>
+        </div>
+        <div class="form-submit"><button type="submit" class="btn-submit btn-seal">Submit enquiry</button></div>
+        <p class="form-ok" id="hmJoinOk" hidden>Thank you. We will be in touch.</p>
+      </form>
     </aside>
   </div>
 </div></section>
@@ -1195,11 +1183,7 @@ var pb=document.getElementById('hmPartners');
 if(pb){pb.innerHTML=P.map(function(p){var logo=p.logo?'<img src="../'+e(p.logo)+'" alt="'+e(p.name)+'">':'';
   var target=p.link?'../'+p.link:(p.id==='hejun'?'../programs/featured/chuhaiban/index.html':'../strategic-partners/'+p.id+'.html');
   return '<a class="hm-partner" href="'+e(target)+'">'+logo+'<h4>'+e(L==='en'?p.name:p.nameCn||p.name)+'</h4><div class="st">'+e(L==='en'?p.statusEn:p.status)+'</div></a>';}).join('');}
-/* join form */
-var jf=document.getElementById('hmJoinForm');if(jf){jf.addEventListener('submit',function(ev){ev.preventDefault();var f=this;if(f.dataset.busy)return;f.dataset.busy='1';var intents=Array.prototype.slice.call(f.querySelectorAll('[name=intent]:checked')).map(function(x){return x.value;}).join('、');
-  var brief=window.GTN_SRC_BRIEF?GTN_SRC_BRIEF('首页加入意向：'+intents):('首页加入意向：'+intents);
-  var d={name:f.name.value,company:f.company.value,contact:f.contact.value,brief:brief,source:'product-interest',intents:intents};
-  fetch('/feishu-proxy',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)}).then(function(r){return r.json();}).then(function(j){if(!j.ok)throw new Error('error');document.getElementById('hmJoinOk').hidden=false;}).catch(function(){f.dataset.busy='';alert('提交失败，请稍后重试');});});}
+/* join form handled by dedicated script below */
 })();
 </script>
 <script>
@@ -1208,6 +1192,16 @@ var nav=document.getElementById('primary-nav');var toggle=document.querySelector
 if(toggle&&nav){toggle.addEventListener('click',function(){var open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',open?'true':'false');});}
 Array.prototype.forEach.call(document.querySelectorAll('.nav-caret'),function(btn){btn.addEventListener('click',function(e){e.preventDefault();var item=btn.closest('.nav-item');var drop=item?item.querySelector('.nav-drop'):null;if(!drop)return;var open=drop.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');});});
 Array.prototype.forEach.call(document.querySelectorAll('.nav-links a'),function(a){a.addEventListener('click',function(){if(nav)nav.classList.remove('open');if(toggle)toggle.setAttribute('aria-expanded','false');});});
+})();
+</script>
+<script>
+(function(){
+var jf=document.getElementById('hmJoinForm');
+if(jf){jf.addEventListener('submit',function(ev){ev.preventDefault();var f=this;if(f.dataset.busy)return;f.dataset.busy='1';
+var ty=(f.querySelector('[name=jtype]:checked')||{}).value||'Membership enquiry';
+var brief=window.GTN_SRC_BRIEF?GTN_SRC_BRIEF('Homepage enquiry ('+ty+')'):('Homepage enquiry ('+ty+')');
+var d={name:f.name.value,company:f.company.value,contact:f.contact.value,brief:brief,source:'product-interest',intents:ty};
+fetch('/feishu-proxy',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)}).then(function(r){return r.json();}).then(function(j){if(!j.ok)throw new Error('error');document.getElementById('hmJoinOk').hidden=false;}).catch(function(){f.dataset.busy='';alert('Submission failed. Please try again.');});});}
 })();
 </script>
 </body>

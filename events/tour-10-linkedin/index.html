@@ -9,10 +9,10 @@
 <link rel="stylesheet" href="../events.css">
 <style>
 .ft-qr-hover{position:relative;display:inline-flex;}
-.ft-qr-pop{position:absolute;bottom:calc(100% + 10px);left:0;display:none;flex-direction:column;align-items:center;gap:6px;padding:12px;background:#fff;border-radius:6px;box-shadow:0 10px 34px rgba(0,0,0,.4);z-index:30;}
+.ft-qr-pop{position:absolute;bottom:calc(100% + 10px);left:0;display:none;flex-direction:column;align-items:center;gap:6px;padding:12px;background:var(--paper);border-radius:6px;box-shadow:0 10px 34px color-mix(in srgb, var(--dark) 40%, transparent);z-index:30;}
 .ft-qr-hover:hover .ft-qr-pop,.ft-qr-hover:focus-within .ft-qr-pop{display:flex;}
 .ft-qr-pop img{width:140px;height:140px;object-fit:contain;display:block;}
-.ft-qr-pop em{font-style:normal;font-size:11px;color:#333;white-space:nowrap;}
+.ft-qr-pop em{font-style:normal;font-size:11px;color:var(--ink-soft);white-space:nowrap;}
 .ft-brand img{width:180px;height:auto;filter:brightness(0) invert(1);opacity:.9;}
 </style>
 <script type="application/ld+json">

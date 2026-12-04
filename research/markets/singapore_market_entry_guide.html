@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>新加坡市场进入指南 | Singapore Market Entry Guide</title>
+  <style>
+    :root {
+      --navy: #0a1c2e;
+      --teal: #0c4a6e;
+      --accent: #c9a227;
+      --light: #f4f7fa;
+      --card-bg: rgba(255, 255, 255, 0.96);
+      --text-dark: #1a2a3a;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+      background: linear-gradient(135deg, #0a1c2e 0%, #0c4a6e 55%, #0f3a52 100%);
+      color: #fff;
+      min-height: 100vh;
+      line-height: 1.5;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 32px 24px 48px;
+    }
+
+    /* Header */
+    header {
+      text-align: center;
+      margin-bottom: 36px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid rgba(201, 162, 39, 0.35);
+    }
+
+    .main-title-cn {
+      font-size: 2.4rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      color: #fff;
+      margin-bottom: 6px;
+    }
+
+    .main-title-en {
+      font-size: 1.55rem;
+      font-weight: 600;
+      letter-spacing: 3px;
+      color: var(--accent);
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+
+    .subtitle-cn {
+      font-size: 1.1rem;
+      color: #d0e0ef;
+      margin-bottom: 4px;
+    }
+
+    .subtitle-en {
+      font-size: 0.95rem;
+      color: #a8c0d4;
+    }
+
+    /* Hero */
+    .hero {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 24px;
+      margin-bottom: 36px;
+      align-items: stretch;
+    }
+
+    .skyline-panel {
+      background: linear-gradient(160deg, rgba(12, 74, 110, 0.75), rgba(10, 28, 46, 0.92));
+      border-radius: 16px;
+      padding: 22px;
+      border: 1px solid rgba(201, 162, 39, 0.28);
+      position: relative;
+      overflow: hidden;
+      min-height: 320px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .skyline-panel::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at 40% 30%, rgba(201, 162, 39, 0.1), transparent 65%);
+      pointer-events: none;
+    }
+
+    .hub-label {
+      font-size: 0.85rem;
+      letter-spacing: 1.2px;
+      color: var(--accent);
+      text-transform: uppercase;
+      margin-bottom: 10px;
+      font-weight: 600;
+    }
+
+    .skyline-visual {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 14px;
+    }
+
+    .skyline-row {
+      display: flex;
+      align-items: flex-end;
+      gap: 8px;
+      height: 110px;
+      padding: 0 10px;
+    }
+
+    .building {
+      background: linear-gradient(180deg, #1a6b8a 0%, #0c4a6e 100%);
+      border: 1px solid rgba(201, 162, 39, 0.35);
+      border-radius: 4px 4px 0 0;
+      position: relative;
+    }
+
+    .b1 { width: 28px; height: 55px; }
+    .b2 { width: 36px; height: 85px; }
+    .b3 { width: 48px; height: 105px; background: linear-gradient(180deg, #c9a227 0%, #8a6e1a 100%); } /* Marina Bay accent */
+    .b4 { width: 32px; height: 70px; }
+    .b5 { width: 40px; height: 95px; }
+    .b6 { width: 26px; height: 60px; }
+    .b7 { width: 34px; height: 80px; }
+    .b8 { width: 30px; height: 50px; }
+
+    .water {
+      height: 18px;
+      background: linear-gradient(90deg, rgba(12, 74, 110, 0.6), rgba(201, 162, 39, 0.15), rgba(12, 74, 110, 0.6));
+      border-radius: 4px;
+      margin-top: 4px;
+    }
+
+    .hub-note {
+      font-size: 0.8rem;
+      color: #a8c0d4;
+      text-align: center;
+      margin-top: 8px;
+    }
+
+    /* Scene cards */
+    .scenes {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .scene-card {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 10px;
+      padding: 14px 12px;
+      text-align: center;
+      font-size: 0.82rem;
+      color: #d0e0ef;
+    }
+
+    .scene-card strong {
+      display: block;
+      color: var(--accent);
+      font-size: 0.9rem;
+      margin-bottom: 4px;
+    }
+
+    /* Modules */
+    .modules {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 16px;
+      margin-bottom: 36px;
+    }
+
+    .module {
+      background: var(--card-bg);
+      color: var(--text-dark);
+      border-radius: 12px;
+      padding: 18px 14px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+      border-top: 3px solid var(--accent);
+      display: flex;
+      flex-direction: column;
+      min-height: 185px;
+    }
+
+    .module-header {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--teal);
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .module-header-en {
+      font-size: 0.72rem;
+      color: #5a7a90;
+      margin-bottom: 10px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .module-body-cn {
+      font-size: 0.88rem;
+      color: #1a2a3a;
+      margin-bottom: 8px;
+      flex: 1;
+    }
+
+    .module-body-en {
+      font-size: 0.78rem;
+      color: #4a6070;
+      line-height: 1.45;
+    }
+
+    .icon {
+      width: 18px;
+      height: 18px;
+      background: var(--accent);
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.7rem;
+      color: #0a1c2e;
+      font-weight: 700;
+    }
+
+    /* Bottom */
+    .bottom-bar {
+      background: linear-gradient(90deg, rgba(201, 162, 39, 0.18), rgba(201, 162, 39, 0.06));
+      border: 1px solid rgba(201, 162, 39, 0.4);
+      border-radius: 12px;
+      padding: 20px 28px;
+      text-align: center;
+    }
+
+    .bottom-cn {
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: #fff;
+      margin-bottom: 6px;
+    }
+
+    .bottom-en {
+      font-size: 0.95rem;
+      color: var(--accent);
+      letter-spacing: 0.5px;
+    }
+
+    /* Responsive */
+    @media (max-width: 1100px) {
+      .modules {
+        grid-template-columns: repeat(3, 1fr);
+      }
+      .hero {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 700px) {
+      .modules {
+        grid-template-columns: 1fr;
+      }
+      .main-title-cn { font-size: 1.8rem; }
+      .main-title-en { font-size: 1.2rem; }
+      .scenes { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header>
+      <h1 class="main-title-cn">新加坡市场进入指南</h1>
+      <div class="main-title-en">SINGAPORE MARKET ENTRY GUIDE</div>
+      <p class="subtitle-cn">以新加坡为区域基地，连接东盟与全球商业网络</p>
+      <p class="subtitle-en">Establishing a Regional Base in Singapore to Connect with ASEAN and Global Business Networks</p>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="skyline-panel">
+        <div class="hub-label">Singapore · Regional Business & Financial Hub</div>
+        <div class="skyline-visual">
+          <div class="skyline-row">
+            <div class="building b1"></div>
+            <div class="building b2"></div>
+            <div class="building b3"></div>
+            <div class="building b4"></div>
+            <div class="building b5"></div>
+            <div class="building b6"></div>
+            <div class="building b7"></div>
+            <div class="building b8"></div>
+          </div>
+          <div class="water"></div>
+        </div>
+        <p class="hub-note">Marina Bay · CBD · Financial District · Port & Regional HQ</p>
+      </div>
+
+      <div class="scenes">
+        <div class="scene-card">
+          <strong>区域总部</strong>
+          Regional HQ<br>ASEAN base & operations
+        </div>
+        <div class="scene-card">
+          <strong>金融科技</strong>
+          FinTech & Digital<br>Financial innovation hub
+        </div>
+        <div class="scene-card">
+          <strong>先进制造</strong>
+          Advanced Manufacturing<br>Green & high-tech production
+        </div>
+        <div class="scene-card">
+          <strong>国际商务</strong>
+          Global Business<br>Cross-border networks
+        </div>
+      </div>
+    </section>
+
+    <!-- Five Modules -->
+    <section class="modules">
+      <article class="module">
+        <div class="module-header">
+          <span class="icon">1</span> 市场定位
+        </div>
+        <div class="module-header-en">Market Positioning</div>
+        <div class="module-body-cn">新加坡：国际商业、金融及区域运营中心</div>
+        <div class="module-body-en">Singapore: An International Business, Financial and Regional Operations Hub</div>
+      </article>
+
+      <article class="module">
+        <div class="module-header">
+          <span class="icon">2</span> 市场机会
+        </div>
+        <div class="module-header-en">Market Opportunities</div>
+        <div class="module-body-cn">关注区域总部、专业服务、金融科技、数字经济、先进制造及绿色经济</div>
+        <div class="module-body-en">Opportunities in Regional Headquarters, Professional Services, FinTech, Digital Economy, Advanced Manufacturing and Green Economy</div>
+      </article>
+
+      <article class="module">
+        <div class="module-header">
+          <span class="icon">3</span> 区域连接
+        </div>
+        <div class="module-header-en">Regional Connectivity</div>
+        <div class="module-body-cn">以新加坡为基地，探索东盟及更广泛国际市场</div>
+        <div class="module-body-en">Using Singapore as a Base to Explore ASEAN and Wider International Markets</div>
+      </article>
+
+      <article class="module">
+        <div class="module-header">
+          <span class="icon">4</span> 进入路径
+        </div>
+        <div class="module-header-en">Entry Pathway</div>
+        <div class="module-body-cn">市场评估 → 商业架构规划 → 本地网络连接 → 区域业务拓展 → 持续合作</div>
+        <div class="module-body-en">Market Assessment → Business Structuring → Local Network Development → Regional Business Expansion → Ongoing Collaboration</div>
+      </article>
+
+      <article class="module">
+        <div class="module-header">
+          <span class="icon">5</span> 关键考量
+        </div>
+        <div class="module-header-en">Key Considerations</div>
+        <div class="module-body-cn">公司设立、行业监管、税务与合规、人才、运营成本及区域布局</div>
+        <div class="module-body-en">Company Incorporation, Sector Regulations, Tax and Compliance, Talent, Operating Costs and Regional Positioning</div>
+      </article>
+    </section>
+
+    <!-- Bottom Statement -->
+    <footer class="bottom-bar">
+      <p class="bottom-cn">以新加坡为起点，建立连接东盟及全球市场的商业布局。</p>
+      <p class="bottom-en">Start in Singapore. Build Business Connections Across ASEAN and Global Markets.</p>
+    </footer>
+  </div>
+</body>
+</html>

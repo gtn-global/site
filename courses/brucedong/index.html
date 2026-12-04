@@ -6,19 +6,21 @@
 <title>董立鑫 Bruce Dong｜企业全球化战略与国际商业专家</title>
 <meta name="description" content="董立鑫（Bruce Dong），海鑫汇 Gateway To New (GTN) 创始人，具德国跨国企业经营管理、中国企业战略咨询、互联网数字商业及国际商业平台建设经验，长期参与中国企业全球化战略、海外市场进入与跨境产业合作。">
 <style>
-:root{--ink:#14263F;--accent:#1F6F78;--line:#D5DCE3;--soft:#EEF2F5;--text:#27323F;--todo:#FFF0B8}
+:root{
+  --ink:#1E2530;
+}
 @page{size:A4;margin:9mm}
 *{box-sizing:border-box}
 html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
-body{margin:0;background:#E4E8EC;color:var(--text);font:10pt/1.7 "PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
-.page{width:210mm;margin:8mm auto;background:#fff;padding:14mm 15mm;box-shadow:0 2px 12px rgba(0,0,0,.12)}
+body{margin:0;background:var(--paper-alt);color:var(--text);font:10pt/1.7 "PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+.page{width:210mm;margin:8mm auto;background:var(--paper);padding:14mm 15mm;box-shadow:0 2px 12px color-mix(in srgb, var(--dark) 12%, transparent)}
 h1,h2,h3{font-family:"Songti SC","Noto Serif CJK SC","SimSun",serif;color:var(--ink);margin:0}
 h2{font-size:12.5pt;padding-left:3mm;border-left:1.2mm solid var(--accent);margin:0 0 2mm}
 h3{font-size:10.5pt;margin:0 0 1mm}
 p{margin:0 0 1.5mm}
 section{margin-bottom:3mm;break-inside:avoid}
 .head{display:flex;gap:7mm;align-items:center;padding-bottom:5mm;border-bottom:.4mm solid var(--ink);margin-bottom:5mm}
-.ph{background:repeating-linear-gradient(45deg,#E6EBEF,#E6EBEF 4mm,#EEF2F5 4mm,#EEF2F5 8mm);color:#8794A3;display:flex;align-items:center;justify-content:center;text-align:center;font-size:8.5pt;border:1px dashed #B7C2CD}
+.ph{background:repeating-linear-gradient(45deg,var(--paper-alt),var(--paper-alt) 4mm,var(--paper) 4mm,var(--paper) 8mm);color:var(--ink-faint);display:flex;align-items:center;justify-content:center;text-align:center;font-size:8.5pt;border:1px dashed var(--ink-faint)}
 .avatar{width:31mm;height:40mm;flex:none;object-fit:cover;object-position:center top}
 .head h1{font-size:25pt;letter-spacing:.08em;line-height:1.2}
 .pos{font-size:12pt;color:var(--accent);font-weight:600;margin:1mm 0 2mm}
@@ -38,7 +40,7 @@ li{margin-bottom:1.3mm}
 .courses{counter-reset:c;margin:0 0 1mm;padding:0;list-style:none}
 .courses li{position:relative;padding:1.2mm 0 1.2mm 9mm;border-top:.3mm solid var(--line);font-size:10pt;line-height:1.5}
 .courses li:first-child{border-top:0}
-.courses li::before{counter-increment:c;content:counter(c);position:absolute;left:0;top:.9mm;width:6mm;height:6mm;background:var(--accent);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font:700 9pt/1 "Songti SC",serif}
+.courses li::before{counter-increment:c;content:counter(c);position:absolute;left:0;top:.9mm;width:6mm;height:6mm;background:var(--accent);color:var(--paper);border-radius:50%;display:flex;align-items:center;justify-content:center;font:700 9pt/1 "Songti SC",serif}
 .courses b{color:var(--ink)}
 .courses + p{margin:0;line-height:1.5}
 .photos{display:grid;grid-template-columns:repeat(4,1fr);gap:3mm}
@@ -48,16 +50,16 @@ li{margin-bottom:1.3mm}
 .pyramid{margin:2mm auto 0;max-width:176mm;break-inside:avoid}
 .pyramid svg{width:100%;height:auto;display:block}
 .todo{background:var(--todo);padding:0 1mm}
-.career{padding:3mm 5mm;border:.3mm solid var(--accent);border-radius:2mm;background:#F4F7F9}
+.career{padding:3mm 5mm;border:.3mm solid var(--accent);border-radius:2mm;background:var(--paper)}
 .capsule{margin:2mm 0 0;padding:1.5mm 0 0;border-top:.3mm solid var(--line);color:var(--ink);font-size:8.5pt;line-height:1.5}
 .career .capsule::before{display:none}
 .career p:not(.capsule){margin-bottom:2.5mm}
-.foot{display:flex;gap:6mm;align-items:center;background:var(--ink);color:#fff;padding:5mm 6mm;margin-top:4mm;break-inside:avoid}
-.foot .ph{width:15mm;height:15mm;border-radius:50%;flex:none;background:#2B4262;border:1px solid #5E7391;color:#A9B8CA;font-size:7pt}
+.foot{display:flex;gap:6mm;align-items:center;background:var(--ink);color:var(--paper);padding:5mm 6mm;margin-top:4mm;break-inside:avoid}
+.foot .ph{width:15mm;height:15mm;border-radius:50%;flex:none;background:var(--dark);border:1px solid var(--ink-faint);color:var(--ink-faint);font-size:7pt}
 .foot p{margin:0;font-size:9pt;line-height:1.6}
 .foot b{font-size:11pt}
-.foot .qr{width:20mm;height:20mm;object-fit:contain;flex:none;margin-left:auto;background:#fff;border-radius:1mm}
-@media print{body{background:#fff}.page{margin:0;box-shadow:none;width:auto;padding:0}.page+.page{break-before:page}}
+.foot .qr{width:20mm;height:20mm;object-fit:contain;flex:none;margin-left:auto;background:var(--paper);border-radius:1mm}
+@media print{body{background:var(--paper)}.page{margin:0;box-shadow:none;width:auto;padding:0}.page+.page{break-before:page}}
 @media (max-width:800px){.page{width:auto;margin:0;padding:6mm}.cat{grid-template-columns:1fr}.head{flex-direction:column;align-items:flex-start}.photos{grid-template-columns:repeat(2,1fr)}}
 @media print{.photos{grid-template-columns:repeat(4,1fr)}}
 </style>
@@ -126,73 +128,73 @@ li{margin-bottom:1.3mm}
     <h2>主讲课程</h2>
     <div class="pyramid">
       <svg viewBox="0 0 800 558" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="主讲课程体系">
-        <polygon points="400,24 70,490 730,490" fill="#EAF0F4"/>
-        <ellipse cx="400" cy="70" rx="126" ry="38" fill="#FFFFFF" stroke="#14263F" stroke-width="2.5"/>
-        <text x="400" y="64" text-anchor="middle" font-family="'Songti SC','SimSun',serif" font-size="20" font-weight="700" fill="#14263F">核心课程</text>
-        <text x="400" y="88" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13.5" fill="#1F6F78">企业全球化战略与落地</text>
-        <g font-family="'PingFang SC','Microsoft YaHei',sans-serif" fill="#14263F">
-          <rect x="26" y="130" width="118" height="110" fill="#FFFFFF" stroke="#14263F" stroke-width="2"/>
-          <rect x="26" y="130" width="118" height="5" fill="#1F6F78"/>
-          <text x="85" y="156" text-anchor="middle" font-size="12" font-weight="700" fill="#1F6F78">01</text>
+        <polygon points="400,24 70,490 730,490" fill="var(--paper-alt)"/>
+        <ellipse cx="400" cy="70" rx="126" ry="38" fill="var(--paper)" stroke="var(--dark)" stroke-width="2.5"/>
+        <text x="400" y="64" text-anchor="middle" font-family="'Songti SC','SimSun',serif" font-size="20" font-weight="700" fill="var(--dark)">核心课程</text>
+        <text x="400" y="88" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13.5" fill="var(--ink-faint)">企业全球化战略与落地</text>
+        <g font-family="'PingFang SC','Microsoft YaHei',sans-serif" fill="var(--dark)">
+          <rect x="26" y="130" width="118" height="110" fill="var(--paper)" stroke="var(--dark)" stroke-width="2"/>
+          <rect x="26" y="130" width="118" height="5" fill="var(--ink-faint)"/>
+          <text x="85" y="156" text-anchor="middle" font-size="12" font-weight="700" fill="var(--ink-faint)">01</text>
           <text x="85" y="178" text-anchor="middle" font-size="13.5" font-weight="700">该不该出海</text>
           <text x="85" y="198" text-anchor="middle" font-size="12.5">全球化决策</text>
-          <text x="85" y="224" text-anchor="middle" font-size="11.5" fill="#1F6F78">AI 时代的决策</text>
-          <rect x="152" y="130" width="118" height="110" fill="#FFFFFF" stroke="#14263F" stroke-width="2"/>
-          <rect x="152" y="130" width="118" height="5" fill="#1F6F78"/>
-          <text x="211" y="156" text-anchor="middle" font-size="12" font-weight="700" fill="#1F6F78">02</text>
+          <text x="85" y="224" text-anchor="middle" font-size="11.5" fill="var(--ink-faint)">AI 时代的决策</text>
+          <rect x="152" y="130" width="118" height="110" fill="var(--paper)" stroke="var(--dark)" stroke-width="2"/>
+          <rect x="152" y="130" width="118" height="5" fill="var(--ink-faint)"/>
+          <text x="211" y="156" text-anchor="middle" font-size="12" font-weight="700" fill="var(--ink-faint)">02</text>
           <text x="211" y="178" text-anchor="middle" font-size="13.5" font-weight="700">出海选哪里</text>
           <text x="211" y="198" text-anchor="middle" font-size="12.5">数据与市场选择</text>
-          <text x="211" y="224" text-anchor="middle" font-size="11.5" fill="#1F6F78">AI 市场研究</text>
-          <rect x="278" y="130" width="118" height="110" fill="#FFFFFF" stroke="#14263F" stroke-width="2"/>
-          <rect x="278" y="130" width="118" height="5" fill="#1F6F78"/>
-          <text x="337" y="156" text-anchor="middle" font-size="12" font-weight="700" fill="#1F6F78">03</text>
+          <text x="211" y="224" text-anchor="middle" font-size="11.5" fill="var(--ink-faint)">AI 市场研究</text>
+          <rect x="278" y="130" width="118" height="110" fill="var(--paper)" stroke="var(--dark)" stroke-width="2"/>
+          <rect x="278" y="130" width="118" height="5" fill="var(--ink-faint)"/>
+          <text x="337" y="156" text-anchor="middle" font-size="12" font-weight="700" fill="var(--ink-faint)">03</text>
           <text x="337" y="178" text-anchor="middle" font-size="13.5" font-weight="700">出海怎么走</text>
           <text x="337" y="198" text-anchor="middle" font-size="12.5">路径与风险防控</text>
-          <text x="337" y="224" text-anchor="middle" font-size="11.5" fill="#1F6F78">AI 风控</text>
-          <rect x="404" y="130" width="118" height="110" fill="#FFFFFF" stroke="#14263F" stroke-width="2"/>
-          <rect x="404" y="130" width="118" height="5" fill="#1F6F78"/>
-          <text x="463" y="156" text-anchor="middle" font-size="12" font-weight="700" fill="#1F6F78">04</text>
+          <text x="337" y="224" text-anchor="middle" font-size="11.5" fill="var(--ink-faint)">AI 风控</text>
+          <rect x="404" y="130" width="118" height="110" fill="var(--paper)" stroke="var(--dark)" stroke-width="2"/>
+          <rect x="404" y="130" width="118" height="5" fill="var(--ink-faint)"/>
+          <text x="463" y="156" text-anchor="middle" font-size="12" font-weight="700" fill="var(--ink-faint)">04</text>
           <text x="463" y="178" text-anchor="middle" font-size="13.5" font-weight="700">出海怎么落地</text>
           <text x="463" y="198" text-anchor="middle" font-size="12.5">首批客户</text>
-          <text x="463" y="224" text-anchor="middle" font-size="11.5" fill="#1F6F78">AI 获客</text>
-          <rect x="530" y="130" width="118" height="110" fill="#FFFFFF" stroke="#14263F" stroke-width="2"/>
-          <rect x="530" y="130" width="118" height="5" fill="#1F6F78"/>
-          <text x="589" y="156" text-anchor="middle" font-size="12" font-weight="700" fill="#1F6F78">05</text>
+          <text x="463" y="224" text-anchor="middle" font-size="11.5" fill="var(--ink-faint)">AI 获客</text>
+          <rect x="530" y="130" width="118" height="110" fill="var(--paper)" stroke="var(--dark)" stroke-width="2"/>
+          <rect x="530" y="130" width="118" height="5" fill="var(--ink-faint)"/>
+          <text x="589" y="156" text-anchor="middle" font-size="12" font-weight="700" fill="var(--ink-faint)">05</text>
           <text x="589" y="178" text-anchor="middle" font-size="13.5" font-weight="700">出海怎么站稳</text>
           <text x="589" y="198" text-anchor="middle" font-size="12.5">团队与经营</text>
-          <text x="589" y="224" text-anchor="middle" font-size="11.5" fill="#1F6F78">AI 协同</text>
-          <rect x="656" y="130" width="118" height="110" fill="#F4F7F9" stroke="#14263F" stroke-width="2" stroke-dasharray="6 4"/>
-          <rect x="656" y="130" width="118" height="5" fill="#14263F"/>
-          <text x="715" y="156" text-anchor="middle" font-size="12" font-weight="700" fill="#14263F">行业专题</text>
+          <text x="589" y="224" text-anchor="middle" font-size="11.5" fill="var(--ink-faint)">AI 协同</text>
+          <rect x="656" y="130" width="118" height="110" fill="var(--paper-alt)" stroke="var(--dark)" stroke-width="2" stroke-dasharray="6 4"/>
+          <rect x="656" y="130" width="118" height="5" fill="var(--dark)"/>
+          <text x="715" y="156" text-anchor="middle" font-size="12" font-weight="700" fill="var(--dark)">行业专题</text>
           <text x="715" y="178" text-anchor="middle" font-size="13.5" font-weight="700">制造企业出海</text>
           <text x="715" y="198" text-anchor="middle" font-size="12.5">供应链与交付</text>
-          <text x="715" y="224" text-anchor="middle" font-size="11.5" fill="#1F6F78">AI 供应链</text>
+          <text x="715" y="224" text-anchor="middle" font-size="11.5" fill="var(--ink-faint)">AI 供应链</text>
         </g>
-        <line x1="30" y1="256" x2="640" y2="256" stroke="#1F6F78" stroke-width="2"/>
-        <polygon points="652,256 640,250 640,262" fill="#1F6F78"/>
-        <text x="340" y="274" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="12" fill="#1F6F78">出海生命周期：01 → 05</text>
+        <line x1="30" y1="256" x2="640" y2="256" stroke="var(--ink-faint)" stroke-width="2"/>
+        <polygon points="652,256 640,250 640,262" fill="var(--ink-faint)"/>
+        <text x="340" y="274" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="12" fill="var(--ink-faint)">出海生命周期：01 → 05</text>
         <g transform="translate(0,30)">
-          <rect x="26" y="262" width="748" height="36" fill="#14263F"/>
-          <text x="400" y="286" text-anchor="middle" font-family="'Songti SC','SimSun',serif" font-size="18" font-weight="700" fill="#FFFFFF">基础课程 · 能力基座</text>
-          <g font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13.5" fill="#14263F">
-            <rect x="29" y="310" width="178" height="80" fill="#F4F7F9" stroke="#14263F" stroke-width="1.5"/>
+          <rect x="26" y="262" width="748" height="36" fill="var(--dark)"/>
+          <text x="400" y="286" text-anchor="middle" font-family="'Songti SC','SimSun',serif" font-size="18" font-weight="700" fill="var(--paper)">基础课程 · 能力基座</text>
+          <g font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13.5" fill="var(--dark)">
+            <rect x="29" y="310" width="178" height="80" fill="var(--paper-alt)" stroke="var(--dark)" stroke-width="1.5"/>
             <text x="118" y="340" text-anchor="middle">跨国企业</text>
             <text x="118" y="368" text-anchor="middle">经营管理实战</text>
-            <rect x="217" y="310" width="178" height="80" fill="#F4F7F9" stroke="#14263F" stroke-width="1.5"/>
+            <rect x="217" y="310" width="178" height="80" fill="var(--paper-alt)" stroke="var(--dark)" stroke-width="1.5"/>
             <text x="306" y="340" text-anchor="middle">互联网平台</text>
             <text x="306" y="368" text-anchor="middle">运营与商业</text>
-            <rect x="405" y="310" width="178" height="80" fill="#F4F7F9" stroke="#14263F" stroke-width="1.5"/>
+            <rect x="405" y="310" width="178" height="80" fill="var(--paper-alt)" stroke="var(--dark)" stroke-width="1.5"/>
             <text x="494" y="340" text-anchor="middle">产业数字化</text>
             <text x="494" y="368" text-anchor="middle">与技术商业化</text>
-            <rect x="593" y="310" width="178" height="80" fill="#F4F7F9" stroke="#14263F" stroke-width="1.5"/>
+            <rect x="593" y="310" width="178" height="80" fill="var(--paper-alt)" stroke="var(--dark)" stroke-width="1.5"/>
             <text x="682" y="340" text-anchor="middle">国际商业网络</text>
             <text x="682" y="368" text-anchor="middle">与跨境合作</text>
           </g>
-          <rect x="29" y="402" width="742" height="38" fill="#EEF2F5" stroke="#14263F" stroke-width="1.5"/>
-          <text x="400" y="426" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="12" fill="#14263F">近 20 年全球商业与企业经营实践 · WTCA / WTC Singapore / ROTO FRANK AG · 参与京东、贝壳数字化项目</text>
+          <rect x="29" y="402" width="742" height="38" fill="var(--paper-alt)" stroke="var(--dark)" stroke-width="1.5"/>
+          <text x="400" y="426" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="12" fill="var(--dark)">近 20 年全球商业与企业经营实践 · WTCA / WTC Singapore / ROTO FRANK AG · 参与京东、贝壳数字化项目</text>
         </g>
-        <rect x="29" y="506" width="742" height="38" fill="#14263F"/>
-        <text x="400" y="530" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">适用对象：企业 · 园区 · 政府（均为组织企业参加）</text>
+        <rect x="29" y="506" width="742" height="38" fill="var(--dark)"/>
+        <text x="400" y="530" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13.5" font-weight="700" fill="var(--paper)">适用对象：企业 · 园区 · 政府（均为组织企业参加）</text>
       </svg>
     </div>
     <ol class="courses" style="margin-left:7.7mm">

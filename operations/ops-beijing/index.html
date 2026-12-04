@@ -47,10 +47,10 @@
     width: 80px;
     height: 80px;
     border-radius: 50%;
-    border: 2px solid var(--brass, #8A6D3B);
+    border: 2px solid var(--brass);
     overflow: hidden;
-    background: var(--paper-alt, #F7F6F3);
-    box-shadow: 0 2px 12px rgba(30,37,48,.12);
+    background: var(--paper-alt);
+    box-shadow: 0 2px 12px color-mix(in srgb, var(--ink) 12%, transparent);
   }
   .identity-row .avatar-circle img {
     width: 100%;
@@ -72,19 +72,19 @@
     font-family: 'Noto Serif SC', serif;
     font-size: 24px;
     font-weight: 600;
-    color: var(--ink, #1E2530);
+    color: var(--ink);
   }
   .identity-row .name-line .flag-icon {
     width: 22px;
     height: 15px;
     border-radius: 2px;
     flex-shrink: 0;
-    box-shadow: 0 1px 3px rgba(30,37,48,.18);
+    box-shadow: 0 1px 3px color-mix(in srgb, var(--ink) 18%, transparent);
     object-fit: cover;
   }
   .identity-row .meta-line {
     font-size: 13px;
-    color: var(--ink-soft, #5b6470);
+    color: var(--ink-soft);
     line-height: 1.6;
   }
   .identity-row .cta-col {
@@ -96,8 +96,8 @@
     font-family: 'Noto Serif SC', serif;
     font-size: 14px;
     font-weight: 600;
-    color: var(--paper, #fff);
-    background: var(--brass, #8A6D3B);
+    color: var(--paper);
+    background: var(--brass);
     border-radius: 4px;
     text-decoration: none;
     letter-spacing: 1px;
@@ -113,18 +113,18 @@
     padding: 18px 0;
   }
   .block-sec + .block-sec {
-    border-top: 0.5px solid rgba(138,109,59,.15);
+    border-top: 0.5px solid color-mix(in srgb, var(--seal) 15%, transparent);
   }
   .block-label {
     font-size: 11px;
     font-weight: 600;
     letter-spacing: 2px;
     text-transform: uppercase;
-    color: var(--brass, #8A6D3B);
+    color: var(--brass);
     margin-bottom: 8px;
   }
   .block-body {
-    color: var(--ink-soft, #5b6470);
+    color: var(--ink-soft);
     line-height: 1.9;
     font-size: 14px;
   }
@@ -139,16 +139,16 @@
     padding: 6px 16px;
     font-size: 13px;
     border-radius: 20px;
-    background: rgba(255,255,255,.04);
-    border: 1px solid rgba(138,109,59,.25);
-    color: var(--ink, #1E2530);
+    background: color-mix(in srgb, var(--paper) 4%, transparent);
+    border: 1px solid color-mix(in srgb, var(--seal) 25%, transparent);
+    color: var(--ink);
     text-decoration: none;
     transition: background .2s, border-color .2s;
     white-space: nowrap;
   }
   .pill-row .pill:hover {
-    background: rgba(138,109,59,.08);
-    border-color: var(--brass, #8A6D3B);
+    background: color-mix(in srgb, var(--seal) 8%, transparent);
+    border-color: var(--brass);
   }
   /* ── 相关问题：可点击行 ── */
   .qa-row {
@@ -157,22 +157,22 @@
     justify-content: space-between;
     padding: 10px 0;
     text-decoration: none;
-    color: var(--ink, #1E2530);
+    color: var(--ink);
     transition: background .15s;
     border-radius: 4px;
     padding-left: 4px;
     padding-right: 4px;
   }
   .qa-row + .qa-row {
-    border-top: 0.5px solid rgba(138,109,59,.1);
+    border-top: 0.5px solid color-mix(in srgb, var(--seal) 10%, transparent);
   }
   .qa-row:hover {
-    background: rgba(255,255,255,.03);
+    background: color-mix(in srgb, var(--paper) 3%, transparent);
   }
   .qa-arrow {
     flex-shrink: 0;
     margin-left: 12px;
-    color: var(--brass, #8A6D3B);
+    color: var(--brass);
     font-size: 14px;
   }
   /* ── 底部双链接 ── */
@@ -185,7 +185,7 @@
     font-size: 13px;
   }
   .footer-links a {
-    color: var(--brass, #8A6D3B);
+    color: var(--brass);
     text-decoration: none;
     letter-spacing: .5px;
     transition: opacity .2s;
@@ -251,7 +251,7 @@
       <div class="block-label">出海分享</div>
       <div class="block-body">
         <p>英国的商业环境偏稳、偏制度化：法治清晰、规则透明、专业服务发达且劳动力价值较国内更高。对企业来说，这种相对稳定环境有利于公司、品牌或核心团队的稳定发展，用英国的制度与信誉作为“支点”，再去打开其他市场。但目前来看，英国本土增长乏力、制造业成本高、政策周期常有变化，且地域分化严重（南强北弱，可能也和历史因素相关），而且居民消费低迷（只有伦敦等地经济发达），这值得企业思考把视野放得更远一些：不能只在英国做市场，而要在英国做“基地”，真正的机会在欧洲以外，在那些增长快、变化大的地方。在英国的思路发展，往往不是“扎根”，而是“借力”——借制度的稳定、借服务业的强项、借国际化的土壤，然后走出去，把价值实现放在全球而非本地。这需要相当的耐心，出海站稳在英国，作为媒介，再将故事讲给世界。</p>
-        <p style="margin-top:20px;"><a href="https://mp.weixin.qq.com/s/TcrN7TThQb_Ddwb4I0q6iQ" target="_blank" rel="noopener" class="cta-btn">阅读原文 · 公众号 Read on WeChat &#8599;</a></p>
+        <p style="margin-top:20px;"><a href="https://mp.weixin.qq.com/s/TcrN7TThQb_Ddwb4I0q6iQ" target="_blank" rel="noopener" class="cta-btn">阅读原文 · 公众号 Read on WeChat &color-mix(in srgb, var(--paper-alt) 60%, transparent);</a></p>
       </div>
     </div>
     <div class="block-sec">

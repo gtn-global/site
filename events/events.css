@@ -8,22 +8,21 @@
   色值/字体后统一替换，不用满文件找。
 */
 
-:root {
-  /* ---- 请对照真实站点核实/替换以下变量 ---- */
-  --ev-bg: #ffffff;
-  --ev-bg-subtle: #fafaf8;
-  --ev-text-primary: #1a1a18;
-  --ev-text-secondary: #6b6b62;
-  --ev-text-muted: #9a9a8f;
-  --ev-border: #e5e4dd;
-  --ev-border-strong: #cfcec4;
-  --ev-accent: #1f3a5c;       /* 主强调色，用于链接/按钮/编号 */
-  --ev-accent-bg: #eef2f6;    /* 强调色浅底，用于标签/胶囊 */
-  --ev-font-sans: "Noto Sans SC", "PingFang SC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --ev-font-mono: "JetBrains Mono", "SFMono-Regular", Consolas, monospace;
-  --ev-radius: 4px;
-  --ev-radius-pill: 999px;
-  --ev-max-width: 760px;
+:root{
+  --ev-bg:var(--paper);
+  --ev-bg-subtle:var(--paper-alt);
+  --ev-text-primary:var(--ink);
+  --ev-text-secondary:var(--ink-soft);
+  --ev-text-muted:var(--ink-faint);
+  --ev-border:var(--rule);
+  --ev-border-strong:var(--ink-faint);
+  --ev-accent:var(--brass);
+  --ev-accent-bg:var(--seal-soft);
+  --ev-font-sans:"Noto Sans SC", "PingFang SC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --ev-font-mono:"JetBrains Mono", "SFMono-Regular", Consolas, monospace;
+  --ev-radius:4px;
+  --ev-radius-pill:999px;
+  --ev-max-width:760px;
 }
 
 * { box-sizing: border-box; }
@@ -51,7 +50,7 @@ a:hover { text-decoration: underline; }
   border-bottom: 1px solid var(--ev-border);
   position: sticky;
   top: 0;
-  background: rgba(255,255,255,0.92);
+  background: color-mix(in srgb, var(--paper) 92%, transparent);
   backdrop-filter: blur(6px);
   z-index: 10;
 }
@@ -178,14 +177,14 @@ a:hover { text-decoration: underline; }
 .ev-photo figcaption {
   margin-top: 8px;
   font-size: 13px;
-  color: var(--ev-text-soft, #9aa4b2);
+  color: var(--ev-text-soft);
   text-align: center;
 }
 .ev-subhead {
   font-family: var(--ev-font-display, 'Noto Serif SC', serif);
   font-size: 18px;
   font-weight: 600;
-  color: var(--ev-gold, #C9A86A);
+  color: var(--ev-gold);
   margin: 36px 0 16px;
   letter-spacing: 1px;
 }
@@ -347,7 +346,7 @@ a:hover { text-decoration: underline; }
   display: inline-block;
   padding: 10px 20px;
   background: var(--ev-accent);
-  color: #fff;
+  color: var(--paper);
   border-radius: var(--ev-radius);
   font-size: 13px;
   white-space: nowrap;

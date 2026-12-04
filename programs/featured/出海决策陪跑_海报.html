@@ -13,7 +13,7 @@
     }
 
     body {
-      background: #e5e1db;
+      background: var(--paper-alt);
       display: flex;
       justify-content: center;
       align-items: center;
@@ -26,10 +26,10 @@
     .poster {
       width: 1080px;
       height: 1440px;
-      background: #F8F5F0;
+      background: var(--paper);
       position: relative;
       overflow: hidden;
-      box-shadow: 0 12px 40px rgba(10, 31, 68, 0.12);
+      box-shadow: 0 12px 40px color-mix(in srgb, var(--dark) 12%, transparent);
       display: flex;
       flex-direction: column;
       padding: 56px 64px 48px;
@@ -43,8 +43,8 @@
       width: 96px;
       height: 96px;
       border-radius: 50%;
-      border: 1.5px solid rgba(10, 31, 68, 0.18);
-      background: #FFFFFF;
+      border: 1.5px solid color-mix(in srgb, var(--dark) 18%, transparent);
+      background: var(--paper);
       z-index: 2;
     }
 
@@ -52,7 +52,7 @@
     .brand {
       font-size: 20px;
       font-weight: 500;
-      color: #0A1F44;
+      color: var(--dark);
       letter-spacing: 0.6px;
       margin-bottom: 44px;
     }
@@ -61,7 +61,7 @@
     .title {
       font-size: 56px;
       font-weight: 700;
-      color: #0A1F44;
+      color: var(--dark);
       letter-spacing: 2px;
       line-height: 1.15;
       margin-bottom: 12px;
@@ -71,7 +71,7 @@
     /* 副标题 */
     .sub {
       font-size: 24px;
-      color: #4A5568;
+      color: var(--ink-soft);
       font-weight: 400;
       letter-spacing: 0.4px;
       margin-bottom: 48px;
@@ -87,12 +87,12 @@
     .step {
       position: absolute;
       bottom: 0;
-      background: #0A1F44;
+      background: var(--dark);
       display: flex;
       align-items: flex-end;
       justify-content: center;
       padding-bottom: 16px;
-      color: #F8F5F0;
+      color: var(--paper);
       font-size: 18px;
       font-weight: 500;
       letter-spacing: 0.5px;
@@ -126,7 +126,7 @@
       bottom: 70px;
       width: 100%;
       height: 2px;
-      background: linear-gradient(90deg, #C9A227 0%, rgba(201,162,39,0.3) 100%);
+      background: linear-gradient(90deg, var(--seal) 0%, color-mix(in srgb, var(--seal) 30%, transparent) 100%);
       transform-origin: left center;
       transform: rotate(-12deg);
       z-index: 1;
@@ -141,8 +141,8 @@
     }
 
     .pkg {
-      background: #FFFFFF;
-      border: 1px solid rgba(10, 31, 68, 0.12);
+      background: var(--paper);
+      border: 1px solid color-mix(in srgb, var(--dark) 12%, transparent);
       padding: 18px 22px;
       display: flex;
       flex-direction: column;
@@ -159,52 +159,52 @@
     .pkg-name {
       font-size: 22px;
       font-weight: 600;
-      color: #0A1F44;
+      color: var(--dark);
       letter-spacing: 0.3px;
     }
 
     .pkg-price {
       font-size: 20px;
-      color: #C9A227;
+      color: var(--brass);
       font-weight: 500;
     }
 
     .pkg-meta {
       font-size: 18px;
-      color: #6B7280;
+      color: var(--ink-soft);
     }
 
     .pkg-desc {
       font-size: 19px;
-      color: #0A1F44;
+      color: var(--dark);
       line-height: 1.45;
     }
 
     /* 分隔线 */
     .divider {
       height: 1px;
-      background: rgba(10, 31, 68, 0.12);
+      background: color-mix(in srgb, var(--dark) 12%, transparent);
       margin-bottom: 28px;
     }
 
     /* 价格总览 + 谁来做 */
     .summary {
       font-size: 22px;
-      color: #0A1F44;
+      color: var(--dark);
       margin-bottom: 12px;
       letter-spacing: 0.3px;
     }
 
     .who {
       font-size: 20px;
-      color: #4A5568;
+      color: var(--ink-soft);
       margin-bottom: 36px;
     }
 
     /* 行动区 */
     .cta {
       font-size: 23px;
-      color: #0A1F44;
+      color: var(--dark);
       line-height: 1.5;
     }
 
@@ -217,7 +217,7 @@
       right: 64px;
       bottom: 32px;
       font-size: 14px;
-      color: #6B7280;
+      color: var(--ink-soft);
       letter-spacing: 0.3px;
     }
   </style>

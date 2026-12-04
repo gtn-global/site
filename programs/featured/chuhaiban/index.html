@@ -18,33 +18,33 @@
 </script>
 <style>
 .product-meta{max-width:760px;margin:0 auto 8px;text-align:center;}
-.price{font-size:30px;font-weight:700;color:#0A1F44;margin-bottom:6px;}
+.price{font-size:30px;font-weight:700;color:var(--dark);margin-bottom:6px;}
 .product-cta{text-align:center;margin:18px 0 40px;}
-.product-desc{max-width:680px;margin:14px auto 18px;font-size:16px;line-height:1.7;color:#4A5568;}
-.deliverables{max-width:680px;margin:0 auto 24px;padding-left:20px;font-size:16px;line-height:1.9;color:#0A1F44;}
+.product-desc{max-width:680px;margin:14px auto 18px;font-size:16px;line-height:1.7;color:var(--ink-soft);}
+.deliverables{max-width:680px;margin:0 auto 24px;padding-left:20px;font-size:16px;line-height:1.9;color:var(--dark);}
 .deliverables li{margin:4px 0;}
 .product-figure{max-width:860px;margin:46px auto 6px;}
-.product-figure img{width:100%;height:auto;border-radius:12px;box-shadow:0 10px 30px rgba(10,31,68,.14);display:block;}
+.product-figure img{width:100%;height:auto;border-radius:12px;box-shadow:0 10px 30px color-mix(in srgb, var(--dark) 14%, transparent);display:block;}
 .product-divider{border:none;border-top:1px solid var(--rule);max-width:860px;margin:44px auto 0;}
 .evidence-recent a{text-decoration:none;}
 .evidence-recent a:hover{text-decoration:none;}
 .product-banner-click{max-width:860px;margin:32px auto 8px;cursor:pointer;transition:transform .2s ease, box-shadow .2s ease;}
-.product-banner-click img{width:100%;height:auto;border-radius:12px;box-shadow:0 10px 30px rgba(10,31,68,.14);display:block;}
+.product-banner-click img{width:100%;height:auto;border-radius:12px;box-shadow:0 10px 30px color-mix(in srgb, var(--dark) 14%, transparent);display:block;}
 .product-banner-click:hover{transform:translateY(-2px);}
-.product-banner-click:focus-visible{outline:3px solid #0A1F44;outline-offset:4px;}
-.hero-hint{text-align:center;font-size:14px;color:#4A5568;margin:4px auto 26px;}
+.product-banner-click:focus-visible{outline:3px solid var(--dark);outline-offset:4px;}
+.hero-hint{text-align:center;font-size:14px;color:var(--ink-soft);margin:4px auto 26px;}
 .poster-figure{max-width:420px;margin:24px auto;}
-.poster-figure img{width:100%;height:auto;border-radius:10px;box-shadow:0 8px 24px rgba(10,31,68,.12);display:block;}
-.product-sub{text-align:center;font-size:18px;color:#4A5568;margin:8px 0;}
-.product-oneliner{text-align:center;font-size:16px;color:#4A5568;margin:6px 0 14px;}
-.product-points{max-width:680px;margin:0 auto 20px;padding-left:22px;font-size:16px;line-height:1.8;color:#0A1F44;}
+.poster-figure img{width:100%;height:auto;border-radius:10px;box-shadow:0 8px 24px color-mix(in srgb, var(--dark) 12%, transparent);display:block;}
+.product-sub{text-align:center;font-size:18px;color:var(--ink-soft);margin:8px 0;}
+.product-oneliner{text-align:center;font-size:16px;color:var(--ink-soft);margin:6px 0 14px;}
+.product-points{max-width:680px;margin:0 auto 20px;padding-left:22px;font-size:16px;line-height:1.8;color:var(--dark);}
 .g18-block{margin-top:40px;}
 .g18-title{font-family:'Noto Serif SC',serif;font-size:22px;color:var(--ink);margin:0 0 18px;}
 
 .g18-subline{font-family:'Source Serif 4',serif;font-style:italic;color:var(--ink-soft);font-size:17px;margin-top:12px;max-width:980px;white-space:nowrap;}
 .g18-eco-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px;}
 .g18-eco-card{border:1px solid var(--rule);background:var(--paper);padding:22px;display:block;text-decoration:none;color:inherit;transition:border-color .2s,box-shadow .2s;}
-.g18-eco-card:hover{border-color:var(--seal);box-shadow:var(--shadow);}
+.g18-eco-card:hover{border-color:var(--seal);box-shadow:0 1px 3px color-mix(in srgb, var(--ink) 6%, transparent), 0 8px 24px color-mix(in srgb, var(--ink) 4%, transparent);}
 .g18-eco-flag{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--brass);letter-spacing:.5px;}
 .g18-eco-type{display:block;font-size:11px;color:var(--ink-faint);margin:6px 0 10px;}
 .g18-eco-card h4{font-family:'Noto Serif SC',serif;font-size:16px;line-height:1.5;}
@@ -83,63 +83,63 @@
 </section>
 <section class="g18-block">
   <h2 class="g18-title">第18届 · 和君商学院出海班</h2>
-  <p class="g18-subline" style="font-size:14.5px;color:var(--ink-soft,#5b6470);line-height:1.6;max-width:720px;">围绕企业全球化战略、海外市场探索与企业家成长，连接企业家资源与国际化实践。</p>
+  <p class="g18-subline" style="font-size:14.5px;color:var(--ink-soft);line-height:1.6;max-width:720px;">围绕企业全球化战略、海外市场探索与企业家成长，连接企业家资源与国际化实践。</p>
   <div class="g18-eco-grid reveal" id="eco-grid">
     <a class="g18-eco-card" data-fill="ECO-01" data-country="美国" data-type="国际留学生" href="./li-nifang/index.html">
       <span class="g18-eco-flag">🇺🇸🇲🇽 美国·墨西哥</span>
       <span class="g18-eco-type">和君商学院出海班</span>
       <h4>李妮芳</h4>
       <p class="g18-eco-sub">GTN Go Beyond Program</p>
-      <span class="g18-ext-link">查看详情 View &#8599;</span>
+      <span class="g18-ext-link">查看详情 View &color-mix(in srgb, var(--ink-soft) 60%, transparent);</span>
     </a>
     <a class="g18-eco-card" data-fill="ECO-02" data-country="荷兰" data-type="国际留学生" href="./yu-xidong/index.html">
       <span class="g18-eco-flag">🇳🇱 荷兰</span>
       <span class="g18-eco-type">和君商学院出海班</span>
       <h4>于溪东</h4>
       <p class="g18-eco-sub">GTN Go Beyond Program</p>
-      <span class="g18-ext-link">查看详情 View &#8599;</span>
+      <span class="g18-ext-link">查看详情 View &color-mix(in srgb, var(--ink-soft) 60%, transparent);</span>
     </a>
     <a class="g18-eco-card" data-fill="ECO-03" data-country="英国" data-type="国际留学生" href="./gao-jiahui/index.html">
       <span class="g18-eco-flag">🇬🇧 英国</span>
       <span class="g18-eco-type">和君商学院出海班</span>
       <h4>高佳晖</h4>
       <p class="g18-eco-sub">GTN Go Beyond Program</p>
-      <span class="g18-ext-link">查看详情 View &#8599;</span>
+      <span class="g18-ext-link">查看详情 View &color-mix(in srgb, var(--ink-soft) 60%, transparent);</span>
     </a>
     <a class="g18-eco-card" data-fill="ECO-04" data-country="英国" data-type="国际留学生" href="./liu-liming/index.html">
       <span class="g18-eco-flag">🇬🇧 英国</span>
       <span class="g18-eco-type">和君商学院出海班</span>
       <h4>刘栗铭</h4>
       <p class="g18-eco-sub">GTN Go Beyond Program</p>
-      <span class="g18-ext-link">查看详情 View &#8599;</span>
+      <span class="g18-ext-link">查看详情 View &color-mix(in srgb, var(--ink-soft) 60%, transparent);</span>
     </a>
     <a class="g18-eco-card" data-fill="ECO-05" data-country="德国" data-type="国际留学生" href="./zhang-ruoyi/index.html">
       <span class="g18-eco-flag">🇩🇪 德国</span>
       <span class="g18-eco-type">和君商学院出海班</span>
       <h4>张若一</h4>
       <p class="g18-eco-sub">GTN Go Beyond Program</p>
-      <span class="g18-ext-link">查看详情 View &#8599;</span>
+      <span class="g18-ext-link">查看详情 View &color-mix(in srgb, var(--ink-soft) 60%, transparent);</span>
     </a>
     <a class="g18-eco-card" data-fill="ECO-06" data-country="哈萨克斯坦" data-type="国际留学生" href="./zhang-liang/index.html">
       <span class="g18-eco-flag">🇰🇿 哈萨克斯坦</span>
       <span class="g18-eco-type">和君商学院出海班</span>
       <h4>张立昂</h4>
       <p class="g18-eco-sub">GTN Go Beyond Program</p>
-      <span class="g18-ext-link">查看详情 View &#8599;</span>
+      <span class="g18-ext-link">查看详情 View &color-mix(in srgb, var(--ink-soft) 60%, transparent);</span>
     </a>
     <a class="g18-eco-card" data-fill="ECO-07" data-country="美国" data-type="国际留学生" href="./qian-tianyi/index.html">
       <span class="g18-eco-flag">🇺🇸 美国</span>
       <span class="g18-eco-type">和君商学院出海班</span>
       <h4>钱天漪</h4>
       <p class="g18-eco-sub">GTN Go Beyond Program</p>
-      <span class="g18-ext-link">查看详情 View &#8599;</span>
+      <span class="g18-ext-link">查看详情 View &color-mix(in srgb, var(--ink-soft) 60%, transparent);</span>
     </a>
     <a class="g18-eco-card" data-fill="ECO-08" data-country="哈萨克斯坦" data-type="国际留学生" href="./wu-qunwei/index.html">
       <span class="g18-eco-flag">🇰🇿 哈萨克斯坦</span>
       <span class="g18-eco-type">和君商学院出海班</span>
       <h4>武群威</h4>
       <p class="g18-eco-sub">GTN Go Beyond Program</p>
-      <span class="g18-ext-link">查看详情 View &#8599;</span>
+      <span class="g18-ext-link">查看详情 View &color-mix(in srgb, var(--ink-soft) 60%, transparent);</span>
     </a>
   </div>
 </section>
@@ -151,14 +151,14 @@
       <span class="g18-eco-type">杭州运营中心</span>
       <h4>柯梦琪</h4>
       <p class="g18-eco-sub">GNT 杭州运营中心</p>
-      <span class="g18-ext-link">查看详情 View &#8599;</span>
+      <span class="g18-ext-link">查看详情 View &color-mix(in srgb, var(--ink-soft) 60%, transparent);</span>
     </a>
     <a class="g18-eco-card" data-fill="ECO-19" data-country="日本" data-type="运营中心" href="../../../members/nashiro-yuma/index.html">
       <span class="g18-eco-flag">🇯🇵 日本·东京</span>
       <span class="g18-eco-type">日本运营中心</span>
       <h4>名城悠真</h4>
       <p class="g18-eco-sub">GTN 日本运营中心</p>
-      <span class="g18-ext-link">查看详情 View &#8599;</span>
+      <span class="g18-ext-link">查看详情 View &color-mix(in srgb, var(--ink-soft) 60%, transparent);</span>
     </a>
   </div>
 </section>

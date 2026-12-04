@@ -57,10 +57,10 @@
     width: 80px;
     height: 80px;
     border-radius: 50%;
-    border: 2px solid var(--brass, #8A6D3B);
+    border: 2px solid var(--brass);
     overflow: hidden;
-    background: var(--paper-alt, #F7F6F3);
-    box-shadow: 0 2px 12px rgba(30,37,48,.12);
+    background: var(--paper-alt);
+    box-shadow: 0 2px 12px color-mix(in srgb, var(--ink) 12%, transparent);
   }
   .identity-row .avatar-circle img {
     width: 100%;
@@ -82,19 +82,19 @@
     font-family: 'Noto Serif SC', serif;
     font-size: 24px;
     font-weight: 600;
-    color: var(--ink, #1E2530);
+    color: var(--ink);
   }
   .identity-row .name-line .flag-icon {
     width: 22px;
     height: 15px;
     border-radius: 2px;
     flex-shrink: 0;
-    box-shadow: 0 1px 3px rgba(30,37,48,.18);
+    box-shadow: 0 1px 3px color-mix(in srgb, var(--ink) 18%, transparent);
     object-fit: cover;
   }
   .identity-row .meta-line {
     font-size: 13px;
-    color: var(--ink-soft, #5b6470);
+    color: var(--ink-soft);
     line-height: 1.6;
   }
   .identity-row .cta-col {
@@ -106,8 +106,8 @@
     font-family: 'Noto Serif SC', serif;
     font-size: 14px;
     font-weight: 600;
-    color: var(--paper, #fff);
-    background: var(--brass, #8A6D3B);
+    color: var(--paper);
+    background: var(--brass);
     border-radius: 4px;
     text-decoration: none;
     letter-spacing: 1px;
@@ -124,18 +124,18 @@
     padding: 18px 0;
   }
   .block-sec + .block-sec {
-    border-top: 0.5px solid rgba(138,109,59,.15);
+    border-top: 0.5px solid color-mix(in srgb, var(--seal) 15%, transparent);
   }
   .block-label {
     font-size: 11px;
     font-weight: 600;
     letter-spacing: 2px;
     text-transform: uppercase;
-    color: var(--brass, #8A6D3B);
+    color: var(--brass);
     margin-bottom: 8px;
   }
   .block-body {
-    color: var(--ink-soft, #5b6470);
+    color: var(--ink-soft);
     line-height: 1.9;
     font-size: 14px;
   }
@@ -147,22 +147,22 @@
     justify-content: space-between;
     padding: 10px 0;
     text-decoration: none;
-    color: var(--ink, #1E2530);
+    color: var(--ink);
     transition: background .15s;
     border-radius: 4px;
     padding-left: 4px;
     padding-right: 4px;
   }
   .qa-row + .qa-row {
-    border-top: 0.5px solid rgba(138,109,59,.1);
+    border-top: 0.5px solid color-mix(in srgb, var(--seal) 10%, transparent);
   }
   .qa-row:hover {
-    background: rgba(255,255,255,.03);
+    background: color-mix(in srgb, var(--paper) 3%, transparent);
   }
   .qa-arrow {
     flex-shrink: 0;
     margin-left: 12px;
-    color: var(--brass, #8A6D3B);
+    color: var(--brass);
     font-size: 14px;
   }
 
@@ -176,7 +176,7 @@
     font-size: 13px;
   }
   .footer-links a {
-    color: var(--brass, #8A6D3B);
+    color: var(--brass);
     text-decoration: none;
     letter-spacing: .5px;
     transition: opacity .2s;
@@ -196,16 +196,16 @@
     font-size: 13px;
     font-weight: 600;
     letter-spacing: .5px;
-    color: var(--brass, #8A6D3B);
-    background: rgba(138,109,59,.07);
-    border: 1px solid rgba(138,109,59,.25);
+    color: var(--brass);
+    background: color-mix(in srgb, var(--seal) 7%, transparent);
+    border: 1px solid color-mix(in srgb, var(--seal) 25%, transparent);
     border-radius: 999px;
     text-decoration: none;
     transition: background .2s, border-color .2s;
   }
   .pill:hover {
-    background: rgba(138,109,59,.14);
-    border-color: rgba(138,109,59,.45);
+    background: color-mix(in srgb, var(--seal) 14%, transparent);
+    border-color: color-mix(in srgb, var(--seal) 45%, transparent);
   }
 
   /* ── 响应式 ── */
@@ -349,7 +349,7 @@
 
     <!-- CTA -->
     <div style="margin:32px 0 28px; text-align:center;">
-      <a href="../../programs/project/index.html" style="display:inline-block;padding:12px 36px;font-family:'Noto Serif SC',serif;font-size:15px;font-weight:600;color:var(--paper,#fff);background:var(--brass,#8A6D3B);border-radius:4px;text-decoration:none;letter-spacing:2px;transition:opacity .2s;" onmouseover="this.style.opacity='0.85'" onmouseout="this.style.opacity='1'">联系运营中心 → CONTACT THIS HUB</a>
+      <a href="../../programs/project/index.html" style="display:inline-block;padding:12px 36px;font-family:'Noto Serif SC',serif;font-size:15px;font-weight:600;color:var(--paper);background:var(--brass);border-radius:4px;text-decoration:none;letter-spacing:2px;transition:opacity .2s;" onmouseover="this.style.opacity='0.85'" onmouseout="this.style.opacity='1'">联系运营中心 → CONTACT THIS HUB</a>
     </div>
 
     <!-- 底部双链接 -->

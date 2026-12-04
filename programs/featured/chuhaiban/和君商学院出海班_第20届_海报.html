@@ -13,7 +13,7 @@
     }
 
     body {
-      background: #e8e4de;
+      background: var(--paper-alt);
       display: flex;
       justify-content: center;
       align-items: center;
@@ -26,10 +26,10 @@
     .poster {
       width: 1080px;
       height: 1440px;
-      background: #F8F5F0;
+      background: var(--paper);
       position: relative;
       overflow: hidden;
-      box-shadow: 0 12px 40px rgba(10, 31, 68, 0.12);
+      box-shadow: 0 12px 40px color-mix(in srgb, var(--dark) 12%, transparent);
       display: flex;
       flex-direction: column;
       padding: 64px 72px 48px;
@@ -39,7 +39,7 @@
     .brand-bar {
       font-size: 22px;
       font-weight: 500;
-      color: #0A1F44;
+      color: var(--dark);
       letter-spacing: 0.5px;
       margin-bottom: 48px;
     }
@@ -63,24 +63,24 @@
     }
 
     /* 从浅蓝到暖金的渐变 */
-    .months .dot:nth-child(1)  { background: #A8C5D4; }
-    .months .dot:nth-child(2)  { background: #AFC8C8; }
-    .months .dot:nth-child(3)  { background: #B6CBC0; }
-    .months .dot:nth-child(4)  { background: #BECEB5; }
-    .months .dot:nth-child(5)  { background: #C5D1AA; }
-    .months .dot:nth-child(6)  { background: #CCD4A0; }
-    .months .dot:nth-child(7)  { background: #D3D796; }
-    .months .dot:nth-child(8)  { background: #D9D08C; }
-    .months .dot:nth-child(9)  { background: #DFC982; }
-    .months .dot:nth-child(10) { background: #E5C278; }
-    .months .dot:nth-child(11) { background: #EBBC6E; }
-    .months .dot:nth-child(12) { background: #C9A227; }
+    .months .dot:nth-child(1)  { background: var(--dark); }
+    .months .dot:nth-child(2)  { background: var(--ink-faint); }
+    .months .dot:nth-child(3)  { background: var(--ink-faint); }
+    .months .dot:nth-child(4)  { background: var(--ink-faint); }
+    .months .dot:nth-child(5)  { background: var(--paper-alt); }
+    .months .dot:nth-child(6)  { background: var(--paper-alt); }
+    .months .dot:nth-child(7)  { background: var(--paper-alt); }
+    .months .dot:nth-child(8)  { background: var(--seal); }
+    .months .dot:nth-child(9)  { background: var(--seal); }
+    .months .dot:nth-child(10) { background: var(--seal); }
+    .months .dot:nth-child(11) { background: var(--seal); }
+    .months .dot:nth-child(12) { background: var(--seal); }
 
     /* 主标题 */
     .main-title {
       font-size: 64px;
       font-weight: 700;
-      color: #0A1F44;
+      color: var(--dark);
       line-height: 1.15;
       letter-spacing: 2px;
       margin-bottom: 16px;
@@ -90,7 +90,7 @@
     /* 副标题 */
     .subtitle {
       font-size: 26px;
-      color: #4A5568;
+      color: var(--ink-soft);
       font-weight: 500;
       margin-bottom: 20px;
       letter-spacing: 0.5px;
@@ -99,7 +99,7 @@
     /* 一句话价值 */
     .value-line {
       font-size: 28px;
-      color: #0A1F44;
+      color: var(--dark);
       font-weight: 500;
       margin-bottom: 56px;
       letter-spacing: 0.5px;
@@ -116,7 +116,7 @@
       align-items: flex-start;
       margin-bottom: 24px;
       font-size: 26px;
-      color: #0A1F44;
+      color: var(--dark);
       line-height: 1.45;
       max-width: 780px;
     }
@@ -124,7 +124,7 @@
     .points li .dot {
       width: 14px;
       height: 14px;
-      background: #C9A227;
+      background: var(--seal);
       margin-right: 16px;
       margin-top: 10px;
       flex-shrink: 0;
@@ -133,7 +133,7 @@
     /* 分隔线 */
     .divider {
       height: 1px;
-      background: #0A1F44;
+      background: var(--dark);
       opacity: 0.2;
       margin-bottom: 36px;
     }
@@ -142,7 +142,7 @@
     .price-row {
       font-size: 28px;
       font-weight: 600;
-      color: #0A1F44;
+      color: var(--dark);
       letter-spacing: 0.5px;
       margin-bottom: 28px;
     }
@@ -150,14 +150,14 @@
     /* 行动区 */
     .cta {
       font-size: 26px;
-      color: #0A1F44;
+      color: var(--dark);
       margin-bottom: 20px;
     }
 
     /* 创始人注记 */
     .founder-note {
       font-size: 18px;
-      color: #6B7280;
+      color: var(--ink-soft);
       margin-bottom: 40px;
     }
 
@@ -170,7 +170,7 @@
       right: 72px;
       bottom: 36px;
       font-size: 16px;
-      color: #6B7280;
+      color: var(--ink-soft);
       letter-spacing: 0.3px;
     }
 

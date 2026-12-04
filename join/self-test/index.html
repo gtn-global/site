@@ -32,14 +32,14 @@
 .st-opt input{margin-top:4px;accent-color:var(--seal);}
 .st-opt.checked{background:var(--seal-soft);border-color:var(--seal);}
 .st-actions{margin-top:30px;display:flex;gap:14px;flex-wrap:wrap;align-items:center;}
-.st-result{margin-top:36px;border:1px solid var(--gold-line);background:var(--gold-bg);padding:32px;}
+.st-result{margin-top:36px;border:1px solid var(--seal);background:var(--seal-soft);padding:32px;}
 .st-result h3{font-family:'Noto Serif SC',serif;font-size:22px;margin-bottom:6px;}
 .st-score{font-family:'IBM Plex Mono',monospace;font-size:46px;font-weight:600;color:var(--brass);margin:10px 0 4px;}
 .st-score small{font-size:16px;color:var(--ink-soft);}
 .st-chart{display:flex;justify-content:center;margin:24px 0;}
 .st-chart canvas{max-width:100%;height:auto;}
 .st-dim-list{list-style:none;padding:0;margin:18px 0 0;}
-.st-dim-list li{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid rgba(201,162,39,.3);font-size:14px;}
+.st-dim-list li{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid color-mix(in srgb, var(--seal) 30%, transparent);font-size:14px;}
 .st-dim-list .v{font-family:'IBM Plex Mono',monospace;color:var(--brass);font-weight:600;}
 .st-advice{margin-top:20px;font-size:14.5px;line-height:1.8;color:var(--ink);}
 .st-hidden{display:none;}
@@ -67,23 +67,23 @@
   .st-opt input{width:auto;max-width:none;flex:0 0 auto;box-sizing:content-box;padding:0;margin:0;border:0;background:none;}
   .st-opt span{flex:1 1 auto;min-width:0;text-align:left;}
 }
-.st-next{margin-top:18px;border-top:1px solid var(--gold-line);padding-top:16px;}
-.st-next-card{background:#fafafa;border:1px solid #eee;border-radius:12px;padding:16px 18px;}
+.st-next{margin-top:18px;border-top:1px solid var(--seal);padding-top:16px;}
+.st-next-card{background:var(--paper);border:1px solid var(--paper-alt);border-radius:12px;padding:16px 18px;}
 .st-next-title{font-size:18px;margin:0 0 8px;color:var(--ink);}
-.st-next-body{margin:0 0 14px;color:#444;line-height:1.65;font-size:15px;}
+.st-next-body{margin:0 0 14px;color:var(--ink-soft);line-height:1.65;font-size:15px;}
 .st-next-acts{display:flex;gap:10px;flex-wrap:wrap;}
-.st-restart .btn-outline,.st-next-acts .btn-seal,.st-next-acts .btn-ghost{background:#8A6D3B!important;border-color:#8A6D3B!important;color:#fff!important;}
-.st-restart .btn-outline:hover,.st-next-acts .btn-seal:hover,.st-next-acts .btn-ghost:hover{background:#C9A227!important;border-color:#C9A227!important;}
-.intent-modal{position:fixed;inset:0;background:rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center;z-index:9999;padding:20px;}
-.intent-box{background:#fff;border-radius:12px;padding:24px 26px;max-width:380px;width:100%;position:relative;}
+.st-restart .btn-outline,.st-next-acts .btn-seal,.st-next-acts .btn-ghost{background:var(--seal)!important;border-color:var(--seal)!important;color:var(--dark)!important;}
+.st-restart .btn-outline:hover,.st-next-acts .btn-seal:hover,.st-next-acts .btn-ghost:hover{background:var(--seal)!important;border-color:var(--seal)!important;}
+.intent-modal{position:fixed;inset:0;background:color-mix(in srgb, var(--dark) 50%, transparent);display:flex;align-items:center;justify-content:center;z-index:9999;padding:20px;}
+.intent-box{background:var(--paper);border-radius:12px;padding:24px 26px;max-width:380px;width:100%;position:relative;}
 .intent-box h3{margin:0 0 4px;font-size:20px;}
-.intent-sub{margin:0 0 16px;color:#666;font-size:14px;}
-.intent-error{color:#c0392b;font-size:13px;margin:8px 0 0;}
+.intent-sub{margin:0 0 16px;color:var(--ink-soft);font-size:14px;}
+.intent-error{color:var(--ink-faint);font-size:13px;margin:8px 0 0;}
 .intent-form{display:flex;flex-direction:column;gap:10px;}
-.intent-form input{padding:10px 12px;border:1px solid #ddd;border-radius:8px;font-size:14px;}
-.intent-close{position:absolute;top:10px;right:14px;border:none;background:none;font-size:22px;cursor:pointer;color:#999;}
-.intent-consent{display:flex;align-items:center;gap:6px;font-size:13px;color:#555;margin:2px 0;}
-.intent-consent a{color:#b08d2b;}
+.intent-form input{padding:10px 12px;border:1px solid var(--rule);border-radius:8px;font-size:14px;}
+.intent-close{position:absolute;top:10px;right:14px;border:none;background:none;font-size:22px;cursor:pointer;color:var(--ink-faint);}
+.intent-consent{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--ink-soft);margin:2px 0;}
+.intent-consent a{color:var(--brass);}
 </style>
   <link rel="canonical" href="https://gatewaytonew.com/join/self-test/">
   <meta property="og:type" content="website">
@@ -278,15 +278,15 @@
         if(i===0) ctx.moveTo(x,y); else ctx.lineTo(x,y);
       }
       ctx.closePath();
-      ctx.strokeStyle='rgba(201,162,39,0.25)'; ctx.stroke();
+      ctx.strokeStyle='color-mix(in srgb, var(--seal) 25%, transparent)'; ctx.stroke();
     }
-    ctx.fillStyle='#4A5464'; ctx.font='12px "IBM Plex Mono", monospace';
+    ctx.fillStyle='var(--ink-soft)'; ctx.font='12px "IBM Plex Mono", monospace';
     ctx.textAlign='center'; ctx.textBaseline='middle';
     for(var j=0;j<N;j++){
       var a=-Math.PI/2 + j*2*Math.PI/N;
       var lx=cx+Math.cos(a)*(R+28), ly=cy+Math.sin(a)*(R+28);
       ctx.beginPath(); ctx.moveTo(cx,cy); ctx.lineTo(cx+Math.cos(a)*R, cy+Math.sin(a)*R);
-      ctx.strokeStyle='rgba(201,162,39,0.25)'; ctx.stroke();
+      ctx.strokeStyle='color-mix(in srgb, var(--seal) 25%, transparent)'; ctx.stroke();
       ctx.fillText(out[j].name, lx, ly);
     }
     ctx.beginPath();
@@ -297,13 +297,13 @@
       if(k===0) ctx.moveTo(px,py); else ctx.lineTo(px,py);
     }
     ctx.closePath();
-    ctx.fillStyle='rgba(201,162,39,0.18)';
-    ctx.strokeStyle='#C9A227'; ctx.lineWidth=2; ctx.fill(); ctx.stroke();
+    ctx.fillStyle='color-mix(in srgb, var(--seal) 18%, transparent)';
+    ctx.strokeStyle='var(--seal)'; ctx.lineWidth=2; ctx.fill(); ctx.stroke();
     for(var m=0;m<N;m++){
       var ang3=-Math.PI/2 + m*2*Math.PI/N;
       var rrr=R*out[m].pct/100;
       var vx=cx+Math.cos(ang3)*rrr, vy=cy+Math.sin(ang3)*rrr;
-      ctx.beginPath(); ctx.arc(vx,vy,3,0,2*Math.PI); ctx.fillStyle='#C9A227'; ctx.fill();
+      ctx.beginPath(); ctx.arc(vx,vy,3,0,2*Math.PI); ctx.fillStyle='var(--seal)'; ctx.fill();
     }
   }
 

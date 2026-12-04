@@ -55,10 +55,10 @@
     .report-org{padding:16px 0;border-top:1px solid var(--rule);}
     .report-org h3{font-size:16px;margin:0 0 6px;color:var(--ink);}
     .report-org p{font-size:14px;line-height:1.65;color:var(--ink-soft);margin:0;}
-    .report-paywall{margin:30px 0;padding:26px;border:1px dashed var(--seal);border-radius:12px;background:rgba(0,150,136,.04);text-align:center;}
+    .report-paywall{margin:30px 0;padding:26px;border:1px dashed var(--seal);border-radius:12px;background:color-mix(in srgb, var(--paper-alt) 4%, transparent);text-align:center;}
     .report-paywall h3{font-size:18px;margin:0 0 8px;color:var(--ink);}
     .report-paywall p{font-size:14px;color:var(--ink-soft);margin:0 0 16px;}
-    .report-cta{display:inline-block;padding:13px 28px;background:var(--seal);color:#fff;font-weight:700;font-size:15px;border-radius:10px;text-decoration:none;border:0;cursor:pointer;font-family:inherit;}
+    .report-cta{display:inline-block;padding:13px 28px;background:var(--seal);color:var(--dark);font-weight:700;font-size:15px;border-radius:10px;text-decoration:none;border:0;cursor:pointer;font-family:inherit;}
     .report-paywall .report-note{font-size:12px;color:var(--ink-faint);margin-top:12px;}
     .report-foot{margin-top:36px;padding-top:18px;border-top:1px solid var(--rule);font-size:13px;color:var(--ink-faint);}
     .report-foot a{color:var(--brass);text-decoration:none;}
@@ -70,7 +70,7 @@
     a.re-row:hover .re-name{color:var(--brass);}
     .report-back{margin-top:26px;text-align:center;}
     .report-back a{display:inline-block;padding:11px 26px;border:1px solid var(--seal);border-radius:10px;color:var(--brass);font-size:14px;font-weight:700;text-decoration:none;}
-    .report-back a:hover{background:var(--seal);color:#fff;}
+    .report-back a:hover{background:var(--seal);color:var(--dark);}
     .placeholder{color:var(--ink-faint);font-style:italic;}
     .report-about{margin-top:34px;padding-top:18px;border-top:2px solid var(--seal);}
     .report-about h3{font-size:17px;margin:0 0 10px;color:var(--ink);}
@@ -78,14 +78,14 @@
     /* 登记意向弹窗（从 reports/index.html 原样搬入，相对路径 ../ 改为 ../../../） */
     .intent-modal[hidden]{display:none;}
     .intent-modal{position:fixed;inset:0;z-index:90;display:flex;align-items:center;justify-content:center;padding:16px;}
-    .intent-backdrop{position:absolute;inset:0;background:rgba(8,20,32,.5);}
-    .intent-box{position:relative;width:min(440px,92vw);background:var(--paper);border:1px solid var(--rule);border-radius:14px;padding:22px;box-shadow:0 20px 60px rgba(0,0,0,.25);}
+    .intent-backdrop{position:absolute;inset:0;background:color-mix(in srgb, var(--dark) 50%, transparent);}
+    .intent-box{position:relative;width:min(440px,92vw);background:var(--paper);border:1px solid var(--rule);border-radius:14px;padding:22px;box-shadow:0 20px 60px color-mix(in srgb, var(--dark) 25%, transparent);}
     .intent-x{position:absolute;top:12px;right:14px;border:0;background:none;font-size:18px;color:var(--ink-soft);cursor:pointer;}
     .intent-title{font-size:18px;margin:0 0 4px;color:var(--ink);}
     .intent-sub{font-size:13px;color:var(--ink-soft);margin:0 0 14px;}
     .intent-form .field{margin-bottom:10px;}
     .intent-form .field label{display:block;font-size:13px;color:var(--ink-soft);margin-bottom:5px;}
-    .intent-form .field input[type=text]{width:100%;padding:10px 12px;border:1px solid var(--rule);border-radius:8px;background:#fff;color:var(--ink);font-size:14px;box-sizing:border-box;}
+    .intent-form .field input[type=text]{width:100%;padding:10px 12px;border:1px solid var(--rule);border-radius:8px;background:var(--paper);color:var(--ink);font-size:14px;box-sizing:border-box;}
     .intent-form .consent{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--ink-soft);}
   </style>
 </head>
