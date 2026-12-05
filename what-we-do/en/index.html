@@ -25,6 +25,7 @@
   --sans:Inter,"Helvetica Neue",Arial,sans-serif;
   --shadow:0 26px 80px rgba(11,31,29,.14);
   --ease:cubic-bezier(.2,.7,.2,1);
+  --section-pad:40px;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:90px}
@@ -114,7 +115,7 @@ button{font:inherit}
 .signal-item:after{content:"✳";font-size:13px;color:#8f7449}
 @keyframes marquee{to{transform:translateX(-50%)}}
 /* Sections */
-.section{padding:118px 0;position:relative}
+.section{padding:var(--section-pad) 0;position:relative}
 .section-paper{background:var(--paper)}
 .section-white{background:var(--white)}
 .section-dark{background:var(--deep);color:var(--white)}
@@ -246,7 +247,7 @@ button{font:inherit}
 .resource-card span{display:block;color:var(--muted);font-size:10px;line-height:1.7}
 .resource-card b{align-self:flex-end;font-size:17px;font-weight:400;color:var(--jade)}
 /* Collaboration */
-.collaboration{background:var(--deep);color:var(--white);position:relative;overflow:hidden;padding:105px 0}
+.collaboration{background:var(--deep);color:var(--white);position:relative;overflow:hidden;padding:var(--section-pad) 0}
 .collaboration:after{content:"GTN";position:absolute;font:italic 340px/1 var(--serif);right:-22px;bottom:-130px;color:rgba(255,255,255,.035);pointer-events:none}
 .collab-inner{display:grid;grid-template-columns:1fr .72fr;gap:70px;align-items:end;position:relative;z-index:1}
 .collab-inner h2{font:400 clamp(43px,5.6vw,72px)/1.02 var(--serif);letter-spacing:-.05em;margin:20px 0 24px;max-width:760px}
@@ -283,6 +284,12 @@ button{font:inherit}
 }
 @media(max-width:420px){.hero h1{font-size:55px}.hero-art{height:315px}.map-card{width:132px}.map-card small{font-size:8px}.map-label.sg{left:43%;top:63%}.map-label.cn{left:65%}.map-label.asean{left:68%}.industry-grid{grid-template-columns:1fr}.industry-card,.industry-card+.industry-card,.industry-card:nth-child(3){border-left:0;padding:20px 0;min-height:210px}.industry-card+.industry-card{border-top:1px solid var(--line-light)}.industry-icon{margin:15px 0}.delivery-rail{grid-template-columns:1fr}.delivery-step,.delivery-step+.delivery-step,.delivery-step:nth-child(3),.delivery-step:nth-child(4),.delivery-step:nth-child(5),.delivery-step:nth-child(6){min-height:0;padding:10px 0 25px 29px;border-left:1px solid var(--line)}.delivery-dot,.delivery-step+.delivery-step .delivery-dot,.delivery-step:nth-child(3) .delivery-dot,.delivery-step:nth-child(4) .delivery-dot,.delivery-step:nth-child(5) .delivery-dot,.delivery-step:nth-child(6) .delivery-dot{left:-6px;top:13px}.delivery-num{margin-bottom:12px}.resource-grid{grid-template-columns:1fr}.network-routes{grid-template-columns:repeat(2,1fr);row-gap:17px}.network-feature{min-height:480px}.network-capabilities{grid-template-columns:1fr}.capability,.capability:nth-child(odd),.capability:nth-last-child(-n+2){border-right:0;border-bottom:1px solid var(--line);min-height:165px}.capability:last-child{border-bottom:0}.record-item{grid-template-columns:1fr;gap:8px}.collab-inner h2{font-size:43px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+/* === Unified section spacing === */
+.section,
+.collaboration{
+  padding-top:var(--section-pad);
+  padding-bottom:var(--section-pad);
+}
 </style>
 </head>
 <body>

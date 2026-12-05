@@ -981,7 +981,7 @@
 
 </div></section>
 
-<section class="hm-section" id="network"><div class="hm-wrap">
+<section id="network"><div class="hm-wrap">
   <div class="hm-eyebrow">全球网络 / GLOBAL NETWORK</div>
 
 <section class="hm-section" id="members"><div class="hm-wrap">
@@ -1388,6 +1388,7 @@ var jf=document.getElementById('hmJoinForm');if(jf){jf.addEventListener('submit'
   --brass:#c3a16b;--gold-light:#e2c99a;--paper:#f3f1e9;--paper-alt:#e9e6dc;
   --cream:#fffef9;--cream-soft:rgba(255,254,249,.72);--ink-soft:#66756d;--ink-faint:#89938c;
   --rule:rgba(19,43,41,.14);--gtn-ease:cubic-bezier(.2,.7,.2,1);
+  --section-pad:40px;
 }
 html{scroll-behavior:smooth;scroll-padding-top:92px;background:var(--paper)}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:'Noto Sans SC','Microsoft YaHei',Arial,sans-serif;font-size:15px;line-height:1.75;-webkit-font-smoothing:antialiased;overflow-x:hidden}
@@ -1495,7 +1496,7 @@ body a{-webkit-tap-highlight-color:transparent}
 .gtn-home-text-link span{font-size:16px;font-weight:400;transition:transform .2s}
 .gtn-home-text-link:hover span{transform:translate(3px,-3px)}
 /* Shared section system */
-.hm-section{padding:108px 0;border-top:1px solid var(--rule);position:relative}
+.hm-section{padding:var(--section-pad) 0;border-top:1px solid var(--rule);position:relative}
 .hm-wrap{width:min(1320px,calc(100% - 88px));max-width:none;margin:0 auto;padding:0!important}
 .hm-eyebrow{display:flex;align-items:center;gap:10px;color:var(--brass);font:800 9px/1.5 'IBM Plex Mono',monospace;letter-spacing:.16em;text-transform:uppercase;margin:0 0 17px}
 .hm-eyebrow:before{content:"";width:24px;height:1px;background:currentColor;flex:0 0 auto}
@@ -1547,14 +1548,14 @@ body a{-webkit-tap-highlight-color:transparent}
 /* Network and member carousel */
 #members .network-summary{margin:8px 0 0;text-align:center;color:var(--cream);font:15px/1.6 'Noto Serif SC','Songti SC',serif;}
 /* Journey / annual archive */
-#gallery{background:var(--paper);padding:112px 0 120px;border:0;color:var(--ink)}
+#gallery{background:var(--paper);padding:80px 0 56px;border:0;color:var(--ink)}
 #gallery .hm-wrap{width:min(1320px,calc(100% - 88px))}
 #gallery .gb-statement{display:grid;grid-template-columns:.9fr 1.1fr;gap:58px;align-items:end;margin:0 0 55px}
 #gallery .gb-heading .hm-eyebrow{color:var(--seal)}
 #gallery .gb-heading h2{font:600 clamp(34px,4.4vw,58px)/1.2 'Noto Serif SC','Songti SC',serif;color:var(--ink);letter-spacing:-.04em;margin:0}
 #gallery .gb-heading h2 span:last-child{color:var(--seal);text-align:right}
 #gallery .gb-lede{border-left:2px solid var(--brass);padding-left:19px;color:var(--ink-soft);font-size:14px;line-height:1.95;margin:0}
-#gallery .gb-year-stage{margin-bottom:40px}
+#gallery .gb-year-stage{margin-bottom:24px}
 #gallery .hm-gallery-bento{gap:10px}
 #gallery .gb-card{border-radius:0;background:var(--dark)}
 #gallery .gb-card:after{box-shadow:inset 0 0 0 1px rgba(255,254,249,.09)}
@@ -1575,7 +1576,7 @@ body a{-webkit-tap-highlight-color:transparent}
 #gallery .gb-year-btn em{color:var(--ink-faint)}
 #gallery .gb-year-btn.is-active em{color:var(--seal)}
 /* What we do / network capabilities */
-#feature{background:var(--white);padding:112px 0 110px;border:0}
+#feature{background:var(--white);padding:56px 0 80px;border:0}
 #feature .hm-wrap{width:min(1320px,calc(100% - 88px))}
 #feature .hm-eyebrow{color:var(--seal)}
 #feature .hm-h2{max-width:940px;color:var(--ink);font-size:clamp(36px,4.6vw,60px)}
@@ -1614,7 +1615,7 @@ body a{-webkit-tap-highlight-color:transparent}
 #feature .hm-ops-grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;margin-top:25px}
 #feature .hm-ops-grid .hm-adv{padding:14px 8px}
 /* Insights */
-#insights{background:var(--paper);padding:112px 0 120px;border:0}
+#insights{background:var(--paper);padding:80px 0;border:0}
 #insights .hm-wrap{width:min(1320px,calc(100% - 88px))}
 #insights .hm-eyebrow{color:var(--seal)}
 #insights .hm-h2{max-width:900px;font-size:clamp(36px,4.6vw,60px)}
@@ -1623,7 +1624,7 @@ body a{-webkit-tap-highlight-color:transparent}
 #insights .btn-gold{background:var(--dark);color:var(--gold-light);border-radius:0;padding:12px 17px;font-size:11px;font-weight:700}
 #insights .btn-gold:hover{background:var(--dark-2)}
 /* Join / conversion close */
-#join{background:var(--dark);padding:105px 0 110px;border:0;color:var(--cream)}
+#join{background:var(--dark);padding:80px 0;border:0;color:var(--cream)}
 #join .hm-wrap{width:min(1320px,calc(100% - 88px))}
 #join .join-grid{grid-template-columns:1fr .9fr;gap:75px;align-items:center}
 #join .join-main .hm-eyebrow{color:var(--gold-light)}
@@ -1774,6 +1775,24 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
   html{scroll-behavior:auto}
   .gtn-home-signal-track,.mq-track{animation:none!important}
   *,*::before,*::after{transition-duration:.01ms!important}
+}
+/* === Unified section spacing：所有大区块间距只由 --section-pad 控制 === */
+#connected,
+#gallery,
+#feature,
+#insights,
+#join,
+#members{
+  padding-top:var(--section-pad);
+  padding-bottom:var(--section-pad);
+}
+#gallery .gb-year-stage{margin-bottom:0}
+#gallery .gb-year-nav{
+  position:relative;
+  left:auto;
+  bottom:auto;
+  transform:none;
+  margin:16px auto 0;
 }
 </style>
 
