@@ -689,52 +689,83 @@
     <a href="index.html" class="wordmark"><img src="assets/img/logo-primary.svg" alt="海鑫汇" class="logo-wordmark" fetchpriority="high"><span class="wm-text"><span class="sub">GATEWAY TO NEW</span><span class="slogan">全球华语企业家俱乐部</span></span></a>
     <div class="lang-switch inline" aria-label="Language"><b class="lang-current" aria-current="true">CN</b><span class="lang-sep">|</span><a class="lang-link" href="en/index.html" hreflang="en" lang="en">EN</a></div>
     <button type="button" class="nav-toggle" aria-label="打开导航菜单" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span></button>
-    <nav class="nav-links" id="primary-nav">
-      <div class="nav-item"><span class="nav-row"><a href="#about" class="nav-top">关于海鑫汇</a><button type="button" class="nav-caret" aria-expanded="false" aria-label="展开「关于海鑫汇」子菜单">▾</button></span>
-        <div class="nav-drop">
-          <span class="drop-group">关于海鑫汇</span>
-          <a href="#about">我们是谁</a>
-          <a href="#connected">活动与合作记录</a>
-          <a href="#gallery">发展历程</a>
-        </div>
-      </div>
-      <div class="nav-item"><span class="nav-row"><a href="#network" class="nav-top">全球网络</a><button type="button" class="nav-caret" aria-expanded="false" aria-label="展开「全球网络」子菜单">▾</button></span>
-        <div class="nav-drop">
-          <span class="drop-group">全球网络</span>
-          <a href="#network">全球网络总览</a>
-          <a href="#feature">产业顾问</a>
-          <a href="#feature">区域运营伙伴</a>
-          <a href="strategic-partners/index.html">机构与区域伙伴</a>
-        </div>
-      </div>
-      <div class="nav-item"><span class="nav-row"><a href="members/index.html" class="nav-top">国际会员</a></span></div>
-      <div class="nav-item"><span class="nav-row"><a href="#feature" class="nav-top">我们做什么</a><button type="button" class="nav-caret" aria-expanded="false" aria-label="展开「我们做什么」子菜单">▾</button></span>
-        <div class="nav-drop">
-          <span class="drop-group">我们做什么</span>
-          <a href="#feature">业务方向与项目总览</a>
-          <a href="what-we-do/index.html#structured">结构化项目</a>
-          <a href="what-we-do/index.html#engagement">产业与商务交流</a>
-          <a href="programs/global-trip/index.html">海鑫汇全球行</a>
-          <a href="programs/ceo-tour/index.html">全球 CEO 中国行</a>
-          <a href="programs/online-connect/index.html">出海连线</a>
-          <a href="programs/GTN%20Research/index.html">产业闭门研讨</a>
-          <a href="calendar.html">近期日程</a>
-          <a href="courses/index.html">出海增长陪伴</a>
-          <a href="programs/featured/chuhaiban/index.html">和君商学院出海班</a>
-          <a href="programs/project/index.html">出海项目沟通</a>
-          <a href="what-we-do/index.html">了解具体业务与项目 →</a>
-        </div>
-      </div>
-      <div class="nav-item nav-more"><span class="nav-row"><span class="nav-top">研究与市场洞察</span><button type="button" class="nav-caret" aria-expanded="false" aria-label="展开「研究与市场洞察」子菜单">▾</button></span>
-        <div class="nav-drop">
-          <span class="drop-group">研究与市场洞察</span>
-          <a href="#insights">产业研究报告</a>
-          <a href="research/reports/index.html">全部研究报告</a>
-          <a href="research/markets/index.html">国别市场洞察</a>
-        </div>
-      </div>
-      <a class="nav-cta" href="#join">申请加入</a>
-    </nav>
+    <!-- NAV-SYNC:START -->
+<style>
+/* Shared GTN navigation — generated into every nav-bearing page by tools/sync-nav.mjs */
+.nav-links{display:flex!important;align-items:center;gap:clamp(12px,1.45vw,23px);margin-left:16px!important;color:rgba(255,255,255,.77)!important;font-size:12px!important}
+.nav-item{position:relative}
+.nav-row{display:flex;align-items:center;gap:4px}
+.nav-top,.nav-links>a{color:rgba(255,254,249,.78)!important;font-size:11px!important;white-space:nowrap;text-decoration:none!important;transition:color .25s}
+.nav-top:hover,.nav-links>a:hover{color:#fff!important}
+.nav-caret{border:0!important;background:transparent!important;color:rgba(255,254,249,.55)!important;padding:5px!important;cursor:pointer}
+.nav-drop{position:absolute;top:calc(100% + 12px);left:-18px;min-width:220px;max-height:min(72vh,620px);overflow:auto;padding:13px;background:#132f2b!important;border:1px solid rgba(226,201,154,.22)!important;box-shadow:0 22px 50px rgba(0,0,0,.22);border-radius:0!important;display:none;z-index:120}
+@media(min-width:901px){.nav-item::after{content:"";position:absolute;left:0;right:0;top:100%;height:12px;display:none;z-index:119}.nav-item:hover::after,.nav-item:focus-within::after{display:block}}
+.nav-item:hover .nav-drop,.nav-item:focus-within .nav-drop,.nav-drop.open{display:block}
+.nav-drop a,.nav-drop .drop-group{display:block;padding:9px 10px;color:rgba(255,254,249,.76)!important;font-size:11px!important;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.08)}
+.nav-drop .drop-group{color:#e2c99a!important;font-weight:700;letter-spacing:.08em}
+.nav-drop a:hover{color:#e2c99a!important;background:rgba(255,255,255,.04)}
+.nav-cta{padding:11px 14px!important;background:#e2c99a!important;color:#0c1f1e!important;font-size:10px!important;font-weight:800!important;letter-spacing:.08em;text-transform:uppercase;text-decoration:none!important;transition:transform .25s,background .25s}
+.nav-cta:hover{background:#f0d9ac!important;transform:translateY(-2px)}
+@media(max-width:900px){
+  .nav-toggle{display:block!important}
+  .nav-links{display:none!important;position:absolute;top:76px;left:0;right:0;margin:0!important;padding:15px 27px 24px!important;background:#0c1f1e!important;border-bottom:1px solid rgba(226,201,154,.22);box-shadow:0 18px 38px rgba(0,0,0,.2);flex-direction:column!important;align-items:stretch!important;gap:3px!important}
+  .nav-links.open{display:flex!important}
+  .nav-row{justify-content:space-between;min-height:38px}
+  .nav-top,.nav-links>a{font-size:12px!important;padding:10px 0!important}
+  .nav-item{border-bottom:1px solid rgba(255,255,255,.08)}
+  .nav-drop{position:static;display:none;max-height:none;min-width:0;margin:0 0 12px 10px;padding:6px 10px;background:rgba(255,255,255,.035)!important;box-shadow:none;border:0!important;border-left:1px solid rgba(226,201,154,.32)!important}
+  .nav-item:focus-within .nav-drop,.nav-item:hover .nav-drop{display:none}
+  .nav-item .nav-drop.open{display:block}
+  .nav-cta{align-self:flex-start;margin-top:12px;padding:12px 18px!important}
+}
+</style>
+<nav class="nav-links" id="primary-nav">
+  <div class="nav-item"><span class="nav-row"><a href="index.html#about" class="nav-top">关于海鑫汇</a><button type="button" class="nav-caret" aria-expanded="false" aria-label="展开「关于海鑫汇」子菜单">▾</button></span>
+    <div class="nav-drop">
+      <span class="drop-group">关于海鑫汇</span>
+      <a href="index.html#about">我们是谁</a>
+      <a href="index.html#connected">活动与合作记录</a>
+      <a href="index.html#gallery">发展历程</a>
+    </div>
+  </div>
+  <div class="nav-item"><span class="nav-row"><a href="index.html#network" class="nav-top">全球网络</a><button type="button" class="nav-caret" aria-expanded="false" aria-label="展开「全球网络」子菜单">▾</button></span>
+    <div class="nav-drop">
+      <span class="drop-group">全球网络</span>
+      <a href="index.html#network">全球网络总览</a>
+      <a href="advisors/index.html">产业顾问</a>
+      <a href="operations/index.html">区域运营伙伴</a>
+      <a href="strategic-partners/index.html">机构与区域伙伴</a>
+    </div>
+  </div>
+  <div class="nav-item"><span class="nav-row"><a href="members/index.html" class="nav-top">国际会员</a></span></div>
+  <div class="nav-item"><span class="nav-row"><a href="index.html#feature" class="nav-top">我们做什么</a><button type="button" class="nav-caret" aria-expanded="false" aria-label="展开「我们做什么」子菜单">▾</button></span>
+    <div class="nav-drop">
+      <span class="drop-group">我们做什么</span>
+      <a href="what-we-do/index.html#stages">业务方向与项目总览</a>
+      <a href="what-we-do/index.html#delivery">结构化项目</a>
+      <a href="what-we-do/index.html#industries">产业与商务交流</a>
+      <a href="programs/global-trip/index.html">海鑫汇全球行</a>
+      <a href="programs/ceo-tour/index.html">全球 CEO 中国行</a>
+      <a href="programs/online-connect/index.html">出海连线</a>
+      <a href="programs/GTN%20Research/index.html">产业闭门研讨</a>
+      <a href="calendar.html">近期日程</a>
+      <a href="courses/index.html">出海增长陪伴</a>
+      <a href="programs/featured/chuhaiban/index.html">和君商学院出海班</a>
+      <a href="programs/project/index.html">出海项目沟通</a>
+      <a href="what-we-do/index.html">了解具体业务与项目 →</a>
+    </div>
+  </div>
+  <div class="nav-item nav-more"><span class="nav-row"><span class="nav-top">研究与市场洞察</span><button type="button" class="nav-caret" aria-expanded="false" aria-label="展开「研究与市场洞察」子菜单">▾</button></span>
+    <div class="nav-drop">
+      <span class="drop-group">研究与市场洞察</span>
+      <a href="index.html#insights">产业研究报告</a>
+      <a href="research/reports/index.html">全部研究报告</a>
+      <a href="research/markets/index.html">国别市场洞察</a>
+    </div>
+  </div>
+  <a class="nav-cta" href="index.html#join">申请加入</a>
+</nav>
+<!-- NAV-SYNC:END -->
   </div>
 </header>
 <main class="home-2026">
@@ -830,12 +861,12 @@
         </div>
       </div>
     </div>
-    <div class="gtn-home-proof" aria-label="海鑫汇组织实践数据">
-      <div class="gtn-home-proof-item"><strong>70<span>+</span></strong><b>活动及合作记录</b><small>组织实践积累</small></div>
-      <div class="gtn-home-proof-item"><strong>20<span>+</span></strong><b>参与国家及地区</b><small>跨区域连接范围</small></div>
-      <div class="gtn-home-proof-item"><strong>1,000<span>+</span></strong><b>累计交流参与人次</b><small>活动与商务交流</small></div>
-      <div class="gtn-home-proof-item"><strong>100<span>+</span></strong><b>C-level 企业家会员</b><small>企业经营决策者</small></div>
-      <p>统计截至 2026 年 12 月 4 日，依据海鑫汇现有活动与合作实践记录整理；各项指标统计口径不同。</p>
+    <div class="gtn-home-proof" aria-label="海鑫汇实践与网络数据">
+      <div class="gtn-home-proof-item"><strong>70<span>+</span></strong><b>项活动与合作实践记录</b><small>企业走访、产业交流与项目实践</small></div>
+      <div class="gtn-home-proof-item"><strong>20<span>+</span></strong><b>个参与国家及地区</b><small>跨区域交流范围</small></div>
+      <div class="gtn-home-proof-item"><strong>1,000<span>+</span></strong><b>累计活动参与人次</b><small>活动、论坛及商务交流累计参与</small></div>
+      <div class="gtn-home-proof-item"><strong>100<span>+</span></strong><b>企业家会员</b><small>企业创始人、董事长及经营决策者</small></div>
+      <p>统计截至 2026 年 12 月 4 日，依据海鑫汇现有活动与合作实践记录整理；累计活动参与人次，非去重人数；各项指标统计口径不同。</p>
     </div>
   </div>
 </section>
@@ -887,18 +918,18 @@
   #connected .programme-links a:hover{border-color:var(--seal);}
   @media(max-width:900px){#connected .programme-group{grid-template-columns:1fr;gap:10px;}#connected .programme-group h3{padding-top:0;}#connected .programme-card{grid-template-columns:1fr;}#connected .programme-card h4,#connected .programme-card p,#connected .programme-status,#connected .programme-links{grid-column:1;grid-row:auto;}#connected .programme-status,#connected .programme-links{margin-top:8px;}}
   </style>
-  <div class="hm-eyebrow">项目实践与合作成果 / OUR TRACK RECORD</div>
+  <div class="hm-eyebrow">项目实践与合作记录 / PROJECT &amp; COLLABORATION RECORDS</div>
   <h2 class="hm-h2">把跨区域连接，落实在真实的活动与合作中。</h2>
   <p class="lede-line">海鑫汇围绕企业互访、国际商务交流、海外考察、产业研究与机构合作开展持续实践。以下展示已开展的活动、研究及合作记录。</p>
 
-  <h3 class="sub-title">组织实践数据</h3>
+  <h3 class="sub-title">实践与网络数据</h3>
   <div class="stat-row">
-    <div class="cell"><b><span class="stat-count" data-count="70">70</span>+</b><span>活动及合作记录</span></div>
-    <div class="cell"><b><span class="stat-count" data-count="20">20</span>+</b><span>参与国家及地区</span></div>
-    <div class="cell"><b><span class="stat-count" data-count="1000">1000</span>+</b><span>累计交流参与人次</span></div>
-    <div class="cell"><b><span class="stat-count" data-count="100">100</span>+</b><span>C-level 企业家会员</span></div>
+    <div class="cell"><b><span class="stat-count" data-count="70">70</span>+</b><span>项活动与合作实践记录</span></div>
+    <div class="cell"><b><span class="stat-count" data-count="20">20</span>+</b><span>个参与国家及地区</span></div>
+    <div class="cell"><b><span class="stat-count" data-count="1000">1000</span>+</b><span>累计活动参与人次</span></div>
+    <div class="cell"><b><span class="stat-count" data-count="100">100</span>+</b><span>企业家会员</span></div>
   </div>
-  <p class="stats-note">统计截至2026年12月4日，依据海鑫汇现有活动与合作实践记录整理。活动与合作实践记录、国家及地区、交流参与人次、C-level 企业家会员分别统计，口径不同，不相互等同。</p>
+  <p class="stats-note">统计截至2026年12月4日，依据海鑫汇现有活动与合作实践记录整理。活动与合作实践记录、参与国家及地区、累计活动参与人次、企业家会员分别统计，口径不同，不相互等同；累计活动参与人次非去重人数。</p>
 
   <a class="bridge" href="events-index.html"><span>跨区域企业家与企业</span><i>←→</i><span>新加坡连接基地</span><i>←→</i><span>全球市场与产业资源</span></a>
 
@@ -942,7 +973,7 @@
   </div>
 
   <div class="sub-section" id="advisor-case">
-    <h3 class="sub-title">市场研究与产业顾问内容。</h3>
+    <h3 class="sub-title">产业研究与市场洞察</h3>
     <div class="advisor-case-card">
       <a class="ac-media" href="research/references/saudi-energy-procurement/index.html"><img src="research/references/saudi-energy-procurement/saudi-energy-procurement.webp" alt="沙特能源公司业务扩张" loading="lazy"></a>
       <div class="ac-body">
@@ -961,7 +992,7 @@
 
 
   <div class="sub-section" id="institutional-collaborations">
-    <h3 class="sub-title">机构合作记录。</h3>
+    <h3 class="sub-title">机构合作与项目实践</h3>
     <div class="institution-grid">
       <article class="institution-card">
         <h4>博彦科技 × 对外经济贸易大学国际学院</h4>
@@ -1002,7 +1033,7 @@
   <div class="gb-statement">
     <div class="gb-heading">
       <div class="hm-eyebrow">发展历程与国际实践积累 / OUR JOURNEY</div>
-      <h2><span>创始团队国际实践始于2012，</span><span>海鑫汇创立于2024。</span></h2>
+      <h2><span>创始团队国际市场实践始于2012，</span><span>GTN品牌创立于2024。</span></h2>
     </div>
     <p class="gb-lede">从创始团队早期的国际考察与产业实践，到海鑫汇成立后逐步汇聚全球企业家、产业顾问与商业合作伙伴，持续建立跨区域连接网络。</p>
   </div>
@@ -1184,7 +1215,7 @@
   <h2 class="hm-h2">让市场、企业与产业资源真正发生连接。</h2>
   <p class="lede-line">海鑫汇以新加坡为基地，围绕全球企业家交流、国际市场探索及跨区域产业合作，发起和组织不同类型的企业家项目、国际商务活动与产业交流计划。通过持续的项目实践，连接企业、产业机构及国际合作伙伴。</p>
   <div class="marquee-pair">
-    <div class="mq-lane left"><div class="mq-track"><img src="brand/expand/104 小_横版16x9.webp" alt="海鑫汇国际交流活动 01" loading="lazy"><img src="brand/expand/20df2211c3f92d004949076119c35c7c_横版16x9.webp" alt="海鑫汇国际交流活动 02" loading="lazy"><img src="brand/expand/client-05_横版16x9.webp" alt="海鑫汇国际交流活动 03" loading="lazy"><img src="brand/expand/client-11_横版16x9.webp" alt="海鑫汇国际交流活动 04" loading="lazy"><img src="brand/expand/client-16_横版16x9.webp" alt="海鑫汇国际交流活动 05" loading="lazy"><img src="brand/expand/client-18_横版16x9.webp" alt="海鑫汇国际交流活动 06" loading="lazy"><img src="brand/expand/client-22_横版16x9.webp" alt="海鑫汇国际交流活动 07" loading="lazy"><img src="brand/expand/client-28_横版16x9.webp" alt="海鑫汇国际交流活动 08" loading="lazy"><img src="brand/expand/client-29_横版16x9.webp" alt="海鑫汇国际交流活动 09" loading="lazy"><img src="brand/expand/fbc5d97a8fb64f6460c74aad6973cacd_横版16x9.webp" alt="海鑫汇国际交流活动 10" loading="lazy"><img src="brand/expand/IMG_9318 小_横版16x9.webp" alt="海鑫汇国际交流活动 11" loading="lazy"><img src="brand/expand/IMG_9366 小_横版16x9.webp" alt="海鑫汇国际交流活动 12" loading="lazy"><img src="brand/expand/IMG_9368 小_横版16x9.webp" alt="海鑫汇国际交流活动 13" loading="lazy"><img src="brand/expand/IMG_9762 小_横版16x9.webp" alt="海鑫汇国际交流活动 14" loading="lazy"><img src="brand/expand/IMG_9865 小_横版16x9.webp" alt="海鑫汇国际交流活动 15" loading="lazy"><img src="brand/expand/qN5xK_横版16x9.webp" alt="海鑫汇国际交流活动 16" loading="lazy"><img src="brand/expand/wtca3_横版16x9.webp" alt="海鑫汇国际交流活动 17" loading="lazy"><img src="brand/expand/京东的合影_横版16x9.webp" alt="海鑫汇国际交流活动 18" loading="lazy"><img src="brand/expand/伊拉克IMG_8588_横版16x9.webp" alt="海鑫汇国际交流活动 19" loading="lazy"><img src="brand/expand/博彦科技2_横版16x9.webp" alt="海鑫汇国际交流活动 20" loading="lazy"><img src="brand/expand/印尼极兔_横版16x9.webp" alt="海鑫汇国际交流活动 21" loading="lazy"><img src="brand/expand/印尼雅加达世贸2_横版16x9.webp" alt="海鑫汇国际交流活动 22" loading="lazy"><img src="brand/expand/印尼雅加达世贸3_横版16x9.webp" alt="海鑫汇国际交流活动 23" loading="lazy"><img src="brand/expand/喀麦隆10_横版16x9.webp" alt="海鑫汇国际交流活动 24" loading="lazy"><img src="brand/expand/图片2圆桌嘉宾合影_横版16x9.webp" alt="海鑫汇国际交流活动 25" loading="lazy"><img src="brand/expand/墨西哥_横版16x9.webp" alt="海鑫汇国际交流活动 26" loading="lazy"><img src="brand/expand/授课照片 8_横版16x9.webp" alt="海鑫汇国际交流活动 27" loading="lazy"><img src="brand/expand/新加坡ESG_横版16x9.webp" alt="海鑫汇国际交流活动 28" loading="lazy"><img src="brand/expand/新加坡陈海泉_横版16x9.webp" alt="海鑫汇国际交流活动 29" loading="lazy"><img src="brand/expand/柏林驻华联络处2_横版16x9.webp" alt="海鑫汇国际交流活动 30" loading="lazy"><img src="brand/expand/菲律宾2025格伦·佩尼亚兰达_横版16x9.webp" alt="海鑫汇国际交流活动 31" loading="lazy"><img src="brand/expand/菲律宾2026格伦·佩尼亚兰达_横版16x9.webp" alt="海鑫汇国际交流活动 32" loading="lazy"><img src="brand/expand/萨尔瓦多_横版16x9.webp" alt="海鑫汇国际交流活动 33" loading="lazy"><img src="brand/expand/葡萄牙伯纳德Bernardo_横版16x9.webp" alt="海鑫汇国际交流活动 34" loading="lazy"><img src="brand/expand/韩国汉拿山2_横版16x9.webp" alt="海鑫汇国际交流活动 35" loading="lazy"><img src="brand/expand/马尔代夫法泽尔·纳吉布_横版16x9.webp" alt="海鑫汇国际交流活动 36" loading="lazy"><img src="brand/expand/马来西亚吉隆坡_横版16x9.webp" alt="海鑫汇国际交流活动 37" loading="lazy"><img src="brand/expand/104 小_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/20df2211c3f92d004949076119c35c7c_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/client-05_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/client-11_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/client-16_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/client-18_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/client-22_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/client-28_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/client-29_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/fbc5d97a8fb64f6460c74aad6973cacd_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/IMG_9318 小_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/IMG_9366 小_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/IMG_9368 小_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/IMG_9762 小_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/IMG_9865 小_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/qN5xK_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/wtca3_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/京东的合影_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/伊拉克IMG_8588_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/博彦科技2_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/印尼极兔_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/印尼雅加达世贸2_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/印尼雅加达世贸3_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/喀麦隆10_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/图片2圆桌嘉宾合影_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/墨西哥_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/授课照片 8_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/新加坡ESG_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/新加坡陈海泉_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/柏林驻华联络处2_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/菲律宾2025格伦·佩尼亚兰达_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/菲律宾2026格伦·佩尼亚兰达_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/萨尔瓦多_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/葡萄牙伯纳德Bernardo_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/韩国汉拿山2_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/马尔代夫法泽尔·纳吉布_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/马来西亚吉隆坡_横版16x9.webp" alt="" aria-hidden="true"></div></div>
+    <div class="mq-lane left"><div class="mq-track"><img src="brand/expand/104 小_横版16x9.webp" alt="海鑫汇国际交流活动 01" loading="lazy"><img src="brand/expand/20df2211c3f92d004949076119c35c7c_横版16x9.webp" alt="海鑫汇国际交流活动 02" loading="lazy"><img src="brand/expand/client-05_横版16x9.webp" alt="海鑫汇国际交流活动 03" loading="lazy"><img src="brand/expand/client-11_横版16x9.webp" alt="海鑫汇国际交流活动 04" loading="lazy"><img src="brand/expand/client-16_横版16x9.webp" alt="海鑫汇国际交流活动 05" loading="lazy"><img src="brand/expand/client-18_横版16x9.webp" alt="海鑫汇国际交流活动 06" loading="lazy"><img src="brand/expand/client-22_横版16x9.webp" alt="海鑫汇国际交流活动 07" loading="lazy"><img src="brand/expand/client-28_横版16x9.webp" alt="海鑫汇国际交流活动 08" loading="lazy"><img src="brand/expand/client-29_横版16x9.webp" alt="海鑫汇国际交流活动 09" loading="lazy"><img src="brand/expand/fbc5d97a8fb64f6460c74aad6973cacd_横版16x9.webp" alt="海鑫汇国际交流活动 10" loading="lazy"><img src="brand/expand/IMG_9318 小_横版16x9.webp" alt="海鑫汇国际交流活动 11" loading="lazy"><img src="brand/expand/IMG_9366 小_横版16x9.webp" alt="海鑫汇国际交流活动 12" loading="lazy"><img src="brand/expand/IMG_9368 小_横版16x9.webp" alt="海鑫汇国际交流活动 13" loading="lazy"><img src="brand/expand/IMG_9762 小_横版16x9.webp" alt="海鑫汇国际交流活动 14" loading="lazy"><img src="brand/expand/IMG_9865 小_横版16x9.webp" alt="海鑫汇国际交流活动 15" loading="lazy"><img src="brand/expand/qN5xK_横版16x9.webp" alt="海鑫汇国际交流活动 16" loading="lazy"><img src="brand/expand/wtca3_横版16x9.webp" alt="海鑫汇国际交流活动 17" loading="lazy"><img src="brand/carousel/京东的合影_横版16x9.webp" alt="海鑫汇国际交流活动 18" loading="lazy"><img src="brand/expand/伊拉克IMG_8588_横版16x9.webp" alt="海鑫汇国际交流活动 19" loading="lazy"><img src="brand/carousel/博彦科技2_横版16x9.webp" alt="海鑫汇国际交流活动 20" loading="lazy"><img src="brand/carousel/印尼极兔_横版16x9.webp" alt="海鑫汇国际交流活动 21" loading="lazy"><img src="brand/carousel/印尼雅加达世贸2_横版16x9.webp" alt="海鑫汇国际交流活动 22" loading="lazy"><img src="brand/expand/印尼雅加达世贸3_横版16x9.webp" alt="海鑫汇国际交流活动 23" loading="lazy"><img src="brand/expand/喀麦隆10_横版16x9.webp" alt="海鑫汇国际交流活动 24" loading="lazy"><img src="brand/expand/图片2圆桌嘉宾合影_横版16x9.webp" alt="海鑫汇国际交流活动 25" loading="lazy"><img src="brand/expand/墨西哥_横版16x9.webp" alt="海鑫汇国际交流活动 26" loading="lazy"><img src="brand/expand/授课照片 8_横版16x9.webp" alt="海鑫汇国际交流活动 27" loading="lazy"><img src="brand/expand/新加坡ESG_横版16x9.webp" alt="海鑫汇国际交流活动 28" loading="lazy"><img src="brand/expand/新加坡陈海泉_横版16x9.webp" alt="海鑫汇国际交流活动 29" loading="lazy"><img src="brand/expand/柏林驻华联络处2_横版16x9.webp" alt="海鑫汇国际交流活动 30" loading="lazy"><img src="brand/expand/菲律宾2025格伦·佩尼亚兰达_横版16x9.webp" alt="海鑫汇国际交流活动 31" loading="lazy"><img src="brand/expand/菲律宾2026格伦·佩尼亚兰达_横版16x9.webp" alt="海鑫汇国际交流活动 32" loading="lazy"><img src="brand/expand/萨尔瓦多_横版16x9.webp" alt="海鑫汇国际交流活动 33" loading="lazy"><img src="brand/expand/葡萄牙伯纳德Bernardo_横版16x9.webp" alt="海鑫汇国际交流活动 34" loading="lazy"><img src="brand/expand/韩国汉拿山2_横版16x9.webp" alt="海鑫汇国际交流活动 35" loading="lazy"><img src="brand/expand/马尔代夫法泽尔·纳吉布_横版16x9.webp" alt="海鑫汇国际交流活动 36" loading="lazy"><img src="brand/expand/马来西亚吉隆坡_横版16x9.webp" alt="海鑫汇国际交流活动 37" loading="lazy"><img src="brand/expand/104 小_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/20df2211c3f92d004949076119c35c7c_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/client-05_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/client-11_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/client-16_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/client-18_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/client-22_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/client-28_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/client-29_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/fbc5d97a8fb64f6460c74aad6973cacd_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/IMG_9318 小_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/IMG_9366 小_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/IMG_9368 小_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/IMG_9762 小_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/IMG_9865 小_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/qN5xK_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/wtca3_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/carousel/京东的合影_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/伊拉克IMG_8588_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/carousel/博彦科技2_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/carousel/印尼极兔_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/carousel/印尼雅加达世贸2_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/印尼雅加达世贸3_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/喀麦隆10_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/图片2圆桌嘉宾合影_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/墨西哥_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/授课照片 8_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/新加坡ESG_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/新加坡陈海泉_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/柏林驻华联络处2_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/菲律宾2025格伦·佩尼亚兰达_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/菲律宾2026格伦·佩尼亚兰达_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/萨尔瓦多_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/葡萄牙伯纳德Bernardo_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/韩国汉拿山2_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/马尔代夫法泽尔·纳吉布_横版16x9.webp" alt="" aria-hidden="true"><img src="brand/expand/马来西亚吉隆坡_横版16x9.webp" alt="" aria-hidden="true"></div></div>
     <div class="mq-lane right"><div class="mq-track"><img src="brand/carousel/carousel-01.webp" alt="海鑫汇国际交流活动 01" loading="lazy"><img src="brand/carousel/carousel-02.webp" alt="海鑫汇国际交流活动 02" loading="lazy"><img src="brand/carousel/carousel-03.webp" alt="海鑫汇国际交流活动 03" loading="lazy"><img src="brand/carousel/carousel-04.webp" alt="海鑫汇国际交流活动 04" loading="lazy"><img src="brand/carousel/carousel-05.webp" alt="海鑫汇国际交流活动 05" loading="lazy"><img src="brand/carousel/carousel-06.webp" alt="海鑫汇国际交流活动 06" loading="lazy"><img src="brand/carousel/carousel-07.webp" alt="海鑫汇国际交流活动 07" loading="lazy"><img src="brand/carousel/carousel-08.webp" alt="海鑫汇国际交流活动 08" loading="lazy"><img src="brand/carousel/carousel-09.webp" alt="海鑫汇国际交流活动 09" loading="lazy"><img src="brand/carousel/carousel-10.webp" alt="海鑫汇国际交流活动 10" loading="lazy"><img src="brand/carousel/carousel-11.webp" alt="海鑫汇国际交流活动 11" loading="lazy"><img src="brand/carousel/carousel-12.webp" alt="海鑫汇国际交流活动 12" loading="lazy"><img src="brand/carousel/carousel-13.webp" alt="海鑫汇国际交流活动 13" loading="lazy"><img src="brand/carousel/carousel-14.webp" alt="海鑫汇国际交流活动 14" loading="lazy"><img src="brand/carousel/carousel-15.webp" alt="海鑫汇国际交流活动 15" loading="lazy"><img src="brand/carousel/carousel-01.webp" alt="" aria-hidden="true" loading="lazy"><img src="brand/carousel/carousel-02.webp" alt="" aria-hidden="true" loading="lazy"><img src="brand/carousel/carousel-03.webp" alt="" aria-hidden="true" loading="lazy"><img src="brand/carousel/carousel-04.webp" alt="" aria-hidden="true" loading="lazy"><img src="brand/carousel/carousel-05.webp" alt="" aria-hidden="true" loading="lazy"><img src="brand/carousel/carousel-06.webp" alt="" aria-hidden="true" loading="lazy"><img src="brand/carousel/carousel-07.webp" alt="" aria-hidden="true" loading="lazy"><img src="brand/carousel/carousel-08.webp" alt="" aria-hidden="true" loading="lazy"><img src="brand/carousel/carousel-09.webp" alt="" aria-hidden="true" loading="lazy"><img src="brand/carousel/carousel-10.webp" alt="" aria-hidden="true" loading="lazy"><img src="brand/carousel/carousel-11.webp" alt="" aria-hidden="true" loading="lazy"><img src="brand/carousel/carousel-12.webp" alt="" aria-hidden="true" loading="lazy"><img src="brand/carousel/carousel-13.webp" alt="" aria-hidden="true" loading="lazy"><img src="brand/carousel/carousel-14.webp" alt="" aria-hidden="true" loading="lazy"><img src="brand/carousel/carousel-15.webp" alt="" aria-hidden="true" loading="lazy"></div></div>
   </div>
   <div class="feature-res-layout">
@@ -1415,6 +1446,7 @@ body a{-webkit-tap-highlight-color:transparent}
 .nav-top:hover,.nav-links>a:hover{color:#fff!important}
 .nav-caret{border:0!important;background:transparent!important;color:rgba(255,255,255,.55)!important;padding:5px!important;cursor:pointer}
 .nav-drop{position:absolute;top:calc(100% + 12px);left:-18px;min-width:220px;max-height:min(72vh,620px);overflow:auto;padding:13px;background:#132f2b!important;border:1px solid rgba(226,201,154,.22)!important;box-shadow:0 22px 50px rgba(0,0,0,.22);border-radius:0!important;display:none;z-index:120}
+@media(min-width:901px){.nav-item::after{content:"";position:absolute;left:0;right:0;top:100%;height:12px;display:none;z-index:119}.nav-item:hover::after,.nav-item:focus-within::after{display:block}}
 .nav-item:hover .nav-drop,.nav-item:focus-within .nav-drop,.nav-drop.open{display:block}
 .nav-drop a,.nav-drop .drop-group{display:block;padding:9px 10px;color:rgba(255,254,249,.76)!important;font-size:11px!important;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.08)}
 .nav-drop .drop-group{color:var(--gold-light)!important;font-weight:700;letter-spacing:.08em}

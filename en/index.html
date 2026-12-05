@@ -693,6 +693,8 @@
 #insights .feature-item:nth-child(even) .fx-media{order:2;}
 #insights .feature-item .fx-media{width:100%;max-width:520px;}
 #insights .feature-item .fx-media img{display:block;width:100%;height:auto;max-height:330px;aspect-ratio:16/10;object-fit:cover;border-radius:12px;}
+#insights .feature-item:nth-child(2) .fx-media{max-width:none;}
+#insights .feature-item:nth-child(2) .fx-media img{max-height:none;aspect-ratio:16/9;border-radius:10px;}
 /* Advisor research cards: compact editorial image, never oversized. */
 #connected .advisor-case-card{grid-template-columns:minmax(180px,.62fr) minmax(0,1.38fr)!important;gap:24px!important;padding:20px!important;align-items:center;}
 #connected .advisor-case-card img{width:100%;max-width:300px;max-height:220px;aspect-ratio:4/3;object-fit:cover;border-radius:8px;}
@@ -728,31 +730,61 @@
 <a class="wordmark" href="index.html"><img alt="海鑫汇" class="logo-wordmark" fetchpriority="high" src="../assets/img/logo-primary.svg"/><span class="wm-text"><span class="sub">GATEWAY TO NEW</span></span></a>
 <div aria-label="Language" class="lang-switch inline"><b aria-current="true" class="lang-current">EN</b><span class="lang-sep">|</span><a class="lang-link" href="../index.html" hreflang="zh-CN" lang="zh-CN">CN</a></div>
 <button aria-controls="primary-nav" aria-expanded="false" aria-label="打开导航菜单" class="nav-toggle" type="button"><span></span><span></span><span></span></button>
+<!-- NAV-SYNC:START -->
+<style>
+/* Shared GTN navigation — generated into every nav-bearing page by tools/sync-nav.mjs */
+.nav-links{display:flex!important;align-items:center;gap:clamp(12px,1.45vw,23px);margin-left:16px!important;color:rgba(255,255,255,.77)!important;font-size:12px!important}
+.nav-item{position:relative}
+.nav-row{display:flex;align-items:center;gap:4px}
+.nav-top,.nav-links>a{color:rgba(255,254,249,.78)!important;font-size:11px!important;white-space:nowrap;text-decoration:none!important;transition:color .25s}
+.nav-top:hover,.nav-links>a:hover{color:#fff!important}
+.nav-caret{border:0!important;background:transparent!important;color:rgba(255,254,249,.55)!important;padding:5px!important;cursor:pointer}
+.nav-drop{position:absolute;top:calc(100% + 12px);left:-18px;min-width:220px;max-height:min(72vh,620px);overflow:auto;padding:13px;background:#132f2b!important;border:1px solid rgba(226,201,154,.22)!important;box-shadow:0 22px 50px rgba(0,0,0,.22);border-radius:0!important;display:none;z-index:120}
+@media(min-width:901px){.nav-item::after{content:"";position:absolute;left:0;right:0;top:100%;height:12px;display:none;z-index:119}.nav-item:hover::after,.nav-item:focus-within::after{display:block}}
+.nav-item:hover .nav-drop,.nav-item:focus-within .nav-drop,.nav-drop.open{display:block}
+.nav-drop a,.nav-drop .drop-group{display:block;padding:9px 10px;color:rgba(255,254,249,.76)!important;font-size:11px!important;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.08)}
+.nav-drop .drop-group{color:#e2c99a!important;font-weight:700;letter-spacing:.08em}
+.nav-drop a:hover{color:#e2c99a!important;background:rgba(255,255,255,.04)}
+.nav-cta{padding:11px 14px!important;background:#e2c99a!important;color:#0c1f1e!important;font-size:10px!important;font-weight:800!important;letter-spacing:.08em;text-transform:uppercase;text-decoration:none!important;transition:transform .25s,background .25s}
+.nav-cta:hover{background:#f0d9ac!important;transform:translateY(-2px)}
+@media(max-width:900px){
+  .nav-toggle{display:block!important}
+  .nav-links{display:none!important;position:absolute;top:76px;left:0;right:0;margin:0!important;padding:15px 27px 24px!important;background:#0c1f1e!important;border-bottom:1px solid rgba(226,201,154,.22);box-shadow:0 18px 38px rgba(0,0,0,.2);flex-direction:column!important;align-items:stretch!important;gap:3px!important}
+  .nav-links.open{display:flex!important}
+  .nav-row{justify-content:space-between;min-height:38px}
+  .nav-top,.nav-links>a{font-size:12px!important;padding:10px 0!important}
+  .nav-item{border-bottom:1px solid rgba(255,255,255,.08)}
+  .nav-drop{position:static;display:none;max-height:none;min-width:0;margin:0 0 12px 10px;padding:6px 10px;background:rgba(255,255,255,.035)!important;box-shadow:none;border:0!important;border-left:1px solid rgba(226,201,154,.32)!important}
+  .nav-item:focus-within .nav-drop,.nav-item:hover .nav-drop{display:none}
+  .nav-item .nav-drop.open{display:block}
+  .nav-cta{align-self:flex-start;margin-top:12px;padding:12px 18px!important}
+}
+</style>
 <nav class="nav-links" id="primary-nav">
-<div class="nav-item"><span class="nav-row"><a class="nav-top" href="#about">About GTN</a><button aria-expanded="false" aria-label="Expand「About GTN」子菜单" class="nav-caret" type="button">▾</button></span>
+<div class="nav-item"><span class="nav-row"><a class="nav-top" href="../en/index.html#about">About GTN</a><button aria-expanded="false" aria-label="Expand「About GTN」子菜单" class="nav-caret" type="button">▾</button></span>
 <div class="nav-drop">
 <span class="drop-group">About GTN</span>
-<a href="#about">Who We Are</a>
-<a href="#connected">Track Record</a>
-<a href="#gallery">Our Journey</a>
+<a href="../en/index.html#about">Who We Are</a>
+<a href="../en/index.html#connected">Track Record</a>
+<a href="../en/index.html#gallery">Our Journey</a>
 </div>
 </div>
-<div class="nav-item"><span class="nav-row"><a class="nav-top" href="#network">Global Network</a><button aria-expanded="false" aria-label="Expand「Global Network」子菜单" class="nav-caret" type="button">▾</button></span>
+<div class="nav-item"><span class="nav-row"><a class="nav-top" href="../en/index.html#network">Global Network</a><button aria-expanded="false" aria-label="Expand「Global Network」子菜单" class="nav-caret" type="button">▾</button></span>
 <div class="nav-drop">
 <span class="drop-group">Global Network</span>
-<a href="#network">Network Overview</a>
-<a href="#feature">Industry Advisors</a>
-<a href="#feature">Regional Operating Partners</a>
+<a href="../en/index.html#network">Network Overview</a>
+<a href="../advisors/en/index.html">Industry Advisors</a>
+<a href="../operations/en/index.html">Regional Operating Partners</a>
 <a href="../strategic-partners/en/index.html">Institutional &amp; Regional Partners</a>
 </div>
 </div>
 <div class="nav-item"><span class="nav-row"><a class="nav-top" href="../members/en/index.html">International Members</a></span></div>
-<div class="nav-item"><span class="nav-row"><a class="nav-top" href="#feature">What We Do</a><button aria-expanded="false" aria-label="Expand「What We Do」子菜单" class="nav-caret" type="button">▾</button></span>
+<div class="nav-item"><span class="nav-row"><a class="nav-top" href="../en/index.html#feature">What We Do</a><button aria-expanded="false" aria-label="Expand「What We Do」子菜单" class="nav-caret" type="button">▾</button></span>
 <div class="nav-drop">
 <span class="drop-group">What We Do</span>
-<a href="#feature">Our Work &amp; Programmes</a>
-<a href="../what-we-do/en/index.html#structured">Structured Programmes</a>
-<a href="../what-we-do/en/index.html#engagement">Industry &amp; Business Engagement</a>
+<a href="../what-we-do/en/index.html#stages">Our Work &amp; Programmes</a>
+<a href="../what-we-do/en/index.html#delivery">Structured Programmes</a>
+<a href="../what-we-do/en/index.html#industries">Industry &amp; Business Engagement</a>
 <a href="../programs/global-trip/en/index.html">GTN Global Connect</a>
 <a href="../programs/ceo-tour/en/index.html">Global CEO China Tour</a>
 <a href="../programs/online-connect/en/index.html">Market Access Connect</a>
@@ -767,13 +799,14 @@
 <div class="nav-item nav-more"><span class="nav-row"><span class="nav-top">Research &amp; Market Intelligence</span><button aria-expanded="false" aria-label="Expand「Research &amp; Market Intelligence」子菜单" class="nav-caret" type="button">▾</button></span>
 <div class="nav-drop">
 <span class="drop-group">Research &amp; Market Intelligence</span>
-<a href="#insights">Industry Research Reports</a>
+<a href="../en/index.html#insights">Industry Research Reports</a>
 <a href="../research/reports/en/index.html">All Research Reports</a>
 <a href="../research/markets/en/index.html">Country &amp; Market Insights</a>
 </div>
 </div>
-<a class="nav-cta" href="#join">Become a Member</a>
+<a class="nav-cta" href="../en/index.html#join">Become a Member</a>
 </nav>
+<!-- NAV-SYNC:END -->
 </div>
 </header>
 <main class="home-2026">
@@ -829,7 +862,7 @@
 <div class="gtn-home-hero-main">
 <div class="gtn-home-hero-copy">
 <p class="gtn-home-kicker">GATEWAY TO NEW / GLOBAL CHINESE-SPEAKING ENTREPRENEURS CLUB</p>
-<h1>Connecting Chinese-Speaking Entrepreneurs<em>Building Cross-Border Opportunities.</em></h1>
+<h1>Connecting Chinese-Speaking Entrepreneurs<em>and Building Cross-Border Opportunities.</em></h1>
 <p class="gtn-home-hero-lead">Based in Singapore, GTN brings together Chinese-speaking entrepreneurs operating across markets and industries. Through member engagement, company visits, industry programmes and cross-border initiatives, we connect China, ASEAN and global markets — turning introductions into understanding, and conversations into collaboration.</p>
 <div class="gtn-home-hero-actions">
 <a class="gtn-home-btn gtn-home-btn-primary" href="#network">Explore Our Network <span>↘</span></a>
@@ -866,12 +899,12 @@
 </div>
 </div>
 </div>
-<div aria-label="海鑫汇PROGRAMME &amp; NETWORK SNAPSHOT" class="gtn-home-proof">
-<div class="gtn-home-proof-item"><strong>70<span>+</span></strong><b>Events &amp; Programme Records</b><small>Programme Delivery Experience</small></div>
-<div class="gtn-home-proof-item"><strong>20<span>+</span></strong><b>Countries &amp; Territories Reached</b><small>Cross-Border Network Reach</small></div>
-<div class="gtn-home-proof-item"><strong>1,000<span>+</span></strong><b>Cumulative Engagement Attendances</b><small>Events &amp; Business Engagement</small></div>
-<div class="gtn-home-proof-item"><strong>100<span>+</span></strong><b>C-suite Entrepreneur Members</b><small>Business Owners &amp; Decision-Makers</small></div>
-<p>Figures as of 4 December 2026, compiled from GTN activity and programme records. Each metric follows its own counting basis.</p>
+<div aria-label="GTN ACTIVITY &amp; NETWORK SNAPSHOT" class="gtn-home-proof">
+<div class="gtn-home-proof-item"><strong>70<span>+</span></strong><b>Activity &amp; Collaboration Records</b><small>Company Visits, Industry Exchanges &amp; Project Activities</small></div>
+<div class="gtn-home-proof-item"><strong>20<span>+</span></strong><b>Countries &amp; Territories Involved</b><small>Cross-Border Activity &amp; Engagement</small></div>
+<div class="gtn-home-proof-item"><strong>1,000<span>+</span></strong><b>Participant Attendances</b><small>Cumulative Attendance Across GTN Activities</small></div>
+<div class="gtn-home-proof-item"><strong>100<span>+</span></strong><b>Entrepreneur Members</b><small>Founders, Owners &amp; Senior Business Decision-Makers</small></div>
+<p>Figures as of 4 December 2026, compiled from GTN activity and programme records. Each metric follows its own counting basis. Cumulative attendance; not unique individuals.</p>
 </div>
 </div>
 </section>
@@ -884,7 +917,7 @@
 <div class="gtn-home-about-aside">
 <p class="gtn-home-section-kicker">WHO WE ARE</p>
 <span class="gtn-home-about-index">01</span>
-<h2>Entrepreneurs at the Centre,<em>Connecting Markets and Business Networks.</em></h2>
+<h2>Entrepreneurs at the Centre, <em>Connecting Markets and Business Networks.</em></h2>
 <p class="gtn-home-aside-note">A Singapore-based network connecting Chinese-speaking entrepreneurs across countries and industries.</p>
 </div>
 <div class="gtn-home-about-copy">
@@ -920,17 +953,17 @@
   #connected .programme-links a:hover{border-color:var(--seal);}
   @media(max-width:900px){#connected .programme-group{grid-template-columns:1fr;gap:10px;}#connected .programme-group h3{padding-top:0;}#connected .programme-card{grid-template-columns:1fr;}#connected .programme-card h4,#connected .programme-card p,#connected .programme-status,#connected .programme-links{grid-column:1;grid-row:auto;}#connected .programme-status,#connected .programme-links{margin-top:8px;}}
   </style>
-<div class="hm-eyebrow">OUR TRACK RECORD</div>
+<div class="hm-eyebrow">PROJECT &amp; COLLABORATION RECORDS</div>
 <h2 class="hm-h2">Turning Cross-Border Connections into Real-World Engagement.</h2>
 <p class="lede-line">GTN builds its track record through company visits, international business exchanges, overseas delegations, industry research and institutional collaboration. The following highlights selected activities, research and cooperation records.</p>
-<h3 class="sub-title">PROGRAMME &amp; NETWORK SNAPSHOT</h3>
+<h3 class="sub-title">ACTIVITY &amp; NETWORK SNAPSHOT</h3>
 <div class="stat-row">
-<div class="cell"><b><span class="stat-count" data-count="70">70</span>+</b><span>Events &amp; Programme Records</span></div>
-<div class="cell"><b><span class="stat-count" data-count="20">20</span>+</b><span>Countries &amp; Territories Reached</span></div>
-<div class="cell"><b><span class="stat-count" data-count="1000">1000</span>+</b><span>Cumulative Engagement Attendances</span></div>
-<div class="cell"><b><span class="stat-count" data-count="100">100</span>+</b><span>C-suite Entrepreneur Members</span></div>
+<div class="cell"><b><span class="stat-count" data-count="70">70</span>+</b><span>Activity &amp; Collaboration Records</span></div>
+<div class="cell"><b><span class="stat-count" data-count="20">20</span>+</b><span>Countries &amp; Territories Involved</span></div>
+<div class="cell"><b><span class="stat-count" data-count="1000">1000</span>+</b><span>Participant Attendances</span></div>
+<div class="cell"><b><span class="stat-count" data-count="100">100</span>+</b><span>Entrepreneur Members</span></div>
 </div>
-<p class="stats-note">Figures as of 4 December 2026, compiled from GTN activity and programme records. Events and programme records, countries and territories, engagement attendances, and C-suite entrepreneur members are tracked separately and are not interchangeable.</p>
+<p class="stats-note">Figures as of 4 December 2026, compiled from GTN activity and programme records. Activity and collaboration records, countries and territories, participant attendances, and entrepreneur members are tracked separately and are not interchangeable. Cumulative attendance; not unique individuals.</p>
 <a class="bridge" href="../events-index-en.html"><span>Entrepreneurs &amp; Companies Across Markets</span><i>←→</i><span>Singapore as a Connecting Hub</span><i>←→</i><span>Global Markets &amp; Industry Resources</span></a>
 <h3 class="sub-title">INTERNATIONAL BUSINESS &amp; INDUSTRY ENGAGEMENT</h3>
 <div class="tri-track">
@@ -1018,7 +1051,7 @@
 <div class="gb-statement">
 <div class="gb-heading">
 <div class="hm-eyebrow">OUR JOURNEY</div>
-<h2><span>International Experience Since 2012,</span><span>GTN Established in 2024.</span></h2>
+<h2><span>The founding team’s international practice dates back to 2012;</span><span>the GTN brand was established in 2024.</span></h2>
 </div>
 <p class="gb-lede">From the founding team’s early international delegations and industry engagements to the network built since GTN’s establishment, we continue to bring together entrepreneurs, industry advisors and business partners across markets.</p>
 </div>
@@ -1039,7 +1072,7 @@
 </div>
 <div class="gb-text">
 <div class="hm-eyebrow">2025 — CONNECTING GLOBAL ENTREPRENEURS</div>
-<h2><span style="display:block;text-align:left;">Bringing Entrepreneurs Together,</span><span style="display:block;text-align:right;">Around the Same Table.</span></h2>
+<h2 style="font-size:clamp(20px,2vw,30px);white-space:nowrap;"><span style="display:block;text-align:left;">Bringing Entrepreneurs Together</span></h2>
 <p style="margin-bottom:12px;">Across geographies and industries, trust is built through meaningful exchange and opportunities emerge through sustained connections.</p>
 <p style="margin-bottom:12px;">Chinese-speaking founders operating in Singapore, Berlin and Chicago; business leaders advancing advanced manufacturing and technology in China; and advisors and investors with expertise in industry, capital and talent meet, exchange perspectives and build relationships through GTN.</p>
 <p>Through private member gatherings, company visits, GTN Global Connect and the Global CEO China Tour, participants discuss industry trends, investment opportunities, market strategies and business priorities — building cross-border trust and exploring new opportunities through ongoing engagement.</p>
@@ -1196,7 +1229,7 @@
 <h2 class="hm-h2">Connecting Markets, Companies and Industry Resources.</h2>
 <p class="lede-line">Based in Singapore, GTN convenes entrepreneur programmes, international business activities and industry initiatives focused on global exchange, market discovery and cross-border collaboration. Through ongoing programme delivery, we connect companies, industry organisations and international partners.</p>
 <div class="marquee-pair">
-<div class="mq-lane left"><div class="mq-track"><img alt="海鑫汇国际交流活动 01" loading="lazy" src="../brand/expand/104 小_横版16x9.webp"/><img alt="海鑫汇国际交流活动 02" loading="lazy" src="../brand/expand/20df2211c3f92d004949076119c35c7c_横版16x9.webp"/><img alt="海鑫汇国际交流活动 03" loading="lazy" src="../brand/expand/client-05_横版16x9.webp"/><img alt="海鑫汇国际交流活动 04" loading="lazy" src="../brand/expand/client-11_横版16x9.webp"/><img alt="海鑫汇国际交流活动 05" loading="lazy" src="../brand/expand/client-16_横版16x9.webp"/><img alt="海鑫汇国际交流活动 06" loading="lazy" src="../brand/expand/client-18_横版16x9.webp"/><img alt="海鑫汇国际交流活动 07" loading="lazy" src="../brand/expand/client-22_横版16x9.webp"/><img alt="海鑫汇国际交流活动 08" loading="lazy" src="../brand/expand/client-28_横版16x9.webp"/><img alt="海鑫汇国际交流活动 09" loading="lazy" src="../brand/expand/client-29_横版16x9.webp"/><img alt="海鑫汇国际交流活动 10" loading="lazy" src="../brand/expand/fbc5d97a8fb64f6460c74aad6973cacd_横版16x9.webp"/><img alt="海鑫汇国际交流活动 11" loading="lazy" src="../brand/expand/IMG_9318 小_横版16x9.webp"/><img alt="海鑫汇国际交流活动 12" loading="lazy" src="../brand/expand/IMG_9366 小_横版16x9.webp"/><img alt="海鑫汇国际交流活动 13" loading="lazy" src="../brand/expand/IMG_9368 小_横版16x9.webp"/><img alt="海鑫汇国际交流活动 14" loading="lazy" src="../brand/expand/IMG_9762 小_横版16x9.webp"/><img alt="海鑫汇国际交流活动 15" loading="lazy" src="../brand/expand/IMG_9865 小_横版16x9.webp"/><img alt="海鑫汇国际交流活动 16" loading="lazy" src="../brand/expand/qN5xK_横版16x9.webp"/><img alt="海鑫汇国际交流活动 17" loading="lazy" src="../brand/expand/wtca3_横版16x9.webp"/><img alt="海鑫汇国际交流活动 18" loading="lazy" src="../brand/expand/京东的合影_横版16x9.webp"/><img alt="海鑫汇国际交流活动 19" loading="lazy" src="../brand/expand/伊拉克IMG_8588_横版16x9.webp"/><img alt="海鑫汇国际交流活动 20" loading="lazy" src="../brand/expand/博彦科技2_横版16x9.webp"/><img alt="海鑫汇国际交流活动 21" loading="lazy" src="../brand/expand/印尼极兔_横版16x9.webp"/><img alt="海鑫汇国际交流活动 22" loading="lazy" src="../brand/expand/印尼雅加达世贸2_横版16x9.webp"/><img alt="海鑫汇国际交流活动 23" loading="lazy" src="../brand/expand/印尼雅加达世贸3_横版16x9.webp"/><img alt="海鑫汇国际交流活动 24" loading="lazy" src="../brand/expand/喀麦隆10_横版16x9.webp"/><img alt="海鑫汇国际交流活动 25" loading="lazy" src="../brand/expand/图片2圆桌嘉宾合影_横版16x9.webp"/><img alt="海鑫汇国际交流活动 26" loading="lazy" src="../brand/expand/墨西哥_横版16x9.webp"/><img alt="海鑫汇国际交流活动 27" loading="lazy" src="../brand/expand/授课照片 8_横版16x9.webp"/><img alt="海鑫汇国际交流活动 28" loading="lazy" src="../brand/expand/新加坡ESG_横版16x9.webp"/><img alt="海鑫汇国际交流活动 29" loading="lazy" src="../brand/expand/新加坡陈海泉_横版16x9.webp"/><img alt="海鑫汇国际交流活动 30" loading="lazy" src="../brand/expand/柏林驻华联络处2_横版16x9.webp"/><img alt="海鑫汇国际交流活动 31" loading="lazy" src="../brand/expand/菲律宾2025格伦·佩尼亚兰达_横版16x9.webp"/><img alt="海鑫汇国际交流活动 32" loading="lazy" src="../brand/expand/菲律宾2026格伦·佩尼亚兰达_横版16x9.webp"/><img alt="海鑫汇国际交流活动 33" loading="lazy" src="../brand/expand/萨尔瓦多_横版16x9.webp"/><img alt="海鑫汇国际交流活动 34" loading="lazy" src="../brand/expand/葡萄牙伯纳德Bernardo_横版16x9.webp"/><img alt="海鑫汇国际交流活动 35" loading="lazy" src="../brand/expand/韩国汉拿山2_横版16x9.webp"/><img alt="海鑫汇国际交流活动 36" loading="lazy" src="../brand/expand/马尔代夫法泽尔·纳吉布_横版16x9.webp"/><img alt="海鑫汇国际交流活动 37" loading="lazy" src="../brand/expand/马来西亚吉隆坡_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/104 小_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/20df2211c3f92d004949076119c35c7c_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/client-05_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/client-11_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/client-16_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/client-18_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/client-22_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/client-28_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/client-29_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/fbc5d97a8fb64f6460c74aad6973cacd_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/IMG_9318 小_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/IMG_9366 小_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/IMG_9368 小_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/IMG_9762 小_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/IMG_9865 小_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/qN5xK_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/wtca3_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/京东的合影_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/伊拉克IMG_8588_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/博彦科技2_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/印尼极兔_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/印尼雅加达世贸2_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/印尼雅加达世贸3_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/喀麦隆10_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/图片2圆桌嘉宾合影_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/墨西哥_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/授课照片 8_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/新加坡ESG_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/新加坡陈海泉_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/柏林驻华联络处2_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/菲律宾2025格伦·佩尼亚兰达_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/菲律宾2026格伦·佩尼亚兰达_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/萨尔瓦多_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/葡萄牙伯纳德Bernardo_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/韩国汉拿山2_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/马尔代夫法泽尔·纳吉布_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/马来西亚吉隆坡_横版16x9.webp"/></div></div>
+<div class="mq-lane left"><div class="mq-track"><img alt="海鑫汇国际交流活动 01" loading="lazy" src="../brand/expand/104 小_横版16x9.webp"/><img alt="海鑫汇国际交流活动 02" loading="lazy" src="../brand/expand/20df2211c3f92d004949076119c35c7c_横版16x9.webp"/><img alt="海鑫汇国际交流活动 03" loading="lazy" src="../brand/expand/client-05_横版16x9.webp"/><img alt="海鑫汇国际交流活动 04" loading="lazy" src="../brand/expand/client-11_横版16x9.webp"/><img alt="海鑫汇国际交流活动 05" loading="lazy" src="../brand/expand/client-16_横版16x9.webp"/><img alt="海鑫汇国际交流活动 06" loading="lazy" src="../brand/expand/client-18_横版16x9.webp"/><img alt="海鑫汇国际交流活动 07" loading="lazy" src="../brand/expand/client-22_横版16x9.webp"/><img alt="海鑫汇国际交流活动 08" loading="lazy" src="../brand/expand/client-28_横版16x9.webp"/><img alt="海鑫汇国际交流活动 09" loading="lazy" src="../brand/expand/client-29_横版16x9.webp"/><img alt="海鑫汇国际交流活动 10" loading="lazy" src="../brand/expand/fbc5d97a8fb64f6460c74aad6973cacd_横版16x9.webp"/><img alt="海鑫汇国际交流活动 11" loading="lazy" src="../brand/expand/IMG_9318 小_横版16x9.webp"/><img alt="海鑫汇国际交流活动 12" loading="lazy" src="../brand/expand/IMG_9366 小_横版16x9.webp"/><img alt="海鑫汇国际交流活动 13" loading="lazy" src="../brand/expand/IMG_9368 小_横版16x9.webp"/><img alt="海鑫汇国际交流活动 14" loading="lazy" src="../brand/expand/IMG_9762 小_横版16x9.webp"/><img alt="海鑫汇国际交流活动 15" loading="lazy" src="../brand/expand/IMG_9865 小_横版16x9.webp"/><img alt="海鑫汇国际交流活动 16" loading="lazy" src="../brand/expand/qN5xK_横版16x9.webp"/><img alt="海鑫汇国际交流活动 17" loading="lazy" src="../brand/expand/wtca3_横版16x9.webp"/><img alt="海鑫汇国际交流活动 18" loading="lazy" src="../brand/carousel/京东的合影_横版16x9.webp"/><img alt="海鑫汇国际交流活动 19" loading="lazy" src="../brand/expand/伊拉克IMG_8588_横版16x9.webp"/><img alt="海鑫汇国际交流活动 20" loading="lazy" src="../brand/carousel/博彦科技2_横版16x9.webp"/><img alt="海鑫汇国际交流活动 21" loading="lazy" src="../brand/carousel/印尼极兔_横版16x9.webp"/><img alt="海鑫汇国际交流活动 22" loading="lazy" src="../brand/carousel/印尼雅加达世贸2_横版16x9.webp"/><img alt="海鑫汇国际交流活动 23" loading="lazy" src="../brand/expand/印尼雅加达世贸3_横版16x9.webp"/><img alt="海鑫汇国际交流活动 24" loading="lazy" src="../brand/expand/喀麦隆10_横版16x9.webp"/><img alt="海鑫汇国际交流活动 25" loading="lazy" src="../brand/expand/图片2圆桌嘉宾合影_横版16x9.webp"/><img alt="海鑫汇国际交流活动 26" loading="lazy" src="../brand/expand/墨西哥_横版16x9.webp"/><img alt="海鑫汇国际交流活动 27" loading="lazy" src="../brand/expand/授课照片 8_横版16x9.webp"/><img alt="海鑫汇国际交流活动 28" loading="lazy" src="../brand/expand/新加坡ESG_横版16x9.webp"/><img alt="海鑫汇国际交流活动 29" loading="lazy" src="../brand/expand/新加坡陈海泉_横版16x9.webp"/><img alt="海鑫汇国际交流活动 30" loading="lazy" src="../brand/expand/柏林驻华联络处2_横版16x9.webp"/><img alt="海鑫汇国际交流活动 31" loading="lazy" src="../brand/expand/菲律宾2025格伦·佩尼亚兰达_横版16x9.webp"/><img alt="海鑫汇国际交流活动 32" loading="lazy" src="../brand/expand/菲律宾2026格伦·佩尼亚兰达_横版16x9.webp"/><img alt="海鑫汇国际交流活动 33" loading="lazy" src="../brand/expand/萨尔瓦多_横版16x9.webp"/><img alt="海鑫汇国际交流活动 34" loading="lazy" src="../brand/expand/葡萄牙伯纳德Bernardo_横版16x9.webp"/><img alt="海鑫汇国际交流活动 35" loading="lazy" src="../brand/expand/韩国汉拿山2_横版16x9.webp"/><img alt="海鑫汇国际交流活动 36" loading="lazy" src="../brand/expand/马尔代夫法泽尔·纳吉布_横版16x9.webp"/><img alt="海鑫汇国际交流活动 37" loading="lazy" src="../brand/expand/马来西亚吉隆坡_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/104 小_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/20df2211c3f92d004949076119c35c7c_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/client-05_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/client-11_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/client-16_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/client-18_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/client-22_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/client-28_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/client-29_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/fbc5d97a8fb64f6460c74aad6973cacd_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/IMG_9318 小_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/IMG_9366 小_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/IMG_9368 小_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/IMG_9762 小_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/IMG_9865 小_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/qN5xK_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/wtca3_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/carousel/京东的合影_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/伊拉克IMG_8588_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/carousel/博彦科技2_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/carousel/印尼极兔_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/carousel/印尼雅加达世贸2_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/印尼雅加达世贸3_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/喀麦隆10_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/图片2圆桌嘉宾合影_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/墨西哥_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/授课照片 8_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/新加坡ESG_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/新加坡陈海泉_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/柏林驻华联络处2_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/菲律宾2025格伦·佩尼亚兰达_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/菲律宾2026格伦·佩尼亚兰达_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/萨尔瓦多_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/葡萄牙伯纳德Bernardo_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/韩国汉拿山2_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/马尔代夫法泽尔·纳吉布_横版16x9.webp"/><img alt="" aria-hidden="true" src="../brand/expand/马来西亚吉隆坡_横版16x9.webp"/></div></div>
 <div class="mq-lane right"><div class="mq-track"><img alt="海鑫汇国际交流活动 01" loading="lazy" src="../brand/carousel/carousel-01.webp"/><img alt="海鑫汇国际交流活动 02" loading="lazy" src="../brand/carousel/carousel-02.webp"/><img alt="海鑫汇国际交流活动 03" loading="lazy" src="../brand/carousel/carousel-03.webp"/><img alt="海鑫汇国际交流活动 04" loading="lazy" src="../brand/carousel/carousel-04.webp"/><img alt="海鑫汇国际交流活动 05" loading="lazy" src="../brand/carousel/carousel-05.webp"/><img alt="海鑫汇国际交流活动 06" loading="lazy" src="../brand/carousel/carousel-06.webp"/><img alt="海鑫汇国际交流活动 07" loading="lazy" src="../brand/carousel/carousel-07.webp"/><img alt="海鑫汇国际交流活动 08" loading="lazy" src="../brand/carousel/carousel-08.webp"/><img alt="海鑫汇国际交流活动 09" loading="lazy" src="../brand/carousel/carousel-09.webp"/><img alt="海鑫汇国际交流活动 10" loading="lazy" src="../brand/carousel/carousel-10.webp"/><img alt="海鑫汇国际交流活动 11" loading="lazy" src="../brand/carousel/carousel-11.webp"/><img alt="海鑫汇国际交流活动 12" loading="lazy" src="../brand/carousel/carousel-12.webp"/><img alt="海鑫汇国际交流活动 13" loading="lazy" src="../brand/carousel/carousel-13.webp"/><img alt="海鑫汇国际交流活动 14" loading="lazy" src="../brand/carousel/carousel-14.webp"/><img alt="海鑫汇国际交流活动 15" loading="lazy" src="../brand/carousel/carousel-15.webp"/><img alt="" aria-hidden="true" loading="lazy" src="../brand/carousel/carousel-01.webp"/><img alt="" aria-hidden="true" loading="lazy" src="../brand/carousel/carousel-02.webp"/><img alt="" aria-hidden="true" loading="lazy" src="../brand/carousel/carousel-03.webp"/><img alt="" aria-hidden="true" loading="lazy" src="../brand/carousel/carousel-04.webp"/><img alt="" aria-hidden="true" loading="lazy" src="../brand/carousel/carousel-05.webp"/><img alt="" aria-hidden="true" loading="lazy" src="../brand/carousel/carousel-06.webp"/><img alt="" aria-hidden="true" loading="lazy" src="../brand/carousel/carousel-07.webp"/><img alt="" aria-hidden="true" loading="lazy" src="../brand/carousel/carousel-08.webp"/><img alt="" aria-hidden="true" loading="lazy" src="../brand/carousel/carousel-09.webp"/><img alt="" aria-hidden="true" loading="lazy" src="../brand/carousel/carousel-10.webp"/><img alt="" aria-hidden="true" loading="lazy" src="../brand/carousel/carousel-11.webp"/><img alt="" aria-hidden="true" loading="lazy" src="../brand/carousel/carousel-12.webp"/><img alt="" aria-hidden="true" loading="lazy" src="../brand/carousel/carousel-13.webp"/><img alt="" aria-hidden="true" loading="lazy" src="../brand/carousel/carousel-14.webp"/><img alt="" aria-hidden="true" loading="lazy" src="../brand/carousel/carousel-15.webp"/></div></div>
 </div>
 <div class="feature-res-layout">
@@ -1233,14 +1266,14 @@
 <h2 class="hm-h2">A Network Built to Enable Market Access.</h2>
 <p class="lede-line">GTN’s existing network and accumulated experience provide a foundation for company access, industry expertise, local coordination and cross-border programme delivery.</p>
 <div class="capability-grid">
-<article class="capability-card"><span class="capability-number">01</span><div><h3>Potential Company Access &amp; Recruitment Network</h3><p>100+ Entrepreneur Members</p></div></article>
-<article class="capability-card"><span class="capability-number">02</span><div><h3>Industry Expertise &amp; Mentorship</h3><p>30+ Industry Advisors</p></div></article>
-<article class="capability-card"><span class="capability-number">03</span><div><h3>Local Market Coordination</h3><p>Global Operations Network</p></div></article>
-<article class="capability-card"><span class="capability-number">04</span><div><h3>Programme Execution Experience</h3><p>70+ Events &amp; Collaboration Records</p></div></article>
-<article class="capability-card"><span class="capability-number">05</span><div><h3>International Market Reach</h3><p>20+ Countries &amp; Territories</p></div></article>
-<article class="capability-card"><span class="capability-number">06</span><div><h3>Market Intelligence Capability</h3><p>Industry Research &amp; Market Reports</p></div></article>
+<article class="capability-card"><span class="capability-number">01</span><div><h3>Entrepreneur &amp; Corporate Network</h3><p>100+ Entrepreneur Members</p></div></article>
+<article class="capability-card"><span class="capability-number">02</span><div><h3>Industry Advisor Network</h3><p>Selected advisors across industries</p></div></article>
+<article class="capability-card"><span class="capability-number">03</span><div><h3>Regional Partner Network</h3><p>Regional partners across selected markets</p></div></article>
+<article class="capability-card"><span class="capability-number">04</span><div><h3>Programme &amp; Event Coordination</h3><p>70+ Activity &amp; Collaboration Records</p></div></article>
+<article class="capability-card"><span class="capability-number">05</span><div><h3>International Market Engagement</h3><p>20+ Countries &amp; Territories Involved</p></div></article>
+<article class="capability-card"><span class="capability-number">06</span><div><h3>Research &amp; Market Intelligence</h3><p>Industry Research &amp; Market Reports</p></div></article>
 <article class="capability-card capability-card--wide"><span class="capability-number">07</span><div><h3>Business Matching &amp; Market Discovery</h3><p>Company Visits, Business Introductions &amp; Market Engagement</p></div></article>
-<article class="capability-card capability-card--wide"><span class="capability-number">08</span><div><h3>Cross-border Corporate Network</h3><p>International Corporate Members &amp; Industry Connections</p></div></article>
+<article class="capability-card capability-card--wide"><span class="capability-number">08</span><div><h3>Institutional &amp; Industry Partner Network</h3><p>Institutions, industry partners and corporate relationships</p></div></article>
 </div>
 </div></section><section class="hm-section" id="insights"><div class="hm-wrap">
 <div class="hm-eyebrow">INDUSTRY INSIGHTS &amp; MARKET INTELLIGENCE</div>
@@ -1276,9 +1309,9 @@
 <form class="contact-form" id="hmJoinForm">
 <div aria-label="Connections类型" class="v3-jtype" role="radiogroup"><label><input checked="" name="jtype" type="radio" value="Membership Application"/> Apply for Membership</label><label><input name="jtype" type="radio" value="Business &amp; Programme Enquiries"/> Business &amp; Programme Enquiries</label><label><input name="jtype" type="radio" value="Institutions合作"/> Institutional Collaboration</label></div>
 <div class="form-grid">
-<div class="field"><label for="joinName">Name</label><input id="joinName" name="name" placeholder="您的Name" type="text"/></div>
-<div class="field"><label for="joinCompany">Company / Organisation</label><input id="joinCompany" name="company" placeholder="企业或Institutions名称" type="text"/></div>
-<div class="field full"><label for="joinContact">Contact Details (Required)</label><input id="joinContact" name="contact" placeholder="邮箱、手机或微信号" required="" type="text"/></div>
+<div class="field"><label for="joinName">Name</label><input id="joinName" name="name" placeholder="Your name" type="text"/></div>
+<div class="field"><label for="joinCompany">Company / Organisation</label><input id="joinCompany" name="company" placeholder="Company or organisation name" type="text"/></div>
+<div class="field full"><label for="joinContact">Contact Details (Required)</label><input id="joinContact" name="contact" placeholder="Email, mobile number or WeChat ID" required="" type="text"/></div>
 <div class="field full"><label class="consent"><input name="consent" required="" type="checkbox"/> I have read and agree to the<a href="../privacy-en.html" rel="noopener" target="_blank">Privacy Policy</a></label></div>
 </div>
 <div class="form-submit"><button class="btn-submit btn-seal" type="submit">Submit Enquiry</button></div>
@@ -1299,9 +1332,9 @@
 <form class="intent-form" id="intentForm">
 <input id="intentProduct" name="product" type="hidden"/>
 <input id="intentSource" name="source" type="hidden"/>
-<div class="field"><label for="intentName">Name (Optional)</label><input id="intentName" name="name" placeholder="您的称呼" type="text"/></div>
-<div class="field"><label for="intentCompany">Company (Optional)</label><input id="intentCompany" name="company" placeholder="Company名称" type="text"/></div>
-<div class="field full"><label for="intentContact">Contact Details (Required)</label><input id="intentContact" name="contact" placeholder="手机号或微信号" required="" type="text"/></div>
+<div class="field"><label for="intentName">Name (Optional)</label><input id="intentName" name="name" placeholder="Your name" type="text"/></div>
+<div class="field"><label for="intentCompany">Company (Optional)</label><input id="intentCompany" name="company" placeholder="Company name" type="text"/></div>
+<div class="field full"><label for="intentContact">Contact Details (Required)</label><input id="intentContact" name="contact" placeholder="Mobile number or WeChat ID" required="" type="text"/></div>
 <div class="field full"><label class="consent"><input id="intentConsent" required="" type="checkbox"/> I have read and agree to the<a href="../privacy-en.html" rel="noopener" target="_blank">Privacy Policy</a></label></div>
 <div class="form-submit"><button class="btn-submit btn-seal" type="submit">Submit</button></div>
 <p class="form-error" hidden="" id="intentError"></p>
@@ -1437,6 +1470,7 @@ body a{-webkit-tap-highlight-color:transparent}
 .nav-top:hover,.nav-links>a:hover{color:#fff!important}
 .nav-caret{border:0!important;background:transparent!important;color:rgba(255,255,255,.55)!important;padding:5px!important;cursor:pointer}
 .nav-drop{position:absolute;top:calc(100% + 12px);left:-18px;min-width:220px;max-height:min(72vh,620px);overflow:auto;padding:13px;background:#132f2b!important;border:1px solid rgba(226,201,154,.22)!important;box-shadow:0 22px 50px rgba(0,0,0,.22);border-radius:0!important;display:none;z-index:120}
+@media(min-width:901px){.nav-item::after{content:"";position:absolute;left:0;right:0;top:100%;height:12px;display:none;z-index:119}.nav-item:hover::after,.nav-item:focus-within::after{display:block}}
 .nav-item:hover .nav-drop,.nav-item:focus-within .nav-drop,.nav-drop.open{display:block}
 .nav-drop a,.nav-drop .drop-group{display:block;padding:9px 10px;color:rgba(255,254,249,.76)!important;font-size:11px!important;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.08)}
 .nav-drop .drop-group{color:var(--gold-light)!important;font-weight:700;letter-spacing:.08em}
