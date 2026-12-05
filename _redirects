@@ -1,3 +1,7 @@
+﻿/cases/cases-index-zh.html    /cases/index.html    301
+/cases/cases-index-en.html    /cases/en/index.html    301
+/cases/    /cases/index.html    301
+/cases/en/    /cases/en/index.html    301
 /faq    /about/faq/   301
 /faq.html    /about/faq/   301
 /club    /join/club/   301
@@ -194,7 +198,3 @@ https://www.gatewaytonew.com/*    https://gatewaytonew.com/:splat    301
 /chenjunwen.html  /courses/chenjunwen/  301
 /brucedong  /courses/brucedong/  301
 /brucedong.html  /courses/brucedong/  301
-/cases/cases-index-zh.html    /cases/index.html    301
-/cases/cases-index-en.html    /cases/en/index.html    301
-/cases/    /cases/index.html    301
-/cases/en/    /cases/en/index.html    301
