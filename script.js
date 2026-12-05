@@ -294,13 +294,13 @@ const FOOTER_LINKS = [
   { label: '产业出海研究报告', en: 'Industry Research Reports', href: 'research/reports/index.html' },
   { label: '出海日程', en: 'Global Events', href: 'calendar.html' },
 
-  { label: '全球 CEO 中国行', en: 'Global CEO China Tour', href: 'programs/ceo-tour/' },
+  { label: '全球 CEO 中国行', en: 'Global CEO China Tour', href: 'programs/ceo-tour/index.html' },
   { label: '常见问题', en: 'FAQ', href: 'about/faq/index.html' },
   { label: '专家顾问', en: 'Expert Advisors', href: 'advisors-index.html' },
-  { label: '战略合作伙伴与生态', en: 'Strategic Partners and Ecosystem', href: 'strategic-partners/' },
+  { label: '战略合作伙伴与生态', en: 'Strategic Partners and Ecosystem', href: 'strategic-partners/index.html' },
   { label: '全球生态', en: 'Global Ecosystem', href: 'https://gatewaytonew.com/#network' },
   { label: '出海调研', en: 'Global Field Research', href: 'events-index.html' },
-  { label: '新闻报道', en: 'News and Insights', href: 'partners/news-index.html' }
+  { label: '新闻报道', en: 'News and Insights', href: 'strategic-partners/news/index.html' }
 ];
 const FOOTER_SOCIAL = [
   { label: '关注公众号', en: 'Follow Our WeChat', url: 'https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzkyODczNTkxMQ==#wechat_redirect', qr: 'wechat-qr.png' },

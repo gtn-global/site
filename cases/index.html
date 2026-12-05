@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="海鑫汇 GTN 项目推进方式与实践案例。">
+  <link rel="canonical" href="https://gatewaytonew.com/cases/index.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/cases/index.html">
+  <link rel="alternate" hreflang="en" href="https://gatewaytonew.com/cases/en/index.html">
+  <link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/cases/index.html">
+  <title>实践案例｜海鑫汇 GTN</title>
+  <link rel="stylesheet" href="../style.css?v=18">
+  <link rel="stylesheet" href="../brand/partners/ecosystem.css">
+  <link rel="stylesheet" href="cases-page.css">
+<style id="gtn-cases-redesign">
+:root{
+  --gtn-forest:#153a30;
+  --gtn-forest-deep:#0c2a23;
+  --gtn-forest-soft:#254b3f;
+  --gtn-gold:#c4a16a;
+  --gtn-gold-light:#dfc79c;
+  --gtn-paper:#f5f2e9;
+  --gtn-paper-deep:#ebe6da;
+  --gtn-white:#fffefa;
+  --gtn-ink:#202b26;
+  --gtn-muted:#68736d;
+  --gtn-line:rgba(30,49,41,.14);
+  --gtn-shadow:0 18px 55px rgba(24,43,34,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body.case-page{
+  margin:0;background:var(--gtn-paper);color:var(--gtn-ink);
+  font-family:Inter,"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+}
+.case-shell{width:min(1210px,calc(100% - 64px));margin:0 auto}
+.case-hero{
+  position:relative;isolation:isolate;overflow:hidden;padding:clamp(76px,9vw,126px) 0 76px;
+  color:#f6f1e6;background:var(--gtn-forest-deep);
+}
+.case-hero:before{
+  content:"";position:absolute;z-index:-1;right:-12%;top:-58%;width:min(900px,75vw);aspect-ratio:1;border-radius:50%;
+  border:1px solid rgba(215,190,143,.19);box-shadow:0 0 0 70px rgba(215,190,143,.025),0 0 0 150px rgba(215,190,143,.02);
+}
+.case-hero:after{
+  content:"GTN";position:absolute;z-index:-1;right:5%;bottom:-.28em;font-size:clamp(170px,28vw,390px);
+  line-height:1;font-weight:800;letter-spacing:-.09em;color:rgba(255,255,255,.025);pointer-events:none;
+}
+.case-hero-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(260px,.65fr);gap:clamp(40px,8vw,120px);align-items:end}
+.case-eyebrow,.case-section-kicker{margin:0 0 22px;color:var(--gtn-gold-light);font-size:11px;line-height:1.4;font-weight:800;letter-spacing:.17em;text-transform:uppercase}
+.case-hero h1{max-width:760px;margin:0;font-size:clamp(42px,6.2vw,76px);line-height:1.12;letter-spacing:-.055em;font-weight:650}
+.case-hero h1 em{font-style:normal;color:var(--gtn-gold-light)}
+.case-hero-lead{max-width:650px;margin:25px 0 0;color:rgba(246,241,230,.76);font-size:16px;line-height:1.95;letter-spacing:.015em}
+.case-hero-meta{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:36px;padding-top:21px;border-top:1px solid rgba(239,229,207,.2)}
+.case-hero-meta span{position:relative;color:#e8dfcf;font-size:12px;letter-spacing:.025em}
+.case-hero-meta span:not(:last-child):after{content:"";display:inline-block;width:4px;height:4px;margin:0 0 2px 22px;border-radius:50%;background:var(--gtn-gold)}
+.case-hero-aside{padding:8px 0 8px 26px;border-left:1px solid rgba(211,181,126,.55)}
+.aside-number{display:block;margin:0 0 16px;color:var(--gtn-gold-light);font-family:Georgia,serif;font-size:clamp(42px,5vw,62px);letter-spacing:-.04em;line-height:1}
+.case-hero-aside p{max-width:330px;margin:0;color:rgba(246,241,230,.7);font-size:14px;line-height:1.9}
+.case-section{padding:clamp(72px,8vw,108px) 0}
+.case-process{background:var(--gtn-paper)}
+.case-section-head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:38px;padding-bottom:25px;border-bottom:1px solid var(--gtn-line)}
+.case-section-kicker{margin-bottom:12px;color:#987545}
+.case-section-head h2{margin:0;color:var(--gtn-forest);font-size:clamp(30px,4vw,43px);line-height:1.2;letter-spacing:-.045em;font-weight:650}
+.case-section-intro{max-width:520px;margin:0;color:var(--gtn-muted);font-size:14px;line-height:1.9}
+.case-process-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.case-step{
+  min-height:230px;padding:25px 25px 22px;display:flex;flex-direction:column;position:relative;
+  background:rgba(255,254,250,.9);border:1px solid rgba(30,49,41,.12);border-radius:13px;
+  transition:border-color .22s,box-shadow .22s,transform .22s;
+}
+.case-step:hover{border-color:rgba(164,126,67,.52);box-shadow:0 14px 35px rgba(24,43,34,.07);transform:translateY(-3px)}
+.case-step-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px}
+.case-step-no{font-family:Georgia,serif;font-size:22px;line-height:1;color:#a27f4b}
+.case-step-mark{display:block;width:32px;height:1px;background:var(--gtn-gold)}
+.case-step h3{margin:0 0 9px;color:#253b30;font-size:19px;letter-spacing:-.025em;font-weight:700}
+.case-step>p{margin:0 0 22px;color:#707a72;font-size:13px;line-height:1.8}
+.case-deliverable{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:auto;padding-top:14px;border-top:1px solid rgba(30,49,41,.1)}
+.case-deliverable span{color:#8b9189;font-size:11px;letter-spacing:.04em}
+.case-deliverable strong{color:var(--gtn-forest);font-size:12px;font-weight:700}
+.case-boundary{display:grid;grid-template-columns:150px 1fr;gap:24px;align-items:start;margin-top:24px;padding:22px 25px;background:#eae5d9;border-left:3px solid var(--gtn-gold);border-radius:0 9px 9px 0}
+.case-boundary strong{color:var(--gtn-forest);font-size:13px}
+.case-boundary p{margin:0;color:#6c746d;font-size:12px;line-height:1.85}
+.case-archive{background:#eae6dc}
+.case-archive-head{align-items:end}
+.case-filters{display:flex;flex-wrap:wrap;gap:7px}
+.case-filter{padding:9px 15px;border:1px solid rgba(30,49,41,.18);border-radius:999px;background:transparent;color:#56635b;font-size:12px;cursor:pointer;transition:all .2s}
+.case-filter:hover{border-color:var(--gtn-forest);color:var(--gtn-forest)}
+.case-filter[aria-pressed="true"]{background:var(--gtn-forest);border-color:var(--gtn-forest);color:#f8f4ea}
+.case-card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.case-card{overflow:hidden;background:var(--gtn-white);border:1px solid rgba(30,49,41,.12);border-radius:14px;box-shadow:0 8px 25px rgba(24,43,34,.035);transition:transform .22s,box-shadow .22s}
+.case-card:hover{transform:translateY(-4px);box-shadow:0 17px 38px rgba(24,43,34,.09)}
+.case-card[hidden]{display:none}
+.case-card-visual{height:220px;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;padding:20px 22px;color:#f5f1e8;background:var(--gtn-forest)}
+.case-card-visual:before{content:"";position:absolute;right:-35px;top:-65px;width:230px;height:230px;border:1px solid rgba(231,207,164,.34);border-radius:50%;box-shadow:0 0 0 28px rgba(231,207,164,.045),0 0 0 58px rgba(231,207,164,.035)}
+.case-card-visual:after{content:"";position:absolute;left:0;right:0;bottom:0;height:46%;background:linear-gradient(0deg,rgba(4,22,17,.52),transparent)}
+.case-card-visual[data-tone="singapore"]{background:linear-gradient(135deg,#285746 0%,#153b30 62%,#0d2922 100%)}
+.case-card-visual[data-tone="cameroon"]{background:linear-gradient(135deg,#6b6746 0%,#3d4c39 58%,#182f27 100%)}
+.case-card-visual[data-tone="indonesia"]{background:linear-gradient(135deg,#967648 0%,#5c583d 55%,#18382e 100%)}
+.case-card-index,.case-card-visual>div{position:relative;z-index:1}
+.case-card-index{font-size:10px;letter-spacing:.17em;color:rgba(250,245,234,.72);font-weight:800}
+.case-card-visual>div{display:flex;flex-direction:column;gap:6px}
+.case-card-country{font-size:29px;line-height:1.15;letter-spacing:-.04em;font-weight:650}
+.case-card-type{font-size:11px;letter-spacing:.08em;color:var(--gtn-gold-light)}
+.case-card-body{padding:23px 23px 22px}
+.case-card-meta{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:13px}
+.case-card-meta span{padding:5px 9px;border-radius:999px;background:#f0ede5;color:#68736c;font-size:10px}
+.case-card-body h3{margin:0 0 10px;color:var(--gtn-forest);font-size:19px;line-height:1.45;letter-spacing:-.025em}
+.case-card-desc{margin:0;color:#778078;font-size:12px;line-height:1.8}
+.case-card-body details{margin-top:18px;padding-top:14px;border-top:1px solid rgba(30,49,41,.1)}
+.case-card-body summary{color:#8b6a3a;font-size:12px;font-weight:700;cursor:pointer;list-style:none}
+.case-card-body summary::-webkit-details-marker{display:none}
+.case-card-body summary:after{content:"＋";float:right;color:#9b7848;font-size:14px}
+.case-card-body details[open] summary:after{content:"－"}
+.case-card-detail{padding-top:12px;color:#68736c;font-size:12px;line-height:1.8}
+.case-card-detail p{margin:5px 0}
+.case-card-detail strong{color:#35463c}
+.case-archive-note{display:flex;justify-content:space-between;gap:28px;margin-top:24px;padding:17px 0;border-top:1px solid rgba(30,49,41,.14);border-bottom:1px solid rgba(30,49,41,.14);color:#707970;font-size:11px;line-height:1.8}
+.case-archive-note strong{color:#3a4c40}
+.case-contact-band{display:flex;align-items:center;justify-content:space-between;gap:25px;margin-top:42px;padding:34px 38px;border-radius:13px;background:var(--gtn-forest);color:#f5f1e8}
+.case-contact-band>div>p{margin:0 0 8px;color:var(--gtn-gold-light);font-size:10px;font-weight:800;letter-spacing:.17em}
+.case-contact-band h2{margin:0;font-size:clamp(22px,3vw,30px);font-weight:600;letter-spacing:-.035em}
+.case-contact-link{display:inline-flex;align-items:center;justify-content:center;min-width:155px;padding:13px 19px;border:1px solid rgba(222,199,156,.65);border-radius:4px;color:#f8f3e8;text-decoration:none;font-size:12px;font-weight:700;transition:background .2s,color .2s}
+.case-contact-link:hover{background:var(--gtn-gold-light);color:var(--gtn-forest-deep)}
+:focus-visible{outline:2px solid var(--gtn-gold);outline-offset:3px}
+@media(max-width:1080px){
+  .case-shell{width:calc(100% - 48px)}
+}
+@media(max-width:850px){
+  .case-hero-grid{grid-template-columns:1fr;gap:34px}
+  .case-hero-aside{max-width:600px}
+  .case-hero-meta{gap:10px 15px}
+  .case-hero-meta span:not(:last-child):after{margin-left:15px}
+  .case-process-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .case-card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .case-section-head{align-items:start;flex-direction:column;gap:18px}
+}
+@media(max-width:600px){
+  .case-shell{width:calc(100% - 36px)}
+  .case-hero{padding:68px 0 58px}
+  .case-hero h1{font-size:clamp(39px,11vw,56px)}
+  .case-hero-lead{font-size:14px;line-height:1.85}
+  .case-hero-meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .case-hero-meta span:not(:last-child):after{display:none}
+  .case-hero-meta span{font-size:11px}
+  .case-hero-aside{padding-left:18px}
+  .case-section{padding:64px 0}
+  .case-section-head{margin-bottom:26px;padding-bottom:19px}
+  .case-section-head h2{font-size:31px}
+  .case-process-grid,.case-card-grid{grid-template-columns:1fr}
+  .case-step{min-height:205px;padding:22px}
+  .case-boundary{grid-template-columns:1fr;gap:7px;padding:18px}
+  .case-archive-head{gap:20px}
+  .case-filters{gap:6px}
+  .case-filter{padding:8px 12px;font-size:11px}
+  .case-card-visual{height:205px}
+  .case-archive-note{flex-direction:column;gap:7px}
+  .case-contact-band{align-items:flex-start;flex-direction:column;padding:26px 23px;margin-top:30px}
+  .case-contact-link{width:100%}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*:before,*:after{transition:none!important;animation:none!important}
+}
+.case-card-visual[data-tone="saudi"]{background:linear-gradient(135deg,#b08a4d 0%,#5b5b3c 55%,#153a30 100%)}
+.case-card-detail a{color:#8b6a3a;font-weight:700;text-decoration:none}
+</style>
+<style id="cases-horizontal-cards">
+.case-card-grid{display:grid;grid-template-columns:1fr;gap:14px}
+.case-card{display:grid;grid-template-columns:230px minmax(0,1fr);align-items:stretch;min-height:0;border-radius:10px;box-shadow:none}
+.case-card-visual{height:auto;min-height:178px;padding:16px 18px}
+.case-card-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;z-index:0}
+.case-card-visual.has-image:before{display:none}
+.case-card-visual.has-image{justify-content:flex-start}
+.case-card-visual.has-image .case-card-img{top:auto;bottom:0;height:56%;object-position:center bottom}
+.case-card-visual.has-image:after{top:auto;bottom:0;height:56%;background:linear-gradient(0deg,rgba(5,25,20,.66),rgba(5,25,20,.04))}
+.case-card-visual>div{position:relative;z-index:1}
+.case-card-body{display:flex;flex-direction:column;padding:16px 20px}
+.case-card-meta{margin-bottom:7px}
+.case-card-body h3{margin:0 0 6px;font-size:17px;line-height:1.4}
+.case-card-desc{margin:0 0 9px;font-size:12px;line-height:1.7}
+.case-card-detail{margin-top:0;padding-top:9px;border-top:1px solid rgba(30,49,41,.1);font-size:11px;line-height:1.7}
+.case-card-detail p{margin:2px 0}
+@media(max-width:700px){
+  .case-card{grid-template-columns:150px minmax(0,1fr)}
+  .case-card-visual{min-height:150px;padding:13px}
+  .case-card-body{padding:13px 14px}
+}
+@media(max-width:520px){
+  .case-card{grid-template-columns:1fr}
+  .case-card-visual{min-height:160px}
+  .case-card-body{padding:14px}
+}
+</style>
+</head>
+<body class="case-page">
+  <header class="topbar">
+  <div class="topbar-inner">
+    <a href="../index.html" class="wordmark"><img src="../assets/img/logo-primary.svg" alt="海鑫汇" class="logo-wordmark" fetchpriority="high"><span class="wm-text"><span class="sub">GATEWAY TO NEW</span><span class="slogan">全球华语企业家俱乐部</span></span></a>
+    <div class="lang-switch inline" aria-label="Language"><b class="lang-current" aria-current="true">CN</b><span class="lang-sep">|</span><a class="lang-link" href="en/index.html" hreflang="en" lang="en">EN</a></div>
+    <button type="button" class="nav-toggle" aria-label="打开导航菜单" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span></button>
+    <nav class="nav-links" id="primary-nav">
+<div class="nav-item nav-back"><a href="../index.html" class="nav-top">← 返回上一级</a></div>
+      <div class="nav-item"><span class="nav-row"><a href="../index.html#about" class="nav-top">关于海鑫汇</a><button type="button" class="nav-caret" aria-expanded="false" aria-label="展开「关于海鑫汇」子菜单">▾</button></span>
+        <div class="nav-drop">
+          <span class="drop-group">关于海鑫汇</span>
+          <a href="../index.html#about">我们是谁</a>
+          <a href="../index.html#connected">活动与合作记录</a>
+          <a href="../index.html#gallery">发展历程</a>
+        </div>
+      </div>
+      <div class="nav-item"><span class="nav-row"><a href="../index.html#network" class="nav-top">全球网络</a><button type="button" class="nav-caret" aria-expanded="false" aria-label="展开「全球网络」子菜单">▾</button></span>
+        <div class="nav-drop">
+          <span class="drop-group">全球网络</span>
+          <a href="../index.html#network">全球网络总览</a>
+          <a href="../index.html#feature">产业顾问</a>
+          <a href="../index.html#feature">区域运营伙伴</a>
+          <a href="../strategic-partners/index.html">机构与区域伙伴</a>
+        </div>
+      </div>
+      <div class="nav-item"><span class="nav-row"><a href="../members/index.html" class="nav-top">国际会员</a></span></div>
+      <div class="nav-item"><span class="nav-row"><a href="../index.html#feature" class="nav-top">我们做什么</a><button type="button" class="nav-caret" aria-expanded="false" aria-label="展开「我们做什么」子菜单">▾</button></span>
+        <div class="nav-drop">
+          <span class="drop-group">我们做什么</span>
+          <a href="../index.html#feature">业务方向与项目总览</a>
+          <a href="../what-we-do/index.html#structured">结构化项目</a>
+          <a href="../what-we-do/index.html#engagement">产业与商务交流</a>
+          <a href="../programs/global-trip/index.html">海鑫汇全球行</a>
+          <a href="../programs/ceo-tour/index.html">全球 CEO 中国行</a>
+          <a href="../programs/online-connect/index.html">出海连线</a>
+          <a href="../programs/GTN%20Research/index.html">产业闭门研讨</a>
+          <a href="../calendar.html">近期日程</a>
+          <a href="../courses/index.html">出海增长陪伴</a>
+          <a href="../programs/featured/chuhaiban/index.html">和君商学院出海班</a>
+          <a href="../programs/project/index.html">出海项目沟通</a>
+          <a href="../what-we-do/index.html">了解具体业务与项目 →</a>
+        </div>
+      </div>
+      <div class="nav-item nav-more"><span class="nav-row"><span class="nav-top">研究与市场洞察</span><button type="button" class="nav-caret" aria-expanded="false" aria-label="展开「研究与市场洞察」子菜单">▾</button></span>
+        <div class="nav-drop">
+          <span class="drop-group">研究与市场洞察</span>
+          <a href="../index.html#insights">产业研究报告</a>
+          <a href="../research/reports/index.html">全部研究报告</a>
+          <a href="../research/markets/index.html">国别市场洞察</a>
+        </div>
+      </div>
+      <a class="nav-cta" href="../index.html#join">申请加入</a>
+    </nav>
+  </div>
+</header>
+
+  <main>
+    <section class="case-hero"><div class="case-shell case-hero-grid">
+        <div>
+          <p class="case-eyebrow">GTN / 实践档案</p>
+          <h1>从需求出发，<br><em>走向真实连接。</em></h1>
+          <p class="case-hero-lead">从企业需求沟通、目标市场评估，到伙伴识别、商务交流与进展跟踪，GTN 以分阶段方式组织项目推进，并保留可追溯的过程记录。</p>
+          <div class="case-hero-meta"><span>70+ 活动与合作记录</span><span>20+ 国家及地区</span><span>1,000+ 交流参与人次</span><span>100+ C-level 企业家会员</span></div>
+        </div>
+        <aside class="case-hero-aside"><span class="aside-number">01—06</span><p>从需求识别到后续复盘，六个阶段对应明确的工作内容与过程记录。项目进展以双方确认的信息为准。</p></aside>
+      </div></section>
+
+    <section class="case-section case-process" id="how-we-work">
+      <div class="case-shell">
+        <div class="case-section-head">
+          <div>
+            <p class="case-section-kicker">HOW WE WORK / 工作方法</p>
+            <h2>项目如何推进</h2>
+          </div>
+          <p class="case-section-intro">从企业真实需求出发，逐步完成市场判断、对象识别、商务交流与后续复盘。各阶段形成明确记录，便于双方确认进展。</p>
+        </div>
+        <div class="case-process-grid">
+          <article class="case-step">
+            <div class="case-step-top"><span class="case-step-no">01</span><span class="case-step-mark" aria-hidden="true"></span></div>
+            <h3>了解企业需求</h3>
+            <p>与企业沟通业务目标、产品与约束条件。</p>
+            <div class="case-deliverable"><span>交付物</span><strong>需求说明</strong></div>
+          </article>
+          <article class="case-step">
+            <div class="case-step-top"><span class="case-step-no">02</span><span class="case-step-mark" aria-hidden="true"></span></div>
+            <h3>评估目标市场</h3>
+            <p>梳理目标市场、客户与竞争格局。</p>
+            <div class="case-deliverable"><span>交付物</span><strong>市场初步评估</strong></div>
+          </article>
+          <article class="case-step">
+            <div class="case-step-top"><span class="case-step-no">03</span><span class="case-step-mark" aria-hidden="true"></span></div>
+            <h3>识别相关企业与伙伴</h3>
+            <p>按需求筛选有匹配理由的对象。</p>
+            <div class="case-deliverable"><span>交付物</span><strong>目标对象名单</strong></div>
+          </article>
+          <article class="case-step">
+            <div class="case-step-top"><span class="case-step-no">04</span><span class="case-step-mark" aria-hidden="true"></span></div>
+            <h3>组织商务交流</h3>
+            <p>安排会议、拜访或圆桌，推动双方直接沟通。</p>
+            <div class="case-deliverable"><span>交付物</span><strong>会议安排与纪要</strong></div>
+          </article>
+          <article class="case-step">
+            <div class="case-step-top"><span class="case-step-no">05</span><span class="case-step-mark" aria-hidden="true"></span></div>
+            <h3>跟踪机会进展</h3>
+            <p>记录双方确认的下一步行动与责任人。</p>
+            <div class="case-deliverable"><span>交付物</span><strong>进展记录</strong></div>
+          </article>
+          <article class="case-step">
+            <div class="case-step-top"><span class="case-step-no">06</span><span class="case-step-mark" aria-hidden="true"></span></div>
+            <h3>复盘与后续</h3>
+            <p>总结项目结果，明确后续安排。</p>
+            <div class="case-deliverable"><span>交付物</span><strong>项目复盘</strong></div>
+          </article>
+        </div>
+        <div class="case-boundary">
+          <strong>合作边界说明</strong>
+          <p>GTN 不承诺订单、合作、融资或市场落地结果。项目推进以双方确认的目标、实际进展与可核实记录为准。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-section case-archive" id="case-archive"><div class="case-shell">
+      <div class="case-section-head case-archive-head">
+        <div><p class="case-section-kicker">PRACTICE ARCHIVE / 案例与实践</p><h2>案例与实践</h2><p class="case-section-intro">只呈现能够由活动或项目记录核实的交流、研究与合作记录。</p></div>
+        <div class="case-filters"><button class="case-filter" type="button" data-filter="all" aria-pressed="true">全部</button><button class="case-filter" type="button" data-filter="mena" aria-pressed="false">中东</button><button class="case-filter" type="button" data-filter="singapore" aria-pressed="false">新加坡</button><button class="case-filter" type="button" data-filter="africa" aria-pressed="false">非洲</button><button class="case-filter" type="button" data-filter="asean" aria-pressed="false">东南亚</button></div>
+      </div>
+      <div class="case-card-grid">
+          <article class="case-card" data-region="mena">
+            <div class="case-card-visual has-image" data-tone="saudi"><img class="case-card-img" src="../research/references/saudi-energy-procurement/saudi-energy-procurement.webp" alt="沙特阿拉伯" loading="lazy">
+              <div><span class="case-card-country">沙特阿拉伯</span><span class="case-card-type">能源采购研究</span></div>
+            </div>
+            <div class="case-card-body">
+              <div class="case-card-meta"><span>中东</span><span>市场研究</span></div>
+              <h3>沙特能源采购：门槛在哪？</h3>
+              <p class="case-card-desc">围绕沙特能源市场的采购结构、买方条件与供应商进入要求整理的可核验研究记录。</p>
+              <div class="case-card-detail"><p><strong>实践类型：</strong>市场研究</p><p><strong>地区：</strong>中东 · 沙特阿拉伯</p><p>采购结构、买方条件与供应商注册流程以公开资料整理为前提。 <a href="../research/references/saudi-energy-procurement/index.html">查看研究 →</a></p></div>
+            </div>
+          </article>
+
+          <article class="case-card" data-region="singapore">
+            <div class="case-card-visual" data-tone="singapore">
+              <div><span class="case-card-country">新加坡</span><span class="case-card-type">企业参访</span></div>
+            </div>
+            <div class="case-card-body">
+              <div class="case-card-meta"><span>新加坡</span><span>企业参访</span></div>
+              <h3>出海企业参访 · 新加坡</h3>
+              <p class="case-card-desc">以企业参访为形式的实践记录，地点为新加坡。</p>
+              <div class="case-card-detail"><p><strong>实践类型：</strong>企业参访</p><p><strong>地区：</strong>新加坡</p><p>具体日期、参与机构、GTN 在活动中的角色及后续进展，应以对应活动档案核实后补充。</p></div>
+            </div>
+          </article>
+
+          <article class="case-card" data-region="africa">
+            <div class="case-card-visual" data-tone="cameroon">
+              <div><span class="case-card-country">喀麦隆</span><span class="case-card-type">国际商务交流</span></div>
+            </div>
+            <div class="case-card-body">
+              <div class="case-card-meta"><span>喀麦隆</span><span>商务交流</span></div>
+              <h3>国际商务交流 · 喀麦隆</h3>
+              <p class="case-card-desc">以国际商务交流为主题的实践记录，地点为喀麦隆。</p>
+              <div class="case-card-detail"><p><strong>实践类型：</strong>国际商务交流</p><p><strong>地区：</strong>喀麦隆</p><p>具体日期、参与机构、GTN 在活动中的角色及后续进展，应以对应活动档案核实后补充。</p></div>
+            </div>
+          </article>
+
+          <article class="case-card" data-region="asean">
+            <div class="case-card-visual" data-tone="indonesia">
+              <div><span class="case-card-country">印度尼西亚</span><span class="case-card-type">海外产业考察</span></div>
+            </div>
+            <div class="case-card-body">
+              <div class="case-card-meta"><span>印尼</span><span>产业考察</span></div>
+              <h3>海外产业考察 · 印尼</h3>
+              <p class="case-card-desc">以海外产业考察为主题的实践记录，地点为印尼。</p>
+              <div class="case-card-detail"><p><strong>实践类型：</strong>海外产业考察</p><p><strong>地区：</strong>印尼</p><p>具体日期、参与机构、GTN 在活动中的角色及后续进展，应以对应活动档案核实后补充。</p></div>
+            </div>
+          </article>
+      </div>
+      <div class="case-archive-note"><span><strong>案例资料原则：</strong>只呈现能够由活动或项目记录核实的信息，不推测合作成果。</span><span>后续可按项目档案补充案例背景、参与方、GTN 角色、过程与实际进展。</span></div>
+      <div class="case-contact-band"><div><p>WORK WITH GTN</p><h2>有明确的市场或合作目标？</h2></div><a class="case-contact-link" href="../programs/project/index.html">沟通项目需求</a></div>
+    </div></section>
+  </main>
+
+  <footer class="footer" data-depth="0"></footer>
+
+  <script>
+    (() => {
+      const buttons = document.querySelectorAll('.case-filter');
+      const cards = document.querySelectorAll('.case-card');
+      buttons.forEach((button) => {
+        button.addEventListener('click', () => {
+          const filter = button.dataset.filter;
+          buttons.forEach((item) => item.setAttribute('aria-pressed', String(item === button)));
+          cards.forEach((card) => { card.hidden = filter !== 'all' && card.dataset.region !== filter; });
+        });
+      });
+    })();
+  </script>
+<script src="../script.js" defer></script>
+<script>
+(function(){
+var nav=document.getElementById('primary-nav');var toggle=document.querySelector('.nav-toggle');
+if(toggle&&nav){toggle.addEventListener('click',function(){var open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',open?'true':'false');});}
+Array.prototype.forEach.call(document.querySelectorAll('.nav-caret'),function(btn){btn.addEventListener('click',function(e){e.preventDefault();var item=btn.closest('.nav-item');var drop=item?item.querySelector('.nav-drop'):null;if(!drop)return;var open=drop.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');});});
+Array.prototype.forEach.call(document.querySelectorAll('.nav-links a'),function(a){a.addEventListener('click',function(){if(nav)nav.classList.remove('open');if(toggle)toggle.setAttribute('aria-expanded','false');});});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102725">
+<meta name="description" content="GTN is a Singapore-based global entrepreneur and industry network connecting technology companies with markets, customers and industry partners through market intelligence, market access and cross-border collaboration.">
+<title>What We Do | Technology Market Access — Gateway To New</title>
+<style>
+:root{
+  --ink:#132b29;
+  --deep:#0c1f1e;
+  --deep-2:#1b3935;
+  --jade:#477d70;
+  --jade-bright:#75a998;
+  --gold:#c3a16b;
+  --gold-light:#e2c99a;
+  --paper:#f3f1e9;
+  --paper-2:#e9e6dc;
+  --white:#fffef9;
+  --muted:#6d7a73;
+  --line:rgba(19,43,41,.14);
+  --line-light:rgba(255,255,255,.16);
+  --serif:Georgia,"Times New Roman",serif;
+  --sans:Inter,"Helvetica Neue",Arial,sans-serif;
+  --shadow:0 26px 80px rgba(11,31,29,.14);
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button,a{-webkit-tap-highlight-color:transparent}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+button{font:inherit}
+::selection{background:var(--gold-light);color:var(--deep)}
+.page{overflow:hidden}
+.container{width:min(1320px,calc(100% - 88px));margin-inline:auto}
+.eyebrow{display:inline-flex;align-items:center;gap:11px;font-size:10px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
+.eyebrow:before{content:"";display:block;width:25px;height:1px;background:var(--gold)}
+.eyebrow.light{color:#d9c69f}
+.eyebrow.dark{color:var(--jade)}
+.display{font-family:var(--serif);font-weight:400;letter-spacing:-.055em}
+.accent{color:var(--jade)}
+.gold{color:var(--gold-light)}
+/* Header */
+.site-header{height:82px;position:absolute;inset:0 0 auto;z-index:50;color:var(--white);border-bottom:1px solid rgba(255,255,255,.13)}
+.header-inner{height:100%;display:flex;align-items:center;justify-content:space-between;gap:28px}
+.brand{display:flex;align-items:center;gap:12px;min-width:245px}
+.brand-mark{width:39px;height:39px;border:1px solid var(--gold);border-radius:50%;position:relative;display:grid;place-items:center;color:var(--gold-light);font:italic 15px var(--serif);letter-spacing:-.08em}
+.brand-mark:before,.brand-mark:after{content:"";position:absolute;border:1px solid rgba(195,161,107,.5);border-radius:50%;inset:5px}
+.brand-mark:after{inset:12px;background:rgba(195,161,107,.18)}
+.brand-word{font-size:12px;line-height:1.3;font-weight:800;letter-spacing:.19em}
+.brand-word small{display:block;color:rgba(255,255,255,.58);font-size:8px;letter-spacing:.18em;font-weight:500;margin-top:4px}
+.main-nav{display:flex;align-items:center;gap:clamp(15px,2vw,30px);font-size:11px;color:rgba(255,255,255,.76)}
+.main-nav a{position:relative;padding:8px 0;transition:color .25s}
+.main-nav a:after{content:"";position:absolute;left:0;right:100%;bottom:1px;height:1px;background:var(--gold);transition:right .3s var(--ease)}
+.main-nav a:hover{color:#fff}
+.main-nav a:hover:after{right:0}
+.header-actions{display:flex;align-items:center;gap:10px}
+.language{display:inline-flex;align-items:center;gap:7px;color:var(--white);border:1px solid rgba(255,255,255,.27);padding:9px 12px;font-size:10px;letter-spacing:.08em;white-space:nowrap;flex-shrink:0;transition:all .25s}
+.language:hover{border-color:var(--gold);color:var(--gold-light)}
+.header-cta{display:inline-flex;align-items:center;gap:12px;background:var(--gold-light);color:var(--deep);padding:11px 15px;font-size:10px;font-weight:800;letter-spacing:.06em;transition:transform .25s,background .25s}
+.header-cta:hover{transform:translateY(-2px);background:#f0d9ac}
+.header-cta b{font-size:15px;font-weight:400}
+.menu-toggle{display:none;background:none;border:1px solid rgba(255,255,255,.3);color:white;width:40px;height:40px;font-size:20px}
+/* Hero */
+.hero{position:relative;min-height:790px;background:var(--deep);color:var(--white);padding:154px 0 0;isolation:isolate}
+.hero:before{content:"";position:absolute;inset:0;z-index:-2;background:radial-gradient(ellipse at 78% 35%,rgba(76,132,116,.3),transparent 40%),radial-gradient(ellipse at 14% 82%,rgba(195,161,107,.13),transparent 37%),linear-gradient(115deg,#0c1f1e 0%,#173431 56%,#102725 100%)}
+.hero:after{content:"";position:absolute;inset:0;z-index:-1;opacity:.15;background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:72px 72px;mask-image:linear-gradient(to bottom,black,transparent 88%)}
+.hero-orb{position:absolute;width:620px;height:620px;border:1px solid rgba(195,161,107,.2);border-radius:50%;right:-90px;top:90px;z-index:-1;pointer-events:none}
+.hero-orb:before,.hero-orb:after{content:"";position:absolute;border:1px solid rgba(195,161,107,.16);border-radius:50%;inset:55px}
+.hero-orb:after{inset:130px}
+.hero-content{display:grid;grid-template-columns:1.03fr .97fr;gap:30px;align-items:center;min-height:480px;position:relative}
+.hero-copy{padding:16px 0 60px;position:relative;z-index:2}
+.hero-kicker{margin-bottom:28px;color:#d5c29c}
+.hero h1{font-size:clamp(58px,7.4vw,100px);line-height:.98;max-width:760px;margin:0 0 26px}
+.hero h1 span{display:block;color:#d5c29c;font-style:italic;padding-left:clamp(14px,4vw,60px)}
+.hero-lead{max-width:570px;color:rgba(245,245,235,.76);font-size:16px;line-height:1.9;margin:0 0 30px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.button{min-height:49px;display:inline-flex;align-items:center;justify-content:center;gap:18px;padding:0 19px;font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;transition:transform .25s,background .25s,border-color .25s}
+.button:hover{transform:translateY(-3px)}
+.button-primary{background:var(--gold-light);color:var(--deep);border:1px solid var(--gold-light)}
+.button-primary:hover{background:#f2dcb4}
+.button-ghost{border:1px solid rgba(255,255,255,.36);color:#fff;background:rgba(255,255,255,.02)}
+.button-ghost:hover{border-color:var(--gold-light);color:var(--gold-light)}
+.button .arrow{font-size:16px;line-height:1;font-weight:400}
+.hero-art{height:490px;position:relative;align-self:stretch;display:flex;align-items:center;justify-content:center}
+.map-art{width:min(100%,600px);height:100%;position:relative}
+.map-art svg{width:100%;height:100%;overflow:visible}
+.map-label{position:absolute;z-index:2;font-size:9px;letter-spacing:.19em;font-weight:800;color:rgba(255,255,255,.78)}
+.map-label.sg{left:46%;top:67%;color:var(--gold-light)}
+.map-label.cn{left:68%;top:17%}
+.map-label.asean{left:73%;top:70%}
+.map-label.global{left:5%;top:30%}
+.map-card{position:absolute;z-index:3;background:rgba(255,254,249,.95);color:var(--ink);box-shadow:0 18px 50px rgba(0,0,0,.25);padding:17px 18px;width:185px}
+.map-card span{display:block;color:var(--jade);font-size:8px;font-weight:800;letter-spacing:.17em;text-transform:uppercase}
+.map-card strong{display:block;font:400 23px/1.1 var(--serif);margin:8px 0 4px}
+.map-card small{display:block;color:#7a8580;font-size:9px;line-height:1.5}
+.map-card.one{left:0;bottom:66px;transform:rotate(-3deg)}
+.map-card.two{right:0;top:65px;transform:rotate(3deg);background:var(--gold-light)}
+.map-card.two span{color:#5d543f}
+.map-caption{position:absolute;bottom:6px;right:13px;color:rgba(255,255,255,.42);font-size:8px;letter-spacing:.2em;text-transform:uppercase}
+.hero-bottom{margin-top:22px;border-top:1px solid rgba(255,255,255,.19);display:grid;grid-template-columns:repeat(4,1fr);position:relative}
+.metric{padding:23px 23px 25px 0;border-right:1px solid rgba(255,255,255,.13);margin-right:24px}
+.metric:last-child{border:0;margin:0}
+.metric strong{display:block;font:400 clamp(33px,3vw,44px)/1 var(--serif);letter-spacing:-.04em;color:var(--gold-light)}
+.metric span{display:block;font-size:10px;letter-spacing:.04em;color:rgba(255,255,255,.78);margin-top:9px}
+.metric small{display:block;font-size:8px;letter-spacing:.13em;text-transform:uppercase;color:rgba(255,255,255,.38);margin-top:3px}
+/* Signal strip */
+.signal{background:var(--gold-light);color:var(--deep);overflow:hidden;white-space:nowrap}
+.signal-track{display:flex;align-items:center;gap:32px;width:max-content;padding:13px 0;animation:marquee 38s linear infinite}
+.signal-item{display:flex;align-items:center;gap:32px;font-size:9px;font-weight:900;letter-spacing:.19em;text-transform:uppercase}
+.signal-item:after{content:"✳";font-size:13px;color:#8f7449}
+@keyframes marquee{to{transform:translateX(-50%)}}
+/* Sections */
+.section{padding:118px 0;position:relative}
+.section-paper{background:var(--paper)}
+.section-white{background:var(--white)}
+.section-dark{background:var(--deep);color:var(--white)}
+.section-head{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:end;margin-bottom:56px}
+.section-index{font:italic 18px var(--serif);color:var(--gold);display:block;margin-bottom:17px}
+.section-title{font-size:clamp(39px,5vw,67px);line-height:1.03;margin:0;max-width:700px}
+.section-title em{font-style:italic;color:var(--jade)}
+.section-dark .section-title em{color:var(--gold-light)}
+.section-intro{max-width:600px;color:var(--muted);font-size:14px;line-height:1.95;margin:0 0 4px}
+.section-dark .section-intro{color:rgba(255,255,255,.62)}
+.section-rule{display:flex;align-items:center;gap:13px;margin-top:25px;color:var(--gold);font-size:9px;font-weight:800;letter-spacing:.19em;text-transform:uppercase}
+.section-rule:before{content:"";width:45px;height:1px;background:var(--gold)}
+/* Manifesto */
+.manifesto{display:grid;grid-template-columns:.82fr 1.18fr;gap:70px;align-items:start}
+.manifesto-aside{position:sticky;top:120px}
+.manifesto-number{width:72px;height:72px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;font:italic 24px var(--serif);color:var(--gold);margin-bottom:26px}
+.manifesto-aside p{max-width:300px;color:var(--muted);font-size:12px;line-height:1.9}
+.manifesto-copy h2{font:400 clamp(34px,4vw,56px)/1.13 var(--serif);letter-spacing:-.04em;margin:0 0 25px}
+.manifesto-copy h2 em{color:var(--jade);font-style:italic}
+.manifesto-copy>p{max-width:690px;color:#68756e;font-size:14px;line-height:2;margin:0 0 20px}
+.manifesto-points{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:40px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.manifesto-point{padding:20px 18px 20px 0}
+.manifesto-point+.manifesto-point{padding-left:20px;border-left:1px solid var(--line)}
+.manifesto-point strong{display:block;font:400 19px var(--serif);margin-bottom:6px}
+.manifesto-point span{display:block;color:var(--muted);font-size:10px;line-height:1.7}
+/* Two-way paths */
+.path-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.path-card{min-height:430px;position:relative;overflow:hidden;padding:36px 36px 32px;display:flex;flex-direction:column;justify-content:space-between;background:#e5e9df;transition:transform .35s var(--ease)}
+.path-card:hover{transform:translateY(-7px)}
+.path-card.dark{background:var(--deep-2);color:#fff}
+.path-card:after{content:"";position:absolute;width:420px;height:420px;border:1px solid rgba(195,161,107,.35);border-radius:50%;right:-170px;bottom:-235px;box-shadow:0 0 0 35px rgba(195,161,107,.055),0 0 0 70px rgba(195,161,107,.035),0 0 0 105px rgba(195,161,107,.025)}
+.path-top{display:flex;align-items:center;justify-content:space-between;position:relative;z-index:1}
+.path-no{font:italic 19px var(--serif);color:var(--gold)}
+.path-chip{border:1px solid rgba(19,43,41,.2);padding:7px 10px;font-size:8px;letter-spacing:.15em;text-transform:uppercase}
+.path-card.dark .path-chip{border-color:rgba(255,255,255,.22);color:#d4ded7}
+.path-content{position:relative;z-index:1;max-width:480px}
+.path-content h3{font:400 clamp(34px,4vw,48px)/1.05 var(--serif);letter-spacing:-.04em;margin:0 0 17px}
+.path-content p{max-width:440px;color:#54655c;font-size:13px;line-height:1.9;margin:0 0 25px}
+.path-card.dark .path-content p{color:rgba(255,255,255,.68)}
+.path-tags{display:flex;flex-wrap:wrap;gap:7px;max-width:440px}
+.path-tags span{padding:7px 10px;border:1px solid rgba(19,43,41,.18);font-size:9px;color:#52665c}
+.path-card.dark .path-tags span{border-color:rgba(255,255,255,.2);color:#d0d9d2}
+.path-footer{display:flex;align-items:center;justify-content:space-between;margin-top:32px;position:relative;z-index:1}
+.path-footer small{color:#69776f;font-size:9px;letter-spacing:.13em;text-transform:uppercase}
+.path-card.dark .path-footer small{color:#b1c1b7}
+.path-arrow{width:42px;height:42px;border-radius:50%;border:1px solid rgba(19,43,41,.3);display:grid;place-items:center;font-size:17px;transition:background .25s,color .25s}
+.path-card.dark .path-arrow{border-color:rgba(255,255,255,.35)}
+.path-card:hover .path-arrow{background:var(--gold-light);border-color:var(--gold-light);color:var(--deep)}
+/* Programme stage */
+.stage-wrap{display:grid;grid-template-columns:.72fr 1.28fr;gap:70px;align-items:start}
+.stage-aside{position:sticky;top:120px}
+.stage-aside h2{font:400 clamp(38px,4.6vw,61px)/1.04 var(--serif);letter-spacing:-.05em;margin:16px 0 20px}
+.stage-aside h2 em{color:var(--jade);font-style:italic}
+.stage-aside p{color:var(--muted);font-size:13px;line-height:1.9;max-width:350px}
+.stage-list{border-top:1px solid var(--line)}
+.stage-item{display:grid;grid-template-columns:64px 1fr;gap:22px;padding:28px 0;border-bottom:1px solid var(--line)}
+.stage-number{font:italic 22px var(--serif);color:var(--gold)}
+.stage-body h3{font:400 26px/1.2 var(--serif);margin:0 0 9px}
+.stage-body p{color:#69766f;font-size:12px;line-height:1.85;margin:0;max-width:590px}
+.stage-labels{display:flex;flex-wrap:wrap;gap:7px;margin-top:17px}
+.stage-labels span{font-size:8px;letter-spacing:.08em;text-transform:uppercase;padding:6px 9px;background:#efede5;color:#66736d}
+/* Industry */
+.industry-head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:51px}
+.industry-head .section-title{max-width:650px}
+.industry-note{max-width:300px;color:rgba(255,255,255,.54);font-size:11px;line-height:1.85;margin:0}
+.industry-grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line-light);border-bottom:1px solid var(--line-light)}
+.industry-card{min-height:285px;padding:27px 24px 25px 0;position:relative;transition:background .3s}
+.industry-card+.industry-card{padding-left:23px;border-left:1px solid var(--line-light)}
+.industry-card:hover{background:rgba(255,255,255,.035)}
+.industry-card .ind-no{font:italic 18px var(--serif);color:var(--gold)}
+.industry-icon{width:49px;height:49px;border:1px solid rgba(255,255,255,.2);border-radius:50%;display:grid;place-items:center;margin:31px 0 22px;color:var(--gold-light)}
+.industry-icon svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.industry-card h3{font:400 23px/1.15 var(--serif);margin:0 0 12px;color:#fff}
+.industry-card p{font-size:11px;line-height:1.85;color:rgba(255,255,255,.53);margin:0;max-width:230px}
+.industry-foot{display:flex;justify-content:space-between;align-items:center;margin-top:27px;color:rgba(255,255,255,.42);font-size:9px;letter-spacing:.13em;text-transform:uppercase}
+/* Delivery */
+.delivery-intro{display:flex;align-items:end;justify-content:space-between;gap:35px;margin-bottom:55px}
+.delivery-intro .section-title{max-width:700px}
+.delivery-intro p{max-width:330px;color:var(--muted);font-size:12px;line-height:1.9;margin:0}
+.delivery-rail{position:relative;display:grid;grid-template-columns:repeat(6,1fr);gap:0;border-top:1px solid var(--line);padding-top:0}
+.delivery-step{padding:29px 18px 0 0;position:relative;min-height:285px}
+.delivery-step+.delivery-step{padding-left:17px;border-left:1px solid var(--line)}
+.delivery-dot{width:12px;height:12px;border-radius:50%;background:var(--gold);border:3px solid var(--paper);box-shadow:0 0 0 1px var(--gold);position:absolute;top:-6px;left:0}
+.delivery-step+.delivery-step .delivery-dot{left:17px}
+.delivery-num{display:block;font:italic 18px var(--serif);color:var(--gold);margin-bottom:39px}
+.delivery-step h3{font:400 19px/1.2 var(--serif);margin:0 0 12px}
+.delivery-step p{font-size:10px;line-height:1.8;color:var(--muted);margin:0}
+.delivery-output{display:block;color:var(--jade);font-size:9px;line-height:1.65;margin-top:14px;font-weight:700}
+.delivery-foot{margin-top:30px;padding:16px 20px;background:#e9e6dc;color:#66736d;font-size:10px;line-height:1.7}
+/* Network and capability */
+.network-layout{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.network-feature{min-height:490px;background:var(--deep-2);color:white;padding:40px;position:relative;overflow:hidden}
+.network-feature:before{content:"";position:absolute;width:440px;height:440px;right:-190px;top:50px;border:1px solid rgba(195,161,107,.26);border-radius:50%;box-shadow:0 0 0 55px rgba(195,161,107,.05),0 0 0 110px rgba(195,161,107,.035)}
+.network-feature h3{font:400 clamp(33px,4vw,47px)/1.08 var(--serif);letter-spacing:-.04em;max-width:390px;margin:25px 0 18px;position:relative;z-index:1}
+.network-feature p{font-size:12px;line-height:1.95;color:rgba(255,255,255,.64);max-width:390px;position:relative;z-index:1}
+.network-routes{position:absolute;left:40px;right:40px;bottom:38px;display:grid;grid-template-columns:repeat(4,1fr);gap:8px;z-index:1}
+.network-node{border-top:1px solid rgba(255,255,255,.3);padding-top:10px}
+.network-node strong{display:block;color:var(--gold-light);font:400 17px var(--serif)}
+.network-node span{display:block;color:rgba(255,255,255,.45);font-size:8px;letter-spacing:.1em;text-transform:uppercase;margin-top:4px}
+.network-capabilities{display:grid;grid-template-columns:1fr 1fr;background:var(--white);border:1px solid var(--line)}
+.capability{padding:27px 25px;min-height:245px;border-bottom:1px solid var(--line);position:relative;transition:background .25s}
+.capability:nth-child(odd){border-right:1px solid var(--line)}
+.capability:nth-last-child(-n+2){border-bottom:0}
+.capability:hover{background:#f5f2e9}
+.capability .cap-no{color:var(--gold);font:italic 16px var(--serif)}
+.capability h4{font:400 22px/1.2 var(--serif);margin:27px 0 10px}
+.capability p{font-size:10px;line-height:1.85;color:var(--muted);margin:0}
+/* Track record */
+.record-layout{display:grid;grid-template-columns:.78fr 1.22fr;gap:70px;align-items:start}
+.record-aside h2{font:400 clamp(40px,4.6vw,62px)/1.03 var(--serif);letter-spacing:-.05em;margin:18px 0 20px}
+.record-aside h2 em{color:var(--jade);font-style:italic}
+.record-aside p{font-size:12px;line-height:1.9;color:var(--muted);max-width:350px}
+.record-timeline{border-top:1px solid var(--line)}
+.record-item{display:grid;grid-template-columns:118px 1fr;gap:24px;padding:27px 0;border-bottom:1px solid var(--line)}
+.record-year{font:italic 17px var(--serif);color:var(--gold)}
+.record-copy .record-kicker{font-size:8px;font-weight:800;letter-spacing:.16em;color:var(--jade);text-transform:uppercase}
+.record-copy h3{font:400 23px/1.2 var(--serif);margin:9px 0}
+.record-copy p{color:#68766e;font-size:11px;line-height:1.85;margin:0;max-width:600px}
+.record-link{display:inline-flex;align-items:center;gap:9px;margin-top:13px;color:var(--jade);font-size:9px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+/* Resources */
+.resources-section{background:#e9e6dc}
+.resources-heading{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:42px}
+.resources-heading p{max-width:360px;color:var(--muted);font-size:12px;line-height:1.9;margin:0}
+.resource-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.resource-card{display:flex;flex-direction:column;justify-content:space-between;min-height:190px;padding:22px;background:var(--white);border:1px solid rgba(19,43,41,.09);transition:transform .3s var(--ease),box-shadow .3s,border-color .3s}
+.resource-card:hover{transform:translateY(-5px);box-shadow:0 16px 35px rgba(19,43,41,.08);border-color:var(--gold)}
+.resource-card small{font-size:8px;font-weight:800;letter-spacing:.17em;text-transform:uppercase;color:var(--gold)}
+.resource-card strong{font:400 21px/1.2 var(--serif);display:block;margin:25px 0 9px}
+.resource-card span{display:block;color:var(--muted);font-size:10px;line-height:1.7}
+.resource-card b{align-self:flex-end;font-size:17px;font-weight:400;color:var(--jade)}
+/* Collaboration */
+.collaboration{background:var(--deep);color:var(--white);position:relative;overflow:hidden;padding:105px 0}
+.collaboration:after{content:"GTN";position:absolute;font:italic 340px/1 var(--serif);right:-22px;bottom:-130px;color:rgba(255,255,255,.035);pointer-events:none}
+.collab-inner{display:grid;grid-template-columns:1fr .72fr;gap:70px;align-items:end;position:relative;z-index:1}
+.collab-inner h2{font:400 clamp(43px,5.6vw,72px)/1.02 var(--serif);letter-spacing:-.05em;margin:20px 0 24px;max-width:760px}
+.collab-inner h2 em{color:var(--gold-light);font-style:italic}
+.collab-inner p{max-width:660px;font-size:13px;line-height:1.95;color:rgba(255,255,255,.62);margin:0}
+.collab-side{border-left:1px solid rgba(255,255,255,.2);padding:10px 0 10px 31px}
+.collab-side small{display:block;color:var(--gold-light);font-size:8px;font-weight:800;letter-spacing:.17em;text-transform:uppercase;margin-bottom:12px}
+.collab-side strong{font:400 23px/1.2 var(--serif);display:block;margin-bottom:19px}
+.collab-side a{display:inline-flex;align-items:center;gap:16px;color:var(--deep);background:var(--gold-light);padding:15px 17px;font-size:9px;font-weight:900;letter-spacing:.12em;text-transform:uppercase;transition:background .2s,transform .2s}
+.collab-side a:hover{background:#f1d9ab;transform:translateY(-3px)}
+/* Footer */
+.site-footer{background:#081817;color:rgba(255,255,255,.65);padding:32px 0 27px}
+.footer-main{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-bottom:27px;border-bottom:1px solid rgba(255,255,255,.13)}
+.footer-brand{display:flex;align-items:center;gap:12px}
+.footer-brand-mark{width:32px;height:32px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font:italic 13px var(--serif)}
+.footer-brand strong{display:block;color:#fff;font-size:10px;letter-spacing:.18em}
+.footer-brand small{display:block;color:rgba(255,255,255,.38);font-size:8px;letter-spacing:.11em;margin-top:3px}
+.footer-nav{display:flex;flex-wrap:wrap;gap:20px;font-size:9px}
+.footer-nav a:hover{color:var(--gold-light)}
+.footer-bottom{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:19px;font-size:8px;color:rgba(255,255,255,.38)}
+.disclaimer{max-width:850px;line-height:1.8}
+/* reveal and utility */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.reveal.visible{opacity:1;transform:none}
+.delay-1{transition-delay:.08s}.delay-2{transition-delay:.16s}.delay-3{transition-delay:.24s}
+.scroll-progress{position:fixed;top:0;left:0;width:0;height:2px;background:var(--gold-light);z-index:100;transition:width .08s linear}
+.back-top{position:fixed;right:22px;bottom:22px;width:43px;height:43px;border:1px solid rgba(19,43,41,.2);background:rgba(255,254,249,.9);color:var(--ink);display:grid;place-items:center;font-size:17px;z-index:30;opacity:0;pointer-events:none;transform:translateY(8px);transition:all .25s;backdrop-filter:blur(10px)}
+.back-top.show{opacity:1;pointer-events:auto;transform:none}
+@media(max-width:1050px){
+ .container{width:min(100% - 54px,900px)}.main-nav{gap:13px}.main-nav a{font-size:10px}.brand{min-width:190px}.header-cta{display:none}.hero{min-height:0;padding-top:130px}.hero-content{grid-template-columns:1fr .88fr;gap:5px;min-height:440px}.hero-art{height:420px}.map-card.one{left:-15px}.map-card.two{right:-5px}.section{padding:92px 0}.industry-grid{grid-template-columns:repeat(2,1fr)}.industry-card:nth-child(3){border-left:0;padding-left:0;border-top:1px solid var(--line-light)}.industry-card:nth-child(4){border-top:1px solid var(--line-light)}.delivery-rail{grid-template-columns:repeat(3,1fr);row-gap:25px}.delivery-step:nth-child(4){border-left:0;padding-left:0}.delivery-step:nth-child(4) .delivery-dot{left:0}.resource-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:760px){
+ html{scroll-padding-top:75px}.container{width:calc(100% - 36px)}.site-header{height:70px}.brand{min-width:0}.brand-mark{width:34px;height:34px}.brand-word{font-size:10px}.main-nav{display:none;position:absolute;top:70px;left:0;right:0;padding:16px 20px 22px;background:var(--deep);border-bottom:1px solid rgba(255,255,255,.14);flex-direction:column;align-items:stretch;gap:4px}.main-nav.open{display:flex}.main-nav a{padding:10px 0;font-size:12px}.menu-toggle{display:grid;place-items:center}.language{font-size:9px;padding:8px 10px;white-space:nowrap}.hero{padding-top:120px}.hero-content{grid-template-columns:1fr;gap:0}.hero-copy{padding:5px 0 0}.hero h1{font-size:clamp(57px,13vw,86px);max-width:630px}.hero-lead{font-size:14px}.hero-art{height:360px;margin:6px -5px 0}.map-card{width:150px;padding:12px}.map-card.one{left:0;bottom:39px}.map-card.two{right:0;top:20px}.map-card strong{font-size:19px}.map-label{font-size:7px}.hero-bottom{grid-template-columns:repeat(2,1fr);margin-top:17px}.metric{padding:17px 12px 17px 0;margin-right:12px;border-bottom:1px solid rgba(255,255,255,.13)}.metric:nth-child(2){border-right:0;margin-right:0}.metric:nth-child(3),.metric:nth-child(4){border-bottom:0}.metric strong{font-size:34px}.section{padding:76px 0}.section-head{grid-template-columns:1fr;gap:19px;margin-bottom:34px}.section-title{font-size:clamp(37px,10vw,54px)}.manifesto{grid-template-columns:1fr;gap:25px}.manifesto-aside{position:static}.manifesto-number{width:54px;height:54px;font-size:18px;margin-bottom:14px}.manifesto-points{grid-template-columns:1fr}.manifesto-point{padding:16px 0}.manifesto-point+.manifesto-point{padding:16px 0;border-left:0;border-top:1px solid var(--line)}.path-grid{grid-template-columns:1fr}.path-card{min-height:355px;padding:27px}.path-content h3{font-size:38px}.stage-wrap{grid-template-columns:1fr;gap:28px}.stage-aside{position:static}.stage-aside h2{font-size:47px}.stage-item{grid-template-columns:42px 1fr;gap:13px;padding:22px 0}.stage-body h3{font-size:23px}.industry-head{display:block}.industry-note{margin-top:23px}.industry-grid{grid-template-columns:1fr 1fr}.industry-card{min-height:250px;padding:22px 14px 20px 0}.industry-card+.industry-card{padding-left:14px}.industry-card:nth-child(3){padding-left:0}.industry-icon{margin:22px 0 17px}.industry-card h3{font-size:20px}.delivery-intro{display:block}.delivery-intro p{margin-top:22px}.delivery-rail{grid-template-columns:1fr 1fr;row-gap:24px}.delivery-step{min-height:270px;padding-right:12px}.delivery-step+.delivery-step{padding-left:13px}.delivery-step:nth-child(3),.delivery-step:nth-child(5){border-left:0;padding-left:0}.delivery-step:nth-child(3) .delivery-dot,.delivery-step:nth-child(5) .delivery-dot{left:0}.delivery-step:nth-child(4) .delivery-dot,.delivery-step:nth-child(6) .delivery-dot{left:13px}.network-layout{grid-template-columns:1fr}.network-feature{min-height:430px;padding:30px}.network-routes{left:30px;right:30px;bottom:28px}.network-capabilities{grid-template-columns:1fr 1fr}.capability{min-height:205px;padding:20px 17px}.capability h4{font-size:19px;margin-top:22px}.record-layout{grid-template-columns:1fr;gap:26px}.record-item{grid-template-columns:80px 1fr;gap:14px}.resources-heading{display:block}.resources-heading p{margin-top:20px}.resource-grid{grid-template-columns:1fr 1fr}.resource-card{min-height:180px;padding:17px}.resource-card strong{font-size:18px}.collaboration{padding:76px 0}.collab-inner{grid-template-columns:1fr;gap:34px}.collab-inner h2{font-size:51px}.collab-side{padding:22px 0 0;border-left:0;border-top:1px solid rgba(255,255,255,.2)}.footer-main,.footer-bottom{align-items:flex-start;flex-direction:column}.footer-nav{gap:14px}.signal-track{animation-duration:45s}
+}
+@media(max-width:420px){.hero h1{font-size:55px}.hero-art{height:315px}.map-card{width:132px}.map-card small{font-size:8px}.map-label.sg{left:43%;top:63%}.map-label.cn{left:65%}.map-label.asean{left:68%}.industry-grid{grid-template-columns:1fr}.industry-card,.industry-card+.industry-card,.industry-card:nth-child(3){border-left:0;padding:20px 0;min-height:210px}.industry-card+.industry-card{border-top:1px solid var(--line-light)}.industry-icon{margin:15px 0}.delivery-rail{grid-template-columns:1fr}.delivery-step,.delivery-step+.delivery-step,.delivery-step:nth-child(3),.delivery-step:nth-child(4),.delivery-step:nth-child(5),.delivery-step:nth-child(6){min-height:0;padding:10px 0 25px 29px;border-left:1px solid var(--line)}.delivery-dot,.delivery-step+.delivery-step .delivery-dot,.delivery-step:nth-child(3) .delivery-dot,.delivery-step:nth-child(4) .delivery-dot,.delivery-step:nth-child(5) .delivery-dot,.delivery-step:nth-child(6) .delivery-dot{left:-6px;top:13px}.delivery-num{margin-bottom:12px}.resource-grid{grid-template-columns:1fr}.network-routes{grid-template-columns:repeat(2,1fr);row-gap:17px}.network-feature{min-height:480px}.network-capabilities{grid-template-columns:1fr}.capability,.capability:nth-child(odd),.capability:nth-last-child(-n+2){border-right:0;border-bottom:1px solid var(--line);min-height:165px}.capability:last-child{border-bottom:0}.record-item{grid-template-columns:1fr;gap:8px}.collab-inner h2{font-size:43px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="scroll-progress" aria-hidden="true"></div>
+<div class="page" id="top">
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="https://www.gatewaytonew.com/en/" aria-label="Gateway To New home">
+      <span class="brand-mark">G</span>
+      <span class="brand-word">GATEWAY TO NEW<small>GLOBAL ENTREPRENEUR &amp; INDUSTRY NETWORK</small></span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="../../en/index.html">← Back</a>
+      <a href="https://www.gatewaytonew.com/en/">Home</a>
+      <a href="#pathways">Programme Pathways</a>
+      <a href="#delivery">How We Deliver</a>
+      <a href="#industries">Industry Focus</a>
+      <a href="#experience">Track Record</a>
+      <a href="https://www.gatewaytonew.com/advisors/">Network</a>
+    </nav>
+    <div class="header-actions">
+      <a class="language" href="../index.html" lang="zh-CN">CN <span>↗</span></a>
+      <a class="header-cta" href="mailto:gatewaytonew@gmail.com?subject=GTN%20Market%20Access%20Programme%20Discussion">Discuss a Programme <b>↗</b></a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="mainNav">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-orb"></div>
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-copy reveal visible">
+        <div class="eyebrow light hero-kicker">Singapore-based · Cross-border market access</div>
+        <h1 class="display" id="hero-title">Turning market ambition <span>into access.</span></h1>
+        <p class="hero-lead">GTN connects technology companies with the market insight, industry relationships and practical engagement needed to explore new markets, identify relevant partners and move opportunities forward.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#pathways">Explore programme pathways <span class="arrow">↘</span></a>
+          <a class="button button-ghost" href="https://www.gatewaytonew.com/events-index">Explore our track record <span class="arrow">↗</span></a>
+        </div>
+      </div>
+      <div class="hero-art reveal delay-2" aria-label="GTN's cross-border network connecting Singapore, China, ASEAN and international markets">
+        <div class="map-art">
+          <svg viewBox="0 0 620 480" role="img" aria-label="Abstract network routes connecting Singapore with China, ASEAN and global markets">
+            <defs>
+              <linearGradient id="routeGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e2c99a" stop-opacity=".95"/><stop offset="1" stop-color="#75a998" stop-opacity=".55"/></linearGradient>
+              <radialGradient id="nodeGlow"><stop offset="0" stop-color="#e2c99a" stop-opacity=".5"/><stop offset="1" stop-color="#e2c99a" stop-opacity="0"/></radialGradient>
+            </defs>
+            <g fill="none" stroke="rgba(255,255,255,.13)" stroke-width="1">
+              <path d="M42 250 C125 86 280 28 426 92 S590 260 495 385" stroke-dasharray="2 8"/>
+              <path d="M75 338 C162 440 347 443 500 338 S584 136 475 74" stroke-dasharray="2 8"/>
+              <ellipse cx="315" cy="244" rx="250" ry="158" transform="rotate(-18 315 244)"/>
+              <ellipse cx="315" cy="244" rx="180" ry="250" transform="rotate(40 315 244)"/>
+            </g>
+            <g fill="none" stroke="url(#routeGold)" stroke-width="1.8" stroke-linecap="round">
+              <path d="M285 258 Q230 142 395 100"/><path d="M285 258 Q418 175 512 314"/><path d="M285 258 Q172 215 92 143"/><path d="M285 258 Q170 343 150 391"/>
+              <path d="M92 143 Q245 40 395 100" stroke-dasharray="3 7" opacity=".5"/><path d="M395 100 Q505 192 512 314" stroke-dasharray="3 7" opacity=".5"/>
+            </g>
+            <g fill="url(#nodeGlow)"><circle cx="285" cy="258" r="42"/><circle cx="395" cy="100" r="38"/><circle cx="512" cy="314" r="34"/><circle cx="92" cy="143" r="30"/><circle cx="150" cy="391" r="30"/></g>
+            <g fill="#e2c99a" stroke="#132b29" stroke-width="4"><circle cx="285" cy="258" r="9"/><circle cx="395" cy="100" r="6"/><circle cx="512" cy="314" r="6"/><circle cx="92" cy="143" r="5"/><circle cx="150" cy="391" r="5"/></g>
+            <g fill="none" stroke="rgba(226,201,154,.45)" stroke-width="1"><circle cx="285" cy="258" r="18"/><circle cx="395" cy="100" r="14"/><circle cx="512" cy="314" r="14"/></g>
+            <g fill="rgba(255,255,255,.28)" font-family="Arial,sans-serif" font-size="8" letter-spacing="2"><text x="260" y="293">REGIONAL CONNECTOR</text><text x="386" y="75">MARKET</text><text x="494" y="288">INDUSTRY</text></g>
+          </svg>
+          <span class="map-label global">Global markets</span><span class="map-label cn">China</span><span class="map-label asean">ASEAN</span>
+          <div class="map-card one"><span>Market intelligence</span><strong>Understand</strong><small>Industry context, customer needs and entry conditions.</small></div>
+          <div class="map-card two"><span>Market access</span><strong>Connect</strong><small>Relevant companies, partners and practical next steps.</small></div>
+          <div class="map-caption">A connected platform for cross-border business</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-bottom reveal delay-3" aria-label="GTN network and experience indicators">
+      <div class="metric"><strong>70+</strong><span>Events &amp; industry activities</span><small>Fieldwork and collaboration</small></div>
+      <div class="metric"><strong>20+</strong><span>Countries &amp; regions</span><small>International reach</small></div>
+      <div class="metric"><strong>1,000+</strong><span>Business engagements</span><small>Cross-border exchange</small></div>
+      <div class="metric"><strong>100+</strong><span>Entrepreneur members</span><small>C-suite roles</small></div>
+    </div>
+  </div>
+</section>
+
+<div class="signal" aria-hidden="true"><div class="signal-track">
+  <span class="signal-item">Market intelligence</span><span class="signal-item">Market access</span><span class="signal-item">Industry connections</span><span class="signal-item">Programme delivery</span><span class="signal-item">Commercial development</span><span class="signal-item">Market intelligence</span><span class="signal-item">Market access</span><span class="signal-item">Industry connections</span><span class="signal-item">Programme delivery</span><span class="signal-item">Commercial development</span>
+</div></div>
+
+<section class="section section-paper" id="positioning">
+  <div class="container manifesto">
+    <aside class="manifesto-aside reveal">
+      <div class="manifesto-number">01</div>
+      <div class="eyebrow dark">The GTN approach</div>
+      <p>A Singapore-based platform for bringing companies, industry knowledge and cross-border relationships into practical market engagement.</p>
+    </aside>
+    <div class="manifesto-copy reveal delay-1">
+      <h2 class="display">We connect market context with <em>the people who move it forward.</em></h2>
+      <p>Markets are understood through more than reports. Progress comes from combining research with relevant conversations, industry access and consistent follow-through. GTN brings these elements together around the objectives of each company and programme.</p>
+      <p>Based in Singapore, GTN works across two complementary directions: supporting Singapore-based and international businesses exploring China, and supporting Chinese businesses assessing selected overseas markets. Market scope and delivery are defined against company needs, partner availability and confirmed in-market resources.</p>
+      <div class="manifesto-points">
+        <div class="manifesto-point"><strong>Understand</strong><span>Build a grounded view of the market, sector and customer landscape.</span></div>
+        <div class="manifesto-point"><strong>Connect</strong><span>Identify relevant companies, experts and industry partners.</span></div>
+        <div class="manifesto-point"><strong>Progress</strong><span>Turn engagement into documented next steps and follow-up.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-white" id="pathways">
+  <div class="container">
+    <div class="section-head reveal">
+      <div><span class="section-index">02 / Market directions</span><h2 class="section-title display">Two directions.<br><em>One connected network.</em></h2></div>
+      <div><p class="section-intro">GTN’s cross-border work is organised around the market a company wants to understand and the relationships it needs to build. Each engagement is scoped to a defined industry, company profile and market objective.</p><div class="section-rule">Two-way market access</div></div>
+    </div>
+    <div class="path-grid">
+      <article class="path-card reveal">
+        <div class="path-top"><span class="path-no">01</span><span class="path-chip">Singapore &amp; international companies</span></div>
+        <div class="path-content"><h3>Access the<br>China market.</h3><p>For technology companies seeking a more structured understanding of China’s industry landscape, customer needs and commercial environment. GTN helps identify potential customers, industry partners and practical entry points, then organises focused business engagement.</p><div class="path-tags"><span>Market landscape</span><span>Customer discovery</span><span>Industry matching</span><span>Business exchange</span></div></div>
+        <div class="path-footer"><small>Explore China · Market discovery</small><span class="path-arrow">↗</span></div>
+      </article>
+      <article class="path-card dark reveal delay-1">
+        <div class="path-top"><span class="path-no">02</span><span class="path-chip">Chinese technology &amp; growth companies</span></div>
+        <div class="path-content"><h3>Expand<br>internationally.</h3><p>For businesses evaluating overseas opportunities. GTN draws on industry research, market exploration, corporate visits and regional relationships to help companies assess target markets, meet relevant stakeholders and define practical next steps.</p><div class="path-tags"><span>Market assessment</span><span>Corporate visits</span><span>Partner mapping</span><span>Opportunity follow-up</span></div></div>
+        <div class="path-footer"><small>Go Global · Market development</small><span class="path-arrow">↗</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-paper" id="stages">
+  <div class="container stage-wrap">
+    <aside class="stage-aside reveal">
+      <span class="section-index">03 / Programme architecture</span>
+      <h2 class="display">Designed around the company’s <em>stage and ambition.</em></h2>
+      <p>Different companies need different forms of market access. GTN’s programme pathways distinguish early market discovery from deeper commercial development, so that research, expert input and company engagement are matched to a clear objective.</p>
+      <div class="section-rule">From validation to commercialisation</div>
+    </aside>
+    <div class="stage-list reveal delay-1">
+      <article class="stage-item"><span class="stage-number">01</span><div class="stage-body"><h3>Launch — Discover &amp; Validate</h3><p>For companies assessing a new market, testing customer needs or evaluating product-market fit. The focus is to build market understanding, define priority segments and determine whether further market investment is justified.</p><div class="stage-labels"><span>Market insights</span><span>Market sprints</span><span>Customer discovery</span><span>Partner mapping</span></div></div></article>
+      <article class="stage-item"><span class="stage-number">02</span><div class="stage-body"><h3>Grow — Expand &amp; Commercialise</h3><p>For companies with an established product, initial customers or early market validation that are ready to deepen partnerships and commercial opportunities. The focus is to progress industry connections, evaluation and pilot discussions, supported by structured follow-up.</p><div class="stage-labels"><span>Business matching</span><span>Industry partnerships</span><span>Pilot discovery</span><span>Commercial development</span></div></div></article>
+      <article class="stage-item"><span class="stage-number">03</span><div class="stage-body"><h3>Programme Development Priorities</h3><p>For future structured programmes, GTN aims to formalise company intake and readiness assessment, mentor and expert engagement, customer and partner discovery, milestone reviews and post-programme tracking. Programme scope and eligibility are agreed for each initiative.</p><div class="stage-labels"><span>Company cohorts</span><span>Expert engagement</span><span>Milestone reviews</span><span>Outcome tracking</span></div></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-dark" id="industries">
+  <div class="container">
+    <div class="industry-head reveal">
+      <div><span class="section-index">04 / Industry focus</span><h2 class="section-title display">Industry-led.<br><em>Built around real demand.</em></h2></div>
+      <p class="industry-note">Current areas of focus are informed by GTN’s entrepreneur network, advisor relationships, research and field experience. Sector participation is selected according to each programme’s objectives.</p>
+    </div>
+    <div class="industry-grid">
+      <article class="industry-card reveal"><span class="ind-no">01</span><div class="industry-icon"><svg viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4m10 0h4M5.6 5.6l2.8 2.8m7.2 7.2 2.8 2.8m0-12.8-2.8 2.8m-7.2 7.2-2.8 2.8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="8"/></svg></div><h3>AI &amp; Digital Technology</h3><p>AI applications, computing infrastructure, enterprise solutions and digital transformation.</p></article>
+      <article class="industry-card reveal delay-1"><span class="ind-no">02</span><div class="industry-icon"><svg viewBox="0 0 24 24"><path d="M4 20V9l8-5 8 5v11M8 20v-6h8v6M9 9h.01M15 9h.01M12 9v2"/><path d="M2 20h20"/></svg></div><h3>Advanced Manufacturing &amp; Robotics</h3><p>Smart manufacturing, industrial technology, robotics, semiconductors and supply-chain collaboration.</p></article>
+      <article class="industry-card reveal delay-2"><span class="ind-no">03</span><div class="industry-icon"><svg viewBox="0 0 24 24"><path d="M3 12h18M5 12l2-7h10l2 7M7 12v7m10-7v7M4 19h16M12 5V2m-2 2h4"/><path d="M9 15h6"/></svg></div><h3>New Energy &amp; Power</h3><p>Renewables, energy storage, power equipment, energy infrastructure and industrial applications.</p></article>
+      <article class="industry-card reveal delay-3"><span class="ind-no">04</span><div class="industry-icon"><svg viewBox="0 0 24 24"><path d="M3 16l2-5h11l3 5v3H3zM7 11l2-5h5l2 5M6 19a2 2 0 1 0 0 .01M17 19a2 2 0 1 0 0 .01"/><path d="M2 8h3m-2 3h2"/></svg></div><h3>Smart Mobility &amp; Emerging Industries</h3><p>New energy vehicles, low-altitude economy, smart hardware, new materials and related ecosystems.</p></article>
+    </div>
+    <div class="industry-foot"><span>Sector focus evolves with market demand</span><span>Research · Relationships · Access</span></div>
+  </div>
+</section>
+
+<section class="section section-white" id="delivery">
+  <div class="container">
+    <div class="delivery-intro reveal"><div><span class="section-index">05 / Programme delivery</span><h2 class="section-title display">From company needs to <em>actionable next steps.</em></h2></div><p>Market access is more than a one-off event. GTN structures research, resources and company engagement into a sequence of defined work stages, with clear outputs and follow-up.</p></div>
+    <div class="delivery-rail">
+      <article class="delivery-step reveal"><span class="delivery-dot"></span><span class="delivery-num">01</span><h3>Company Assessment</h3><p>Understand the technology, product maturity, business model, target market and readiness for international expansion.</p><span class="delivery-output">OUTPUT · Readiness profile &amp; programme objectives</span></article>
+      <article class="delivery-step reveal delay-1"><span class="delivery-dot"></span><span class="delivery-num">02</span><h3>Market Intelligence</h3><p>Assess industry structure, customer needs, competitive landscape, channels, policy context and market-entry considerations.</p><span class="delivery-output">OUTPUT · Market brief &amp; opportunity hypotheses</span></article>
+      <article class="delivery-step reveal delay-2"><span class="delivery-dot"></span><span class="delivery-num">03</span><h3>Partner &amp; Customer Mapping</h3><p>Identify potential customers, distributors, industry partners, technology collaborators and relevant institutions.</p><span class="delivery-output">OUTPUT · Prioritised stakeholder map</span></article>
+      <article class="delivery-step reveal"><span class="delivery-dot"></span><span class="delivery-num">04</span><h3>Business Matching</h3><p>Arrange company visits, one-to-one meetings, technical exchanges and industry discussions around clear agendas.</p><span class="delivery-output">OUTPUT · Meetings, briefs &amp; action records</span></article>
+      <article class="delivery-step reveal delay-1"><span class="delivery-dot"></span><span class="delivery-num">05</span><h3>Opportunity Development</h3><p>Track requirement validation, technical or commercial evaluation, sample testing, pilot exploration and partnership discussions.</p><span class="delivery-output">OUTPUT · Opportunity status &amp; next actions</span></article>
+      <article class="delivery-step reveal delay-2"><span class="delivery-dot"></span><span class="delivery-num">06</span><h3>Post-programme Follow-up</h3><p>Review progress, document open issues and coordinate relevant resources for the next stage after programme completion.</p><span class="delivery-output">OUTPUT · Follow-up review &amp; progress summary</span></article>
+    </div>
+    <div class="delivery-foot">The delivery framework is designed to be configured to each programme. Specific services, milestones, responsible parties and deliverables are confirmed before commencement; commercial outcomes are not guaranteed.</div>
+  </div>
+</section>
+
+<section class="section section-paper" id="network">
+  <div class="container">
+    <div class="section-head reveal"><div><span class="section-index">06 / Operating network</span><h2 class="section-title display">Relationships that can be <em>mobilised for delivery.</em></h2></div><div><p class="section-intro">GTN’s entrepreneur network provides a foundation for engagement. Industry advisors, market partners and participating institutions are brought together according to each programme’s requirements, with roles and availability confirmed against the agreed scope.</p><div class="section-rule">Local knowledge · Industry access · Coordination</div></div></div>
+    <div class="network-layout">
+      <div class="network-feature reveal"><div class="eyebrow light">A Singapore-based connector</div><h3>Local context.<br>Cross-border reach.</h3><p>GTN connects China, ASEAN and selected international markets through entrepreneur relationships, industry expertise and regional market engagement. The operating model is built around the resources required for each programme, not a one-size-fits-all country list.</p><div class="network-routes"><div class="network-node"><strong>Singapore</strong><span>Regional base</span></div><div class="network-node"><strong>China</strong><span>Industry access</span></div><div class="network-node"><strong>ASEAN</strong><span>Market links</span></div><div class="network-node"><strong>Global</strong><span>Partner network</span></div></div></div>
+      <div class="network-capabilities reveal delay-1">
+        <article class="capability"><span class="cap-no">01 / People</span><h4>Entrepreneur Network</h4><p>Business owners and C-suite members who contribute market perspectives, industry relationships and cross-border engagement.</p></article>
+        <article class="capability"><span class="cap-no">02 / Expertise</span><h4>Industry Advisors</h4><p>Sector knowledge and professional experience across technology, manufacturing, investment and international business.</p></article>
+        <article class="capability"><span class="cap-no">03 / Markets</span><h4>Regional Relationships</h4><p>Local contacts and market partners who may support research, introductions and on-the-ground coordination when confirmed.</p></article>
+        <article class="capability"><span class="cap-no">04 / Institutions</span><h4>Industry &amp; Ecosystem Partners</h4><p>Engagement with companies, associations, institutions and innovation ecosystem participants around shared objectives.</p></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-white" id="experience">
+  <div class="container record-layout">
+    <aside class="record-aside reveal"><span class="section-index">07 / Track record</span><h2 class="display">Experience built <em>in the field.</em></h2><p>GTN’s market connections are grounded in corporate visits, industry research, cross-border exchanges and business collaboration. International practice dates back to 2012; the GTN brand was established in 2024. These milestones are presented separately.</p><div class="section-rule">From fieldwork to relationships</div></aside>
+    <div class="record-timeline reveal delay-1">
+      <article class="record-item"><span class="record-year">2012—2026</span><div class="record-copy"><span class="record-kicker">Overseas market exploration</span><h3>36 overseas study tours recorded.</h3><p>Field visits and market exploration across multiple regions, including Central Asia, Europe and Southeast Asia. The work has included company visits, industry research and first-hand market observation.</p><a class="record-link" href="https://www.gatewaytonew.com/programs/global-trip/">Explore GTN Global Study Tours ↗</a></div></article>
+      <article class="record-item"><span class="record-year">2026</span><div class="record-copy"><span class="record-kicker">Cross-border industry exchange</span><h3>Connecting international members with Chinese specialised SMEs.</h3><p>During exchanges around the WTCA Asia-Pacific meeting, GTN facilitated in-person engagement between international GTN members AIDX and Bodynetic and Chinese specialised and innovative enterprises.</p><a class="record-link" href="https://www.gatewaytonew.com/events-index">Browse practice records ↗</a></div></article>
+      <article class="record-item"><span class="record-year">2024</span><div class="record-copy"><span class="record-kicker">Industry convening</span><h3>GTN’s first Going Global Summit.</h3><p>The summit brought together manufacturing entrepreneurs, technology innovators, cross-border platforms and guests from multiple countries and regions to exchange perspectives on industry, technology, trade and international markets.</p><a class="record-link" href="https://www.gatewaytonew.com/events-index">Explore the event archive ↗</a></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="section resources-section" id="resources">
+  <div class="container">
+    <div class="resources-heading reveal"><div><span class="section-index">08 / Research &amp; programmes</span><h2 class="section-title display">A growing base of <em>market knowledge and practice.</em></h2></div><p>Explore GTN’s existing research, market exploration activities, industry relationships and growth resources.</p></div>
+    <div class="resource-grid">
+      <a class="resource-card reveal" href="https://www.gatewaytonew.com/02-projects/closed-door/"><small>Research / Industry</small><div><strong>Research &amp; Industry Matching</strong><span>Industry research, market intelligence and focused business connections.</span></div><b>↗</b></a>
+      <a class="resource-card reveal delay-1" href="https://www.gatewaytonew.com/programs/global-trip/"><small>Market Exploration</small><div><strong>GTN Global Study Tours</strong><span>Overseas company visits, field research and market exploration.</span></div><b>↗</b></a>
+      <a class="resource-card reveal delay-2" href="https://www.gatewaytonew.com/programs/ceo-tour/"><small>China Market Visits</small><div><strong>Global CEO China Tour</strong><span>Explore China’s innovation, manufacturing and industry ecosystems.</span></div><b>↗</b></a>
+      <a class="resource-card reveal delay-3" href="https://www.gatewaytonew.com/courses/"><small>Grow with GTN</small><div><strong>Global Expansion Support</strong><span>Growth learning and development resources for business leaders.</span></div><b>↗</b></a>
+      <a class="resource-card reveal" href="https://www.gatewaytonew.com/advisors/"><small>Industry Network</small><div><strong>Industry Advisors</strong><span>Explore professional expertise and industry experience across the network.</span></div><b>↗</b></a>
+      <a class="resource-card reveal delay-1" href="https://www.gatewaytonew.com/matrix/ai-southeast-asia/"><small>Industry × Region</small><div><strong>AI × Southeast Asia</strong><span>Industry and regional perspectives for market exploration.</span></div><b>↗</b></a>
+      <a class="resource-card reveal delay-2" href="https://www.gatewaytonew.com/matrix/new-energy-middle-east/"><small>Market Intelligence</small><div><strong>New Energy &amp; Power × Middle East</strong><span>Sector-specific insight into regional market contexts.</span></div><b>↗</b></a>
+      <a class="resource-card reveal delay-3" href="https://www.gatewaytonew.com/matrix/auto-tech-europe/"><small>Market Intelligence</small><div><strong>Smart Mobility × Europe</strong><span>Explore automotive technology and mobility market themes.</span></div><b>↗</b></a>
+    </div>
+  </div>
+</section>
+
+<section class="collaboration" id="collaborate">
+  <div class="container collab-inner">
+    <div class="reveal"><div class="eyebrow light">Institutional &amp; programme collaboration</div><h2 class="display">Start with a shared objective. <em>Build a programme that can be delivered.</em></h2><p>GTN welcomes conversations with government agencies, industry organisations, innovation ecosystem partners and companies seeking to develop practical cross-border market access initiatives. Objectives, target company profiles, market activities, expert involvement and delivery indicators can be agreed before execution and tracked throughout the programme.</p></div>
+    <div class="collab-side reveal delay-1"><small>Let’s explore a collaboration</small><strong>Define the market.<br>Bring the right people together.</strong><a href="mailto:gatewaytonew@gmail.com?subject=GTN%20Market%20Access%20Programme%20Discussion">Discuss a programme <span>↗</span></a></div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-main">
+      <a class="footer-brand" href="https://www.gatewaytonew.com/en/"><span class="footer-brand-mark">G</span><span><strong>GATEWAY TO NEW</strong><small>GLOBAL ENTREPRENEUR &amp; INDUSTRY NETWORK</small></span></a>
+      <nav class="footer-nav" aria-label="Footer navigation"><a href="https://www.gatewaytonew.com/en/">Home</a><a href="https://www.gatewaytonew.com/advisors/">Advisors</a><a href="https://www.gatewaytonew.com/events-index">Track Record</a><a href="https://www.gatewaytonew.com/programs/global-trip/">Global Study Tours</a><a href="mailto:gatewaytonew@gmail.com">Contact</a><a href="https://www.gatewaytonew.com/what-we-do/">中文版本</a></nav>
+    </div>
+    <div class="footer-bottom"><span>© Gateway To New · GTN</span><span class="disclaimer">This page describes GTN’s independently developed capabilities and programme approach. Programme scope, company eligibility, partner participation and any applicable support are subject to the relevant initiative’s requirements and formal confirmation. Market access activities and business introductions do not guarantee orders, investment, financing or regulatory approvals.</span></div>
+  </div>
+</footer>
+</div>
+<button class="back-top" type="button" aria-label="Back to top">↑</button>
+<script>
+(function(){
+  const menu=document.querySelector('.menu-toggle');
+  const nav=document.querySelector('.main-nav');
+  if(menu&&nav){
+    menu.addEventListener('click',function(){
+      const open=nav.classList.toggle('open');
+      menu.setAttribute('aria-expanded',String(open));
+      menu.setAttribute('aria-label',open?'Close navigation':'Open navigation');
+      menu.textContent=open?'×':'☰';
+    });
+    nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='☰';}));
+  }
+  const progress=document.querySelector('.scroll-progress');
+  const backTop=document.querySelector('.back-top');
+  function onScroll(){
+    const max=document.documentElement.scrollHeight-window.innerHeight;
+    const pct=max>0?(window.scrollY/max)*100:0;
+    if(progress)progress.style.width=pct+'%';
+    if(backTop)backTop.classList.toggle('show',window.scrollY>550);
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+  if(backTop)backTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+  const items=document.querySelectorAll('.reveal:not(.visible)');
+  if('IntersectionObserver' in window){
+    const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target);}}),{threshold:.12,rootMargin:'0px 0px -30px 0px'});
+    items.forEach(el=>observer.observe(el));
+  }else{items.forEach(el=>el.classList.add('visible'));}
+})();
+</script>
+</body>
+</html>
