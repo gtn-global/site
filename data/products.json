@@ -3,9 +3,9 @@
   { "slug": "reports", "name": "产业出海研究报告", "price_text": "200 元/份", "desc": "", "cta": "留资获取", "cta_type": "link", "page": "research/reports/index.html", "poster": "assets/posters/reports.webp", "evidence_types": ["report"] },
   { "slug": "chuhaiban", "name": "和君商学院出海班（第 20 届）", "price_text": "19800 元/年", "desc": "", "cta": "登记意向", "cta_type": "link", "page": "programs/featured/chuhaiban/", "poster": "", "evidence_types": ["forum"] },
   { "slug": "trade-growth", "name": "外贸业绩增长密码（合作伙伴精选）", "price_text": "1–2 天 · 6800 元/人", "desc": "", "cta": "登记意向", "cta_type": "link", "page": "programs/featured/trade-growth/", "poster": "", "evidence_types": [] },
-  { "slug": "closed-door", "name": "产业研究与对接", "price_text": "费用以每场公布为准", "desc": "", "cta": "申请参加", "cta_type": "link", "page": "programs/GTN%20Research/index.html", "poster": "", "evidence_types": ["tour","salon"] },
+  { "slug": "closed-door", "name": "产业研究与对接", "price_text": "费用以每场公布为准", "desc": "", "cta": "申请参加", "cta_type": "link", "page": "programs/GTN-Research/index.html", "poster": "", "evidence_types": ["tour","salon"] },
   { "slug": "online-connect", "name": "海鑫汇 Talk", "price_text": "免费", "desc": "", "cta": "登记获取链接", "cta_type": "link", "page": "programs/online-connect/index.html", "poster": "", "evidence_types": ["interview"] },
-  { "slug": "global-trip", "name": "海鑫汇全球行", "price_text": "2–4 万元/次，视目的地和人数", "desc": "", "cta": "预约沟通", "cta_type": "link", "page": "programs/global-trip/index.html", "poster": "", "evidence_types": ["visit"] },
-  { "slug": "ceo-tour", "name": "全球 CEO 中国行", "price_text": "免费 · 申请制", "desc": "", "cta": "提交申请", "cta_type": "link", "page": "programs/ceo-tour/", "poster": "", "evidence_types": [] },
+  { "slug": "global-trip", "name": "海鑫汇全球行", "price_text": "2–4 万元/次，视目的地和人数", "desc": "", "cta": "预约沟通", "cta_type": "link", "page": "programs/GTN-Global-Trip/index.html", "poster": "", "evidence_types": ["visit"] },
+  { "slug": "ceo-tour", "name": "全球 CEO 中国行", "price_text": "免费 · 申请制", "desc": "", "cta": "提交申请", "cta_type": "link", "page": "programs/GTN-China-Tour/", "poster": "", "evidence_types": [] },
   { "slug": "project", "name": "我有一个出海项目，想聊聊", "price_text": "免费 · 申请制 · 按项目报价", "desc": "", "cta": "提交出海项目", "cta_type": "link", "page": "programs/project/index.html", "poster": "", "evidence_types": [] }
 ]

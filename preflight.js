@@ -173,6 +173,77 @@ if (!fs.existsSync(sitemapPath)) {
   if (mismatch === 0) ok(`sitemap 中 ${checked} 个页面 canonical 与 loc 一致`);
 }
 
+// ---- 校验 6：通用结构一致性（防"两份页面拼接 / 英文缺 hero / 中英互链缺失 / 英文正文缩水"）----
+console.log('\n6) 通用结构一致性（文档完整 / 中英 hero 配对 / 中英互链）');
+const SKIP_DIRS = ['node_modules', '.git', '.codebuddy', '_demo', '_backup', 'backup', 'clients', 'tools', 'shared'];
+function walkHtml(dir, out = []) {
+  for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+    if (SKIP_DIRS.includes(e.name)) continue;
+    const a = path.join(dir, e.name);
+    if (e.isDirectory()) walkHtml(a, out);
+    else if (e.name.toLowerCase().endsWith('.html')) out.push(a);
+  }
+  return out;
+}
+function bodyLen(html) {
+  const m = html.match(/<body[^>]*>([\s\S]*)<\/body>/i);
+  let s = m ? m[1] : html;
+  s = s.replace(/<script[\s\S]*?<\/script>/gi, '').replace(/<style[\s\S]*?<\/style>/gi, '');
+  return s.replace(/<[^>]+>/g, '').replace(/\s+/g, '').length;
+}
+const HERO_ZH = /class="(zh-hero|en-hero|hero|hero-cn|gtn-home-hero|m-hero|case-hero)/;
+const HERO_EN = /class="(en-hero|zh-hero|hero|hero-cn|gtn-home-hero|m-hero|case-hero)/;
+let pairChecked = 0, structBad = 0, pairBad = 0, thinWarn = 0;
+
+for (const file of walkHtml(ROOT)) {
+  const rel = path.relative(ROOT, file).split(path.sep).join('/');
+  if (/^(googlec|baidu_verify)/i.test(path.basename(file))) continue; // 站点验证文件
+  const raw = fs.readFileSync(file, 'utf8');
+  if (!/<!doctype/i.test(raw) && !/<html/i.test(raw)) continue; // 纯片段（nav 等）不校验
+
+  // 7.1 文档结构：不能出现两份页面拼接
+  const doc = (raw.match(/<!doctype/gi) || []).length;
+  const htmlClose = (raw.match(/<\/html>/gi) || []).length;
+  const headClose = (raw.match(/<\/head>/gi) || []).length;
+  const styleOpen = (raw.match(/<style/gi) || []).length;
+  const styleClose = (raw.match(/<\/style>/gi) || []).length;
+  if (doc !== 1 || htmlClose !== 1 || headClose !== 1 || styleOpen !== styleClose) {
+    structBad++;
+    fail(`${rel}: 文档结构异常（doctype=${doc}, </html>=${htmlClose}, </head>=${headClose}, style=${styleOpen}/${styleClose}）— 疑似两份页面被拼接`);
+    continue;
+  }
+
+  // 7.2 中英配对：hero 与互链（只对 index.html 与其同目录 en/index.html 配对）
+  if (/(^|\/)en\//i.test(rel)) continue;
+  if (path.basename(file).toLowerCase() !== 'index.html') continue;
+  const enFile = path.join(path.dirname(file), 'en', 'index.html');
+  if (!fs.existsSync(enFile)) continue;
+  pairChecked++;
+  const enRaw = fs.readFileSync(enFile, 'utf8');
+
+  if (HERO_ZH.test(raw) && !HERO_EN.test(enRaw)) {
+    pairBad++;
+    fail(`${rel}: 中文有 hero 首屏，英文 en/index.html 缺 hero`);
+  }
+  if (!/hreflang="en"/i.test(raw) || !/hreflang="zh-CN"/i.test(enRaw)) {
+    pairBad++;
+    fail(`${rel}: 中英 hreflang 互链缺失`);
+  }
+  if (!/rel=["']canonical["']/i.test(raw) || !/rel=["']canonical["']/i.test(enRaw)) {
+    pairBad++;
+    fail(`${rel}: 中英缺少 canonical`);
+  }
+  const zl = bodyLen(raw), el = bodyLen(enRaw);
+  if (zl > 400 && el / zl < 0.6) {
+    thinWarn++;
+    console.log(`  ! ${rel}: 英文正文只有中文的 ${Math.round((el / zl) * 100)}%（需补译）`);
+  }
+}
+if (structBad === 0) ok('所有页面文档结构完整（无重复 doc/html/head，style 标签配对）');
+if (pairBad === 0) ok(`${pairChecked} 组中英页面：hero / hreflang / canonical 全部配对`);
+if (thinWarn === 0) ok('中英页面正文体量无明显缩水');
+else console.log(`  （提示 ${thinWarn} 组：英文正文偏少，属翻译待办，不阻断 push）`);
+
 // ---- 结论 ----
 console.log('\n=== 结果 ===');
 if (failures === 0) {

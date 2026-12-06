@@ -24,6 +24,15 @@
 <style id="reference-page-layout">
 body{background:var(--en-paper);color:var(--en-ink);font-family:var(--en-sans);font-size:15px;line-height:1.8}
 .en-hero{padding-top:76px}
+.en-prose .en-ref-note{margin:0 0 26px;padding:14px 18px;border-left:2px solid var(--en-gold);background:var(--en-paper-2);font-size:12.5px;line-height:1.85;color:var(--en-muted)}
+.en-prose .en-ref-note b{color:var(--en-ink)}
+.en-prose .en-note{font-size:12px;color:var(--en-muted);margin:0 0 22px}
+.en-prose .en-table-wrap{overflow-x:auto;margin:0 0 24px}
+.en-prose table{width:100%;border-collapse:collapse;font-size:12.5px;line-height:1.75}
+.en-prose table th,.en-prose table td{border:1px solid var(--en-line);padding:10px 12px;text-align:left;vertical-align:top;color:var(--en-muted)}
+.en-prose table th{background:var(--en-paper-2);color:var(--en-ink);font-weight:600}
+.en-prose .en-disclaimer{margin-top:26px;padding:16px 18px;border:1px solid var(--en-line);font-size:12px;line-height:1.85;color:var(--en-muted)}
+.en-prose h4{margin:28px 0 12px;font:400 19px/1.35 var(--en-serif);color:var(--en-ink)}
 </style>
 </head>
 <body>
@@ -35,12 +44,13 @@ body{background:var(--en-paper);color:var(--en-ink);font-family:var(--en-sans);f
 <!-- NAV-SYNC:START -->
 <style>
 /* Shared GTN navigation — generated into every nav-bearing page by tools/sync-nav.mjs */
-.nav-links{display:flex!important;align-items:center;gap:clamp(12px,1.45vw,23px);margin-left:16px!important;color:rgba(255,255,255,.77)!important;font-size:12px!important}
+.nav-links{display:flex!important;align-items:center;gap:clamp(12px,1.45vw,23px);margin-left:16px!important;color:currentColor!important;font-size:12px!important}
 .nav-item{position:relative}
 .nav-row{display:flex;align-items:center;gap:4px}
-.nav-top,.nav-links>a{color:rgba(255,254,249,.78)!important;font-size:11px!important;white-space:nowrap;text-decoration:none!important;transition:color .25s}
-.nav-top:hover,.nav-links>a:hover{color:#fff!important}
-.nav-caret{border:0!important;background:transparent!important;color:rgba(255,254,249,.55)!important;padding:5px!important;cursor:pointer}
+.nav-top,.nav-links>a:not(.nav-cta){color:currentColor!important;opacity:.78;font-size:11px!important;white-space:nowrap;text-decoration:none!important;transition:color .25s,opacity .25s}
+.nav-top:hover,.nav-links>a:not(.nav-cta):hover{color:currentColor!important;opacity:1}
+.nav-caret{border:0!important;background:transparent!important;color:currentColor!important;opacity:.55;padding:5px!important;cursor:pointer;transition:opacity .25s}
+.nav-caret:hover{opacity:1}
 .nav-drop{position:absolute;top:calc(100% + 12px);left:-18px;min-width:220px;max-height:min(72vh,620px);overflow:auto;padding:13px;background:#132f2b!important;border:1px solid rgba(226,201,154,.22)!important;box-shadow:0 22px 50px rgba(0,0,0,.22);border-radius:0!important;display:none;z-index:120}
 @media(min-width:901px){.nav-item::after{content:"";position:absolute;left:0;right:0;top:100%;height:12px;display:none;z-index:119}.nav-item:hover::after,.nav-item:focus-within::after{display:block}}
 .nav-item:hover .nav-drop,.nav-item:focus-within .nav-drop,.nav-drop.open{display:block}
@@ -51,7 +61,7 @@ body{background:var(--en-paper);color:var(--en-ink);font-family:var(--en-sans);f
 .nav-cta:hover{background:#f0d9ac!important;transform:translateY(-2px)}
 @media(max-width:900px){
   .nav-toggle{display:block!important}
-  .nav-links{display:none!important;position:absolute;top:76px;left:0;right:0;margin:0!important;padding:15px 27px 24px!important;background:#0c1f1e!important;border-bottom:1px solid rgba(226,201,154,.22);box-shadow:0 18px 38px rgba(0,0,0,.2);flex-direction:column!important;align-items:stretch!important;gap:3px!important}
+  .nav-links{display:none!important;position:absolute;top:76px;left:0;right:0;margin:0!important;padding:15px 27px 24px!important;background:#0c1f1e!important;color:rgba(255,255,255,.77)!important;border-bottom:1px solid rgba(226,201,154,.22);box-shadow:0 18px 38px rgba(0,0,0,.2);flex-direction:column!important;align-items:stretch!important;gap:3px!important}
   .nav-links.open{display:flex!important}
   .nav-row{justify-content:space-between;min-height:38px}
   .nav-top,.nav-links>a{font-size:12px!important;padding:10px 0!important}
@@ -87,10 +97,11 @@ body{background:var(--en-paper);color:var(--en-ink);font-family:var(--en-sans);f
 <a href="../../../../what-we-do/en/index.html#stages">Our Work &amp; Programmes</a>
 <a href="../../../../what-we-do/en/index.html#delivery">Structured Programmes</a>
 <a href="../../../../what-we-do/en/index.html#industries">Industry &amp; Business Engagement</a>
-<a href="../../../../programs/global-trip/en/index.html">GTN Global Connect</a>
-<a href="../../../../programs/ceo-tour/en/index.html">Global CEO China Tour</a>
+<a href="../../../../programs/GTN-Global-Trip/en/index.html">GTN Global Connect</a>
+<a href="../../../../programs/GTN-China-Tour/en/index.html">Global CEO China Tour</a>
 <a href="../../../../programs/online-connect/en/index.html">Market Access Connect</a>
-<a href="../../../../programs/GTN%20Research/en/index.html">Industry Roundtables</a>
+<a href="../../../../programs/GTN-Research/en/index.html">Industry Roundtables</a>
+<a href="../../../../programs/singapore-china/en/index.html">Singapore ⇄ China Programme</a>
 <a href="../../../../calendar-en.html">Upcoming Events</a>
 <a href="../../../../courses/en/index.html">Global Growth Programme</a>
 <a href="../../../../programs/featured/chuhaiban/en/index.html">Hejun Business School Global Expansion Programme</a>
@@ -112,7 +123,113 @@ body{background:var(--en-paper);color:var(--en-ink);font-family:var(--en-sans);f
 </div>
 </header>
 <main>
-<section class="en-hero"><div class="en-wrap"><p class="en-kicker">Research / Case Study</p><h1>Saudi energy <em>procurement.</em></h1><p class="en-lead">A field-based study of procurement conditions, buyer structures and the practical requirements for entering the Saudi energy market.</p><div class="en-hero-meta"><span>Energy sector</span><i></i><span>Middle East</span><i></i><span>Market access</span></div></div></section><section class="en-section en-paper"><div class="en-wrap en-editorial"><div><span class="en-index">01 / The question</span><h2 class="en-title">What does market access <em>require?</em></h2></div><div class="en-prose"><p class="lead">This case study examines how procurement decisions are made in the Saudi energy sector, and what suppliers need to understand before committing to the market.</p><p>The material is drawn from field observation and conversations with participants in the market.</p></div></div></section><section class="en-section en-paper"><div class="en-wrap en-editorial"><div><span class="en-index">02 / Findings</span><h2 class="en-title">From observation to <em>action.</em></h2></div><div class="en-prose"><p class="lead">The study separates documented conditions from interpretation, so readers can distinguish what was observed from the conclusions drawn.</p></div></div></section><section class="en-cta en-paper"><div class="en-wrap"><h2>Read more GTN research.</h2><p>Explore the full research and market insight library.</p><a class="en-btn en-btn--primary" href="../../../../research/reports/en/index.html">All Reports →</a><a class="en-btn en-btn--outline" href="../../../../en/index.html" style="color:var(--en-ink);border-color:var(--en-line)">Back to Home</a></div></section>
+<section class="en-hero"><div class="en-wrap">
+<p class="en-kicker">Case Study / SAUDI ENERGY</p>
+<h1>Saudi energy procurement, <em>where is the threshold?</em></h1>
+<p class="en-lead">A field-based study of procurement structures, buyer conditions and entry requirements in the Saudi energy market.</p>
+<div class="en-hero-meta"><span>Energy Procurement</span><i></i><span>Middle East</span><i></i><span>Market Access</span></div>
+</div></section>
+
+<section class="en-section en-paper"><div class="en-wrap en-editorial">
+<div>
+<span class="en-index">Reference / Saudi Energy · Procurement Opportunities</span>
+<h2 class="en-title">Saudi Energy Company's business expansion: from equipment to EPC — the hundred-billion procurement opportunity, and the full supplier registration process</h2>
+</div>
+<div class="en-prose">
+<p class="lead">Saudi Energy Company (formerly SEC): Procurement Opportunities &amp; Supplier Onboarding</p>
+<p class="lead">This page is a compilation of third-party public materials cited by Gateway To New (GTN), for companies going global to understand the cooperation windows and supplier entry route created by the expansion of the Saudi energy market.</p>
+<p class="en-note">Compiled 2026-05-15 · Source: public materials</p>
+<div class="en-ref-note"><b>Citation notice:</b> this page is compiled from public information available up to 15 May 2026. All figures, cases and procedures are quoted from third-party public sources (including research reports by Goldman Sachs, GlobalData and other institutions, and corporate disclosures). <b>They are for reference only and do not represent the views or investment advice of Gateway To New (GTN).</b> Please refer to the latest official publications of the parties concerned.</div>
+<p>As Vision 2030 enters a critical implementation phase, Saudi Arabia is advancing economic diversification and energy transition with unprecedented force. As a core force in this process, the former Saudi Electricity Company (SEC) passed, at its extraordinary general assembly held on 25 February 2026, a resolution by a large majority to rename the company Saudi Energy Company. After the rename, its business scope expanded from conventional generation, transmission and distribution to construction works, engineering and technical consulting, water treatment, real estate, education and technology R&amp;D, opening multi-dimensional and deep cooperation windows for Chinese companies.</p>
+<p>This article systematically reviews the business opportunities behind Saudi Energy Company's expanded scope and the full supplier registration process, and sets out recommendations for long-term positioning, to help Chinese companies seize this historic opportunity.</p>
+<figure class="en-figure"><img src="../saudi-energy-procurement.webp" alt="Saudi Energy Company business expansion" loading="lazy" width="795" height="510"></figure>
+</div>
+</div></section>
+<section class="en-section en-paper-2"><div class="en-wrap en-editorial">
+<div>
+<span class="en-index">01 / Market size</span>
+<h2 class="en-title">A trillion-riyal blue ocean: <em>how large is the opportunity?</em></h2>
+</div>
+<div class="en-prose">
+<p>Saudi Arabia is going through an unprecedented "capex super-cycle". According to a Goldman Sachs research report published in August 2024, Saudi Arabia is expected to invest USD 1 trillion in six strategic sectors by 2030, with about 73% flowing to non-oil sectors — well above the previously forecast 66%. Clean energy is expected to receive USD 235 billion, sharply up from the earlier forecast of USD 148 billion, mainly because Saudi Arabia has more than doubled its 2030 renewable capacity target. Saudi Arabia plans to reach 100 to 130 GW of total renewable installed capacity by 2030, depending on the pace of electricity demand growth.</p>
+<p>In transmission and distribution, according to the Middle East grid investment report published by GlobalData in March 2026, Saudi Arabia has fully launched a transmission and distribution network upgrade programme, with substantial investment between 2025 and 2030, most of it for the transmission backbone and the modernisation of distribution systems. This programme — 130 high-voltage substations and about 14,000 km of transmission lines — is the largest grid modernisation project in Saudi history.</p>
+<p>For Chinese companies determined to go global, this is not a blueprint on paper but a historic window of opportunity releasing real capital, continuously.</p>
+</div>
+</div></section>
+<section class="en-section en-paper"><div class="en-wrap en-editorial">
+<div>
+<span class="en-index">02 / Scope</span>
+<h2 class="en-title">What does the expanded scope <em>open up?</em></h2>
+</div>
+<div class="en-prose">
+<p>Saudi Electricity Company (SEC) was officially renamed Saudi Energy Company (SE) in February 2026 and released a new brand identity, marking a strategic upgrade within the national energy ecosystem — covering energy storage development, grid reliability improvement and the energy transition. Its newly amended business scope covers unprecedented breadth. Chinese companies previously focused on two traditional tracks, power equipment supply and EPC contracting, but the opportunities released by the renamed Saudi Energy Company go far beyond that.</p>
+<h4>1. New business segments and the opportunities they create</h4>
+<p>The following are some of the business segments added after the rename and the opportunities they release:</p>
+<div class="en-table-wrap">
+<table>
+<thead><tr><th>New segment</th><th>Details</th><th>New opportunities for Chinese companies</th></tr></thead>
+<tbody>
+<tr><td>Construction works</td><td>Public utility project construction, electrical installation</td><td>Beyond EPC, take on design, construction management, supervision consulting and other specialist engineering services</td></tr>
+<tr><td>Engineering and technical consulting</td><td>Architectural design, engineering activities, technical testing and analysis</td><td>Engineering design outsourcing, technical solution consulting, testing services; extend from construction into the upstream value chain</td></tr>
+<tr><td>Energy storage systems</td><td>Development and operation of grid-scale battery energy storage systems (BESS)</td><td>Storage equipment supply, system integration, project development and O&amp;M (Chinese companies have already won several large orders)</td></tr>
+<tr><td>Water treatment (energy-linked)</td><td>Collection, treatment and distribution of water for energy purposes</td><td>Desalination equipment supply, water EPC, water-saving technology (participating as supporting works of large power plants)</td></tr>
+<tr><td>Technology R&amp;D and education</td><td>Technical R&amp;D in natural sciences and engineering</td><td>Joint laboratories, digital solutions, technology transfer and local talent development</td></tr>
+</tbody>
+</table>
+</div>
+<p class="en-note">Note: power equipment supply and EPC contracting are existing traditional tracks, not segments added by the rename; Chinese companies can continue to deepen them (see below).</p>
+<h4>2. Traditional tracks: continue to deepen</h4>
+<p><b>(1) Power equipment supply.</b> In August 2025 TBEA received a notice of award from Saudi Electricity Company and was confirmed as one of the winning bidders for SEC's localised procurement of extra-high and high-voltage power transformers and reactors. Under the tender documents, actual execution is no less than 70% of the awarded volume; the total awarded value is about RMB 16.4 billion (about RMB 11.5 billion at 70% execution), with an execution period of seven years (2025–2032) — a record for a single overseas order for Chinese power transmission and transformation equipment. The company also said it will build transformer and reactor manufacturing plants in Saudi Arabia to localise production and supply.</p>
+<p>In addition, in December 2025 TBEA won the EPC contract for Saudi Electricity Company's Namria 380 kV substation, worth about RMB 1.36 billion. Several Chinese meter companies were successfully shortlisted in Saudi Electricity Company's 2025 qualified supplier list, demonstrating the technical strength and localisation capability of Chinese smart meter companies.</p>
+<p><b>(2) EPC contracting.</b> Two EPC projects built by SEPCOIII — Qassim and Taiba — achieved successful grid connection of GT11 units on 8 May 2026, each with 1,800 MW of installed capacity; the first turbine of its 600 MW Al-Ghat wind EPC project was connected to the grid in March 2026.</p>
+<h4>3. New tracks: more opportunities</h4>
+<p><b>(1) Energy storage (a strategic new opportunity growing explosively).</b> On 22 April 2026 the Saudi Power Procurement Company (SPPC) launched the second round of battery energy storage tenders, totalling 3 GW/12 GWh and including six 500 MW/2 GWh projects under a BOO model. Chinese companies have already taken the lead: Hithium signed a 1 GW/4 GWh storage cooperation agreement with SEC and the Alfanar Group worth USD 362 million, and several Chinese companies were shortlisted in SPPC's first round of storage prequalification. It should be noted that storage equipment suppliers usually also need to complete product technical certification and POC testing, so companies should prepare their technology in advance.</p>
+<p><b>(2) Engineering and technical consulting.</b> The new articles of association include architectural design, technical testing and analysis, so Chinese companies can extend from pure construction into design, consulting and testing upstream in the value chain.</p>
+<p><b>(3) Water treatment.</b> Leveraging desalination facilities supporting large power plants (for example, the Hajr plant produces 34,000 cubic metres per day), Chinese companies can enter equipment supply and water EPC.</p>
+<p><b>(4) Technology R&amp;D and joint laboratories.</b> Chinese companies can work deeply with Saudi Energy Company through joint laboratories, digital solutions and technology transfer (for example, Zhongdian Fengye has already established an electrolyser joint venture in Saudi Arabia).</p>
+</div>
+</div></section>
+<section class="en-section en-paper-2"><div class="en-wrap en-editorial">
+<div>
+<span class="en-index">03 / Positioning</span>
+<h2 class="en-title">From foreign supplier to local capacity: <em>a long-term playbook</em></h2>
+</div>
+<div class="en-prose">
+<p>Becoming a registered foreign supplier of Saudi Energy Company is only the first step into the Saudi market. For different types of Chinese companies, the strategic focus afterwards should differ:</p>
+<p>Engineering service companies (EPC contractors, design consultancies, O&amp;M providers) need to build project teams and execute on-site work in Saudi Arabia; their "landing" is reflected more in establishing a local entity, obtaining construction qualifications and developing a localised team.</p>
+<p>Equipment and materials suppliers (manufacturers of transformers, storage systems, meters, cables, chemicals and so on) face a deeper choice: continue to rely on export trade over the long term, or build capacity directly in Saudi Arabia and achieve localised manufacturing?</p>
+<p>For equipment and materials suppliers, upgrading from "export" to "local capacity" is a strategic step to open the Saudi and wider Middle East market. The logic is:</p>
+<p><b>First, hard localisation requirements.</b> The Saudi government and large owners increasingly emphasise "local content" in tenders; owners such as Saudi Energy Company give significant extra points to local manufacturers in bid evaluation, and some projects are open only to locally registered manufacturers. Relying on exports alone leaves a company at a disadvantage in competition.</p>
+<p><b>Second, supply chain security and cost advantage.</b> Building a plant in Saudi Arabia avoids high long-haul logistics costs, tariff barriers and delivery uncertainty, and keeps the company close to owner requirements with fast response and localised after-sales service.</p>
+<p><b>Third, a strategic base for surrounding markets.</b> Saudi Arabia sits at the crossroads of Asia, Africa and Europe and is the largest power market and economy in the Middle East. Using Saudi Arabia as a manufacturing and logistics base makes it easy to export equipment and services to Syria, Iraq, Jordan, Egypt, Lebanon and other countries undergoing post-war reconstruction or with weak infrastructure.</p>
+<p><b>Fourth, Chinese companies have already set precedents.</b> After winning transformer orders worth more than RMB 10 billion from Saudi Electricity Company, TBEA immediately began localising production in Saudi Arabia. According to industry analysis, its transformer plant in the Jazan industrial zone has considerable capacity and serves not only Saudi national projects but also orders from neighbouring countries. This model — trading capacity for market, winning the long term through localisation — is worth studying.</p>
+<p>The successful path of Chinese equipment and materials companies in the Saudi power market is upgrading along the line of "from export trade to local plants, from equipment supplier to integrated service provider". Completing supplier registration is only the starting point; what really builds a moat is putting down roots in Saudi Arabia, achieving localised manufacturing and regional reach.</p>
+</div>
+</div></section>
+
+<section class="en-section en-paper"><div class="en-wrap en-editorial">
+<div>
+<span class="en-index">04 / Registration</span>
+<h2 class="en-title">Supplier registration: <em>the full process</em></h2>
+</div>
+<div class="en-prose">
+<p>Foreign suppliers are fully eligible to apply for registration as suppliers of Saudi Energy Company; the company's official statement explicitly welcomes suppliers and manufacturers "inside and outside the Kingdom" to participate. Completing supplier registration successfully is the first prerequisite for taking on projects.</p>
+<p>Core documents required for registration include: commercial registration certificate, audited financial statements, quality system certification such as ISO 9001, company profile and project experience, and authorised signatory documents. The process is: determine the business category → visit the supplier portal and create an account → upload documents and submit → track the review and supplement materials → obtain a supplier number. Companies should ensure documents are complete and compliant before submission; because the materials are relatively complex, consider engaging a professional firm for document pre-review and end-to-end registration support.</p>
+<p>It is particularly important to note that supplier registration is only the first step. After successful registration, a company that wants to take part in specific projects still needs to pass product technical certification or project-specific prequalification, depending on the type of project. After registration, companies must keep following tender activity in order to turn "qualification" into "orders".</p>
+</div>
+</div></section>
+<section class="en-section en-paper-2"><div class="en-wrap en-editorial">
+<div>
+<span class="en-index">05 / Conclusion</span>
+<h2 class="en-title">Conclusion</h2>
+</div>
+<div class="en-prose">
+<p>In the Saudi energy sector, the competitive advantage of Chinese companies is already highly recognised by Saudi owners; it is time to turn that advantage into market results.</p>
+<p>Saudi Vision 2030 and the Belt and Road Initiative are highly aligned. From project cooperation to capacity building, from market entry to industry roots, China–Saudi cooperation is deepening. Completing supplier registration with Saudi Energy Company and advancing localised capacity are exactly the two key steps for Chinese companies to take a deep part in this historic process.</p>
+<div class="en-disclaimer"><b>Disclaimer:</b> all information on this page is compiled from public sources available up to 15 May 2026, for reference only, and does not constitute legal or investment advice. Saudi Energy Company's supplier registration requirements, process and document list may change at any time; please refer to the latest official platform publications. The analysis of Saudi Arabia and surrounding markets is based on currently available public information; actual entry into these markets requires careful assessment of legal and security risks. This organisation accepts no liability for any direct or indirect loss arising from action taken in reliance on this page. Companies should verify the latest information before making any business decision or submitting a registration application. If you need assistance with registration or have specific questions, please contact us.</div>
+<div class="en-ref-note" style="margin-top:28px"><b>About this page:</b> this page is Gateway To New (GTN)'s <b>citation and compilation</b> of third-party public materials and does not constitute GTN's original views or commercial advice. For a specific assessment of Saudi market entry, supplier registration or localisation, please contact GTN via the home page.</div>
+</div>
+</div></section>
 </main>
 
 <footer class="footer" data-depth="5"></footer>

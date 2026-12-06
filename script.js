@@ -294,7 +294,7 @@ const FOOTER_LINKS = [
   { label: '产业出海研究报告', en: 'Industry Research Reports', href: 'research/reports/index.html' },
   { label: '出海日程', en: 'Global Events', href: 'calendar.html' },
 
-  { label: '全球 CEO 中国行', en: 'Global CEO China Tour', href: 'programs/ceo-tour/index.html' },
+  { label: '全球 CEO 中国行', en: 'Global CEO China Tour', href: 'programs/GTN-China-Tour/index.html' },
   { label: '常见问题', en: 'FAQ', href: 'about/faq/index.html' },
   { label: '专家顾问', en: 'Expert Advisors', href: 'advisors-index.html' },
   { label: '战略合作伙伴与生态', en: 'Strategic Partners and Ecosystem', href: 'strategic-partners/index.html' },

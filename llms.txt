@@ -51,19 +51,21 @@
 ## 核心页面
 
 - [常见问题 FAQ｜海鑫汇 GTN](https://gatewaytonew.com/about/faq/)：海鑫汇 GTN 常见问题：是否承诺成交、活动收费、创始人身份披露、GatewayToNew CEO tour 是什么。另附出海前先问自己的四个问题。
-- [全球 CEO 中国行（来华产业考察）｜海鑫汇 GTN](https://gatewaytonew.com/programs/ceo-tour/)：全球 CEO 中国行邀请外国企业家来华做产业考察，每期聚焦一个产业、一个来源国或地区，为期 3–4 天。面向有真实出口能力的中国企业征集参访企业，人工筛选后确认对接服务内容与费用。
-- [产业研究与对接｜海鑫汇 GTN](https://gatewaytonew.com/programs/GTN%20Research/)：产业研究与对接
-- [海鑫汇·出海沙龙 场次模板 | 海鑫汇 Gateway To New](https://gatewaytonew.com/programs/GTN%20Research/%E5%87%BA%E6%B5%B7%E6%B2%99%E9%BE%99_%E5%9C%BA%E6%AC%A1%E6%A8%A1%E6%9D%BF_%E6%B5%B7%E6%8A%A5.html)：海鑫汇 Gateway To New (GTN) 出海沙龙场次海报模板，用于发布单场闭门沙龙的主题、嘉宾、时间与报名信息。
+- [全球 CEO 中国行（来华产业考察）｜海鑫汇 GTN](https://gatewaytonew.com/programs/GTN-China-Tour/)：全球 CEO 中国行邀请外国企业家来华做产业考察，每期聚焦一个产业、一个来源国或地区，为期 3–4 天。面向有真实出口能力的中国企业征集参访企业，人工筛选后确认对接服务内容与费用。
+- [产业研究与对接｜海鑫汇 GTN](https://gatewaytonew.com/programs/GTN-Research/)：产业研究与对接
+- [海鑫汇·出海沙龙 场次模板 | 海鑫汇 Gateway To New](https://gatewaytonew.com/programs/GTN-Research/%E5%87%BA%E6%B5%B7%E6%B2%99%E9%BE%99_%E5%9C%BA%E6%AC%A1%E6%A8%A1%E6%9D%BF_%E6%B5%B7%E6%8A%A5.html)：海鑫汇 Gateway To New (GTN) 出海沙龙场次海报模板，用于发布单场闭门沙龙的主题、嘉宾、时间与报名信息。
 - [和君商学院出海班（第 20 届）｜海鑫汇 GTN](https://gatewaytonew.com/programs/featured/chuhaiban/)：和君商学院出海班（第 20 届）
 - [和君商学院出海班 第20届 | 海鑫汇 Gateway To New](https://gatewaytonew.com/programs/featured/chuhaiban/%E5%92%8C%E5%90%9B%E5%95%86%E5%AD%A6%E9%99%A2%E5%87%BA%E6%B5%B7%E7%8F%AD_%E7%AC%AC20%E5%B1%8A_%E6%B5%B7%E6%8A%A5.html)：海鑫汇 Gateway To New (GTN) 与和君商学院合作的出海班第 20 届课程海报，以一年周期系统梳理企业出海所需知识与方法。
 - [海鑫汇精选｜海鑫汇 GTN](https://gatewaytonew.com/programs/featured/)：海鑫汇精选是海鑫汇筛选的出海学习与成长项目，帮助企业系统学习、少走弯路，涵盖和君商学院出海班、外贸业绩增长密码、出海决策陪跑与训练营等。
 - [出海训练营工作坊 | 海鑫汇 Gateway To New](https://gatewaytonew.com/programs/featured/trade-growth/%E5%87%BA%E6%B5%B7%E8%AE%AD%E7%BB%83%E8%90%A5%E5%B7%A5%E4%BD%9C%E5%9D%8A_%E6%B5%B7%E6%8A%A5.html)：海鑫汇 Gateway To New (GTN) 出海训练营工作坊海报，用 1 至 2 天围绕一个具体出海课题展开研讨。
 - [出海决策陪跑 | 海鑫汇 Gateway To New](https://gatewaytonew.com/programs/featured/%E5%87%BA%E6%B5%B7%E5%86%B3%E7%AD%96%E9%99%AA%E8%B7%91_%E6%B5%B7%E6%8A%A5.html)：海鑫汇 Gateway To New (GTN) 出海决策陪跑项目海报，介绍面向企业出海决策阶段的陪跑式咨询与对接安排。
-- [ASEAN Tour — Jakarta · Singapore | World Trade Center Singapore](https://gatewaytonew.com/programs/global-trip/global-trip-2-en.html)：A 7-day ASEAN entrepreneur delegation (18-24 November 2026) covering markets and industry in Jakarta, and regional headquarters and capital in Singapore, organised by World Trade Center Singapore.
-- [雅加达深潜·新加坡升维 — ASEAN 企业家出海考察之旅](https://gatewaytonew.com/programs/global-trip/global-trip-2.html)：2026 年 11 月 18 日至 24 日 ASEAN 企业家出海考察之旅：雅加达深入市场与产业一线，新加坡对接区域总部与资本，由世界贸易中心协会亚太网络与新加坡世贸中心组织。
-- [海鑫汇全球行｜海鑫汇 GTN](https://gatewaytonew.com/programs/global-trip/)：海鑫汇全球行
+- [ASEAN Tour — Jakarta · Singapore | World Trade Center Singapore](https://gatewaytonew.com/programs/GTN-Global-Trip/global-trip-2-en.html)：A 7-day ASEAN entrepreneur delegation (18-24 November 2026) covering markets and industry in Jakarta, and regional headquarters and capital in Singapore, organised by World Trade Center Singapore.
+- [雅加达深潜·新加坡升维 — ASEAN 企业家出海考察之旅](https://gatewaytonew.com/programs/GTN-Global-Trip/global-trip-2.html)：2026 年 11 月 18 日至 24 日 ASEAN 企业家出海考察之旅：雅加达深入市场与产业一线，新加坡对接区域总部与资本，由世界贸易中心协会亚太网络与新加坡世贸中心组织。
+- [海鑫汇全球行｜海鑫汇 GTN](https://gatewaytonew.com/programs/GTN-Global-Trip/)：海鑫汇全球行
 - [海鑫汇 Talk｜海鑫汇 GTN](https://gatewaytonew.com/programs/online-connect/)：海鑫汇 Talk
 - [海鑫汇·出海连线 系列模板 | 海鑫汇 Gateway To New](https://gatewaytonew.com/programs/online-connect/%E5%87%BA%E6%B5%B7%E7%BA%BF%E4%B8%8A%E8%BF%9E%E7%BA%BF_%E7%B3%BB%E5%88%97%E6%A8%A1%E6%9D%BF_%E6%B5%B7%E6%8A%A5.html)：海鑫汇 Gateway To New (GTN) 出海线上连线系列海报模板，用于发布每期线上连线的主题、嘉宾与时间信息。
+- [新加坡 ⇄ 中国跨境商务项目｜海鑫汇 GTN](https://gatewaytonew.com/programs/singapore-china/)：海鑫汇 GTN 组织新加坡与中国之间的科技企业跨境商务项目：入境商务考察团与中国市场验证项目，附 KPI 与可核验的实践记录。
+- [Singapore ⇄ China Cross-border Business Programme | Gateway To New (GTN)](https://gatewaytonew.com/programs/singapore-china/en/)：Gateway To New (GTN) organises cross-border business programmes between Singapore and China for technology companies: inbound business missions and China market validation programmes, with KPIs and verifiable practice records.
 - [战略合作伙伴与生态｜海鑫汇 GTN](https://gatewaytonew.com/programs/partners/)：海鑫汇战略合作伙伴与生态，展示和君、WTC Singapore 等战略合作机构，承接联合举办的论坛、年会、项目和资源合作。
 - [I have an overseas expansion project to discuss | Gateway To New (GTN)](https://gatewaytonew.com/programs/project/en/)：I have an overseas expansion project to discuss
 - [我有一个出海项目，想聊聊｜海鑫汇 GTN](https://gatewaytonew.com/programs/project/)：我有一个出海项目，想聊聊
@@ -71,11 +73,6 @@
 - [第一个海外市场应该选择哪里？ · 海鑫汇 Gateway To New](https://gatewaytonew.com/diagnose/first-market/)：选择第一个海外市场，往往比进入多个市场更重要。海鑫汇 GTN 从产业属性、资源条件、目标市场需求与本地化要求出发，帮助企业判断最合适作为全球化起点的区域。
 - [海外布局最大的风险是什么？ · 海鑫汇 Gateway To New](https://gatewaytonew.com/diagnose/overseas-risks/)：海外布局的风险，往往不在市场本身，而在组织与认知。海鑫汇 GTN 从合规、现金流、本地化与组织能力出发，帮助企业识别并前置管理全球化过程中的关键风险。
 - [企业现在适合出海吗？ · 海鑫汇 Gateway To New](https://gatewaytonew.com/diagnose/ready-to-go-global/)：并不是所有企业都应该马上出海。海鑫汇 GTN 从竞争力、目标市场需求、持续投入能力、进入时机四个核心维度，帮助企业判断是否已经具备全球化发展的基础。
-- [国际交流｜海鑫汇 GTN](https://gatewaytonew.com/brand/evidence/ceo-tour/)：国际交流 · 海鑫汇 GTN 实证记录
-- [出海论坛｜海鑫汇 GTN](https://gatewaytonew.com/brand/evidence/chuhaiban/)：出海论坛 · 海鑫汇 GTN 实证记录
-- [企业游学与产业调研 · 出海沙龙｜海鑫汇 GTN](https://gatewaytonew.com/brand/evidence/closed-door/)：企业游学与产业调研 · 出海沙龙 · 海鑫汇 GTN 实证记录
-- [海外考察｜海鑫汇 GTN](https://gatewaytonew.com/brand/evidence/global-trip/)：海外考察 · 海鑫汇 GTN 实证记录
-- [出海访谈｜海鑫汇 GTN](https://gatewaytonew.com/brand/evidence/online-connect/)：出海访谈 · 海鑫汇 GTN 实证记录
 - [海鑫汇相关新闻报道 · 海鑫汇内容中心](https://gatewaytonew.com/partners/news-index.html)：海鑫汇与和君集团、学术机构、国际组织的关系型报道，及行业媒体报道，附原文链接。News coverage and event reports on 海鑫汇 and its partners, with original source links.
 - [3分钟出海自测 | 海鑫汇 Gateway To New](https://gatewaytonew.com/join/self-test/3%E5%88%86%E9%92%9F%E5%87%BA%E6%B5%B7%E8%87%AA%E6%B5%8B_%E6%B5%B7%E6%8A%A5.html)：海鑫汇 Gateway To New (GTN) 3 分钟出海自测海报，通过简短自测帮助企业初步判断出海准备度与下一步方向。
 - [出海健康度自测 · GTN | 海鑫汇](https://gatewaytonew.com/join/self-test/)：海鑫汇出海健康度自测——五个核心维度、15 道题目，快速判断企业全球化准备度。Outbound readiness self-assessment.

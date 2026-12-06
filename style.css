@@ -38,7 +38,17 @@ a{color:inherit;}
 .demo-ribbon{background:var(--brass);color:var(--cream);text-align:center;font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:1px;padding:6px 12px;}
 
 /* ---------- top bar ---------- */
-.topbar{position:sticky;top:0;z-index:50;background:color-mix(in srgb, var(--paper) 92%, transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule);}
+.topbar{position:sticky;top:0;z-index:50;color:var(--ink);background:color-mix(in srgb, var(--paper) 92%, transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule);}
+.topbar--dark{position:absolute;top:0;left:0;right:0;z-index:50;color:#fff;background:transparent;backdrop-filter:none;border-bottom:1px solid rgba(255,255,255,.16);box-shadow:none;}
+.topbar--dark .wordmark{color:#fff;}
+.topbar--dark .wordmark .sub,.topbar--dark .wordmark .slogan{color:rgba(255,255,255,.7);}
+.topbar--dark .logo-wordmark{filter:brightness(0) invert(1);}
+.topbar--dark .lang-switch .lang-current{color:var(--cream);}
+.topbar--dark .lang-switch .lang-link{color:rgba(255,255,255,.7);}
+.topbar--dark .lang-switch .lang-link:hover{color:var(--cream);}
+.topbar--dark .lang-switch .lang-sep{color:rgba(255,255,255,.35);}
+.topbar--dark .nav-toggle{border-color:rgba(255,255,255,.35);}
+.topbar--dark .nav-toggle span{background:#fff;}
 .topbar-inner{max-width:1120px;margin:0 auto;padding:14px 28px;display:flex;align-items:center;justify-content:flex-start;gap:20px;flex-wrap:wrap;}
 .wordmark{font-family:'Noto Serif SC',serif;font-weight:700;font-size:19px;letter-spacing:.5px;line-height:1.2;text-decoration:none;color:var(--ink);display:flex;align-items:center;gap:10px;}
 .logo-wordmark{height:26px;width:auto;display:block;}
@@ -1779,3 +1789,21 @@ section[id]{scroll-margin-top:96px;}
 .ft-qr-hover:hover .ft-qr-pop,.ft-qr-hover:focus-within .ft-qr-pop{display:flex;}
 .ft-qr-pop img{width:140px;height:140px;object-fit:contain;display:block;}
 .ft-qr-pop em{font-style:normal;font-size:11px;color:var(--ink-soft);white-space:nowrap;}
+
+/* === Unified large-section spacing — site-wide default === */
+:root{
+  --section-pad:56px;
+  --section-head-gap:28px;
+}
+@media(max-width:760px){
+  :root{--section-pad:38px;--section-head-gap:20px;}
+}
+.section-cn,.hm-section,.en-section,.zh-section,.report-section,.case-section,
+.resources-section,.gtn-section,.page-section,.content-section,
+main > section.section,body > main > section.section{
+  padding-top:var(--section-pad)!important;
+  padding-bottom:var(--section-pad)!important;
+}
+.section-head{
+  margin-bottom:var(--section-head-gap)!important;
+}

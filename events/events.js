@@ -7,6 +7,7 @@
 
 document.addEventListener('DOMContentLoaded', function () {
   initMobileNav();
+  initGlobalNav();
   initShareLink();
 });
 
@@ -19,6 +20,34 @@ function initMobileNav() {
   toggle.addEventListener('click', function () {
     var isOpen = links.classList.toggle('ev-nav__links--open');
     toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  });
+}
+
+/* 全站顶部导航：移动菜单与下拉子菜单 */
+function initGlobalNav() {
+  var nav = document.getElementById('primary-nav');
+  var toggle = document.querySelector('.topbar .nav-toggle');
+  if (toggle && nav) {
+    toggle.addEventListener('click', function () {
+      var open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('.topbar .nav-caret'), function (btn) {
+    btn.addEventListener('click', function (e) {
+      e.preventDefault();
+      var item = btn.closest('.nav-item');
+      var drop = item ? item.querySelector('.nav-drop') : null;
+      if (!drop) return;
+      var open = drop.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.topbar .nav-links a'), function (a) {
+    a.addEventListener('click', function () {
+      if (nav) nav.classList.remove('open');
+      if (toggle) toggle.setAttribute('aria-expanded', 'false');
+    });
   });
 }
 
