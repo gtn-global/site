@@ -660,7 +660,7 @@
   #connected .stat-row .cell b{font-size:38px;}
   #connected .tri-track{gap:20px;margin-bottom:26px;}
   #connected .tri-card{border-radius:4px;display:flex;flex-direction:column;}
-  #connected .tri-card>img{aspect-ratio:3/2;}
+  #connected .tri-card>img{aspect-ratio:4/3;object-fit:contain;}
   #connected .tri-card .meta{padding:18px 18px 20px;}
   #connected .tri-card h4{font-size:17px;line-height:1.45;text-align:left;margin-bottom:12px;}
   #connected .advisor-case-card{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:32px;padding:24px;}
@@ -733,12 +733,13 @@
 <!-- NAV-SYNC:START -->
 <style>
 /* Shared GTN navigation — generated into every nav-bearing page by tools/sync-nav.mjs */
-.nav-links{display:flex!important;align-items:center;gap:clamp(12px,1.45vw,23px);margin-left:16px!important;color:rgba(255,255,255,.77)!important;font-size:12px!important}
+.nav-links{display:flex!important;align-items:center;gap:clamp(12px,1.45vw,23px);margin-left:16px!important;color:currentColor!important;font-size:12px!important}
 .nav-item{position:relative}
 .nav-row{display:flex;align-items:center;gap:4px}
-.nav-top,.nav-links>a{color:rgba(255,254,249,.78)!important;font-size:11px!important;white-space:nowrap;text-decoration:none!important;transition:color .25s}
-.nav-top:hover,.nav-links>a:hover{color:#fff!important}
-.nav-caret{border:0!important;background:transparent!important;color:rgba(255,254,249,.55)!important;padding:5px!important;cursor:pointer}
+.nav-top,.nav-links>a:not(.nav-cta){color:currentColor!important;opacity:.78;font-size:11px!important;white-space:nowrap;text-decoration:none!important;transition:color .25s,opacity .25s}
+.nav-top:hover,.nav-links>a:not(.nav-cta):hover{color:currentColor!important;opacity:1}
+.nav-caret{border:0!important;background:transparent!important;color:currentColor!important;opacity:.55;padding:5px!important;cursor:pointer;transition:opacity .25s}
+.nav-caret:hover{opacity:1}
 .nav-drop{position:absolute;top:calc(100% + 12px);left:-18px;min-width:220px;max-height:min(72vh,620px);overflow:auto;padding:13px;background:#132f2b!important;border:1px solid rgba(226,201,154,.22)!important;box-shadow:0 22px 50px rgba(0,0,0,.22);border-radius:0!important;display:none;z-index:120}
 @media(min-width:901px){.nav-item::after{content:"";position:absolute;left:0;right:0;top:100%;height:12px;display:none;z-index:119}.nav-item:hover::after,.nav-item:focus-within::after{display:block}}
 .nav-item:hover .nav-drop,.nav-item:focus-within .nav-drop,.nav-drop.open{display:block}
@@ -749,7 +750,7 @@
 .nav-cta:hover{background:#f0d9ac!important;transform:translateY(-2px)}
 @media(max-width:900px){
   .nav-toggle{display:block!important}
-  .nav-links{display:none!important;position:absolute;top:76px;left:0;right:0;margin:0!important;padding:15px 27px 24px!important;background:#0c1f1e!important;border-bottom:1px solid rgba(226,201,154,.22);box-shadow:0 18px 38px rgba(0,0,0,.2);flex-direction:column!important;align-items:stretch!important;gap:3px!important}
+  .nav-links{display:none!important;position:absolute;top:76px;left:0;right:0;margin:0!important;padding:15px 27px 24px!important;background:#0c1f1e!important;color:rgba(255,255,255,.77)!important;border-bottom:1px solid rgba(226,201,154,.22);box-shadow:0 18px 38px rgba(0,0,0,.2);flex-direction:column!important;align-items:stretch!important;gap:3px!important}
   .nav-links.open{display:flex!important}
   .nav-row{justify-content:space-between;min-height:38px}
   .nav-top,.nav-links>a{font-size:12px!important;padding:10px 0!important}
@@ -785,10 +786,10 @@
 <a href="../what-we-do/en/index.html#stages">Our Work &amp; Programmes</a>
 <a href="../what-we-do/en/index.html#delivery">Structured Programmes</a>
 <a href="../what-we-do/en/index.html#industries">Industry &amp; Business Engagement</a>
-<a href="../programs/global-trip/en/index.html">GTN Global Connect</a>
-<a href="../programs/ceo-tour/en/index.html">Global CEO China Tour</a>
+<a href="../programs/GTN-Global-Trip/en/index.html">GTN Global Connect</a>
+<a href="../programs/GTN-China-Tour/en/index.html">Global CEO China Tour</a>
 <a href="../programs/online-connect/en/index.html">Market Access Connect</a>
-<a href="../programs/GTN%20Research/en/index.html">Industry Roundtables</a>
+<a href="../programs/GTN-Research/en/index.html">Industry Roundtables</a>
 <a href="../calendar-en.html">Upcoming Events</a>
 <a href="../courses/en/index.html">Global Growth Programme</a>
 <a href="../programs/featured/chuhaiban/en/index.html">Hejun Business School Global Expansion Programme</a>
@@ -968,6 +969,7 @@
 <h3 class="sub-title">INTERNATIONAL BUSINESS &amp; INDUSTRY ENGAGEMENT</h3>
 <div class="tri-track">
 <div class="tri-card">
+<a class="tri-card-link" href="../events/visit-33-2025-beyondsoft-singapore/index.html" aria-label="Read: Business Delegation · Singapore"></a>
 <img alt="出海企业参访 · Singapore" loading="lazy" src="../brand/RECORD/visit-33-2025-beyondsoft-singapore.webp"/>
 <div class="meta meta-brands"><h4>Business Delegation · Singapore</h4><div class="brand-list">
 <span class="brand"><b>Beyondsoft</b><em>002649.SZ</em></span>
@@ -982,8 +984,9 @@
 </div></div>
 </div>
 <div class="tri-card">
-<img alt="International Business Exchange · Cameroon" loading="lazy" src="../brand/RECORD/jmj-signing.webp"/>
-<div class="meta meta-brands"><h4>International Business Exchange · Cameroon</h4><div class="brand-list country-list country-list--wide">
+<a class="tri-card-link" href="../events/visit-40-2026-indonesia/en/index.html" aria-label="Read: International Business Exchange · WTCA APC"></a>
+<img alt="International Business Exchange · WTCA APC" loading="lazy" src="../brand/RECORD/wtca-apc.webp"/>
+<div class="meta meta-brands"><h4>International Business Exchange · WTCA APC</h4><div class="brand-list country-list country-list--wide">
 <span class="brand"><b>United States</b></span><span class="brand"><b>France</b></span><span class="brand"><b>Mexico</b></span><span class="brand"><b>Cameroon</b></span>
 <span class="brand"><b>Singapore</b></span><span class="brand"><b>Malaysia</b></span><span class="brand"><b>Thailand</b></span><span class="brand"><b>Vietnam</b></span>
 <span class="brand"><b>Philippines</b></span><span class="brand"><b>Finland</b></span>
@@ -993,8 +996,9 @@
 </div></div>
 </div>
 <div class="tri-card">
-<img alt="海外INDUSTRY考察 · Indonesia" loading="lazy" src="../brand/RECORD/wtca-apc.webp"/>
-<div class="meta meta-brands"><h4>Industry Delegation · Indonesia</h4><div class="brand-list country-list">
+<a class="tri-card-link" href="../events/exchange-02-sino-africa-jmj/index.html" aria-label="Read: International Industry Cooperation · Cameroon"></a>
+<img alt="International Industry Cooperation · Cameroon" loading="lazy" src="../brand/RECORD/jmj-signing.webp"/>
+<div class="meta meta-brands"><h4>International Industry Cooperation · Cameroon</h4><div class="brand-list country-list">
 <span class="brand"><b>Artificial Intelligence</b></span><span class="brand"><b>Semiconductors</b></span><span class="brand"><b>Robotics</b></span>
 <span class="brand"><b>Smart Devices</b></span><span class="brand"><b>Advanced Manufacturing</b></span><span class="brand"><b>New Energy Vehicles</b></span>
 <span class="brand"><b>Low-Altitude Economy</b></span><span class="brand"><b>Advanced Materials</b></span><span class="brand"><b>Power &amp; Electrical Equipment</b></span>
@@ -1141,12 +1145,12 @@
 <div aria-hidden="true" class="gb-year-panel" data-year="2026">
 <div class="hm-gallery-bento">
 <div class="gb-card gb-g26-hero">
-<img alt="海鑫汇企业游学团走进LinkedInSingapore办公室合影" src="../events/tour-10-linkedin/linkedin.webp"/>
-<div class="gb-tag"><b>LinkedIn Singapore</b><span>Professional Network Exchange</span></div>
-</div>
-<div class="gb-card gb-g26-singapore">
 <img alt="Singapore中华总商会Delegation Group Photo" src="../brand/gallery-2026/新加坡2.webp"/>
 <div class="gb-tag"><b>Singapore Chinese Chamber of Commerce &amp; Industry</b><span>Delegation Group Photo</span></div>
+</div>
+<div class="gb-card gb-g26-singapore">
+<img alt="海鑫汇企业游学团走进LinkedInSingapore办公室合影" src="../events/tour-10-linkedin/linkedin.webp"/>
+<div class="gb-tag"><b>LinkedIn Singapore</b><span>Professional Network Exchange</span></div>
 </div>
 <div class="gb-card gb-g26-wtc">
 <img alt="世界贸易中心协会亚太年会现场" src="../brand/gallery-2026/雅加达世贸.webp"/>
@@ -1573,9 +1577,11 @@ body a{-webkit-tap-highlight-color:transparent}
 #connected .sub-section{border-top:1px solid rgba(226,201,154,.24);padding-top:30px;margin-top:46px}
 #connected .sub-title{color:var(--gold-light)}
 #connected .tri-track{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:24px 0 34px}
-#connected .tri-card{border:1px solid rgba(226,201,154,.19);border-radius:0;background:var(--dark-2);overflow:hidden;transition:transform .3s var(--gtn-ease),border-color .3s}
-#connected .tri-card:hover{transform:translateY(-5px);border-color:rgba(226,201,154,.55)}
-#connected .tri-card>img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;filter:saturate(.88)}
+#connected .tri-card{position:relative;border:1px solid rgba(226,201,154,.19);border-radius:0;background:var(--dark-2);overflow:hidden;cursor:pointer;transition:border-color .3s}
+#connected .tri-card:hover{border-color:rgba(226,201,154,.55)}
+#connected .tri-card-link{position:absolute;inset:0;z-index:2;text-decoration:none}
+#connected .tri-card-link:focus-visible{outline:2px solid var(--gtn-gold-light);outline-offset:-3px}
+#connected .tri-card>img{width:100%;aspect-ratio:4/3;object-fit:contain;display:block;filter:saturate(.88)}
 #connected .tri-card .meta{padding:18px 18px 20px}
 #connected .tri-card h4{margin:0 0 15px;color:var(--cream);font:500 18px/1.4 'Noto Serif SC','Songti SC',serif;text-align:left}
 #connected .brand-list{gap:10px 8px}
@@ -1789,7 +1795,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
   #connected .bridge{grid-template-columns:1fr;gap:7px;text-align:center;padding:25px 17px}
   #connected .bridge i{font-size:18px}
   #connected .tri-track{grid-template-columns:1fr;gap:12px}
-  #connected .tri-card>img{aspect-ratio:16/8.5}
+  #connected .tri-card>img{aspect-ratio:4/3}
   #connected .institution-grid{grid-template-columns:1fr}
   #connected .hm-partners{grid-template-columns:1fr 1fr}
   #gallery{padding:78px 0 92px}
