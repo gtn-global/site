@@ -374,9 +374,6 @@ details.ref-details[open] summary:after{content:"－"}
     <div><div class="section-label">GLOBAL CEO CHINA TOUR / INTERNATIONAL EXCHANGES</div><h2 class="section-title">国际机构与商务交流<br>公开记录。</h2></div>
     <p class="section-desc">记录 GTN 与驻华使馆、国际企业、中国企业及相关机构开展的交流与合作。</p>
    </div>
-   <div class="profile-embed">
-    <iframe src="images/bruce-profile-cn.html" title="Bruce Dong · 来华产业考察" loading="lazy"></iframe>
-   </div>
    <div class="exchange-list">
     <a class="exchange-row" href="https://gatewaytonew.com/events/exchange-01-maldives/" target="_blank" rel="noopener"><div class="exchange-date">2025</div><div class="exchange-title">对话马尔代夫大使｜中马商业、投资与人才交流</div><div class="exchange-desc">围绕马尔代夫市场、基础设施、新能源及当地项目落地条件开展交流。</div><div class="exchange-tag">查看原文 ↗</div></a>
     <a class="exchange-row" href="https://gatewaytonew.com/events/exchange-02-sino-africa-jmj/" target="_blank" rel="noopener"><div class="exchange-date">2024.09</div><div class="exchange-title">非洲喀麦隆 JMJ CEO Patrice Yantho 战略合作</div><div class="exchange-desc">围绕中非商业合作、投资交流、企业管理及人才发展建立合作联系。</div><div class="exchange-tag">查看原文 ↗</div></a>
@@ -439,19 +436,19 @@ details.ref-details[open] summary:after{content:"－"}
  <section class="manual-section" id="manual">
   <div class="manual-inner">
    <div class="manual-head">
-    <div><div class="section-label">PROGRAMME BROCHURE / ENGLISH EDITION</div><h2 class="section-title">CEO tour 手册（英文版）</h2></div>
+    <div><div class="section-label">PROGRAMME BROCHURE / ENGLISH EDITION</div><h2 class="section-title">CEO Tour 手册（英文版）</h2></div>
     <p class="section-desc">原有英文项目手册完整保留。可在此翻阅全部页面，供中国接待企业了解海外团组的项目介绍材料。</p>
    </div>
    <div class="manual-viewer" id="ceoManual">
     <div class="manual-stage" id="manualStage">
      <button type="button" class="manual-arrow manual-prev" id="manualPrev" aria-label="上一页">‹</button>
-     <img id="manualImg" src="https://gatewaytonew.com/programs/GTN-China-Tour/manual/webp/1.webp" alt="CEO tour 手册（英文版）第 1 页" loading="lazy">
+     <img id="manualImg" src="https://gatewaytonew.com/programs/GTN-China-Tour/manual/webp/1.webp" alt="CEO Tour 手册（英文版）第 1 页" loading="lazy">
      <button type="button" class="manual-arrow manual-next" id="manualNext" aria-label="下一页">›</button>
      <span class="manual-count" id="manualCount">1 / 6</span>
     </div>
     <aside class="manual-side">
      <div><span class="side-kicker">OFFICIAL PROGRAMME BROCHURE</span><h3>面向海外企业家与国际机构的项目介绍</h3><p>保留原始英文手册的完整翻页展示。手册用于介绍中国商务考察的产业方向、企业参访、商务交流及组团合作方式。</p></div>
-     <div><div class="manual-dots" id="manualDots" aria-label="手册页码"></div><div class="manual-foot">CEO tour 手册（英文版）<br>共 6 页 · 点击左右箭头或页码切换</div></div>
+     <div><div class="manual-dots" id="manualDots" aria-label="手册页码"></div><div class="manual-foot">CEO Tour 手册（英文版）<br>共 6 页 · 点击左右箭头或页码切换</div></div>
     </aside>
    </div>
   </div>
@@ -502,7 +499,7 @@ details.ref-details[open] summary:after{content:"－"}
  const img=document.getElementById('manualImg'), count=document.getElementById('manualCount'), dots=document.getElementById('manualDots');
  const prev=document.getElementById('manualPrev'), next=document.getElementById('manualNext'), stage=document.getElementById('manualStage');
  if(img&&dots&&prev&&next){
-  function render(){img.src=base+(index+1)+'.'+ext;img.alt='CEO tour 手册（英文版）第 '+(index+1)+' 页';count.textContent=(index+1)+' / '+total;prev.disabled=index===0;next.disabled=index===total-1;Array.from(dots.children).forEach((d,i)=>d.classList.toggle('active',i===index));}
+  function render(){img.src=base+(index+1)+'.'+ext;img.alt='CEO Tour 手册（英文版）第 '+(index+1)+' 页';count.textContent=(index+1)+' / '+total;prev.disabled=index===0;next.disabled=index===total-1;Array.from(dots.children).forEach((d,i)=>d.classList.toggle('active',i===index));}
   function go(n){if(n<0||n>=total)return;index=n;render();}
   for(let i=0;i<total;i++){const b=document.createElement('button');b.type='button';b.className='manual-dot';b.setAttribute('aria-label','查看手册第 '+(i+1)+' 页');b.addEventListener('click',()=>go(i));dots.appendChild(b);}
   prev.addEventListener('click',()=>go(index-1));next.addEventListener('click',()=>go(index+1));
