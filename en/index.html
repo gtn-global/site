@@ -542,6 +542,10 @@
 .country-list--wide .brand{font-size:11px;}
 .country-list--wide .brand{border-left:0;}
 .country-list--wide .brand:not(:nth-child(4n+1)){border-left:1px solid color-mix(in srgb, var(--seal) 22%, transparent);}
+#connected .brand-list--en{grid-template-columns:1fr;gap:10px}
+#connected .brand-list--en .brand{border-left:0;align-items:center;text-align:center;gap:2px}
+#connected .brand-list--en .brand b{font-size:13px;line-height:1.35;white-space:normal}
+#connected .brand-list--en .brand-sub{font-size:11px;line-height:1.45;color:color-mix(in srgb, var(--cream) 66%, transparent);letter-spacing:.01em}
 #connected .bridge{background:var(--dark);border-top-color:var(--seal);border-bottom-color:color-mix(in srgb, var(--seal) 30%, transparent);}
 #connected .bridge:hover{background:var(--dark-2);}
 #connected .bridge:hover span{color:var(--cream);}
@@ -727,7 +731,7 @@
 <body>
 <header class="topbar">
 <div class="topbar-inner">
-<a class="wordmark" href="index.html"><img alt="Gateway To New" class="logo-wordmark" fetchpriority="high" src="../assets/img/logo-primary.svg"/><span class="wm-text"><span class="sub">GATEWAY TO NEW</span><span class="slogan">GLOBAL CHINESE-SPEAKING ENTREPRENEURS CLUB</span></span></a>
+<a class="wordmark" href="index.html"><img alt="Gateway To New" class="logo-wordmark" fetchpriority="high" src="../assets/img/logo-g.svg"/><span class="wm-text"><span class="sub">GATEWAY TO NEW</span><span class="slogan">GLOBAL CHINESE-SPEAKING ENTREPRENEURS CLUB</span></span></a>
 <div aria-label="Language" class="lang-switch inline"><b aria-current="true" class="lang-current">EN</b><span class="lang-sep">|</span><a class="lang-link" href="../index.html" hreflang="zh-CN" lang="zh-CN">CN</a></div>
 <button aria-controls="primary-nav" aria-expanded="false" aria-label="打开导航菜单" class="nav-toggle" type="button"><span></span><span></span><span></span></button>
 <!-- NAV-SYNC:START -->
@@ -965,7 +969,7 @@
 <div class="tri-track">
 <div class="tri-card">
 <a class="tri-card-link" href="../programs/GTN-Research/en/index.html" aria-label="Read: Market Intelligence Capability"></a>
-<img alt="Market Intelligence Capability" loading="lazy" src="../brand/RECORD/visit-33-2025-beyondsoft-singapore.webp"/>
+<img alt="Market Intelligence Capability" loading="lazy" src="../brand/RECORD/1.webp"/>
 <div class="meta meta-brands"><h4>Market Intelligence Capability</h4><div class="brand-list">
 <span class="brand"><b>Beyondsoft</b><em>002649.SZ</em></span>
 <span class="brand"><b>Yonyou</b><em>600588.SH</em></span>
@@ -980,7 +984,7 @@
 </div>
 <div class="tri-card">
 <a class="tri-card-link" href="../programs/GTN-Global-Trip/en/index.html" aria-label="Read: Business Matching &amp; Market Discovery"></a>
-<img alt="Business Matching &amp; Market Discovery" loading="lazy" src="../brand/RECORD/wtca-apc.webp"/>
+<img alt="Business Matching &amp; Market Discovery" loading="lazy" src="../brand/RECORD/2.webp"/>
 <div class="meta meta-brands"><h4>Business Matching &amp; Market Discovery</h4><div class="brand-list country-list country-list--wide">
 <span class="brand"><b>United States</b></span><span class="brand"><b>France</b></span><span class="brand"><b>Mexico</b></span><span class="brand"><b>Cameroon</b></span>
 <span class="brand"><b>Singapore</b></span><span class="brand"><b>Malaysia</b></span><span class="brand"><b>Thailand</b></span><span class="brand"><b>Vietnam</b></span>
@@ -991,14 +995,13 @@
 </div></div>
 </div>
 <div class="tri-card">
-<a class="tri-card-link" href="../programs/GTN-China-Tour/en/index.html" aria-label="Read: Two-way Market Engagement &amp; Business Exchange"></a>
-<img alt="Two-way Market Engagement &amp; Business Exchange" loading="lazy" src="../brand/RECORD/jmj-signing.webp"/>
-<div class="meta meta-brands"><h4>Two-way Market Engagement &amp; Business Exchange</h4><div class="brand-list country-list">
-<span class="brand"><b>Artificial Intelligence</b></span><span class="brand"><b>Semiconductors</b></span><span class="brand"><b>Robotics</b></span>
-<span class="brand"><b>Smart Devices</b></span><span class="brand"><b>Advanced Manufacturing</b></span><span class="brand"><b>New Energy Vehicles</b></span>
-<span class="brand"><b>Low-Altitude Economy</b></span><span class="brand"><b>Advanced Materials</b></span><span class="brand"><b>Power &amp; Electrical Equipment</b></span>
-<span class="brand"><b>Renewable Energy</b></span><span class="brand"><b>Infrastructure</b></span><span class="brand"><b>Consumer Brands</b></span>
-<span class="brand"><b>Cross-Border E-commerce</b></span><span class="brand"><b>Healthcare</b></span>
+<a class="tri-card-link" href="../programs/GTN-China-Tour/en/index.html" aria-label="Read: Market Engagement &amp; Business Exchange"></a>
+<img alt="Market Engagement &amp; Business Exchange" loading="lazy" src="../brand/RECORD/3.webp"/>
+<div class="meta meta-brands meta-tight"><h4>Market Engagement &amp; Business Exchange</h4><div class="brand-list country-list brand-list--en">
+<span class="brand"><b>Advanced Manufacturing &amp; Robotics</b><span class="brand-sub">Semiconductors · Advanced Equipment · Aerospace · Drones</span></span>
+<span class="brand"><b>Industrial AI &amp; Digital Transformation</b><span class="brand-sub">Industrial AI · Industrial Software · Industrial IoT · Smart Manufacturing</span></span>
+<span class="brand"><b>New Energy, Energy Storage &amp; Power Equipment</b><span class="brand-sub">Solar · Wind · Batteries &amp; Storage · Power Equipment · Smart Grids</span></span>
+<span class="brand"><b>Automotive &amp; Smart Mobility</b><span class="brand-sub">EVs · Auto Parts · Autonomous Driving · Smart Transport</span></span>
 </div></div>
 </div>
 </div>
@@ -1452,7 +1455,7 @@ body a{-webkit-tap-highlight-color:transparent}
 .topbar{position:absolute!important;top:0;left:0;right:0;z-index:100;height:auto!important;min-height:82px;background:transparent!important;border-bottom:1px solid rgba(255,255,255,.15)!important;box-shadow:none!important;color:var(--cream)!important}
 .topbar-inner{width:min(1320px,calc(100% - 88px))!important;max-width:none!important;min-height:82px;margin:0 auto!important;padding:0!important;display:flex;align-items:center;gap:24px}
 .wordmark{display:flex;align-items:center;gap:11px;min-width:250px;text-decoration:none;color:var(--cream)!important}
-.logo-wordmark{width:42px;height:42px;object-fit:contain;filter:brightness(0) invert(1);opacity:.93}
+.logo-wordmark{width:42px;height:42px;object-fit:contain;filter:none;opacity:.93}
 .wm-text{display:flex;flex-direction:column;gap:3px;line-height:1.2}
 .wm-text .sub{font:800 10px/1.2 'IBM Plex Mono',monospace;letter-spacing:.2em;color:var(--gold-light)}
 .wm-text .slogan{font-size:12px;letter-spacing:.05em;color:rgba(255,254,249,.78)}
@@ -1578,10 +1581,15 @@ body a{-webkit-tap-highlight-color:transparent}
 #connected .tri-card-link:focus-visible{outline:2px solid var(--gtn-gold-light);outline-offset:-3px}
 #connected .tri-card>img{width:100%;aspect-ratio:4/3;object-fit:contain;display:block;filter:saturate(.88)}
 #connected .tri-card .meta{padding:18px 18px 20px}
-#connected .tri-card h4{margin:0 0 15px;color:var(--cream);font:500 18px/1.4 'Noto Serif SC','Songti SC',serif;text-align:left}
+#connected .tri-card h4{margin:0 0 22px;color:var(--cream);font:500 18px/1.4 'Noto Serif SC','Songti SC',serif;text-align:center}
+#connected .tri-card .meta-brands h4::after{content:"";display:block;width:26px;height:1px;background:var(--seal);opacity:.85;margin:12px auto 0}
+#connected .tri-card .meta-brands.meta-tight h4{margin-bottom:10px}
+#connected .tri-card .meta-brands.meta-tight h4::after{margin-top:6px}
 #connected .brand-list{gap:10px 8px}
-#connected .brand b{color:rgba(255,254,249,.88);font-size:11px}
-#connected .brand em{color:var(--gold-light);font-size:9px}
+#connected .brand b{color:rgba(255,254,249,.88);font-size:13px}
+#connected .brand em{color:var(--gold-light);font-size:10.5px}
+#connected .country-list .brand b{font-size:12px}
+#connected .country-list--wide .brand b{font-size:12px}
 #connected .advisor-case-card{grid-template-columns:.92fr 1.08fr;gap:28px;padding:24px;border:1px solid rgba(226,201,154,.28);border-left:3px solid var(--gold-light);border-radius:0;background:var(--dark-2)}
 #connected .ac-body h4{font:500 24px/1.4 'Noto Serif SC','Songti SC',serif;color:var(--cream)}
 #connected .ac-body p{color:rgba(255,254,249,.68);font-size:13px;line-height:1.85}

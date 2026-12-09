@@ -1,6 +1,6 @@
-﻿// ============================================================
+// ============================================================
 // 海鑫汇 Global Expansion Desk — shared behavior
-// Used by: index.html / events-index.html / advisors-index.html
+// Used by: index.html / events-index.html / advisors/index.html
 // Defensive: every block checks the element exists before acting,
 // so this one file is safe to include on every page even if a
 // given page doesn't have all the same elements.
@@ -296,7 +296,7 @@ const FOOTER_LINKS = [
 
   { label: '全球 CEO 中国行', en: 'Global CEO China Tour', href: 'programs/GTN-China-Tour/index.html' },
   { label: '常见问题', en: 'FAQ', href: 'about/faq/index.html' },
-  { label: '专家顾问', en: 'Expert Advisors', href: 'advisors-index.html' },
+  { label: '专家顾问', en: 'Expert Advisors', href: 'advisors/index.html' },
   { label: '战略合作伙伴与生态', en: 'Strategic Partners and Ecosystem', href: 'strategic-partners/index.html' },
   { label: '全球生态', en: 'Global Ecosystem', href: 'https://gatewaytonew.com/#network' },
   { label: '出海调研', en: 'Global Field Research', href: 'events-index.html' },

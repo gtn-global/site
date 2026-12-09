@@ -13,9 +13,9 @@
 <link rel="stylesheet" href="../../en-pages.css">
 <style>
 /* ---- Member wall — TOKEN2049-style roster, GTN palette (English) ---- */
-body{background:#0c1f1e;color:var(--en-white)}
-.en-hero{position:relative;isolation:isolate;overflow:hidden;color:var(--en-white);background:#0c1f1e;padding:164px 0 84px}
-.en-hero::before{content:"";position:absolute;inset:0;z-index:-2;background:radial-gradient(ellipse at 79% 30%,rgba(71,125,112,.34),transparent 40%),radial-gradient(ellipse at 15% 85%,rgba(195,161,107,.15),transparent 38%),linear-gradient(116deg,#0c1f1e 0%,#183832 55%,#102725 100%)}
+body{background:#000;color:var(--en-white)}
+.en-hero{position:relative;isolation:isolate;overflow:hidden;color:var(--en-white);background:#000;padding:164px 0 84px}
+.en-hero::before{content:"";position:absolute;inset:0;z-index:-2;background:#000}
 .en-hero::after{content:"";position:absolute;inset:0;z-index:-1;opacity:.14;background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:72px 72px;mask-image:linear-gradient(to bottom,black,transparent 92%);pointer-events:none}
 .en-kicker{display:flex;align-items:center;gap:11px;margin:0 0 20px;color:var(--en-gold-light);font:700 10px/1.5 var(--en-mono);letter-spacing:.17em;text-transform:uppercase}
 .en-kicker::before{content:"";width:26px;height:1px;background:currentColor}
@@ -24,7 +24,7 @@ body{background:#0c1f1e;color:var(--en-white)}
 .en-lead{max-width:700px;margin:22px 0 0;color:rgba(255,254,249,.72);font-size:15px;line-height:1.95}
 .en-hero-meta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;color:rgba(255,255,255,.45);font:9px/1 var(--en-mono);letter-spacing:.12em;text-transform:uppercase}
 .en-hero-meta i{width:4px;height:4px;border-radius:50%;background:var(--en-gold);display:block;align-self:center}
-.m-wall{background:#0c1f1e;padding:78px 0 116px}
+.m-wall{background:#000;padding:78px 0 116px}
 .m-wall-head{display:grid;grid-template-columns:.72fr 1.28fr;gap:60px;align-items:end;margin-bottom:44px;padding-bottom:24px;border-bottom:1px solid rgba(255,255,255,.16)}
 .m-wall-head h2{margin:0;font:400 clamp(32px,4vw,54px)/1.06 var(--en-serif);letter-spacing:-.045em;color:var(--en-white)}
 .m-wall-head h2 em{color:var(--en-gold-light);font-style:italic}
@@ -50,11 +50,12 @@ body{background:#0c1f1e;color:var(--en-white)}
 @media(max-width:420px){.m-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.m-name{font-size:13px}}
 .footer{background:#000;border-top-color:rgba(255,255,255,.16)}
 </style>
+<style id="gtn-topbar-sync">.topbar.topbar--dark{position:relative!important;background:#0c1f1e!important;color:#fff!important;border-bottom:1px solid rgba(226,201,154,.22)!important;box-shadow:none!important}.topbar.topbar--dark .wordmark,.topbar.topbar--dark .nav-top,.topbar.topbar--dark .nav-links>a{color:#fff!important}.topbar.topbar--dark .logo-wordmark{filter:none!important}.topbar.topbar--dark .wm-text .sub{color:#e2c99a!important}.topbar.topbar--dark .wm-text .slogan{color:rgba(255,255,255,.7)!important}.topbar.topbar--dark .lang-switch,.topbar.topbar--dark .lang-switch a,.topbar.topbar--dark .lang-switch b{color:rgba(255,255,255,.75)!important}.topbar.topbar--dark .lang-switch b{color:#e2c99a!important}.topbar.topbar--dark .nav-toggle{border-color:rgba(255,255,255,.35)!important;color:#fff!important}</style>
 </head>
 <body class="gtn-en-page">
-<header class="topbar">
+<header class="topbar topbar--dark">
 <div class="topbar-inner">
-<a class="wordmark" href="../../en/index.html"><img alt="海鑫汇" class="logo-wordmark" fetchpriority="high" src="../../assets/img/logo-primary.svg"/><span class="wm-text"><span class="sub">GATEWAY TO NEW</span><span class="slogan">GLOBAL CHINESE-SPEAKING ENTREPRENEURS CLUB</span></span></a>
+<a class="wordmark" href="../../en/index.html"><img alt="海鑫汇" class="logo-wordmark" fetchpriority="high" src="../../assets/img/logo-g.svg"/><span class="wm-text"><span class="sub">GATEWAY TO NEW</span><span class="slogan">GLOBAL CHINESE-SPEAKING ENTREPRENEURS CLUB</span></span></a>
 <div class="lang-switch inline" aria-label="Language"><a class="lang-link" href="../index.html" hreflang="zh-CN" lang="zh-CN">CN</a><span class="lang-sep">|</span><b class="lang-current" aria-current="true">EN</b></div>
 <button aria-controls="primary-nav" aria-expanded="false" aria-label="打开导航菜单" class="nav-toggle" type="button"><span></span><span></span><span></span></button>
 <!-- NAV-SYNC:START -->
@@ -171,7 +172,8 @@ var enMap={
   'jonathan-cai':'../jonathan-cai/en/index.html',
   'zhao-weidong':'../../advisors/en/zhao-weidong.html',
   'tian-guo':'../../advisors/en/tian-guo.html',
-  'zhang-yali':'../../advisors/en/zhang-yali.html'
+  'zhang-yali':'../../advisors/en/zhang-yali.html',
+  'li-xuehui':'../li-xuehui/en/index.html'
 };
 box.innerHTML=items.map(function(p){
   var src=p.photo?(p.photo.indexOf('members/')===0?'../'+p.photo.slice(8):(p.photo.indexOf('advisors/')===0?'../../'+p.photo:p.photo)):'';

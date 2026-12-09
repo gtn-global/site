@@ -36,24 +36,9 @@
 html{scroll-behavior:smooth;scroll-padding-top:86px}
 body{margin:0;background:var(--gtn-cream);color:var(--gtn-ink);font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",Arial,sans-serif}
 a{color:inherit}
-.gtn-nav .gtn-lang{color:rgba(255,255,255,.62)}
-.gtn-nav .gtn-lang-current{color:var(--gtn-gold);font-weight:700}
-/* Header */
-.gtn-header{position:sticky;top:0;z-index:100;background:rgba(9,34,30,.96);backdrop-filter:blur(14px);border-bottom:1px solid rgba(226,207,166,.18)}
-.gtn-header-inner{max-width:1240px;margin:auto;min-height:76px;padding:0 28px;display:flex;align-items:center;gap:30px}
-.gtn-brand{display:flex;align-items:center;gap:11px;text-decoration:none;min-width:240px;color:#fff}
-.gtn-brand img{width:42px;height:42px;object-fit:contain;filter:brightness(0) invert(1)}
-.gtn-brand-copy{display:flex;flex-direction:column;line-height:1.2}
-.gtn-brand-copy strong{font-family:Georgia,serif;font-size:15px;letter-spacing:.12em;font-weight:600}
-.gtn-brand-copy small{font-size:10px;letter-spacing:.12em;color:#d5c7a7;margin-top:5px}
-.gtn-nav{display:flex;align-items:center;gap:21px;margin-left:auto}
-.gtn-nav a{font-size:12px;letter-spacing:.03em;color:rgba(255,255,255,.8);text-decoration:none;white-space:nowrap;transition:color .2s}
-.gtn-nav a:hover{color:#e8d6af}
-.gtn-nav .nav-apply{padding:11px 17px;background:var(--gtn-gold);color:#102e28;font-weight:700;letter-spacing:.04em}
-.gtn-menu{display:none;border:1px solid rgba(255,255,255,.22);background:transparent;color:#fff;padding:9px 12px;font-size:18px}
 /* Hero */
 .hero-cn{position:relative;overflow:hidden;background:var(--gtn-deep);color:#fff;min-height:610px;display:flex;align-items:center}
-.hero-cn:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,27,24,.97) 0%,rgba(7,35,30,.88) 43%,rgba(7,35,30,.24) 100%),url('images/hero.webp') center bottom/cover no-repeat;opacity:.94}
+.hero-cn:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,27,24,.97) 0%,rgba(7,35,30,.88) 43%,rgba(7,35,30,.24) 100%),url('images/hero.webp') center 40%/cover no-repeat;opacity:.94}
 .hero-cn:after{content:"";position:absolute;width:650px;height:650px;border:1px solid rgba(216,190,137,.22);border-radius:50%;right:-180px;top:-210px;box-shadow:0 0 0 70px rgba(216,190,137,.035),0 0 0 140px rgba(216,190,137,.025)}
 .hero-inner{position:relative;z-index:2;width:min(1240px,100%);padding:84px 28px 88px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr) 310px;gap:60px;align-items:end}
 .hero-kicker{display:flex;align-items:center;gap:12px;color:#e3d1a8;font-size:11px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:26px}
@@ -109,6 +94,24 @@ a{color:inherit}
 .sector-chips span{font-size:12px;padding:8px 12px;border:1px solid rgba(255,255,255,.24);background:rgba(255,255,255,.055);letter-spacing:.01em}
 .sector-panel:nth-child(2) .sector-chips span{border-color:rgba(25,55,46,.2);background:rgba(255,255,255,.4)}
 .sector-foot{margin-top:28px;font-size:10px;opacity:.62;letter-spacing:.06em}
+/* 重点产业方向：四卡一行，拟参访名单整行 */
+#industries .sector-stack{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+#industries .sector-panel{min-height:0;padding:20px 18px 18px}
+#industries .sector-panel:last-child{grid-column:1/-1;background:#e9e5da;color:#19372e}
+#industries .sector-panel:last-child:before{color:rgba(21,55,46,.06)}
+#industries .sector-panel:nth-child(2){background:#123d35;color:#fff}
+#industries .sector-panel:nth-child(2):before{color:rgba(255,255,255,.055)}
+#industries .sector-top{margin-bottom:18px}
+#industries .sector-panel h3{font-size:17px;line-height:1.4;margin:0 0 7px}
+#industries .sector-panel:not(:last-child) p{font-size:11px;line-height:1.6;margin:0;opacity:.8}
+@media(max-width:900px){#industries .sector-stack{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){#industries .sector-stack{grid-template-columns:1fr}}
+#industries .sector-panel:last-child>p{max-width:none;font-size:12px;line-height:1.8;margin:0 0 14px;opacity:.78}
+#industries .sector-panel:last-child .reference-group{display:block;padding:5px 0;border-bottom:1px solid rgba(19,43,41,.08)}
+#industries .sector-panel:last-child .reference-group:last-child{border-bottom:0}
+#industries .sector-panel:last-child .reference-group b{display:inline;margin:0 8px 0 0;font-size:14px}
+#industries .sector-panel:last-child .reference-group p{display:inline;font-size:14px;line-height:1.85}
+#industries .sector-panel:last-child .reference-note{margin-top:12px;font-size:10px}
 /* Why and process */
 .why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--gtn-line);border-bottom:1px solid var(--gtn-line)}
 .why-item{padding:30px 30px 33px 0;margin-right:30px;border-right:1px solid var(--gtn-line)}
@@ -245,7 +248,7 @@ details.ref-details[open] summary:after{content:"－"}
 
 /* Responsive */
 @media(max-width:900px){
- .gtn-header-inner{padding:0 20px;min-height:68px}.gtn-brand{min-width:0}.gtn-nav{display:none;position:absolute;top:68px;left:0;right:0;background:#09241f;padding:18px 22px 24px;flex-direction:column;align-items:flex-start;gap:18px;border-bottom:1px solid rgba(226,207,166,.18)}.gtn-nav.open{display:flex}.gtn-menu{display:block;margin-left:auto}.hero-inner{grid-template-columns:1fr;padding:75px 22px 102px;gap:35px}.hero-side{display:none}.hero-cn{min-height:590px}.hero-bottom-inner{padding:14px 22px;overflow:auto}.hero-bottom-item{white-space:nowrap;padding:0 18px}.intro-ribbon-inner{grid-template-columns:1fr;gap:18px;padding:25px 22px}.intro-ribbon .promise{justify-content:flex-start}.section-cn{padding:70px 22px}.section-head{display:block}.section-desc{margin-top:18px}.sector-stack{grid-template-columns:1fr}.sector-panel{min-height:300px}.why-grid{grid-template-columns:1fr}.why-item{border-right:0;border-bottom:1px solid var(--gtn-line);margin:0;padding:25px 0}.why-item:last-child{border-bottom:0}.process-line{grid-template-columns:1fr;gap:28px}.process-line:before{left:13px;right:auto;top:14px;bottom:10px;width:1px;height:auto}.process-step{padding-left:48px}.process-step .dot{position:absolute;left:0;top:0}.proof-gallery{grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,220px)}.exchange-row{grid-template-columns:78px 1fr 90px;gap:15px}.exchange-desc{grid-column:2/3;grid-row:2}.exchange-tag{grid-column:3;grid-row:1/3}.reference-banner{grid-template-columns:1fr;gap:24px}.reference-group{grid-template-columns:130px 1fr}.manual-viewer{grid-template-columns:1fr}.manual-stage{min-height:0}.manual-side{border-left:0;border-top:1px solid rgba(231,213,174,.3);padding:22px 0 0}.manual-side h3{margin:12px 0}.manual-side p{max-width:700px}.apply-grid{grid-template-columns:1fr;gap:30px}.apply-copy{position:static}.last-band-inner{align-items:flex-start;flex-direction:column}
+ .hero-inner{grid-template-columns:1fr;padding:75px 22px 102px;gap:35px}.hero-side{display:none}.hero-cn{min-height:590px}.hero-bottom-inner{padding:14px 22px;overflow:auto}.hero-bottom-item{white-space:nowrap;padding:0 18px}.intro-ribbon-inner{grid-template-columns:1fr;gap:18px;padding:25px 22px}.intro-ribbon .promise{justify-content:flex-start}.section-cn{padding:70px 22px}.section-head{display:block}.section-desc{margin-top:18px}.sector-stack{grid-template-columns:1fr}.sector-panel{min-height:300px}.why-grid{grid-template-columns:1fr}.why-item{border-right:0;border-bottom:1px solid var(--gtn-line);margin:0;padding:25px 0}.why-item:last-child{border-bottom:0}.process-line{grid-template-columns:1fr;gap:28px}.process-line:before{left:13px;right:auto;top:14px;bottom:10px;width:1px;height:auto}.process-step{padding-left:48px}.process-step .dot{position:absolute;left:0;top:0}.proof-gallery{grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,220px)}.exchange-row{grid-template-columns:78px 1fr 90px;gap:15px}.exchange-desc{grid-column:2/3;grid-row:2}.exchange-tag{grid-column:3;grid-row:1/3}.reference-banner{grid-template-columns:1fr;gap:24px}.reference-group{grid-template-columns:130px 1fr}.manual-viewer{grid-template-columns:1fr}.manual-stage{min-height:0}.manual-side{border-left:0;border-top:1px solid rgba(231,213,174,.3);padding:22px 0 0}.manual-side h3{margin:12px 0}.manual-side p{max-width:700px}.apply-grid{grid-template-columns:1fr;gap:30px}.apply-copy{position:static}.last-band-inner{align-items:flex-start;flex-direction:column}
 }
 @media(max-width:560px){
  .hero-cn{min-height:650px}.hero-inner{padding-top:66px;padding-bottom:120px}.hero-cn h1{font-size:50px}.hero-lead{font-size:15px}.hero-bottom-inner{gap:0}.hero-bottom-item{padding:0 13px;font-size:10px}.promise{gap:17px!important}.promise-item b{font-size:23px}.section-cn{padding:58px 18px}.section-title{font-size:34px}.sector-panel{padding:28px 24px;min-height:0}.sector-panel h3{font-size:26px}.sector-top{margin-bottom:30px}.why-item p{max-width:none}.proof-gallery{grid-template-columns:1fr;grid-template-rows:repeat(5,220px)}.proof-card--wide{grid-column:auto}.proof-card-copy{left:18px;bottom:18px}.proof-card h3{font-size:21px}.exchange-row{grid-template-columns:68px 1fr;gap:9px 15px;padding:19px 0}.exchange-date{grid-row:1/3;font-size:15px}.exchange-title{font-size:14px}.exchange-desc{grid-column:2;grid-row:auto}.exchange-tag{grid-column:2;grid-row:auto;justify-self:start}.reference-group{grid-template-columns:1fr;gap:10px}.manual-inner{padding:60px 18px}.manual-head{display:block}.manual-head .section-desc{margin-top:16px}.manual-stage{padding:0}.manual-arrow{width:34px;height:34px;font-size:20px}.apply-form{padding:25px 19px}.form-grid-cn{grid-template-columns:1fr}.form-field.full{grid-column:auto}.last-band{padding:40px 18px}.last-band h2{font-size:28px}.site-footer-inner{flex-direction:column;align-items:flex-start}.form-submit{align-items:flex-start;flex-direction:column}
@@ -259,26 +262,107 @@ details.ref-details[open] summary:after{content:"－"}
 }
 @media(max-width:760px){:root{--section-pad:38px;--section-head-gap:20px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+/* Header — 与首页一致：透明顶栏悬浮在深色 hero 上 */
+.topbar{position:absolute!important;top:0;left:0;right:0;z-index:100;height:auto!important;min-height:82px;background:transparent!important;border-bottom:1px solid rgba(255,255,255,.15)!important;box-shadow:none!important;color:var(--cream)!important}
+.topbar-inner{width:min(1320px,calc(100% - 88px))!important;max-width:none!important;min-height:82px;margin:0 auto!important;padding:0!important;display:flex;align-items:center;gap:24px}
+.wordmark{display:flex;align-items:center;gap:11px;min-width:250px;text-decoration:none;color:var(--cream)!important}
+.logo-wordmark{width:42px;height:42px;object-fit:contain;filter:none;opacity:.93}
+.wm-text{display:flex;flex-direction:column;gap:3px;line-height:1.2}
+.wm-text .sub{font:800 10px/1.2 'IBM Plex Mono',monospace;letter-spacing:.2em;color:var(--gold-light)}
+.wm-text .slogan{font-size:12px;letter-spacing:.05em;color:rgba(255,254,249,.78)}
+.lang-switch{position:static!important;right:auto!important;margin-left:auto!important;color:rgba(255,255,255,.6)!important;font:700 10px/1 'IBM Plex Mono',monospace!important;letter-spacing:.12em!important;gap:7px!important}
+.lang-switch a,.lang-switch b{padding:8px 5px!important;color:rgba(255,255,255,.7)!important;text-decoration:none}
+.lang-switch b{color:var(--gold-light)!important}
+.lang-switch a:hover{color:var(--gold-light)!important}
+.nav-toggle{display:none!important;background:transparent!important;border:1px solid rgba(255,255,255,.35)!important;color:#fff!important;width:42px;height:42px;border-radius:0!important;cursor:pointer}
+.nav-toggle span{display:block;width:16px;height:1px;background:currentColor;margin:4px auto}
+@media(max-width:900px){
+  .topbar,.topbar-inner{min-height:76px}
+  .topbar-inner{width:calc(100% - 36px)!important}
+  .nav-toggle{display:block!important;margin-left:0}
+}
 </style>
 </head>
 <body>
-<header class="gtn-header">
- <div class="gtn-header-inner">
-  <a class="gtn-brand" href="../../index.html" aria-label="海鑫汇 GTN 首页">
-   <img src="../../assets/img/logo-primary.svg" alt="海鑫汇 GTN 标志" onerror="this.style.display='none'">
-   <span class="gtn-brand-copy"><strong>GATEWAY TO NEW</strong><small>全球华语企业家俱乐部</small></span>
-  </a>
-  <button class="gtn-menu" id="gtnMenu" aria-expanded="false" aria-controls="gtnNav" aria-label="打开导航">☰</button>
-  <nav class="gtn-nav" id="gtnNav">
-   <a href="../../index.html#about">关于海鑫汇</a>
-   <a href="../../index.html#network">全球网络</a>
-   <a href="../../what-we-do/index.html">我们做什么</a>
-   <a href="../../events-index">活动与合作记录</a>
-   <a href="../../programs/GTN-Global-Trip/index.html">海鑫汇全球行</a>
-   <a href="#manual">CEO Tour 手册</a><b class="gtn-lang-current">CN</b><a class="gtn-lang" href="en/index.html" hreflang="en" lang="en">EN</a>
-   <a class="nav-apply" href="#apply">申请成为接待企业</a>
-  </nav>
- </div>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="../../index.html" class="wordmark"><img src="../../assets/img/logo-g.svg" alt="海鑫汇" class="logo-wordmark" fetchpriority="high"><span class="wm-text"><span class="sub">GATEWAY TO NEW</span><span class="slogan">全球华语企业家俱乐部</span></span></a>
+    <div class="lang-switch inline" aria-label="Language"><b class="lang-current" aria-current="true">CN</b><span class="lang-sep">|</span><a class="lang-link" href="en/index.html" hreflang="en" lang="en">EN</a></div>
+    <button type="button" class="nav-toggle" aria-label="打开导航菜单" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span></button>
+    <!-- NAV-SYNC:START -->
+<style>
+/* Shared GTN navigation — generated into every nav-bearing page by tools/sync-nav.mjs */
+.nav-links{display:flex!important;align-items:center;gap:clamp(12px,1.45vw,23px);margin-left:16px!important;color:currentColor!important;font-size:12px!important}
+.nav-item{position:relative}
+.nav-row{display:flex;align-items:center;gap:4px}
+.nav-top,.nav-links>a:not(.nav-cta){color:currentColor!important;opacity:.78;font-size:11px!important;white-space:nowrap;text-decoration:none!important;transition:color .25s,opacity .25s}
+.nav-top:hover,.nav-links>a:not(.nav-cta):hover{color:currentColor!important;opacity:1}
+.nav-caret{border:0!important;background:transparent!important;color:currentColor!important;opacity:.55;padding:5px!important;cursor:pointer;transition:opacity .25s}
+.nav-caret:hover{opacity:1}
+.nav-drop{position:absolute;top:calc(100% + 12px);left:-18px;min-width:220px;max-height:min(72vh,620px);overflow:auto;padding:13px;background:#132f2b!important;border:1px solid rgba(226,201,154,.22)!important;box-shadow:0 22px 50px rgba(0,0,0,.22);border-radius:0!important;display:none;z-index:120}
+@media(min-width:901px){.nav-item::after{content:"";position:absolute;left:0;right:0;top:100%;height:12px;display:none;z-index:119}.nav-item:hover::after,.nav-item:focus-within::after{display:block}}
+.nav-item:hover .nav-drop,.nav-item:focus-within .nav-drop,.nav-drop.open{display:block}
+.nav-drop a,.nav-drop .drop-group{display:block;padding:9px 10px;color:rgba(255,254,249,.76)!important;font-size:11px!important;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.08)}
+.nav-drop .drop-group{color:#e2c99a!important;font-weight:700;letter-spacing:.08em}
+.nav-drop a:hover{color:#e2c99a!important;background:rgba(255,255,255,.04)}
+.nav-cta{padding:11px 14px!important;background:#e2c99a!important;color:#0c1f1e!important;font-size:10px!important;font-weight:800!important;letter-spacing:.08em;text-transform:uppercase;text-decoration:none!important;transition:transform .25s,background .25s}
+.nav-cta:hover{background:#f0d9ac!important;transform:translateY(-2px)}
+@media(max-width:900px){
+  .nav-toggle{display:block!important}
+  .nav-links{display:none!important;position:absolute;top:76px;left:0;right:0;margin:0!important;padding:15px 27px 24px!important;background:#0c1f1e!important;color:rgba(255,255,255,.77)!important;border-bottom:1px solid rgba(226,201,154,.22);box-shadow:0 18px 38px rgba(0,0,0,.2);flex-direction:column!important;align-items:stretch!important;gap:3px!important}
+  .nav-links.open{display:flex!important}
+  .nav-row{justify-content:space-between;min-height:38px}
+  .nav-top,.nav-links>a{font-size:12px!important;padding:10px 0!important}
+  .nav-item{border-bottom:1px solid rgba(255,255,255,.08)}
+  .nav-drop{position:static;display:none;max-height:none;min-width:0;margin:0 0 12px 10px;padding:6px 10px;background:#132f2b!important;box-shadow:none;border:0!important;border-left:1px solid rgba(226,201,154,.32)!important}
+  .nav-item:focus-within .nav-drop,.nav-item:hover .nav-drop{display:none}
+  .nav-item .nav-drop.open{display:block}
+  .nav-cta{align-self:flex-start;margin-top:12px;padding:12px 18px!important}
+}
+</style>
+<nav class="nav-links" id="primary-nav">
+  <div class="nav-item"><span class="nav-row"><a href="../../index.html#about" class="nav-top">关于海鑫汇</a><button type="button" class="nav-caret" aria-expanded="false" aria-label="展开「关于海鑫汇」子菜单">▾</button></span>
+    <div class="nav-drop">
+      <span class="drop-group">关于海鑫汇</span>
+      <a href="../../index.html#about">我们是谁</a>
+      <a href="../../index.html#connected">活动与合作记录</a>
+      <a href="../../index.html#gallery">发展历程</a>
+    </div>
+  </div>
+  <div class="nav-item"><span class="nav-row"><a href="../../index.html#network" class="nav-top">全球网络</a><button type="button" class="nav-caret" aria-expanded="false" aria-label="展开「全球网络」子菜单">▾</button></span>
+    <div class="nav-drop">
+      <span class="drop-group">全球网络</span>
+      <a href="../../index.html#network">全球网络总览</a>
+      <a href="../../advisors/index.html">产业顾问</a>
+      <a href="../../operations/index.html">区域运营伙伴</a>
+      <a href="../../strategic-partners/index.html">机构与区域伙伴</a>
+    </div>
+  </div>
+  <div class="nav-item"><span class="nav-row"><a href="../../members/index.html" class="nav-top">国际会员</a></span></div>
+  <div class="nav-item"><span class="nav-row"><a href="../../index.html#feature" class="nav-top">我们做什么</a><button type="button" class="nav-caret" aria-expanded="false" aria-label="展开「我们做什么」子菜单">▾</button></span>
+    <div class="nav-drop">
+      <span class="drop-group">我们做什么</span>
+      <a href="../../programs/GTN-Global-Trip/index.html">海鑫汇全球行</a>
+      <a href="../../programs/GTN-China-Tour/index.html">全球 CEO 中国行</a>
+      <a href="../../programs/online-connect/index.html">出海连线</a>
+      <a href="../../programs/GTN-Research/index.html">产业闭门研讨</a>
+      <a href="../../programs/singapore-china/index.html">新加坡 ⇄ 中国科技跨境项目</a>
+      <a href="../../calendar.html">近期日程</a>
+      <a href="../../courses/index.html">出海增长陪伴</a>
+      <a href="../../programs/featured/chuhaiban/index.html">和君商学院出海班</a>
+    </div>
+  </div>
+  <div class="nav-item nav-more"><span class="nav-row"><span class="nav-top">研究与市场洞察</span><button type="button" class="nav-caret" aria-expanded="false" aria-label="展开「研究与市场洞察」子菜单">▾</button></span>
+    <div class="nav-drop">
+      <span class="drop-group">研究与市场洞察</span>
+      <a href="../../research/reports/index.html">全部研究报告</a>
+      <a href="../../research/markets/index.html">国别市场洞察</a>
+    </div>
+  </div>
+  <a class="nav-cta" href="../../index.html#join">申请加入</a>
+</nav>
+<!-- NAV-SYNC:END -->
+  </div>
 </header>
 
 <main>
@@ -321,27 +405,34 @@ details.ref-details[open] summary:after{content:"－"}
   <div class="section-inner">
    <div class="section-head">
     <div><div class="section-label">INDUSTRY FOCUS / 重点考察方向</div><h2 class="section-title">围绕产业，<br>走进中国企业。</h2></div>
-    <p class="section-desc">考察方向覆盖科技、先进制造、消费、跨境商业与医疗健康等领域。每期可聚焦一个产业，也可根据海外来访团组的需求，将相关产业组合成专题路线。</p>
+    <p class="section-desc">考察方向聚焦先进制造与机器人、工业人工智能与数字化、新能源与电力装备、汽车与智能出行四大产业。每期可围绕一个产业设计路线，也可根据海外来访团组的需求组合成专题考察。</p>
    </div>
    <div class="sector-stack">
     <article class="sector-panel" data-number="01">
-     <div class="sector-top"><small>综合产业方向 / INDUSTRY THEMES</small><span class="sector-mark">01</span></div>
-     <h3>科技创新与先进制造<br>消费、跨境商业与医疗健康</h3>
-     <p>重点了解中国科技企业、先进制造企业、供应链体系及产业应用场景，同时覆盖品牌、渠道、跨境交易、医疗产品与健康产业的中国市场实践。</p>
-     <div class="sector-chips">
-      <span>人工智能</span><span>半导体</span><span>机器人</span><span>智能硬件</span><span>智能制造</span><span>新能源汽车</span><span>低空经济</span><span>新材料</span><span>电力电气</span><span>新能源基础设施</span><span>消费品牌</span><span>跨境电商</span><span>医疗健康</span>
-     </div>
-     <div class="sector-foot">AI · SEMICONDUCTORS · ROBOTICS · ADVANCED MANUFACTURING · ENERGY · CONSUMER BRANDS · CROSS-BORDER E-COMMERCE · HEALTHCARE</div>
+     <div class="sector-top"><small>重点产业方向 / PRIORITY SECTOR</small><span class="sector-mark">01</span></div>
+     <h3>先进制造与机器人</h3>
     </article>
-    <article class="sector-panel" data-number="02" id="company-reference">
-     <div class="sector-top"><small>REFERENCE LINE-UP / 拟参访企业名单</small><span class="sector-mark">02</span></div>
-     <h3>拟参访企业名单</h3>
+    <article class="sector-panel" data-number="02">
+     <div class="sector-top"><small>重点产业方向 / PRIORITY SECTOR</small><span class="sector-mark">02</span></div>
+     <h3>工业人工智能与数字化</h3>
+    </article>
+    <article class="sector-panel" data-number="03">
+     <div class="sector-top"><small>重点产业方向 / PRIORITY SECTOR</small><span class="sector-mark">03</span></div>
+     <h3>新能源、储能与电力装备</h3>
+    </article>
+    <article class="sector-panel" data-number="04">
+     <div class="sector-top"><small>重点产业方向 / PRIORITY SECTOR</small><span class="sector-mark">04</span></div>
+     <h3>汽车与智能出行</h3>
+    </article>
+    <article class="sector-panel" data-number="GTN" id="company-reference">
+     <div class="sector-top"><small>REFERENCE LINE-UP / 拟参访企业名单</small></div>
      <p>以下为项目资料中的拟参访企业参考名单，用于说明可能覆盖的企业范围，不代表企业已确认接待或已与 GTN 建立合作关系。</p>
      <div class="reference-groups">
-      <div class="reference-group"><b>新能源与电力电气</b><p>宁德时代 CATL · 比亚迪 BYD · 晶科能源 JinkoSolar · 远景能源 Envision · 阳光电源 Sungrow · 中电丰业 Hygreen · 中信博 Arctech · 艾郎科技 Aeolon · 华为数字能源 · 特变电工 TBEA · 金盘科技 · 江苏华鹏 · 天合光能 · 隆基绿能 LONGi · 晶澳太阳能 · 中创新航 CALB · 欣旺达 Sunwoda · 英利 Yingli · 中材锂膜 Sinoma</p></div>
-      <div class="reference-group"><b>汽车与智能制造</b><p>吉利汽车 Geely · 长城汽车 GWM · 树根互联 IROOTECH</p></div>
-      <div class="reference-group"><b>AI 与数字科技</b><p>联想 Lenovo · 字节跳动 ByteDance · 用友 Yonyou · 博彦科技 Beyondsoft · 群核科技 Manycore</p></div>
-      <div class="reference-group"><b>材料与消费品牌</b><p>万华化学 Wanhua · 南山 Nanshan · 飞鹤 Feihe · 龙亭酒庄 Longting</p></div>
+      <div class="reference-group"><b>01. 先进制造与机器人</b><p>埃斯顿 ESTUN · 汇川技术 INOVANCE · 新松机器人 SIASUN · 艾利特机器人 ELITE ROBOTS · 徐工集团 XCMG · 三一集团 SANY · 格力电器 GREE</p></div>
+      <div class="reference-group"><b>02. 工业人工智能与数字化</b><p>海尔集团 HAIER · 联想 Lenovo · 用友 Yonyou · 博彦科技 Beyondsoft · 群核科技 Manycore · 树根互联 IROOTECH · 字节跳动 ByteDance · 智谱 Z.AI</p></div>
+      <div class="reference-group"><b>03. 新能源、储能与电力装备</b><p>宁德时代 CATL · 中信博 Arctech · 艾郎科技 Aeolon · 金盘科技 · 江苏华鹏 · 特变电工 TBEA · 许继电气 · 平高电气 · 南瑞继保 · 科华数据 · 上能电气 · 晶科能源 JinkoSolar · 远景能源 Envision · 阳光电源 Sungrow · 中电丰业 Hygreen · 华为数字能源 · 天合光能 · 隆基绿能 LONGi · 晶澳太阳能 · 中创新航 CALB · 欣旺达 Sunwoda · 英利 Yingli · 中材锂膜 Sinoma</p></div>
+      <div class="reference-group"><b>04. 汽车与智能出行</b><p>吉利汽车 Geely · 长城汽车 GWM · 比亚迪 BYD · 国汽智图 · 北京现代 BEIJING HYUNDAI · 广汽本田 GAC HONDA</p></div>
+      <div class="reference-group"><b>其他参考企业</b><p>万华化学 Wanhua · 南山集团 Nanshan；飞鹤 Feihe · 龙亭酒庄 Longting</p></div>
      </div>
      <p class="reference-note">注：以上为项目资料中的潜在参访企业参考范围，名单不构成参访承诺、商业背书或合作关系证明。医疗健康、跨境电商等方向将根据每期来访需求另行筛选适合企业。</p>
     </article>
@@ -373,6 +464,9 @@ details.ref-details[open] summary:after{content:"－"}
    <div class="section-head">
     <div><div class="section-label">GLOBAL CEO CHINA TOUR / INTERNATIONAL EXCHANGES</div><h2 class="section-title">国际机构与商务交流<br>公开记录。</h2></div>
     <p class="section-desc">记录 GTN 与驻华使馆、国际企业、中国企业及相关机构开展的交流与合作。</p>
+   </div>
+   <div class="profile-embed">
+    <iframe src="images/bruce-profile-cn.html" title="Bruce Dong · 来华产业考察" loading="lazy"></iframe>
    </div>
    <div class="exchange-list">
     <a class="exchange-row" href="https://gatewaytonew.com/events/exchange-01-maldives/" target="_blank" rel="noopener"><div class="exchange-date">2025</div><div class="exchange-title">对话马尔代夫大使｜中马商业、投资与人才交流</div><div class="exchange-desc">围绕马尔代夫市场、基础设施、新能源及当地项目落地条件开展交流。</div><div class="exchange-tag">查看原文 ↗</div></a>
@@ -493,8 +587,9 @@ details.ref-details[open] summary:after{content:"－"}
 <script src="../../assets/js/src-track.js" defer></script>
 <script>
 (function(){
- const menu=document.getElementById('gtnMenu'), nav=document.getElementById('gtnNav');
- if(menu&&nav){menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',open?'true':'false');menu.textContent=open?'×':'☰';});}
+ var nav=document.getElementById('primary-nav'), toggle=document.querySelector('.nav-toggle');
+ if(toggle&&nav){toggle.addEventListener('click',function(){var open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',open?'true':'false');});}
+ Array.prototype.forEach.call(document.querySelectorAll('.nav-caret'),function(btn){btn.addEventListener('click',function(e){e.preventDefault();var item=btn.closest('.nav-item');var drop=item?item.querySelector('.nav-drop'):null;if(!drop)return;var open=drop.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');});});
  const total=6, base='https://gatewaytonew.com/programs/GTN-China-Tour/manual/webp/', ext='webp'; let index=0;
  const img=document.getElementById('manualImg'), count=document.getElementById('manualCount'), dots=document.getElementById('manualDots');
  const prev=document.getElementById('manualPrev'), next=document.getElementById('manualNext'), stage=document.getElementById('manualStage');

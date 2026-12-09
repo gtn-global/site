@@ -28,7 +28,7 @@
 .gtn-zh-page .topbar{position:absolute!important;top:0;left:0;right:0;z-index:100;height:auto!important;min-height:82px;background:transparent!important;border-bottom:1px solid var(--zh-line-light)!important;box-shadow:none!important;color:var(--zh-white)!important}
 .gtn-zh-page .topbar-inner{width:min(1320px,calc(100% - 88px))!important;max-width:none!important;min-height:82px;margin:0 auto!important;padding:0!important;display:flex;align-items:center;gap:24px}
 .gtn-zh-page .wordmark{display:flex;align-items:center;gap:11px;min-width:250px;color:var(--zh-white)!important}
-.gtn-zh-page .logo-wordmark{width:42px;height:42px;object-fit:contain;filter:brightness(0) invert(1);opacity:.94}
+.gtn-zh-page .logo-wordmark{width:42px;height:42px;object-fit:contain;filter:none;opacity:.94}
 .gtn-zh-page .wm-text{display:flex;flex-direction:column;gap:3px;line-height:1.2}
 .gtn-zh-page .wm-text .sub{font:800 10px/1.2 var(--zh-mono);letter-spacing:.2em;color:var(--zh-gold-light)}
 .gtn-zh-page .wm-text .slogan{font-size:9px;letter-spacing:.06em;color:rgba(255,254,249,.72);white-space:normal;line-height:1.35;max-width:330px}
@@ -159,7 +159,7 @@
 .gtn-network-page .gn-wrap{max-width:var(--zh-container);padding:0 var(--zh-gutter)}
 .gtn-network-page .topbar{position:sticky!important;top:0;background:var(--zh-deep)!important;border-bottom:1px solid var(--zh-line-light)!important;color:var(--zh-white)!important}
 .gtn-network-page .topbar .wordmark{color:var(--zh-white)!important}
-.gtn-network-page .logo-wordmark{filter:brightness(0) invert(1);opacity:.94}
+.gtn-network-page .logo-wordmark{filter:none;opacity:.94}
 .gtn-network-page .wm-text .sub{color:var(--zh-gold-light)!important}
 .gtn-network-page .wm-text .slogan{color:rgba(255,254,249,.72)!important}
 .gtn-network-page .gn-detail{padding:64px 0 96px}

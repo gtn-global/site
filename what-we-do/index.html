@@ -298,6 +298,86 @@ button{font:inherit}
   padding-top:var(--section-pad);
   padding-bottom:var(--section-pad);
 }
+/* Entry cards under hero */
+.entry-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px;position:relative;z-index:2}
+.entry-card{display:flex;flex-direction:column;gap:9px;padding:20px 20px 18px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.045);transition:transform .3s var(--ease),background .3s,border-color .3s}
+.entry-card:hover{transform:translateY(-3px);background:rgba(255,255,255,.08);border-color:var(--gold-light)}
+.entry-card small{font-size:9px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-light)}
+.entry-card h3{font:400 22px/1.25 var(--serif);letter-spacing:-.03em;margin:0;color:#fff}
+.entry-card p{margin:0;color:rgba(255,255,255,.62);font-size:11px;line-height:1.7}
+.entry-card b{margin-top:auto;padding-top:12px;color:var(--gold-light);font-size:10px;font-weight:800;letter-spacing:.08em}
+/* Three programmes */
+.project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.project-card{display:flex;flex-direction:column;background:var(--white);border:1px solid var(--line);padding:28px 26px 24px;transition:transform .3s var(--ease),box-shadow .3s,border-color .3s}
+.project-card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(19,43,41,.08);border-color:var(--gold)}
+.project-card .project-no{font:italic 17px var(--serif);color:var(--gold)}
+.project-card h3{font:400 27px/1.18 var(--serif);letter-spacing:-.035em;margin:12px 0 4px}
+.project-card .project-en{font-size:9px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--jade);margin-bottom:4px}
+.project-rows{display:grid;gap:0;margin-top:18px;border-top:1px solid var(--line)}
+.project-row{display:grid;grid-template-columns:62px 1fr;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-size:11px;line-height:1.75}
+.project-row dt{color:var(--gold);font-size:9px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding-top:1px}
+.project-row dd{margin:0;color:var(--muted)}
+.project-foot{margin-top:auto;padding-top:18px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.project-price{font-size:10px;font-weight:700;color:var(--jade)}
+.project-link{font-size:9px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--jade);border-bottom:1px solid rgba(19,43,41,.25);padding-bottom:2px}
+.project-link:hover{color:var(--gold);border-color:var(--gold)}
+/* Industry: two main + secondary */
+.industry-main-grid{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line-light);border-bottom:1px solid var(--line-light)}
+.industry-main-card{min-height:330px;padding:34px 30px 30px 0;position:relative}
+.industry-main-card+.industry-main-card{padding-left:30px;border-left:1px solid var(--line-light)}
+.industry-main-card .ind-no{font:italic 18px var(--serif);color:var(--gold)}
+.industry-main-card .industry-icon{margin:28px 0 22px}
+.industry-main-card h3{font:400 clamp(26px,3vw,34px)/1.15 var(--serif);margin:0 0 10px;color:#fff}
+.industry-main-card .ind-en{display:block;font-size:9px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-light);margin-bottom:12px}
+.industry-main-card p{font-size:12px;line-height:1.85;color:rgba(255,255,255,.58);margin:0;max-width:420px}
+.industry-secondary{display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px;margin-top:24px;padding-top:18px;border-top:1px solid var(--line-light);font-size:11px;color:rgba(255,255,255,.52)}
+.industry-secondary strong{color:var(--gold-light);font-size:9px;letter-spacing:.14em;text-transform:uppercase;font-weight:800}
+.industry-secondary a{color:rgba(255,255,255,.78);border-bottom:1px solid rgba(255,255,255,.22);padding-bottom:1px}
+.industry-secondary a:hover{color:var(--gold-light);border-color:var(--gold-light)}
+/* Delivery step tags */
+.step-tag{display:inline-block;margin-bottom:9px;padding:4px 7px;border:1px solid rgba(195,161,107,.45);color:var(--gold);font-size:8px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+/* Record metrics */
+.record-metrics{display:grid;grid-template-columns:repeat(4,1fr);margin-top:34px;border-top:1px solid var(--line)}
+.record-metric{padding:22px 18px 0 0;border-right:1px solid var(--line)}
+.record-metric:last-child{border-right:0}
+.record-metric strong{display:block;font:400 clamp(30px,3vw,42px)/1 var(--serif);letter-spacing:-.04em;color:var(--jade)}
+.record-metric span{display:block;font-size:10px;color:var(--muted);margin-top:8px}
+.record-metric small{display:block;font-size:8px;letter-spacing:.11em;text-transform:uppercase;color:rgba(19,43,41,.42);margin-top:3px}
+.record-note{margin-top:12px;font-size:9px;color:var(--muted)}
+/* Capability: technical demand */
+.capability--wide{grid-column:1/-1;min-height:auto;display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center;border-bottom:0!important;border-right:0!important}
+.capability--wide h4{margin:0 0 6px}
+.capability--wide p{margin:0;max-width:620px}
+.capability--wide .cap-btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 16px;background:var(--deep);color:var(--white);font-size:9px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;transition:background .2s,transform .2s}
+.capability--wide .cap-btn:hover{background:var(--jade);transform:translateY(-2px)}
+/* Collaboration actions */
+.collab-actions{display:flex;flex-direction:column;gap:10px;margin-top:20px}
+.collab-actions a{display:inline-flex;align-items:center;justify-content:space-between;gap:16px;color:var(--deep);background:var(--gold-light);padding:14px 16px;font-size:9px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;transition:background .2s,transform .2s}
+.collab-actions a:hover{background:#f1d9ab;transform:translateY(-2px)}
+.collab-actions a.ghost{background:transparent;border:1px solid rgba(255,255,255,.28);color:#fff}
+.collab-actions a.ghost:hover{border-color:var(--gold-light);color:var(--gold-light);background:transparent}
+/* Membership block */
+.membership-block{display:grid;grid-template-columns:1fr auto;gap:32px;align-items:center;padding:30px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.membership-block h3{font:400 clamp(24px,2.6vw,32px)/1.2 var(--serif);letter-spacing:-.03em;margin:0 0 8px}
+.membership-block p{max-width:720px;margin:0;color:var(--muted);font-size:12px;line-height:1.85}
+.membership-block .button-primary{white-space:nowrap}
+@media(max-width:1050px){
+ .entry-grid{grid-template-columns:1fr 1fr}
+ .project-grid{grid-template-columns:1fr}
+ .industry-main-grid{grid-template-columns:1fr}
+ .industry-main-card+.industry-main-card{padding-left:0;border-left:0;border-top:1px solid var(--line-light)}
+ .record-metrics{grid-template-columns:1fr 1fr}
+ .record-metric:nth-child(2){border-right:0}
+}
+@media(max-width:760px){
+ .entry-grid{grid-template-columns:1fr}
+ .project-card{padding:22px 18px}
+ .industry-main-card{padding:26px 0 24px}
+ .record-metrics{grid-template-columns:1fr 1fr}
+ .record-metric{padding:18px 12px 0 0}
+ .capability--wide{grid-template-columns:1fr}
+ .membership-block{grid-template-columns:1fr;gap:18px}
+}
 </style>
 </head>
 <body>
@@ -306,13 +386,13 @@ button{font:inherit}
 <header class="site-header">
   <div class="container header-inner">
     <a class="brand" href="../index.html" aria-label="Gateway To New 首页">
-      <span class="brand-mark">G</span>
+      <img src="../assets/img/logo-g.svg" alt="Gateway To New" width="39" height="39" style="width:39px;height:39px;display:block;flex:0 0 39px">
       <span class="brand-word">GATEWAY TO NEW<small>全球华语企业家俱乐部 · GLOBAL CHINESE-SPEAKING ENTREPRENEURS CLUB</small></span>
     </a>
     <nav class="main-nav" id="mainNav" aria-label="主导航">
       <a href="../index.html">← 返回上一级</a>
       <a href="../index.html">首页</a>
-      <a href="#pathways">项目路径</a>
+      <a href="#projects">三个项目</a>
       <a href="#delivery">交付流程</a>
       <a href="#industries">重点产业</a>
       <a href="#experience">实践记录</a>
@@ -336,7 +416,7 @@ button{font:inherit}
         <h1 class="display" id="hero-title">让技术走进市场，<span>让合作走向落地。</span></h1>
         <p class="hero-lead">海鑫汇 GTN 连接中国、新加坡与东盟，结合产业研究、企业家网络、产业顾问与跨区域合作经验，帮助科技企业评估新市场、识别潜在客户、投资人与产业伙伴，并将初步接触推进为有明确下一步的合作机会。</p>
         <div class="hero-actions">
-          <a class="button button-primary" href="#pathways">了解项目路径 <span class="arrow">↘</span></a>
+          <a class="button button-primary" href="#projects">了解三个项目 <span class="arrow">↘</span></a>
           <a class="button button-ghost" href="../events-index.html">查看实践记录 <span class="arrow">↗</span></a>
         </div>
       </div>
@@ -363,19 +443,15 @@ button{font:inherit}
             <g fill="rgba(255,255,255,.28)" font-family="Arial,sans-serif" font-size="8" letter-spacing="2"><text x="260" y="293">区域连接点</text><text x="386" y="75">市场</text><text x="494" y="288">产业</text></g>
           </svg>
           <span class="map-label global">全球</span><span class="map-label cn">中国</span><span class="map-label asean">东盟</span>
-          <div class="map-card one"><span>市场研判</span><strong>理解</strong><small>产业结构、客户需求与市场进入条件。</small></div>
-          <div class="map-card two"><span>市场进入</span><strong>连接</strong><small>相关企业、产业伙伴与可执行的下一步。</small></div>
           <div class="map-caption">连接市场、企业与产业资源的平台</div>
         </div>
       </div>
     </div>
-    <div class="hero-bottom reveal delay-3" aria-label="GTN 网络与实践数据">
-      <div class="metric"><strong>70+</strong><span>项活动与合作实践记录</span><small>Activity &amp; Collaboration Records</small></div>
-      <div class="metric"><strong>20+</strong><span>个参与国家及地区</span><small>Countries &amp; Territories Involved</small></div>
-      <div class="metric"><strong>1,000+</strong><span>累计活动参与人次</span><small>Participant Attendances</small></div>
-      <div class="metric"><strong>100+</strong><span>企业家会员</span><small>Entrepreneur Members</small></div>
+    <div class="entry-grid reveal delay-3" aria-label="按你的身份选择入口">
+      <a class="entry-card" href="#projects"><small>科技企业</small><h3>想进入中国、新加坡或东盟</h3><p>从市场判断、客户画像到可执行的下一步。</p><b>市场进入项目 →</b></a>
+      <a class="entry-card" href="#projects"><small>企业 / 园区</small><h3>在找外部技术</h3><p>梳理技术需求，寻找方案并推进 POC。</p><b>技术寻源与创新合作 →</b></a>
+      <a class="entry-card" href="../members/index.html"><small>企业家</small><h3>想长期连接跨区域网络</h3><p>进入会员网络，持续参与产业交流与连接。</p><b>海鑫汇会员 →</b></a>
     </div>
-    <p class="metric-note">累计活动参与人次，非去重人数。</p>
   </div>
 </section>
 
@@ -383,41 +459,49 @@ button{font:inherit}
   <span class="signal-item">市场研判</span><span class="signal-item">市场进入</span><span class="signal-item">产业连接</span><span class="signal-item">项目交付</span><span class="signal-item">商业发展</span><span class="signal-item">市场研判</span><span class="signal-item">市场进入</span><span class="signal-item">产业连接</span><span class="signal-item">项目交付</span><span class="signal-item">商业发展</span>
 </div></div>
 
-<section class="section section-white" id="pathways">
+<section class="section section-white" id="projects">
   <div class="container">
     <div class="section-head reveal">
-      <div><span class="section-index">01 / 市场方向 Market Directions</span><h2 class="section-title display">双向市场连接。<br><em>Two-way Market Access.</em></h2></div>
-      <div><p class="section-intro">以新加坡为区域连接点，GTN 的市场工作围绕两条相互补充的路径展开：帮助新加坡及国际科技企业理解中国市场，也帮助中国企业研判并进入新加坡、东盟及其他海外市场。具体市场与交付范围根据企业需求、合作伙伴和当地执行资源逐项确定。</p><div class="section-rule">市场研判 · 市场进入 · 商业发展</div></div>
+      <div><span class="section-index">01 / 三个项目 Three Programmes</span><h2 class="section-title display">三个项目，<br><em>按你的位置选择。</em></h2></div>
+      <div><p class="section-intro">GTN 以三个项目组织市场进入与创新合作：市场进入评估、市场进入冲刺、技术寻源与创新合作。每个项目按“适合谁、做什么、周期、交付什么”说明，价格统一按项目范围报价。</p><div class="section-rule">市场进入 · 技术寻源 · 按项目范围报价</div></div>
     </div>
-    <span id="engagement" aria-hidden="true"></span>
-    <div class="path-grid">
-      <article class="path-card reveal">
-        <div class="path-top"><span class="path-no">01</span><span class="path-chip">新加坡与国际科技企业</span></div>
-        <div class="path-content"><h3>进入中国市场。<br>Access the China Market.</h3><p>面向新加坡、东盟及国际科技企业，围绕目标行业、应用场景和商业需求，开展中国市场研判，识别潜在客户、产业伙伴与合作切入点，并组织有目标的企业交流与商务对接。</p><div class="path-tags"><span>目标行业</span><span>应用场景</span><span>商业需求</span><span>企业交流</span></div></div>
-        <div class="path-footer"><a href="../advisors/index.html"><small>查看产业顾问网络 View Industry Advisors ↗</small></a><span class="path-arrow">↗</span></div>
+    <div class="project-grid">
+      <article class="project-card reveal">
+        <span class="project-no">01</span>
+        <h3>市场进入评估</h3>
+        <span class="project-en">Market Entry Assessment</span>
+        <dl class="project-rows">
+          <div class="project-row"><dt>适合谁</dt><dd>想进入中国、新加坡或东盟的科技企业。</dd></div>
+          <div class="project-row"><dt>做什么</dt><dd>判断市场机会、客户需求与进入条件。</dd></div>
+          <div class="project-row"><dt>周期</dt><dd>10–15 个工作日。</dd></div>
+          <div class="project-row"><dt>交付什么</dt><dd>准备度评估、目标客户画像、15–20 家潜在对象名单、90 天行动计划。</dd></div>
+        </dl>
+        <div class="project-foot"><span class="project-price">按项目范围报价</span><a class="project-link" href="mailto:gatewaytonew@gmail.com?subject=%E7%94%B3%E8%AF%B7%E5%B8%82%E5%9C%BA%E8%BF%9B%E5%85%A5%E8%AF%84%E4%BC%B0">申请评估 →</a></div>
       </article>
-      <article class="path-card dark reveal delay-1">
-        <div class="path-top"><span class="path-no">02</span><span class="path-chip">中国科技与成长型企业</span></div>
-        <div class="path-content"><h3>拓展国际市场。<br>Expand Internationally.</h3><p>面向具有国际化发展需求的中国科技与成长型企业，结合产业研究、市场探索、企业参访及当地合作网络，协助企业判断目标市场、建立初步联系并形成后续行动。</p><div class="path-tags"><span>产业研究</span><span>市场探索</span><span>企业参访</span><span>当地合作网络</span></div></div>
-        <div class="path-footer"><a href="../programs/GTN-Global-Trip/index.html"><small>了解海鑫汇全球行 Explore GTN Global Tour ↗</small></a><span class="path-arrow">↗</span></div>
+      <article class="project-card reveal delay-1">
+        <span class="project-no">02</span>
+        <h3>市场进入冲刺</h3>
+        <span class="project-en">Market Entry Sprint</span>
+        <dl class="project-rows">
+          <div class="project-row"><dt>适合谁</dt><dd>已有初步产品与市场验证，希望推进客户与合作的科技企业。</dd></div>
+          <div class="project-row"><dt>做什么</dt><dd>客户识别、导师辅导、定向商务会议与跟进。</dd></div>
+          <div class="project-row"><dt>周期</dt><dd>4–6 周。</dd></div>
+          <div class="project-row"><dt>交付什么</dt><dd>客户识别、导师辅导、定向商务会议、会议纪要、30 / 60 天跟进。</dd></div>
+        </dl>
+        <div class="project-foot"><span class="project-price">按项目范围报价</span><a class="project-link" href="../programs/singapore-china/index.html">查看一期完整设计 →</a></div>
       </article>
-    </div>
-  </div>
-</section>
-
-<section class="section section-paper" id="stages">
-  <div class="container stage-wrap">
-    <aside class="stage-aside reveal">
-      <span class="section-index">02 / 项目路径 Programme Pathways</span>
-      <h2 class="display">按企业阶段设计。<br><em>Programmes Around Company Stage.</em></h2>
-      <p>不同阶段的企业需要不同的市场进入支持。GTN 以市场探索与商业拓展两类路径组织项目，让研究、导师、客户连接和后续行动围绕企业的实际目标展开，而不是把所有企业放进同一套活动。</p>
-      <div class="section-rule">市场探索 · 商业拓展</div>
-    </aside>
-    <div class="stage-list reveal delay-1">
-      <span id="structured" aria-hidden="true"></span>
-      <article class="stage-item"><span class="stage-number">01</span><div class="stage-body"><h3>市场探索与验证 Discover &amp; Validate</h3><p>适合正在评估新市场、需要验证客户需求和产品适配度的科技企业。重点是形成市场认知、明确目标客群，并通过有针对性的接触判断下一步是否值得投入。阶段性成果：市场进入假设、目标客户画像、优先伙伴清单与验证行动建议。</p><div class="stage-labels"><span>市场洞察 Market Insights</span><span>市场探索 Market Sprint</span><span>客户发现 Customer Discovery</span><span>伙伴识别 Partner Mapping</span></div></div></article>
-      <article class="stage-item"><span class="stage-number">02</span><div class="stage-body"><h3>市场拓展与商业化 Expand &amp; Commercialise</h3><p>适合已有产品基础、初步客户或市场验证，希望进一步拓展合作和商业机会的科技企业。重点是深化产业连接、推进评估与试点讨论，并建立持续跟进机制。阶段性成果：商务会议记录、合作机会进度、下一步负责人及阶段复盘。</p><div class="stage-labels"><span>商务匹配 Business Matching</span><span>产业合作 Partnerships</span><span>试点与 POC Pilot &amp; POC</span><span>商业推进 Commercial Development</span></div></div></article>
-      <div style="display:flex;flex-wrap:wrap;gap:12px 26px;margin-top:24px"><a class="record-link" href="../programs/singapore-china/index.html">新加坡 ⇄ 中国科技跨境项目 Singapore–China Technology Programme ↗</a></div>
+      <article class="project-card reveal delay-2">
+        <span class="project-no">03</span>
+        <h3>技术寻源与创新合作</h3>
+        <span class="project-en">Technology Sourcing &amp; Innovation Collaboration</span>
+        <dl class="project-rows">
+          <div class="project-row"><dt>适合谁</dt><dd>在找外部技术的企业、园区。</dd></div>
+          <div class="project-row"><dt>做什么</dt><dd>梳理技术需求、寻找方案、筛选、组织技术交流、设计 POC。</dd></div>
+          <div class="project-row"><dt>周期</dt><dd>按项目范围确定。</dd></div>
+          <div class="project-row"><dt>交付什么</dt><dd>技术需求清单、候选方案短名单、技术交流纪要、POC 方案。</dd></div>
+        </dl>
+        <div class="project-foot"><span class="project-price">按项目范围报价</span><a class="project-link" href="mailto:gatewaytonew@gmail.com?subject=%E6%8F%90%E4%BA%A4%E6%8A%80%E6%9C%AF%E9%9C%80%E6%B1%82">提交技术需求 →</a></div>
+      </article>
     </div>
   </div>
 </section>
@@ -425,29 +509,28 @@ button{font:inherit}
 <section class="section section-dark" id="industries">
   <div class="container">
     <div class="industry-head reveal">
-      <div><span class="section-index">03 / 重点产业 Industry Focus</span><h2 class="section-title display">围绕真实产业需求。<br><em>Industry-led, Not One-size-fits-all.</em></h2></div>
-      <p class="industry-note">GTN 的产业连接来自企业家会员、产业顾问、研究内容与既有考察实践。以下为当前较具基础的重点方向；每个项目根据技术特点、应用场景和目标市场确定参与企业及合作资源。</p>
+      <div><span class="section-index">02 / 重点产业 Industry Focus</span><h2 class="section-title display">围绕真实产业需求。<br><em>Industry-led, Not One-size-fits-all.</em></h2></div>
+      <p class="industry-note">GTN 当前主攻先进制造与机器人、AI 与工业数字化两个方向；新能源与电力电气、智慧交通与新兴产业作为持续研究方向，保留研究输出与项目连接。</p>
     </div>
-    <div class="industry-grid">
-      <article class="industry-card reveal"><span class="ind-no">01</span><div class="industry-icon"><svg viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4m10 0h4M5.6 5.6l2.8 2.8m7.2 7.2 2.8 2.8m0-12.8-2.8 2.8m-7.2 7.2-2.8 2.8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="8"/></svg></div><h3>人工智能与数字科技<br>AI &amp; Digital Technology</h3><p>AI 应用、算力基础设施、数字化解决方案与企业技术创新。</p></article>
-      <article class="industry-card reveal delay-1"><span class="ind-no">02</span><div class="industry-icon"><svg viewBox="0 0 24 24"><path d="M4 20V9l8-5 8 5v11M8 20v-6h8v6M9 9h.01M15 9h.01M12 9v2"/><path d="M2 20h20"/></svg></div><h3>先进制造与机器人<br>Advanced Manufacturing &amp; Robotics</h3><p>智能制造、工业技术、机器人、半导体及供应链协作。</p></article>
-      <article class="industry-card reveal delay-2"><span class="ind-no">03</span><div class="industry-icon"><svg viewBox="0 0 24 24"><path d="M3 12h18M5 12l2-7h10l2 7M7 12v7m10-7v7M4 19h16M12 5V2m-2 2h4"/><path d="M9 15h6"/></svg></div><h3>新能源与电力电气<br>New Energy &amp; Power</h3><p>新能源、储能、电力设备、能源基础设施与产业应用。</p></article>
-      <article class="industry-card reveal delay-3"><span class="ind-no">04</span><div class="industry-icon"><svg viewBox="0 0 24 24"><path d="M3 16l2-5h11l3 5v3H3zM7 11l2-5h5l2 5M6 19a2 2 0 1 0 0 .01M17 19a2 2 0 1 0 0 .01"/><path d="M2 8h3m-2 3h2"/></svg></div><h3>智慧交通与新兴产业<br>Smart Mobility &amp; Emerging Industries</h3><p>新能源汽车、低空经济、智能硬件、新材料与相关产业生态。</p></article>
+    <div class="industry-main-grid">
+      <article class="industry-main-card reveal"><span class="ind-no">01</span><div class="industry-icon"><svg viewBox="0 0 24 24"><path d="M4 20V9l8-5 8 5v11M8 20v-6h8v6M9 9h.01M15 9h.01M12 9v2"/><path d="M2 20h20"/></svg></div><h3>先进制造与机器人</h3><span class="ind-en">Advanced Manufacturing &amp; Robotics</span><p>智能制造、工业机器人、工业自动化、精密制造与供应链协作。</p></article>
+      <article class="industry-main-card reveal delay-1"><span class="ind-no">02</span><div class="industry-icon"><svg viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4m10 0h4M5.6 5.6l2.8 2.8m7.2 7.2 2.8 2.8m0-12.8-2.8 2.8m-7.2 7.2-2.8 2.8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="8"/></svg></div><h3>AI 与工业数字化</h3><span class="ind-en">AI &amp; Industrial Digitalisation</span><p>工业 AI、机器视觉、智能制造方案与企业数字化。</p></article>
     </div>
-    <div class="industry-foot"><span>重点方向 · 产业连接 · 合作资源</span><span>研究 · 关系 · 连接</span></div>
+    <div class="industry-secondary"><strong>持续研究方向</strong><a href="../research/reports/cleantech/index.html">新能源与电力电气 ↗</a><a href="../research/reports/2024NEV/index.html">智慧交通与新兴产业 ↗</a></div>
+    <div class="industry-foot"><span>主攻两个方向 · 持续关注两个方向</span><span>研究 · 关系 · 连接</span></div>
   </div>
 </section>
 
 <section class="section section-white" id="delivery">
   <div class="container">
-    <div class="delivery-intro reveal"><div><span class="section-index">04 / 项目交付流程 How GTN Delivers</span><h2 class="section-title display">从企业需求到<br><em>下一步行动。</em></h2></div><p>市场进入不是一次活动。GTN 以清晰的工作阶段组织研究、资源与企业接触，并把每一次会议和每一个合作机会转化为有记录、可跟进的下一步。</p></div>
+    <div class="delivery-intro reveal"><div><span class="section-index">03 / 项目交付流程 How GTN Delivers</span><h2 class="section-title display">从企业需求到<br><em>下一步行动。</em></h2></div><p>市场进入不是一次活动。GTN 以清晰的工作阶段组织研究、资源与企业接触，并把每一次会议和每一个合作机会转化为有记录、可跟进的下一步。</p></div>
     <div class="delivery-rail">
-      <article class="delivery-step reveal"><span class="delivery-dot"></span><span class="delivery-num">01</span><h3>企业诊断</h3><p>了解企业技术、产品成熟度、商业模式、目标市场和国际化准备程度，明确项目目标与关键问题。</p><span class="delivery-output">可配置交付：企业诊断、市场准备度简报、项目目标。</span></article>
-      <article class="delivery-step reveal delay-1"><span class="delivery-dot"></span><span class="delivery-num">02</span><h3>市场研判</h3><p>研究目标市场的产业结构、客户需求、竞争格局、渠道特点、政策及市场进入障碍。</p><span class="delivery-output">可配置交付：市场简报、行业地图、客户画像与进入建议。</span></article>
-      <article class="delivery-step reveal delay-2"><span class="delivery-dot"></span><span class="delivery-num">03</span><h3>客户与伙伴识别</h3><p>按企业需求筛选潜在客户、经销商、产业伙伴、技术合作方、投资人及其他相关机构。</p><span class="delivery-output">可配置交付：目标名单、匹配理由、对接优先级。</span></article>
-      <article class="delivery-step reveal"><span class="delivery-dot"></span><span class="delivery-num">04</span><h3>商务对接</h3><small class="step-en">Business Matching &amp; Market Discovery</small><p>围绕明确议题组织企业拜访、一对一会议、技术交流、渠道洽谈和产业讨论。</p><span class="delivery-output">可配置交付：会议安排、会议纪要、双方需求与行动记录。</span></article>
-      <article class="delivery-step reveal delay-1"><span class="delivery-dot"></span><span class="delivery-num">05</span><h3>机会推进</h3><p>跟踪双方需求确认、技术或商业评估、样品测试、试点与 POC 验证及合作谈判进展。</p><span class="delivery-output">可配置交付：机会跟踪表、阶段报告、下一步计划。</span></article>
-      <article class="delivery-step reveal delay-2"><span class="delivery-dot"></span><span class="delivery-num">06</span><h3>后续跟进</h3><p>在项目结束后持续回访，记录已完成事项、待解决问题和需要协调的后续资源。</p><span class="delivery-output">可配置交付：30 / 60 / 90 天跟进摘要。</span></article>
+      <article class="delivery-step reveal"><span class="delivery-dot"></span><span class="delivery-num">01</span><span class="step-tag">评估</span><h3>企业诊断</h3><p>了解企业技术、产品成熟度、商业模式、目标市场和国际化准备程度，明确项目目标与关键问题。</p><span class="delivery-output">可配置交付：企业诊断、市场准备度简报、项目目标。</span></article>
+      <article class="delivery-step reveal delay-1"><span class="delivery-dot"></span><span class="delivery-num">02</span><span class="step-tag">评估</span><h3>市场研判</h3><p>研究目标市场的产业结构、客户需求、竞争格局、渠道特点、政策及市场进入障碍。</p><span class="delivery-output">可配置交付：市场简报、行业地图、客户画像与进入建议。</span></article>
+      <article class="delivery-step reveal delay-2"><span class="delivery-dot"></span><span class="delivery-num">03</span><span class="step-tag">评估</span><h3>客户与伙伴识别</h3><p>按企业需求筛选潜在客户、经销商、产业伙伴、技术合作方、投资人及其他相关机构。</p><span class="delivery-output">可配置交付：目标名单、匹配理由、对接优先级。</span></article>
+      <article class="delivery-step reveal"><span class="delivery-dot"></span><span class="delivery-num">04</span><span class="step-tag">冲刺 / 寻源</span><h3>商务对接</h3><small class="step-en">Business Matching &amp; Market Discovery</small><p>围绕明确议题组织企业拜访、一对一会议、技术交流、渠道洽谈和产业讨论。</p><span class="delivery-output">可配置交付：会议安排、会议纪要、双方需求与行动记录。</span></article>
+      <article class="delivery-step reveal delay-1"><span class="delivery-dot"></span><span class="delivery-num">05</span><span class="step-tag">冲刺 / 寻源</span><h3>机会推进</h3><p>跟踪双方需求确认、技术或商业评估、样品测试、试点与 POC 验证及合作谈判进展。</p><span class="delivery-output">可配置交付：机会跟踪表、阶段报告、下一步计划。</span></article>
+      <article class="delivery-step reveal delay-2"><span class="delivery-dot"></span><span class="delivery-num">06</span><span class="step-tag">冲刺 / 寻源</span><h3>后续跟进</h3><p>在项目结束后持续回访，记录已完成事项、待解决问题和需要协调的后续资源。</p><span class="delivery-output">可配置交付：30 / 60 / 90 天跟进摘要。</span></article>
     </div>
     <div class="delivery-foot">以上为 GTN 项目设计路径。实际项目内容、企业资格、合作方参与和相关支持安排，以具体项目方案及正式确认的合作关系为准。</div>
   </div>
@@ -455,7 +538,7 @@ button{font:inherit}
 
 <section class="section section-paper" id="network">
   <div class="container">
-    <div class="section-head reveal"><div><span class="section-index">05 / 运营网络 Operating Network</span><h2 class="section-title display">连接网络，组织项目。<br><em>让专业资源进入执行。</em></h2></div><div><p class="section-intro">GTN 以企业家网络为连接基础，并结合产业顾问、市场合作伙伴和项目参与机构，根据具体项目组织所需专业资源。资源的参与方式与可用程度以实际确认和项目安排为准。</p><div class="section-rule">本地知识 · 产业连接 · 项目协调</div></div></div>
+    <div class="section-head reveal"><div><span class="section-index">04 / 运营网络 Operating Network</span><h2 class="section-title display">连接网络，组织项目。<br><em>让专业资源进入执行。</em></h2></div><div><p class="section-intro">GTN 以企业家网络为连接基础，并结合产业顾问、市场合作伙伴和项目参与机构，根据具体项目组织所需专业资源。资源的参与方式与可用程度以实际确认和项目安排为准。</p><div class="section-rule">本地知识 · 产业连接 · 项目协调</div></div></div>
     <div class="network-layout">
       <div class="network-feature reveal"><div class="eyebrow light">连接中国、新加坡与东盟的连接点</div><h3>本地认知。<br>跨区域连接。</h3><p>GTN 连接中国、新加坡与东盟及其他重点国际市场，通过企业家关系、产业专长与区域市场实践开展项目。运营模式围绕具体项目所需的资源组织，而不是固定的国家清单。</p><div class="network-routes"><div class="network-node"><strong>新加坡</strong><span>区域连接点</span></div><div class="network-node"><strong>中国</strong><span>产业与市场</span></div><div class="network-node"><strong>东盟</strong><span>区域市场</span></div><div class="network-node"><strong>全球</strong><span>伙伴网络</span></div></div></div>
       <div class="network-capabilities reveal delay-1">
@@ -465,6 +548,7 @@ button{font:inherit}
         <article class="capability"><span class="cap-no">04 / 执行</span><h4>项目与活动组织</h4><small class="cap-en">Programme &amp; Event Coordination</small><p>招募协调、议程设计、执行及跟进。</p></article>
         <article class="capability"><span class="cap-no">05 / 研究</span><h4>研究与市场洞察</h4><small class="cap-en">Research &amp; Market Intelligence</small><p>产业信息、国别研究与企业案例。</p></article>
         <article class="capability"><span class="cap-no">06 / 生态</span><h4>机构合作生态</h4><small class="cap-en">Institutional &amp; Industry Partner Network</small><p>行业组织、专业机构及合作平台。</p></article>
+        <article class="capability capability--wide"><div><span class="cap-no">07 / 需求</span><h4>企业技术需求</h4><small class="cap-en">Corporate Technology Demand</small><p>我们持续收集制造业企业、园区的技术与场景需求，并据此匹配技术方案、组织交流与 POC 设计。</p></div><a class="cap-btn" href="mailto:gatewaytonew@gmail.com?subject=%E6%8F%90%E4%BA%A4%E6%8A%80%E6%9C%AF%E9%9C%80%E6%B1%82">提交技术需求 →</a></article>
       </div>
     </div>
     <div style="display:flex;flex-wrap:wrap;gap:26px;margin-top:22px">
@@ -476,12 +560,21 @@ button{font:inherit}
 
 <section class="section section-white" id="experience">
   <div class="container record-layout">
-    <aside class="record-aside reveal"><span class="section-index">06 / 实践积累 Track Record &amp; Practice</span><h2 class="display">从长期实践中<br><em>积累。</em></h2><p>GTN 的市场连接能力建立在长期企业走访、产业研究、跨境交流和企业合作实践之上。国际实践始于 2012 年，GTN 品牌创立于 2024 年；两者分别呈现，不混为同一组织成立时间。</p><div class="section-rule">从实地实践到关系网络</div></aside>
+    <aside class="record-aside reveal"><span class="section-index">05 / 实践积累 Track Record &amp; Practice</span><h2 class="display">从长期实践中<br><em>积累。</em></h2><p>GTN 的市场连接能力建立在长期企业走访、产业研究、跨境交流和企业合作实践之上。国际实践始于 2012 年，GTN 品牌创立于 2024 年；两者分别呈现，不混为同一组织成立时间。</p><div class="section-rule">从实地实践到关系网络</div></aside>
     <div class="record-timeline reveal delay-1">
       <article class="record-item"><span class="record-year">2012—2026</span><div class="record-copy"><span class="record-kicker">实地实践 FIELDWORK</span><h3>从市场调研、企业参访到跨区域商务交流。</h3><p>既有实践涵盖产业研究与对接、企业游学、海鑫汇全球行、全球 CEO 中国行、论坛及专题交流。70+ 活动与合作实践记录构成 GTN 持续积累的公开实践基础。</p><a class="record-link" href="../events-index.html">查看 70+ 实践记录 Explore 70+ Practice Records ↗</a></div></article>
       <article class="record-item"><span class="record-year">2026</span><div class="record-copy"><span class="record-kicker">国际企业交流 CROSS-BORDER EXCHANGE</span><h3>国际企业与中国专精特新企业交流。</h3><p>参与世界贸易中心协会亚太年会相关交流，并促成 AIDX、Bodynetic 两家 GTN 国际企业会员与中国专精特新企业家的面对面交流。</p><a class="record-link" href="../index.html">了解 GTN 国际网络 Explore GTN ↗</a></div></article>
       <article class="record-item"><span class="record-year">2024</span><div class="record-copy"><span class="record-kicker">产业交流 INDUSTRY EXCHANGE</span><h3>首届企业出海峰会。</h3><p>汇聚制造业企业家、科技创新企业、跨境平台及来自多个国家和地区的嘉宾，围绕产业制造、科技创新、跨境贸易与国际市场交流实践。</p><a class="record-link" href="../events-index.html">查看相关实践 Browse Practice Records ↗</a></div></article>
     </div>
+  </div>
+  <div class="container">
+    <div class="record-metrics reveal">
+      <div class="record-metric"><strong>70+</strong><span>项活动与合作实践记录</span><small>Activity &amp; Collaboration Records</small></div>
+      <div class="record-metric"><strong>20+</strong><span>个参与国家及地区</span><small>Countries &amp; Territories Involved</small></div>
+      <div class="record-metric"><strong>1,000+</strong><span>累计活动参与人次</span><small>Participant Attendances</small></div>
+      <div class="record-metric"><strong>100+</strong><span>企业家会员</span><small>Entrepreneur Members</small></div>
+    </div>
+    <p class="record-note">累计活动参与人次，非去重人数。</p>
   </div>
   <div class="container" style="margin-top:34px">
     <div class="resource-grid">
@@ -513,7 +606,16 @@ button{font:inherit}
 <section class="collaboration" id="collaborate">
   <div class="container collab-inner">
     <div class="reveal"><div class="eyebrow light">机构与项目合作 Institutional &amp; Programme Collaboration</div><h2 class="display">从共同目标出发，<em>设计可执行的创新与市场项目。</em></h2><p>GTN 与政府机构、创新园区、高校、商协会、产业组织及企业合作时，可围绕明确的市场、行业和企业群体，共同梳理项目目标、参与企业画像、市场活动、专家参与方式和交付指标。项目范围、合作角色和成果口径在启动前确认，并根据实际执行持续跟踪。</p></div>
-    <div class="collab-side reveal delay-1"><small>机构与项目合作</small><strong>从共同目标出发，<br>设计可执行的创新与市场项目。</strong><a href="mailto:gatewaytonew@gmail.com?subject=GTN%20Market%20Access%20Programme%20Discussion">项目交流 <span>↗</span></a></div>
+    <div class="collab-side reveal delay-1"><small>选择适合你的下一步</small><strong>申请评估、提交需求，<br>或先了解会员网络。</strong><div class="collab-actions"><a href="mailto:gatewaytonew@gmail.com?subject=Market%20Entry%20Assessment">申请市场进入评估 <span>↗</span></a><a href="mailto:gatewaytonew@gmail.com?subject=Technology%20Sourcing%20Request">提交技术需求 <span>↗</span></a><a class="ghost" href="mailto:gatewaytonew@gmail.com?subject=GTN%20Membership">了解会员 <span>↗</span></a></div></div>
+  </div>
+</section>
+
+<section class="section section-paper" id="membership">
+  <div class="container">
+    <div class="membership-block reveal">
+      <div><span class="section-index">06 / 海鑫汇会员 GTN Membership</span><h3>长期连接，独立于项目服务。</h3><p>海鑫汇会员是面向企业家的长期会员网络，与市场进入、技术寻源等项目服务分开计费。会员可持续参与跨区域产业交流、会员活动与网络连接。</p></div>
+      <a class="button button-primary" href="../members/index.html">了解海鑫汇会员 <span class="arrow">→</span></a>
+    </div>
   </div>
 </section>
 

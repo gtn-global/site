@@ -543,6 +543,10 @@
 .country-list{gap:8px 6px;margin-top:6px;}
 .country-list .brand{font-size:11.5px;}
 .country-list .brand b{white-space:normal;}
+#connected .brand-list--en{grid-template-columns:1fr;gap:10px}
+#connected .brand-list--en .brand{border-left:0;align-items:center;text-align:center;gap:2px}
+#connected .brand-list--en .brand b{font-size:13px;line-height:1.35}
+#connected .brand-list--en .brand-sub{font-size:11px;line-height:1.45;color:color-mix(in srgb, var(--cream) 66%, transparent);letter-spacing:.01em}
 .country-list--wide{grid-template-columns:repeat(4,1fr);gap:8px 4px;}
 .country-list--wide .brand{font-size:11px;}
 .country-list--wide .brand{border-left:0;}
@@ -686,7 +690,7 @@
 <body>
 <header class="topbar">
   <div class="topbar-inner">
-    <a href="index.html" class="wordmark"><img src="assets/img/logo-primary.svg" alt="海鑫汇" class="logo-wordmark" fetchpriority="high"><span class="wm-text"><span class="sub">GATEWAY TO NEW</span><span class="slogan">全球华语企业家俱乐部</span></span></a>
+    <a href="index.html" class="wordmark"><img src="assets/img/logo-g.svg" alt="海鑫汇" class="logo-wordmark" fetchpriority="high"><span class="wm-text"><span class="sub">GATEWAY TO NEW</span><span class="slogan">全球华语企业家俱乐部</span></span></a>
     <div class="lang-switch inline" aria-label="Language"><b class="lang-current" aria-current="true">CN</b><span class="lang-sep">|</span><a class="lang-link" href="en/index.html" hreflang="en" lang="en">EN</a></div>
     <button type="button" class="nav-toggle" aria-label="打开导航菜单" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span></button>
     <!-- NAV-SYNC:START -->
@@ -933,7 +937,7 @@
   <div class="tri-track">
     <div class="tri-card">
 <a class="tri-card-link" href="programs/GTN-Research/index.html" aria-label="查看：产业研究与市场情报"></a>
-      <img src="brand/RECORD/visit-33-2025-beyondsoft-singapore.webp" alt="产业研究与市场情报" loading="lazy">
+      <img src="brand/RECORD/1.webp" alt="产业研究与市场情报" loading="lazy">
       <div class="meta meta-brands"><h4>产业研究与市场情报</h4><div class="brand-list">
         <span class="brand"><b>博彦科技</b><em>002649.SZ</em></span>
         <span class="brand"><b>用友网络</b><em>600588.SH</em></span>
@@ -948,7 +952,7 @@
     </div>
     <div class="tri-card">
 <a class="tri-card-link" href="programs/GTN-Global-Trip/index.html" aria-label="查看：国际市场考察与商务对接"></a>
-      <img src="brand/RECORD/wtca-apc.webp" alt="国际市场考察与商务对接" loading="lazy">
+      <img src="brand/RECORD/2.webp" alt="国际市场考察与商务对接" loading="lazy">
       <div class="meta meta-brands"><h4>国际市场考察与商务对接</h4><div class="brand-list country-list country-list--wide">
         <span class="brand"><b>美国</b></span><span class="brand"><b>法国</b></span><span class="brand"><b>墨西哥</b></span><span class="brand"><b>喀麦隆</b></span>
         <span class="brand"><b>新加坡</b></span><span class="brand"><b>马来西亚</b></span><span class="brand"><b>泰国</b></span><span class="brand"><b>越南</b></span>
@@ -960,13 +964,12 @@
     </div>
     <div class="tri-card">
 <a class="tri-card-link" href="programs/GTN-China-Tour/index.html" aria-label="查看：中外企业双向交流与合作"></a>
-      <img src="brand/RECORD/jmj-signing.webp" alt="中外企业双向交流与合作" loading="lazy">
-      <div class="meta meta-brands"><h4>中外企业双向交流与合作</h4><div class="brand-list country-list">
-        <span class="brand"><b>人工智能</b></span><span class="brand"><b>半导体</b></span><span class="brand"><b>机器人</b></span>
-        <span class="brand"><b>智能硬件</b></span><span class="brand"><b>智能制造</b></span><span class="brand"><b>新能源车</b></span>
-        <span class="brand"><b>低空经济</b></span><span class="brand"><b>新材料</b></span><span class="brand"><b>电力电气</b></span>
-        <span class="brand"><b>新能源</b></span><span class="brand"><b>基础设施</b></span><span class="brand"><b>消费品牌</b></span>
-        <span class="brand"><b>跨境电商</b></span><span class="brand"><b>医疗健康</b></span>
+      <img src="brand/RECORD/3.webp" alt="中外企业双向交流与合作" loading="lazy">
+      <div class="meta meta-brands meta-tight"><h4>中外企业双向交流与合作</h4><div class="brand-list country-list brand-list--en">
+        <span class="brand"><b>先进制造与机器人</b><span class="brand-sub">半导体 · 机器人 · 高端装备 · 航空航天 · 低空经济 · 先进材料</span></span>
+        <span class="brand"><b>工业人工智能与数字化</b><span class="brand-sub">工业 AI · 工业软件 · 工业互联网 · 智能制造</span></span>
+        <span class="brand"><b>新能源、储能与电力装备</b><span class="brand-sub">光伏 · 风电 · 电池 · 储能 · 电力装备 · 智能电网 · 氢能</span></span>
+        <span class="brand"><b>汽车与智能出行</b><span class="brand-sub">新能源汽车 · 汽车零部件 · 智能驾驶 · 智能网联 · 智能交通</span></span>
       </div></div>
     </div>
   </div>
@@ -1256,11 +1259,11 @@
   <p class="lede-line">展示已经发布的研究成果，以及持续整理中的重点市场信息。</p>
   <div class="insights-feature">
     <div class="feature-item">
-      <div class="fx-media"><a href="research/reports/index.html"><img src="research/reports/researchreport/researchreport_launch_bg_v2.webp" alt="产业研究报告发布现场" loading="lazy"></a></div>
+      <div class="fx-media"><a href="research/reports/index.html"><img src="research/reports/image.webp" alt="产业研究报告发布现场" loading="lazy"></a></div>
       <div><div class="tag">产业研究报告 / RESEARCH REPORTS</div><h3>先看懂产业与市场，再寻找全球商业机会。</h3><p>围绕人工智能、先进制造、新能源、大健康等重点产业，持续发布产业研究报告与企业出海案例。</p><a class="btn-gold" href="research/reports/index.html">查看研究报告 →</a></div>
     </div>
     <div class="feature-item">
-      <div class="fx-media"><a href="research/markets/index.html"><img src="research/markets/市场进入报告-新加坡.jpg" alt="新加坡市场进入报告" loading="lazy"></a></div>
+      <div class="fx-media"><a href="research/markets/index.html"><img src="research/markets/市场进入报告-新加坡.webp" alt="新加坡市场进入报告" loading="lazy"></a></div>
       <div><div class="tag">国别市场洞察 / MARKET INTELLIGENCE</div><h3>围绕重点市场，持续整理商业环境与产业信息。</h3><p class="insight-note">新加坡 · 东盟 · 中东 · 欧洲</p><p>持续整理重点市场的商业环境、产业结构、政策信息、市场趋势与跨区域合作机会，为市场探索与商务对接提供依据。</p><a class="btn-gold" href="research/markets/index.html">查看国别市场洞察 →</a></div>
     </div>
     <div class="feature-item">
@@ -1428,7 +1431,7 @@ body a{-webkit-tap-highlight-color:transparent}
 .topbar{position:absolute!important;top:0;left:0;right:0;z-index:100;height:auto!important;min-height:82px;background:transparent!important;border-bottom:1px solid rgba(255,255,255,.15)!important;box-shadow:none!important;color:var(--cream)!important}
 .topbar-inner{width:min(1320px,calc(100% - 88px))!important;max-width:none!important;min-height:82px;margin:0 auto!important;padding:0!important;display:flex;align-items:center;gap:24px}
 .wordmark{display:flex;align-items:center;gap:11px;min-width:250px;text-decoration:none;color:var(--cream)!important}
-.logo-wordmark{width:42px;height:42px;object-fit:contain;filter:brightness(0) invert(1);opacity:.93}
+.logo-wordmark{width:42px;height:42px;object-fit:contain;filter:none!important;opacity:1}
 .wm-text{display:flex;flex-direction:column;gap:3px;line-height:1.2}
 .wm-text .sub{font:800 10px/1.2 'IBM Plex Mono',monospace;letter-spacing:.2em;color:var(--gold-light)}
 .wm-text .slogan{font-size:12px;letter-spacing:.05em;color:rgba(255,254,249,.78)}
@@ -1554,10 +1557,13 @@ body a{-webkit-tap-highlight-color:transparent}
 #connected .tri-card-link:focus-visible{outline:2px solid var(--gtn-gold-light);outline-offset:-3px}
 #connected .tri-card>img{width:100%;aspect-ratio:4/3;object-fit:contain;display:block;filter:saturate(.88)}
 #connected .tri-card .meta{padding:18px 18px 20px}
-#connected .tri-card h4{margin:0 0 15px;color:var(--cream);font:500 18px/1.4 'Noto Serif SC','Songti SC',serif;text-align:left}
+#connected .tri-card h4{margin:0 0 22px;color:var(--cream);font:500 18px/1.4 'Noto Serif SC','Songti SC',serif;text-align:center}
+#connected .tri-card .meta-brands h4::after{content:"";display:block;width:26px;height:1px;background:var(--seal);opacity:.85;margin:12px auto 0}
+#connected .tri-card .meta-brands.meta-tight h4{margin-bottom:10px}
+#connected .tri-card .meta-brands.meta-tight h4::after{margin-top:6px}
 #connected .brand-list{gap:10px 8px}
-#connected .brand b{color:rgba(255,254,249,.88);font-size:11px}
-#connected .brand em{color:var(--gold-light);font-size:9px}
+#connected .brand b{color:rgba(255,254,249,.88);font-size:13px}
+#connected .brand em{color:var(--gold-light);font-size:10px}
 #connected .advisor-case-card{grid-template-columns:.92fr 1.08fr;gap:28px;padding:24px;border:1px solid rgba(226,201,154,.28);border-left:3px solid var(--gold-light);border-radius:0;background:var(--dark-2)}
 #connected .ac-body h4{font:500 24px/1.4 'Noto Serif SC','Songti SC',serif;color:var(--cream)}
 #connected .ac-body p{color:rgba(255,254,249,.68);font-size:13px;line-height:1.85}

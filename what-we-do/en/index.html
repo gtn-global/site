@@ -293,6 +293,86 @@ button{font:inherit}
   padding-top:var(--section-pad);
   padding-bottom:var(--section-pad);
 }
+/* Entry cards under hero */
+.entry-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px;position:relative;z-index:2}
+.entry-card{display:flex;flex-direction:column;gap:9px;padding:20px 20px 18px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.045);transition:transform .3s var(--ease),background .3s,border-color .3s}
+.entry-card:hover{transform:translateY(-3px);background:rgba(255,255,255,.08);border-color:var(--gold-light)}
+.entry-card small{font-size:9px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-light)}
+.entry-card h3{font:400 22px/1.25 var(--serif);letter-spacing:-.03em;margin:0;color:#fff}
+.entry-card p{margin:0;color:rgba(255,255,255,.62);font-size:11px;line-height:1.7}
+.entry-card b{margin-top:auto;padding-top:12px;color:var(--gold-light);font-size:10px;font-weight:800;letter-spacing:.08em}
+/* Three programmes */
+.project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.project-card{display:flex;flex-direction:column;background:var(--white);border:1px solid var(--line);padding:28px 26px 24px;transition:transform .3s var(--ease),box-shadow .3s,border-color .3s}
+.project-card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(19,43,41,.08);border-color:var(--gold)}
+.project-card .project-no{font:italic 17px var(--serif);color:var(--gold)}
+.project-card h3{font:400 27px/1.18 var(--serif);letter-spacing:-.035em;margin:12px 0 4px}
+.project-card .project-en{font-size:9px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--jade);margin-bottom:4px}
+.project-rows{display:grid;gap:0;margin-top:18px;border-top:1px solid var(--line)}
+.project-row{display:grid;grid-template-columns:78px 1fr;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-size:11px;line-height:1.75}
+.project-row dt{color:var(--gold);font-size:9px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding-top:1px}
+.project-row dd{margin:0;color:var(--muted)}
+.project-foot{margin-top:auto;padding-top:18px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.project-price{font-size:10px;font-weight:700;color:var(--jade)}
+.project-link{font-size:9px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--jade);border-bottom:1px solid rgba(19,43,41,.25);padding-bottom:2px}
+.project-link:hover{color:var(--gold);border-color:var(--gold)}
+/* Industry: two main + secondary */
+.industry-main-grid{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line-light);border-bottom:1px solid var(--line-light)}
+.industry-main-card{min-height:330px;padding:34px 30px 30px 0;position:relative}
+.industry-main-card+.industry-main-card{padding-left:30px;border-left:1px solid var(--line-light)}
+.industry-main-card .ind-no{font:italic 18px var(--serif);color:var(--gold)}
+.industry-main-card .industry-icon{margin:28px 0 22px}
+.industry-main-card h3{font:400 clamp(26px,3vw,34px)/1.15 var(--serif);margin:0 0 10px;color:#fff}
+.industry-main-card .ind-en{display:block;font-size:9px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-light);margin-bottom:12px}
+.industry-main-card p{font-size:12px;line-height:1.85;color:rgba(255,255,255,.58);margin:0;max-width:420px}
+.industry-secondary{display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px;margin-top:24px;padding-top:18px;border-top:1px solid var(--line-light);font-size:11px;color:rgba(255,255,255,.52)}
+.industry-secondary strong{color:var(--gold-light);font-size:9px;letter-spacing:.14em;text-transform:uppercase;font-weight:800}
+.industry-secondary a{color:rgba(255,255,255,.78);border-bottom:1px solid rgba(255,255,255,.22);padding-bottom:1px}
+.industry-secondary a:hover{color:var(--gold-light);border-color:var(--gold-light)}
+/* Delivery step tags */
+.step-tag{display:inline-block;margin-bottom:9px;padding:4px 7px;border:1px solid rgba(195,161,107,.45);color:var(--gold);font-size:8px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+/* Record metrics */
+.record-metrics{display:grid;grid-template-columns:repeat(4,1fr);margin-top:34px;border-top:1px solid var(--line)}
+.record-metric{padding:22px 18px 0 0;border-right:1px solid var(--line)}
+.record-metric:last-child{border-right:0}
+.record-metric strong{display:block;font:400 clamp(30px,3vw,42px)/1 var(--serif);letter-spacing:-.04em;color:var(--jade)}
+.record-metric span{display:block;font-size:10px;color:var(--muted);margin-top:8px}
+.record-metric small{display:block;font-size:8px;letter-spacing:.11em;text-transform:uppercase;color:rgba(19,43,41,.42);margin-top:3px}
+.record-note{margin-top:12px;font-size:9px;color:var(--muted)}
+/* Capability: technical demand */
+.capability--wide{grid-column:1/-1;min-height:auto;display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center;border-bottom:0!important;border-right:0!important}
+.capability--wide h4{margin:0 0 6px}
+.capability--wide p{margin:0;max-width:620px}
+.capability--wide .cap-btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 16px;background:var(--deep);color:var(--white);font-size:9px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;transition:background .2s,transform .2s}
+.capability--wide .cap-btn:hover{background:var(--jade);transform:translateY(-2px)}
+/* Collaboration actions */
+.collab-actions{display:flex;flex-direction:column;gap:10px;margin-top:20px}
+.collab-actions a{display:inline-flex;align-items:center;justify-content:space-between;gap:16px;color:var(--deep);background:var(--gold-light);padding:14px 16px;font-size:9px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;transition:background .2s,transform .2s}
+.collab-actions a:hover{background:#f1d9ab;transform:translateY(-2px)}
+.collab-actions a.ghost{background:transparent;border:1px solid rgba(255,255,255,.28);color:#fff}
+.collab-actions a.ghost:hover{border-color:var(--gold-light);color:var(--gold-light);background:transparent}
+/* Membership block */
+.membership-block{display:grid;grid-template-columns:1fr auto;gap:32px;align-items:center;padding:30px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.membership-block h3{font:400 clamp(24px,2.6vw,32px)/1.2 var(--serif);letter-spacing:-.03em;margin:0 0 8px}
+.membership-block p{max-width:720px;margin:0;color:var(--muted);font-size:12px;line-height:1.85}
+.membership-block .button-primary{white-space:nowrap}
+@media(max-width:1050px){
+ .entry-grid{grid-template-columns:1fr 1fr}
+ .project-grid{grid-template-columns:1fr}
+ .industry-main-grid{grid-template-columns:1fr}
+ .industry-main-card+.industry-main-card{padding-left:0;border-left:0;border-top:1px solid var(--line-light)}
+ .record-metrics{grid-template-columns:1fr 1fr}
+ .record-metric:nth-child(2){border-right:0}
+}
+@media(max-width:760px){
+ .entry-grid{grid-template-columns:1fr}
+ .project-card{padding:22px 18px}
+ .industry-main-card{padding:26px 0 24px}
+ .record-metrics{grid-template-columns:1fr 1fr}
+ .record-metric{padding:18px 12px 0 0}
+ .capability--wide{grid-template-columns:1fr}
+ .membership-block{grid-template-columns:1fr;gap:18px}
+}
 </style>
 </head>
 <body>
@@ -301,13 +381,13 @@ button{font:inherit}
 <header class="site-header">
   <div class="container header-inner">
     <a class="brand" href="https://gatewaytonew.com/en/" aria-label="Gateway To New home">
-      <span class="brand-mark">G</span>
+      <img src="../../assets/img/logo-g.svg" alt="Gateway To New" width="39" height="39" style="width:39px;height:39px;display:block;flex:0 0 39px">
       <span class="brand-word">GATEWAY TO NEW<small>GLOBAL CHINESE-SPEAKING ENTREPRENEURS CLUB</small></span>
     </a>
     <nav class="main-nav" id="mainNav" aria-label="Main navigation">
       <a href="../../en/index.html">← Back</a>
       <a href="https://gatewaytonew.com/en/">Home</a>
-      <a href="#pathways">Programme Pathways</a>
+      <a href="#programmes">Three Programmes</a>
       <a href="#delivery">How We Deliver</a>
       <a href="#industries">Industry Focus</a>
       <a href="#experience">Track Record</a>
@@ -331,7 +411,7 @@ button{font:inherit}
         <h1 class="display" id="hero-title">Turning market ambition <span>into access.</span></h1>
         <p class="hero-lead">GTN connects technology companies with the market insight, industry relationships and practical engagement needed to explore new markets, identify customers, investors and industry partners and move opportunities forward.</p>
         <div class="hero-actions">
-          <a class="button button-primary" href="#pathways">Explore programme pathways <span class="arrow">↘</span></a>
+          <a class="button button-primary" href="#programmes">Explore the three programmes <span class="arrow">↘</span></a>
           <a class="button button-ghost" href="https://gatewaytonew.com/events-index">Explore our track record <span class="arrow">↗</span></a>
         </div>
       </div>
@@ -358,17 +438,14 @@ button{font:inherit}
             <g fill="rgba(255,255,255,.28)" font-family="Arial,sans-serif" font-size="8" letter-spacing="2"><text x="260" y="293">REGIONAL CONNECTOR</text><text x="386" y="75">MARKET</text><text x="494" y="288">INDUSTRY</text></g>
           </svg>
           <span class="map-label global">Global markets</span><span class="map-label cn">China</span><span class="map-label asean">ASEAN</span>
-          <div class="map-card one"><span>Market intelligence</span><strong>Understand</strong><small>Industry context, customer needs and entry conditions.</small></div>
-          <div class="map-card two"><span>Market access</span><strong>Connect</strong><small>Relevant companies, partners and practical next steps.</small></div>
           <div class="map-caption">A connected platform for cross-border business</div>
         </div>
       </div>
     </div>
-    <div class="hero-bottom reveal delay-3" aria-label="GTN network and experience indicators">
-      <div class="metric"><strong>70+</strong><span>Activity &amp; Collaboration Records</span><small>Company Visits, Industry Exchanges &amp; Project Activities</small></div>
-      <div class="metric"><strong>20+</strong><span>Countries &amp; Territories Involved</span><small>Cross-Border Activity &amp; Engagement</small></div>
-      <div class="metric"><strong>1,000+</strong><span>Participant Attendances</span><small>Cumulative Attendance Across GTN Activities</small></div>
-      <div class="metric"><strong>100+</strong><span>Entrepreneur Members</span><small>Founders, Owners &amp; Senior Business Decision-Makers</small></div>
+    <div class="entry-grid reveal delay-3" aria-label="Choose your entry point">
+      <a class="entry-card" href="#programmes"><small>Technology companies</small><h3>Entering China, Singapore or ASEAN</h3><p>From market assessment and customer profiling to a practical next step.</p><b>Market Entry Programme →</b></a>
+      <a class="entry-card" href="#programmes"><small>Companies / Parks</small><h3>Looking for external technology</h3><p>Define technology needs, find solutions and move toward a POC.</p><b>Technology Sourcing &amp; Innovation Collaboration →</b></a>
+      <a class="entry-card" href="../../members/en/index.html"><small>Entrepreneurs</small><h3>Building long-term cross-border connections</h3><p>Join the member network and stay connected across regions.</p><b>GTN Membership →</b></a>
     </div>
   </div>
 </section>

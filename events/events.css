@@ -348,7 +348,7 @@ body.ev-page.gtn-en-page .topbar-inner{
 body.ev-page .topbar .wordmark,
 body.ev-page.gtn-en-page .topbar .wordmark{display:flex;align-items:center;gap:11px;min-width:250px;color:var(--gtn-white)!important;text-decoration:none}
 body.ev-page .topbar .logo-wordmark,
-body.ev-page.gtn-en-page .topbar .logo-wordmark{width:42px;height:42px;object-fit:contain;filter:brightness(0) invert(1);opacity:.93}
+body.ev-page.gtn-en-page .topbar .logo-wordmark{width:42px;height:42px;object-fit:contain;filter:none;opacity:.93}
 body.ev-page .topbar .wm-text{display:flex;flex-direction:column;gap:3px;line-height:1.2}
 body.ev-page .topbar .wm-text .sub{font:800 10px/1.2 var(--ev-font-mono);letter-spacing:.2em;color:var(--gtn-gold-light)}
 body.ev-page .topbar .wm-text .slogan{font-size:9px;letter-spacing:.06em;color:rgba(255,254,249,.72);line-height:1.35}

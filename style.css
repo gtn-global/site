@@ -42,7 +42,7 @@ a{color:inherit;}
 .topbar--dark{position:absolute;top:0;left:0;right:0;z-index:50;color:#fff;background:transparent;backdrop-filter:none;border-bottom:1px solid rgba(255,255,255,.16);box-shadow:none;}
 .topbar--dark .wordmark{color:#fff;}
 .topbar--dark .wordmark .sub,.topbar--dark .wordmark .slogan{color:rgba(255,255,255,.7);}
-.topbar--dark .logo-wordmark{filter:brightness(0) invert(1);}
+.topbar--dark .logo-wordmark{filter:none;}
 .topbar--dark .lang-switch .lang-current{color:var(--cream);}
 .topbar--dark .lang-switch .lang-link{color:rgba(255,255,255,.7);}
 .topbar--dark .lang-switch .lang-link:hover{color:var(--cream);}

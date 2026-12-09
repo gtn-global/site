@@ -29,24 +29,9 @@
 html{scroll-behavior:smooth;scroll-padding-top:86px}
 body{margin:0;background:var(--gtn-cream);color:var(--gtn-ink);font-family:Arial,"Helvetica Neue",Helvetica,sans-serif}
 a{color:inherit}
-.gtn-nav .gtn-lang{color:rgba(255,255,255,.62)}
-.gtn-nav .gtn-lang-current{color:var(--gtn-gold);font-weight:700}
-/* Header */
-.gtn-header{position:sticky;top:0;z-index:100;background:rgba(9,34,30,.96);backdrop-filter:blur(14px);border-bottom:1px solid rgba(226,207,166,.18)}
-.gtn-header-inner{max-width:1240px;margin:auto;min-height:76px;padding:0 28px;display:flex;align-items:center;gap:30px}
-.gtn-brand{display:flex;align-items:center;gap:11px;text-decoration:none;min-width:240px;color:#fff}
-.gtn-brand img{width:42px;height:42px;object-fit:contain;filter:brightness(0) invert(1)}
-.gtn-brand-copy{display:flex;flex-direction:column;line-height:1.2}
-.gtn-brand-copy strong{font-family:Georgia,serif;font-size:15px;letter-spacing:.12em;font-weight:600}
-.gtn-brand-copy small{font-size:10px;letter-spacing:.12em;color:#d5c7a7;margin-top:5px}
-.gtn-nav{display:flex;align-items:center;gap:21px;margin-left:auto}
-.gtn-nav a{font-size:12px;letter-spacing:.03em;color:rgba(255,255,255,.8);text-decoration:none;white-space:nowrap;transition:color .2s}
-.gtn-nav a:hover{color:#e8d6af}
-.gtn-nav .nav-apply{padding:11px 17px;background:var(--gtn-gold);color:#102e28;font-weight:700;letter-spacing:.04em}
-.gtn-menu{display:none;border:1px solid rgba(255,255,255,.22);background:transparent;color:#fff;padding:9px 12px;font-size:18px}
 /* Hero */
 .hero-cn{position:relative;overflow:hidden;background:var(--gtn-deep);color:#fff;min-height:610px;display:flex;align-items:center}
-.hero-cn:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,27,24,.97) 0%,rgba(7,35,30,.88) 43%,rgba(7,35,30,.24) 100%),url('../images/hero.webp') center bottom/cover no-repeat;opacity:.94}
+.hero-cn:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,27,24,.97) 0%,rgba(7,35,30,.88) 43%,rgba(7,35,30,.24) 100%),url('../images/hero.webp') center 40%/cover no-repeat;opacity:.94}
 .hero-cn:after{content:"";position:absolute;width:650px;height:650px;border:1px solid rgba(216,190,137,.22);border-radius:50%;right:-180px;top:-210px;box-shadow:0 0 0 70px rgba(216,190,137,.035),0 0 0 140px rgba(216,190,137,.025)}
 .hero-inner{position:relative;z-index:2;width:min(1240px,100%);padding:84px 28px 88px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr) 310px;gap:60px;align-items:end}
 .hero-kicker{display:flex;align-items:center;gap:12px;color:#e3d1a8;font-size:11px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:26px}
@@ -102,6 +87,24 @@ a{color:inherit}
 .sector-chips span{font-size:12px;padding:8px 12px;border:1px solid rgba(255,255,255,.24);background:rgba(255,255,255,.055);letter-spacing:.01em}
 .sector-panel:nth-child(2) .sector-chips span{border-color:rgba(25,55,46,.2);background:rgba(255,255,255,.4)}
 .sector-foot{margin-top:28px;font-size:10px;opacity:.62;letter-spacing:.06em}
+/* Priority sectors: four cards per row; reference list spans the full row */
+#industries .sector-stack{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+#industries .sector-panel{min-height:0;padding:20px 18px 18px}
+#industries .sector-panel:last-child{grid-column:1/-1;background:#e9e5da;color:#19372e}
+#industries .sector-panel:last-child:before{color:rgba(21,55,46,.06)}
+#industries .sector-panel:nth-child(2){background:#123d35;color:#fff}
+#industries .sector-panel:nth-child(2):before{color:rgba(255,255,255,.055)}
+#industries .sector-top{margin-bottom:18px}
+#industries .sector-panel h3{font-size:17px;line-height:1.4;margin:0 0 7px}
+#industries .sector-panel:not(:last-child) p{font-size:12px;line-height:1.6;margin:0;opacity:.8}
+@media(max-width:900px){#industries .sector-stack{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){#industries .sector-stack{grid-template-columns:1fr}}
+#industries .sector-panel:last-child>p{max-width:none;font-size:12px;line-height:1.8;margin:0 0 14px;opacity:.78}
+#industries .sector-panel:last-child .reference-group{display:block;padding:5px 0;border-bottom:1px solid rgba(19,43,41,.08)}
+#industries .sector-panel:last-child .reference-group:last-child{border-bottom:0}
+#industries .sector-panel:last-child .reference-group b{display:inline;margin:0 8px 0 0;font-size:14px}
+#industries .sector-panel:last-child .reference-group p{display:inline;font-size:14px;line-height:1.85}
+#industries .sector-panel:last-child .reference-note{margin-top:12px;font-size:10px}
 /* Why and process */
 .why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--gtn-line);border-bottom:1px solid var(--gtn-line)}
 .why-item{padding:30px 30px 33px 0;margin-right:30px;border-right:1px solid var(--gtn-line)}
@@ -234,7 +237,7 @@ details.ref-details[open] summary:after{content:"－"}
 
 /* Responsive */
 @media(max-width:900px){
- .gtn-header-inner{padding:0 20px;min-height:68px}.gtn-brand{min-width:0}.gtn-nav{display:none;position:absolute;top:68px;left:0;right:0;background:#09241f;padding:18px 22px 24px;flex-direction:column;align-items:flex-start;gap:18px;border-bottom:1px solid rgba(226,207,166,.18)}.gtn-nav.open{display:flex}.gtn-menu{display:block;margin-left:auto}.hero-inner{grid-template-columns:1fr;padding:75px 22px 102px;gap:35px}.hero-side{display:none}.hero-cn{min-height:590px}.hero-bottom-inner{padding:14px 22px;overflow:auto}.hero-bottom-item{white-space:nowrap;padding:0 18px}.intro-ribbon-inner{grid-template-columns:1fr;gap:18px;padding:25px 22px}.intro-ribbon .promise{justify-content:flex-start}.section-cn{padding:70px 22px}.section-head{display:block}.section-desc{margin-top:18px}.sector-stack{grid-template-columns:1fr}.sector-panel{min-height:300px}.why-grid{grid-template-columns:1fr}.why-item{border-right:0;border-bottom:1px solid var(--gtn-line);margin:0;padding:25px 0}.why-item:last-child{border-bottom:0}.process-line{grid-template-columns:1fr;gap:28px}.process-line:before{left:13px;right:auto;top:14px;bottom:10px;width:1px;height:auto}.process-step{padding-left:48px}.process-step .dot{position:absolute;left:0;top:0}.proof-gallery{grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,220px)}.exchange-row{grid-template-columns:78px 1fr 90px;gap:15px}.exchange-desc{grid-column:2/3;grid-row:2}.exchange-tag{grid-column:3;grid-row:1/3}.reference-banner{grid-template-columns:1fr;gap:24px}.reference-groups{gap:14px}.manual-viewer{grid-template-columns:1fr}.manual-stage{min-height:0}.manual-side{border-left:0;border-top:1px solid rgba(231,213,174,.3);padding:22px 0 0}.manual-side h3{margin:12px 0}.manual-side p{max-width:700px}.apply-grid{grid-template-columns:1fr;gap:30px}.apply-copy{position:static}.last-band-inner{align-items:flex-start;flex-direction:column}
+ .hero-inner{grid-template-columns:1fr;padding:75px 22px 102px;gap:35px}.hero-side{display:none}.hero-cn{min-height:590px}.hero-bottom-inner{padding:14px 22px;overflow:auto}.hero-bottom-item{white-space:nowrap;padding:0 18px}.intro-ribbon-inner{grid-template-columns:1fr;gap:18px;padding:25px 22px}.intro-ribbon .promise{justify-content:flex-start}.section-cn{padding:70px 22px}.section-head{display:block}.section-desc{margin-top:18px}.sector-stack{grid-template-columns:1fr}.sector-panel{min-height:300px}.why-grid{grid-template-columns:1fr}.why-item{border-right:0;border-bottom:1px solid var(--gtn-line);margin:0;padding:25px 0}.why-item:last-child{border-bottom:0}.process-line{grid-template-columns:1fr;gap:28px}.process-line:before{left:13px;right:auto;top:14px;bottom:10px;width:1px;height:auto}.process-step{padding-left:48px}.process-step .dot{position:absolute;left:0;top:0}.proof-gallery{grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,220px)}.exchange-row{grid-template-columns:78px 1fr 90px;gap:15px}.exchange-desc{grid-column:2/3;grid-row:2}.exchange-tag{grid-column:3;grid-row:1/3}.reference-banner{grid-template-columns:1fr;gap:24px}.reference-groups{gap:14px}.manual-viewer{grid-template-columns:1fr}.manual-stage{min-height:0}.manual-side{border-left:0;border-top:1px solid rgba(231,213,174,.3);padding:22px 0 0}.manual-side h3{margin:12px 0}.manual-side p{max-width:700px}.apply-grid{grid-template-columns:1fr;gap:30px}.apply-copy{position:static}.last-band-inner{align-items:flex-start;flex-direction:column}
 }
 @media(max-width:560px){
  .hero-cn{min-height:650px}.hero-inner{padding-top:66px;padding-bottom:120px}.hero-cn h1{font-size:50px}.hero-lead{font-size:15px}.hero-bottom-inner{gap:0}.hero-bottom-item{padding:0 13px;font-size:10px}.promise{gap:17px!important}.promise-item b{font-size:23px}.section-cn{padding:58px 18px}.section-title{font-size:34px}.sector-panel{padding:28px 24px;min-height:0}.sector-panel h3{font-size:26px}.sector-top{margin-bottom:30px}.why-item p{max-width:none}.proof-gallery{grid-template-columns:1fr;grid-template-rows:repeat(5,220px)}.proof-card--wide{grid-column:auto}.proof-card-copy{left:18px;bottom:18px}.proof-card h3{font-size:21px}.exchange-row{grid-template-columns:68px 1fr;gap:9px 15px;padding:19px 0}.exchange-date{grid-row:1/3;font-size:15px}.exchange-title{font-size:14px}.exchange-desc{grid-column:2;grid-row:auto}.exchange-tag{grid-column:2;grid-row:auto;justify-self:start}.sector-panel .reference-companies{font-size:11.5px;line-height:1.85}.manual-inner{padding:60px 18px}.manual-head{display:block}.manual-head .section-desc{margin-top:16px}.manual-stage{padding:0}.manual-arrow{width:34px;height:34px;font-size:20px}.apply-form{padding:25px 19px}.form-grid-cn{grid-template-columns:1fr}.form-field.full{grid-column:auto}.last-band{padding:40px 18px}.last-band h2{font-size:28px}.site-footer-inner{flex-direction:column;align-items:flex-start}.form-submit{align-items:flex-start;flex-direction:column}
@@ -248,26 +251,107 @@ details.ref-details[open] summary:after{content:"－"}
 }
 @media(max-width:760px){:root{--section-pad:38px;--section-head-gap:20px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+/* Header — 与首页英文版一致：透明顶栏悬浮在深色 hero 上 */
+.topbar{position:absolute!important;top:0;left:0;right:0;z-index:100;height:auto!important;min-height:82px;background:transparent!important;border-bottom:1px solid rgba(255,255,255,.15)!important;box-shadow:none!important;color:var(--cream)!important}
+.topbar-inner{width:min(1320px,calc(100% - 88px))!important;max-width:none!important;min-height:82px;margin:0 auto!important;padding:0!important;display:flex;align-items:center;gap:24px}
+.wordmark{display:flex;align-items:center;gap:11px;min-width:250px;text-decoration:none;color:var(--cream)!important}
+.logo-wordmark{width:42px;height:42px;object-fit:contain;filter:none;opacity:.93}
+.wm-text{display:flex;flex-direction:column;gap:3px;line-height:1.2}
+.wm-text .sub{font:800 10px/1.2 'IBM Plex Mono',monospace;letter-spacing:.2em;color:var(--gold-light)}
+.wm-text .slogan{font-size:12px;letter-spacing:.05em;color:rgba(255,254,249,.78)}
+.lang-switch{position:static!important;right:auto!important;margin-left:auto!important;color:rgba(255,255,255,.6)!important;font:700 10px/1 'IBM Plex Mono',monospace!important;letter-spacing:.12em!important;gap:7px!important}
+.lang-switch a,.lang-switch b{padding:8px 5px!important;color:rgba(255,255,255,.7)!important;text-decoration:none}
+.lang-switch b{color:var(--gold-light)!important}
+.lang-switch a:hover{color:var(--gold-light)!important}
+.nav-toggle{display:none!important;background:transparent!important;border:1px solid rgba(255,255,255,.35)!important;color:#fff!important;width:42px;height:42px;border-radius:0!important;cursor:pointer}
+.nav-toggle span{display:block;width:16px;height:1px;background:currentColor;margin:4px auto}
+@media(max-width:900px){
+  .topbar,.topbar-inner{min-height:76px}
+  .topbar-inner{width:calc(100% - 36px)!important}
+  .nav-toggle{display:block!important;margin-left:0}
+}
 </style>
 </head>
 <body>
-<header class="gtn-header">
- <div class="gtn-header-inner">
-  <a class="gtn-brand" href="../../../index.html" aria-label="Gateway To New (GTN) home">
-   <img src="../../../assets/img/logo-primary.svg" alt="Gateway To New (GTN) logo" onerror="this.style.display='none'">
-   <span class="gtn-brand-copy"><strong>GATEWAY TO NEW</strong><small>Global Chinese Entrepreneurs Club</small></span>
-  </a>
-  <button class="gtn-menu" id="gtnMenu" aria-expanded="false" aria-controls="gtnNav" aria-label="Open navigation">☰</button>
-  <nav class="gtn-nav" id="gtnNav">
-   <a href="../../../index.html#about">About GTN</a>
-   <a href="../../../index.html#network">Global Network</a>
-   <a href="../../../what-we-do/en/index.html">What We Do</a>
-   <a href="../../../events-index.html">Track Record</a>
-   <a href="../../../programs/GTN-Global-Trip/en/index.html">GTN Global Connect</a>
-   <a href="#manual">CEO Tour Brochure</a><a class="gtn-lang" href="../index.html" hreflang="zh-CN" lang="zh-CN">CN</a><b class="gtn-lang-current">EN</b>
-   <a class="nav-apply" href="#apply">Apply to Host</a>
-  </nav>
- </div>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="../../../en/index.html" class="wordmark"><img src="../../../assets/img/logo-g.svg" alt="Gateway To New" class="logo-wordmark" fetchpriority="high"><span class="wm-text"><span class="sub">GATEWAY TO NEW</span><span class="slogan">Global Chinese Entrepreneurs Club</span></span></a>
+    <div class="lang-switch inline" aria-label="Language"><a class="lang-link" href="../index.html" hreflang="zh-CN" lang="zh-CN">CN</a><span class="lang-sep">|</span><b class="lang-current" aria-current="true">EN</b></div>
+    <button type="button" class="nav-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span></button>
+    <!-- NAV-SYNC:START -->
+<style>
+/* Shared GTN navigation — generated into every nav-bearing page by tools/sync-nav.mjs */
+.nav-links{display:flex!important;align-items:center;gap:clamp(12px,1.45vw,23px);margin-left:16px!important;color:currentColor!important;font-size:12px!important}
+.nav-item{position:relative}
+.nav-row{display:flex;align-items:center;gap:4px}
+.nav-top,.nav-links>a:not(.nav-cta){color:currentColor!important;opacity:.78;font-size:11px!important;white-space:nowrap;text-decoration:none!important;transition:color .25s,opacity .25s}
+.nav-top:hover,.nav-links>a:not(.nav-cta):hover{color:currentColor!important;opacity:1}
+.nav-caret{border:0!important;background:transparent!important;color:currentColor!important;opacity:.55;padding:5px!important;cursor:pointer;transition:opacity .25s}
+.nav-caret:hover{opacity:1}
+.nav-drop{position:absolute;top:calc(100% + 12px);left:-18px;min-width:220px;max-height:min(72vh,620px);overflow:auto;padding:13px;background:#132f2b!important;border:1px solid rgba(226,201,154,.22)!important;box-shadow:0 22px 50px rgba(0,0,0,.22);border-radius:0!important;display:none;z-index:120}
+@media(min-width:901px){.nav-item::after{content:"";position:absolute;left:0;right:0;top:100%;height:12px;display:none;z-index:119}.nav-item:hover::after,.nav-item:focus-within::after{display:block}}
+.nav-item:hover .nav-drop,.nav-item:focus-within .nav-drop,.nav-drop.open{display:block}
+.nav-drop a,.nav-drop .drop-group{display:block;padding:9px 10px;color:rgba(255,254,249,.76)!important;font-size:11px!important;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.08)}
+.nav-drop .drop-group{color:#e2c99a!important;font-weight:700;letter-spacing:.08em}
+.nav-drop a:hover{color:#e2c99a!important;background:rgba(255,255,255,.04)}
+.nav-cta{padding:11px 14px!important;background:#e2c99a!important;color:#0c1f1e!important;font-size:10px!important;font-weight:800!important;letter-spacing:.08em;text-transform:uppercase;text-decoration:none!important;transition:transform .25s,background .25s}
+.nav-cta:hover{background:#f0d9ac!important;transform:translateY(-2px)}
+@media(max-width:900px){
+  .nav-toggle{display:block!important}
+  .nav-links{display:none!important;position:absolute;top:76px;left:0;right:0;margin:0!important;padding:15px 27px 24px!important;background:#0c1f1e!important;color:rgba(255,255,255,.77)!important;border-bottom:1px solid rgba(226,201,154,.22);box-shadow:0 18px 38px rgba(0,0,0,.2);flex-direction:column!important;align-items:stretch!important;gap:3px!important}
+  .nav-links.open{display:flex!important}
+  .nav-row{justify-content:space-between;min-height:38px}
+  .nav-top,.nav-links>a{font-size:12px!important;padding:10px 0!important}
+  .nav-item{border-bottom:1px solid rgba(255,255,255,.08)}
+  .nav-drop{position:static;display:none;max-height:none;min-width:0;margin:0 0 12px 10px;padding:6px 10px;background:#132f2b!important;box-shadow:none;border:0!important;border-left:1px solid rgba(226,201,154,.32)!important}
+  .nav-item:focus-within .nav-drop,.nav-item:hover .nav-drop{display:none}
+  .nav-item .nav-drop.open{display:block}
+  .nav-cta{align-self:flex-start;margin-top:12px;padding:12px 18px!important}
+}
+</style>
+<nav class="nav-links" id="primary-nav">
+  <div class="nav-item"><span class="nav-row"><a class="nav-top" href="../../../en/index.html#about">About GTN</a><button aria-expanded="false" aria-label="Expand「About GTN」子菜单" class="nav-caret" type="button">▾</button></span>
+    <div class="nav-drop">
+      <span class="drop-group">About GTN</span>
+      <a href="../../../en/index.html#about">Who We Are</a>
+      <a href="../../../en/index.html#connected">Track Record</a>
+      <a href="../../../en/index.html#gallery">Our Journey</a>
+    </div>
+  </div>
+  <div class="nav-item"><span class="nav-row"><a class="nav-top" href="../../../en/index.html#network">Global Network</a><button aria-expanded="false" aria-label="Expand「Global Network」子菜单" class="nav-caret" type="button">▾</button></span>
+    <div class="nav-drop">
+      <span class="drop-group">Global Network</span>
+      <a href="../../../en/index.html#network">Network Overview</a>
+      <a href="../../../advisors/en/index.html">Industry Advisors</a>
+      <a href="../../../operations/en/index.html">Regional Operating Partners</a>
+      <a href="../../../strategic-partners/en/index.html">Institutional &amp; Regional Partners</a>
+    </div>
+  </div>
+  <div class="nav-item"><span class="nav-row"><a class="nav-top" href="../../../members/en/index.html">International Members</a></span></div>
+  <div class="nav-item"><span class="nav-row"><a class="nav-top" href="../../../en/index.html#feature">What We Do</a><button aria-expanded="false" aria-label="Expand「What We Do」子菜单" class="nav-caret" type="button">▾</button></span>
+    <div class="nav-drop">
+      <span class="drop-group">What We Do</span>
+      <a href="../../../programs/GTN-Global-Trip/en/index.html">GTN Global Connect</a>
+      <a href="../../../programs/GTN-China-Tour/en/index.html">Global CEO China Tour</a>
+      <a href="../../../programs/online-connect/en/index.html">Market Access Connect</a>
+      <a href="../../../programs/GTN-Research/en/index.html">Industry Roundtables</a>
+      <a href="../../../programs/singapore-china/en/index.html">Singapore–China Technology Programme</a>
+      <a href="../../../calendar-en.html">Upcoming Events</a>
+      <a href="../../../courses/en/index.html">Global Growth Programme</a>
+      <a href="../../../programs/featured/chuhaiban/en/index.html">Hejun Business School Global Expansion Programme</a>
+    </div>
+  </div>
+  <div class="nav-item nav-more"><span class="nav-row"><span class="nav-top">Research &amp; Market Intelligence</span><button aria-expanded="false" aria-label="Expand「Research &amp; Market Intelligence」子菜单" class="nav-caret" type="button">▾</button></span>
+    <div class="nav-drop">
+      <span class="drop-group">Research &amp; Market Intelligence</span>
+      <a href="../../../research/reports/en/index.html">All Research Reports</a>
+      <a href="../../../research/markets/en/index.html">Country &amp; Market Insights</a>
+    </div>
+  </div>
+  <a class="nav-cta" href="../../../en/index.html#join">Become a Member</a>
+</nav>
+<!-- NAV-SYNC:END -->
+  </div>
 </header>
 
 <main>
@@ -310,38 +394,48 @@ details.ref-details[open] summary:after{content:"－"}
   <div class="section-inner">
    <div class="section-head">
     <div><div class="section-label">INDUSTRY FOCUS / KEY AREAS</div><h2 class="section-title">Industry focus.<br>On-site with Chinese companies.</h2></div>
-    <p class="section-desc">Industry themes span technology, advanced manufacturing, consumer, cross-border commerce and healthcare. Each delegation can focus on one sector or combine related industries into a tailored route.</p>
+    <p class="section-desc">The programme focuses on four priority sectors: Advanced Manufacturing &amp; Robotics, Industrial AI &amp; Digital Transformation, New Energy, Energy Storage &amp; Power Equipment, and Automotive &amp; Smart Mobility. Each delegation can focus on one sector or combine related industries into a tailored route.</p>
    </div>
    <div class="sector-stack">
     <article class="sector-panel" data-number="01">
-     <div class="sector-top"><small>INDUSTRY THEMES / ALL SECTORS</small><span class="sector-mark">01</span></div>
-     <h3>Technology &amp; Advanced Manufacturing<br>Consumer, Cross-Border Commerce &amp; Healthcare</h3>
-     <p>Understand Chinese technology companies, advanced manufacturers, supply-chain systems and real industry applications, alongside China market practice across brands, distribution, cross-border commerce, medical products and healthcare.</p>
-     <div class="sector-chips">
-      <span>Artificial Intelligence</span><span>Semiconductors</span><span>Robotics</span><span>Smart Hardware</span><span>Intelligent Manufacturing</span><span>New Energy Vehicles</span><span>Low-Altitude Economy</span><span>Advanced Materials</span><span>Power &amp; Electrical Equipment</span><span>New Energy Infrastructure</span><span>Consumer Brands</span><span>Cross-Border E-Commerce</span><span>Healthcare</span>
-     </div>
-     <div class="sector-foot">AI · SEMICONDUCTORS · ROBOTICS · ADVANCED MANUFACTURING · ENERGY · CONSUMER BRANDS · CROSS-BORDER E-COMMERCE · HEALTHCARE</div>
+     <div class="sector-top"><small>PRIORITY SECTOR / 重点产业方向</small><span class="sector-mark">01</span></div>
+     <h3>Advanced Manufacturing &amp; Robotics</h3>
     </article>
-    <article class="sector-panel" data-number="02" id="company-reference">
-     <div class="sector-top"><small>REFERENCE LINE-UP / PROPOSED VISIT COMPANIES</small><span class="sector-mark">02</span></div>
-     <h3>Proposed visit companies</h3>
+    <article class="sector-panel" data-number="02">
+     <div class="sector-top"><small>PRIORITY SECTOR / 重点产业方向</small><span class="sector-mark">02</span></div>
+     <h3>Industrial AI &amp; Digital Transformation</h3>
+    </article>
+    <article class="sector-panel" data-number="03">
+     <div class="sector-top"><small>PRIORITY SECTOR / 重点产业方向</small><span class="sector-mark">03</span></div>
+     <h3>New Energy, Energy Storage &amp; Power Equipment</h3>
+    </article>
+    <article class="sector-panel" data-number="04">
+     <div class="sector-top"><small>PRIORITY SECTOR / 重点产业方向</small><span class="sector-mark">04</span></div>
+     <h3>Automotive &amp; Smart Mobility</h3>
+    </article>
+    <article class="sector-panel" data-number="GTN" id="company-reference">
+     <div class="sector-top"><small>REFERENCE LINE-UP / PROPOSED VISIT COMPANIES</small></div>
      <p class="reference-desc">The list below shows companies proposed for visits in the CEO China Tour planning materials. It illustrates the possible company scope and does not mean that any company has confirmed a visit or an existing relationship with GTN.</p>
      <div class="reference-groups">
       <div class="reference-group">
-       <b>Energy, Power &amp; Electrical Equipment</b>
-       <p class="reference-companies"><span>CATL</span> <span>BYD</span> <span>JinkoSolar</span> <span>Envision</span> <span>Sungrow</span> <span>Hygreen</span> <span>Arctech</span> <span>Aeolon</span> <span>Huawei Digital Power</span> <span>TBEA</span> <span>Jinpan Technology</span> <span>Huapeng</span> <span>Trina Solar</span> <span>LONGi</span> <span>JA Solar</span> <span>CALB</span> <span>Sunwoda</span> <span>Yingli</span> <span>Sinoma</span></p>
+       <b>01. Advanced Manufacturing &amp; Robotics</b>
+       <p class="reference-companies"><span>ESTUN</span> <span>INOVANCE</span> <span>SIASUN</span> <span>ELITE ROBOTS</span> <span>XCMG</span> <span>SANY</span> <span>GREE</span></p>
       </div>
       <div class="reference-group">
-       <b>Automotive &amp; Intelligent Manufacturing</b>
-       <p class="reference-companies"><span>Geely</span> <span>GWM</span> <span>IROOTECH</span></p>
+       <b>02. Industrial AI &amp; Digital Transformation</b>
+       <p class="reference-companies"><span>HAIER</span> <span>Lenovo</span> <span>Yonyou</span> <span>Beyondsoft</span> <span>Manycore Technology</span> <span>IROOTECH</span> <span>ByteDance</span> <span>Z.AI</span></p>
       </div>
       <div class="reference-group">
-       <b>AI &amp; Digital Technology</b>
-       <p class="reference-companies"><span>Lenovo</span> <span>ByteDance</span> <span>Yonyou</span> <span>Beyondsoft</span> <span>Manycore Technology</span></p>
+       <b>03. New Energy, Energy Storage &amp; Power Equipment</b>
+       <p class="reference-companies"><span>CATL</span> <span>Arctech</span> <span>Aeolon</span> <span>Jinpan Technology</span> <span>Huapeng</span> <span>TBEA</span> <span>XJ Electric</span> <span>Pinggao Electric</span> <span>NARI Relays</span> <span>Kehua Data</span> <span>Sineng Electric</span> <span>JinkoSolar</span> <span>Envision</span> <span>Sungrow</span> <span>Hygreen</span> <span>Huawei Digital Power</span> <span>Trina Solar</span> <span>LONGi</span> <span>JA Solar</span> <span>CALB</span> <span>Sunwoda</span> <span>Yingli</span> <span>Sinoma</span></p>
       </div>
       <div class="reference-group">
-       <b>Materials &amp; Consumer Brands</b>
-       <p class="reference-companies"><span>Wanhua</span> <span>Nanshan</span> <span>Feihe</span> <span>Longting</span></p>
+       <b>04. Automotive &amp; Smart Mobility</b>
+       <p class="reference-companies"><span>Geely</span> <span>GWM</span> <span>BYD</span> <span>China Auto Intelligence</span> <span>Beijing Hyundai</span> <span>GAC Honda</span></p>
+      </div>
+      <div class="reference-group">
+       <b>Additional Reference Companies</b>
+       <p class="reference-companies"><span>Wanhua</span> <span>Nanshan Group</span>; <span>Feihe</span> <span>Longting</span></p>
       </div>
      </div>
      <p class="reference-note">Note: The names above are for reference only and do not imply a confirmed visit, endorsement or partnership. Healthcare and cross-border e-commerce companies will be selected per mission.</p>
@@ -497,8 +591,9 @@ details.ref-details[open] summary:after{content:"－"}
 <script src="../../../assets/js/src-track.js" defer></script>
 <script>
 (function(){
- const menu=document.getElementById('gtnMenu'), nav=document.getElementById('gtnNav');
- if(menu&&nav){menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',open?'true':'false');menu.textContent=open?'×':'☰';});}
+ var nav=document.getElementById('primary-nav'), toggle=document.querySelector('.nav-toggle');
+ if(toggle&&nav){toggle.addEventListener('click',function(){var open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',open?'true':'false');});}
+ Array.prototype.forEach.call(document.querySelectorAll('.nav-caret'),function(btn){btn.addEventListener('click',function(e){e.preventDefault();var item=btn.closest('.nav-item');var drop=item?item.querySelector('.nav-drop'):null;if(!drop)return;var open=drop.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');});});
  const total=6, base='https://gatewaytonew.com/programs/GTN-China-Tour/manual/webp/', ext='webp'; let index=0;
  const img=document.getElementById('manualImg'), count=document.getElementById('manualCount'), dots=document.getElementById('manualDots');
  const prev=document.getElementById('manualPrev'), next=document.getElementById('manualNext'), stage=document.getElementById('manualStage');

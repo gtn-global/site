@@ -1,4 +1,4 @@
-﻿// 生成统一内容索引 data/index.json（再经 node tools/build-data.mjs 产出 index.js）
+// 生成统一内容索引 data/index.json（再经 node tools/build-data.mjs 产出 index.js）
 // 用法：node tools/build-index.mjs
 import fs from 'node:fs';
 import path from 'node:path';
@@ -149,7 +149,7 @@ const reports = [
   { id: 'report-ai', industry: 'AI产业', title: 'AI 产业出海研究报告', status: '研究进行中', version: '', url: '', action: '登记意向' }
 ].map(r => ({ ...r, countries: [], regions: [] }));
 
-// ---------- 3. advisor：以 advisors-index.html 卡片为准（全量，含未建独立页的） ----------
+// ---------- 3. advisor：以 advisors/index.html 卡片为准（全量，含未建独立页的） ----------
 const advisors = [];
 const seenAdvisor = new Set();
 const strip = s => String(s || '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
@@ -160,8 +160,8 @@ function pushAdvisor(o) {
   advisors.push(o);
 }
 
-// 3.1 从 advisors-index.html 读全部真实卡片（占位卡 Coming Soon 无 href，自动跳过）
-const advIndexFile = D('advisors-index.html');
+// 3.1 从 advisors/index.html 读全部真实卡片（占位卡 Coming Soon 无 href，自动跳过）
+const advIndexFile = D('advisors/index.html');
 let advCardTotal = 0, advCardPlaceholder = 0;
 if (exists(advIndexFile)) {
   const html = read(advIndexFile);
