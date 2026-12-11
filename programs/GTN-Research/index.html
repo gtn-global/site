@@ -287,7 +287,7 @@
     var acc=indAccept(i);
     var lead=(ADV.filter(function(a){return a.isLead && (a.industries||[]).some(function(x){return acc.has(x);});})||[])[0];
     var av = (lead && lead.photo) ? '<img src="'+esc(lead.photo)+'" alt="">' : '';
-    return '<a class="ie-item" href="../../events-index.html?industry='+esc(i.slug)+'">'+av+'<span>'+esc(i.display||i.name)+'</span></a>';
+    return '<a class="ie-item" href="../../events/?industry='+esc(i.slug)+'">'+av+'<span>'+esc(i.display||i.name)+'</span></a>';
   }).join('');
 })();
 
@@ -369,7 +369,7 @@
     var q=[]; if(cur.industry)q.push('industry='+encodeURIComponent(cur.industry)); if(cur.country)q.push('country='+encodeURIComponent(cur.country));
     var eHtml=evsAll.length?('<ul class="desk-list">'+evs.map(function(e){
       return '<li><span class="desk-t">'+esc(e.year||'')+'｜'+(e.countries&&e.countries[0]?esc(e.countries[0]):'')+'｜'+esc(e.title)+'</span></li>';
-    }).join('')+'</ul><a class="desk-more" href="../../events-index.html'+(q.length?'?'+q.join('&'):'')+'">查看这一格的全部 '+evsAll.length+' 场 &rarr;</a>'):undefined;
+    }).join('')+'</ul><a class="desk-more" href="../../events/'+(q.length?'?'+q.join('&'):'')+'">查看这一格的全部 '+evsAll.length+' 场 &rarr;</a>'):undefined;
     // 03 对口顾问（最多 4 位，链主优先，不加链主标签）
     var advs=(IDX.advisor||[]).filter(function(a){ return a.id!=='donglixin' && (!cur.indSlug||(a.industries||[]).some(function(x){return acc.has(x);})); }).slice().sort(function(a,b){return (b.isLead?1:0)-(a.isLead?1:0);}).slice(0,4);
     var aHtml=advs.length?('<div class="desk-adv">'+advs.map(function(a){

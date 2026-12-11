@@ -1,6 +1,6 @@
 // ============================================================
 // 海鑫汇 Global Expansion Desk — shared behavior
-// Used by: index.html / events-index.html / advisors/index.html
+// Used by: index.html / events/ / advisors/index.html
 // Defensive: every block checks the element exists before acting,
 // so this one file is safe to include on every page even if a
 // given page doesn't have all the same elements.
@@ -272,7 +272,7 @@ function syncEventBreakdown(){
   if(!wrap) return; // 仅首页有此区块
   const idx = (window.GTN && window.GTN.index) || {};
   const events = idx.event || [];
-  // 活动 type → 一级板块（与 events-index.html 分组一致）
+  // 活动 type → 一级板块（与 events/ 分组一致）
   const TYPE_TO_CAT = {
     tour: 'industry-research', salon: 'industry-research',
     interview: 'talk',
@@ -299,7 +299,7 @@ const FOOTER_LINKS = [
   { label: '专家顾问', en: 'Expert Advisors', href: 'advisors/index.html' },
   { label: '战略合作伙伴与生态', en: 'Strategic Partners and Ecosystem', href: 'strategic-partners/index.html' },
   { label: '全球生态', en: 'Global Ecosystem', href: 'https://gatewaytonew.com/#network' },
-  { label: '出海调研', en: 'Global Field Research', href: 'events-index.html' },
+  { label: '出海调研', en: 'Global Field Research', href: 'events/' },
   { label: '新闻报道', en: 'News and Insights', href: 'strategic-partners/news/index.html' }
 ];
 const FOOTER_SOCIAL = [
