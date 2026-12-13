@@ -233,8 +233,36 @@
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/research/references/saudi-energy-procurement/</loc>
+    <loc>https://gatewaytonew.com/cases/saudi-energy-procurement/</loc>
     <lastmod>2026-11-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/cases/ai-3d-data/case-ai-3d-data.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/cases/aerial-logistics/case-aerial-logistics.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/cases/visit-41-singapore/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/cases/visit-40-jakarta/</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

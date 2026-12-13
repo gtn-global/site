@@ -59,29 +59,27 @@ body.case-page{
 .aside-number{display:block;margin:0 0 16px;color:var(--gtn-gold-light);font-family:Georgia,serif;font-size:clamp(42px,5vw,62px);letter-spacing:-.04em;line-height:1}
 .case-hero-aside p{max-width:330px;margin:0;color:rgba(246,241,230,.7);font-size:14px;line-height:1.9}
 .case-section{padding:clamp(72px,8vw,108px) 0}
-.case-process{background:var(--gtn-paper)}
+.case-process{padding:clamp(48px,5vw,68px) 0;background:var(--gtn-paper)}
+.case-process .case-section-head{margin-bottom:20px;padding-bottom:16px}
+.case-process .case-section-head h2{font-size:clamp(26px,3vw,34px)}
+.case-process .case-section-intro{font-size:13px;line-height:1.75}
 .case-section-head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:38px;padding-bottom:25px;border-bottom:1px solid var(--gtn-line)}
 .case-section-kicker{margin-bottom:12px;color:#987545}
 .case-section-head h2{margin:0;color:var(--gtn-forest);font-size:clamp(30px,4vw,43px);line-height:1.2;letter-spacing:-.045em;font-weight:650}
 .case-section-intro{max-width:520px;margin:0;color:var(--gtn-muted);font-size:14px;line-height:1.9}
-.case-process-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.case-step{
-  min-height:230px;padding:25px 25px 22px;display:flex;flex-direction:column;position:relative;
-  background:rgba(255,254,250,.9);border:1px solid rgba(30,49,41,.12);border-radius:13px;
-  transition:border-color .22s,box-shadow .22s,transform .22s;
-}
-.case-step:hover{border-color:rgba(164,126,67,.52);box-shadow:0 14px 35px rgba(24,43,34,.07);transform:translateY(-3px)}
-.case-step-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px}
-.case-step-no{font-family:Georgia,serif;font-size:22px;line-height:1;color:#a27f4b}
-.case-step-mark{display:block;width:32px;height:1px;background:var(--gtn-gold)}
-.case-step h3{margin:0 0 9px;color:#253b30;font-size:19px;letter-spacing:-.025em;font-weight:700}
-.case-step>p{margin:0 0 22px;color:#707a72;font-size:13px;line-height:1.8}
-.case-deliverable{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:auto;padding-top:14px;border-top:1px solid rgba(30,49,41,.1)}
-.case-deliverable span{color:#8b9189;font-size:11px;letter-spacing:.04em}
-.case-deliverable strong{color:var(--gtn-forest);font-size:12px;font-weight:700}
-.case-boundary{display:grid;grid-template-columns:150px 1fr;gap:24px;align-items:start;margin-top:24px;padding:22px 25px;background:#eae5d9;border-left:3px solid var(--gtn-gold);border-radius:0 9px 9px 0}
-.case-boundary strong{color:var(--gtn-forest);font-size:13px}
-.case-boundary p{margin:0;color:#6c746d;font-size:12px;line-height:1.85}
+.case-process-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:1px;background:rgba(30,49,41,.13);border:1px solid rgba(30,49,41,.13);border-radius:10px;overflow:hidden}
+.case-step{min-height:0;padding:15px 14px 13px;display:flex;flex-direction:column;background:rgba(255,254,250,.96)}
+.case-step-top{display:flex;align-items:center;gap:6px;margin-bottom:9px}
+.case-step-no{font-family:Georgia,serif;font-size:14px;line-height:1;color:#a27f4b}
+.case-step-mark{flex:1;height:1px;background:var(--gtn-gold);opacity:.55}
+.case-step h3{margin:0 0 6px;color:#253b30;font-size:14px;line-height:1.4;letter-spacing:-.02em;font-weight:700}
+.case-step>p{margin:0 0 10px;color:#707a72;font-size:11px;line-height:1.6}
+.case-deliverable{margin-top:auto;padding-top:8px;border-top:1px solid rgba(30,49,41,.1)}
+.case-deliverable span{display:none}
+.case-deliverable strong{color:var(--gtn-forest);font-size:10px;font-weight:700}
+.case-boundary{display:flex;align-items:baseline;gap:12px;margin-top:14px;padding:12px 16px;background:#eae5d9;border-left:3px solid var(--gtn-gold);border-radius:0 7px 7px 0}
+.case-boundary strong{flex:0 0 auto;color:var(--gtn-forest);font-size:12px}
+.case-boundary p{margin:0;color:#6c746d;font-size:12px;line-height:1.7}
 .case-archive{background:#eae6dc}
 .case-archive-head{align-items:end}
 .case-filters{display:flex;flex-wrap:wrap;gap:7px}
@@ -131,7 +129,7 @@ body.case-page{
   .case-hero-aside{max-width:600px}
   .case-hero-meta{gap:10px 15px}
   .case-hero-meta span:not(:last-child):after{margin-left:15px}
-  .case-process-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .case-process-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
   .case-card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .case-section-head{align-items:start;flex-direction:column;gap:18px}
 }
@@ -147,9 +145,10 @@ body.case-page{
   .case-section{padding:64px 0}
   .case-section-head{margin-bottom:26px;padding-bottom:19px}
   .case-section-head h2{font-size:31px}
-  .case-process-grid,.case-card-grid{grid-template-columns:1fr}
-  .case-step{min-height:205px;padding:22px}
-  .case-boundary{grid-template-columns:1fr;gap:7px;padding:18px}
+  .case-process-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .case-card-grid{grid-template-columns:1fr}
+  .case-step{padding:14px 12px}
+  .case-boundary{flex-direction:column;gap:5px;padding:13px 15px}
   .case-archive-head{gap:20px}
   .case-filters{gap:6px}
   .case-filter{padding:8px 12px;font-size:11px}
@@ -191,6 +190,59 @@ body.case-page{
   .case-card-visual{min-height:160px}
   .case-card-body{padding:14px}
 }
+</style>
+<style id="gtn-where-go">
+.where-go{position:relative;isolation:isolate;overflow:hidden;padding:clamp(74px,9vw,116px) 0 clamp(80px,9vw,124px);color:#f4eee1;background:radial-gradient(ellipse at 82% 6%,rgba(196,161,106,.17),transparent 42%),radial-gradient(ellipse at 8% 94%,rgba(71,125,112,.26),transparent 42%),linear-gradient(150deg,#0c1f1e 0%,#173a30 58%,#0e2622 100%)}
+.where-go:before{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(rgba(255,255,255,.022) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.022) 1px,transparent 1px);background-size:66px 66px;-webkit-mask-image:linear-gradient(to bottom,transparent,black 18%,black 82%,transparent);mask-image:linear-gradient(to bottom,transparent,black 18%,black 82%,transparent)}
+.where-go .case-section-kicker{color:var(--gtn-gold-light)}
+.where-head{max-width:760px;margin:0 0 clamp(38px,5vw,58px)}
+.where-head h2{margin:0;color:#f6f0e4;font-size:clamp(34px,5vw,58px);line-height:1.14;letter-spacing:-.045em;font-weight:620}
+.where-head h2 em{font-style:normal;color:var(--gtn-gold-light)}
+.where-head>p{margin:20px 0 0;color:rgba(244,238,225,.74);font-size:15px;line-height:1.95}
+.where-grid{display:grid;grid-template-columns:1fr;gap:16px;align-items:stretch}
+.dest-card{display:flex;flex-direction:row;min-width:0;background:rgba(255,254,250,.97);border-radius:12px;overflow:hidden;box-shadow:0 18px 44px rgba(0,0,0,.2);color:var(--gtn-ink)}
+.dest-media{position:relative;flex:0 0 182px;width:182px;overflow:hidden;background:#173a30;align-self:stretch}
+.dest-media img{display:block;width:100%;height:100%;object-fit:cover;filter:saturate(.7) contrast(.95);transform:scale(1.08);transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.dest-card:hover .dest-media img{transform:scale(1.14)}
+.dest-media:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,24,20,.44) 0%,rgba(8,24,20,.14) 42%,rgba(8,24,20,.86) 100%)}
+.dest-index{position:absolute;top:20px;left:18px;z-index:2;color:#f6efdf;font-family:Georgia,serif;font-size:36px;line-height:1;letter-spacing:-.03em;text-shadow:0 2px 14px rgba(0,0,0,.35)}
+.dest-flags{position:absolute;top:24px;right:16px;z-index:2;font-size:18px;line-height:1;letter-spacing:1px;filter:drop-shadow(0 2px 6px rgba(0,0,0,.4))}
+.dest-city-overlay{position:absolute;left:18px;right:18px;bottom:20px;z-index:2;color:rgba(246,239,223,.94);font-size:9px;font-weight:700;line-height:1.5;letter-spacing:.12em;text-transform:uppercase;max-width:none}
+.dest-body{display:flex;flex-direction:column;flex:1;padding:24px 30px 26px}
+.dest-code{margin:0 0 5px;color:#9a7c4a;font-size:10px;font-weight:800;letter-spacing:.18em;text-transform:uppercase}
+.dest-name{margin:0;color:#153a30;font-family:Georgia,"Noto Serif SC",serif;font-size:30px;line-height:1.2;font-weight:600;letter-spacing:.02em}
+.dest-rule{width:46px;height:2px;background:var(--gtn-gold);margin:15px 0 2px}
+.dest-block{margin-top:16px}
+.dest-label{display:block;margin:0 0 8px;color:#9a7c4a;font-size:10px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+.dest-block p{margin:0;color:#43564c;font-size:13px;line-height:1.8}
+.dest-list{list-style:none;margin:0;padding:0}
+.dest-list li{position:relative;padding:7px 0 7px 15px;border-bottom:1px solid rgba(30,49,41,.08);color:#55645b;font-size:12.5px;line-height:1.7}
+.dest-list li:before{content:"";position:absolute;left:0;top:15px;width:5px;height:5px;border-radius:50%;background:var(--gtn-gold)}
+.dest-list li:last-child{border-bottom:0}
+.dest-list strong{color:#1e3a30;font-weight:700}
+.dest-groups{margin-top:2px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:20px}
+.dest-group{padding-top:10px;break-inside:avoid}
+.dest-group h4{margin:0 0 5px;color:#1e3a30;font-size:12px;font-weight:700;letter-spacing:.01em}
+.dest-group ul{list-style:none;margin:0;padding:0}
+.dest-group li{position:relative;padding:2px 0 2px 13px;color:#55645b;font-size:12px;line-height:1.65}
+.dest-group li:before{content:"";position:absolute;left:0;top:10px;width:4px;height:4px;border-radius:50%;background:var(--gtn-gold)}
+.dest-city-overlay{max-width:calc(100% - 110px);line-height:1.45}
+.where-head .where-leadline{margin:18px 0 0;color:#e8d6ad;font-size:15px;font-weight:600;letter-spacing:.01em}
+.where-head .where-leadline+p{margin-top:10px}
+.dest-cta .dcta-sign{margin-top:18px;color:rgba(16,35,26,.7);font-size:11px;font-weight:800;letter-spacing:.14em}
+.direction{margin-top:auto;padding-top:18px}
+.dest-direction{margin-top:auto;padding-top:18px}
+.dest-direction p{margin:0;color:#204536;font-size:13px;line-height:1.75;font-weight:600}
+.dest-status{display:inline-flex;align-self:flex-start;margin-top:18px;padding:7px 13px;border:1px solid rgba(154,124,74,.45);border-radius:999px;color:#8a6d3f;font-size:10px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.dest-status.is-experienced{background:#153a30;color:#e8d6ad;border-color:#153a30}
+.dest-cta{display:flex;flex-direction:column;justify-content:center;padding:clamp(34px,4vw,52px);border-radius:12px;background:linear-gradient(150deg,#cba971,#a2814a);color:#15291f;box-shadow:0 22px 60px rgba(0,0,0,.22)}
+.dest-cta .dcta-kicker{font-size:11px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:rgba(21,41,31,.72)}
+.dest-cta h3{margin:14px 0 0;color:#10231a;font-family:Georgia,"Noto Serif SC",serif;font-size:clamp(26px,3vw,38px);line-height:1.25;font-weight:600}
+.dest-cta p{margin:16px 0 0;font-size:13.5px;line-height:1.9;color:rgba(16,35,26,.84)}
+.dest-cta a{align-self:flex-start;margin-top:26px;display:inline-flex;align-items:center;gap:10px;padding:13px 20px;background:#10231a;color:#f3e6cb;border-radius:4px;font-size:12px;font-weight:700;text-decoration:none;letter-spacing:.04em;transition:transform .2s}
+.dest-cta a:hover{transform:translateY(-2px)}
+@media(max-width:850px){.dest-card{flex-direction:column}.dest-media{flex:0 0 auto;width:100%;height:160px;align-self:auto}.dest-media img{transform:scale(1.02)}.dest-body{padding:24px 22px 26px}.dest-groups{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.dest-groups{grid-template-columns:1fr}}
 </style>
 </head>
 <body class="case-page">
@@ -347,31 +399,55 @@ body.case-page{
       </div>
       <div class="case-card-grid">
           <article class="case-card" data-region="mena">
-            <div class="case-card-visual has-image" data-tone="saudi"><img class="case-card-img" src="../../research/references/saudi-energy-procurement/saudi-energy-procurement.webp" alt="Saudi Arabia" loading="lazy">
+            <div class="case-card-visual has-image" data-tone="saudi"><img class="case-card-img" src="../saudi-energy-procurement/saudi-energy-procurement.webp" alt="Saudi Arabia" loading="lazy">
               <div><span class="case-card-country">Saudi Arabia</span><span class="case-card-type">Energy Procurement Study</span></div>
             </div>
             <div class="case-card-body">
               <div class="case-card-meta"><span>Middle East</span><span>Market Research</span></div>
               <h3>Saudi Energy Procurement</h3>
               <p class="case-card-desc">A verifiable study of procurement conditions, buyer structures and supplier entry requirements in Saudi Arabia.</p>
-              <div class="case-card-detail"><p><strong>Practice type:</strong> Market research</p><p><strong>Location:</strong> Middle East · Saudi Arabia</p><p>Procurement structure, buyer conditions and supplier registration are based on publicly available information. <a href="../../research/references/saudi-energy-procurement/en/index.html">Read the study →</a></p></div>
+              <div class="case-card-detail"><p><strong>Practice type:</strong> Market research</p><p><strong>Location:</strong> Middle East · Saudi Arabia</p><p>Procurement structure, buyer conditions and supplier registration are based on publicly available information. <a href="../saudi-energy-procurement/en/index.html">Read the study →</a></p></div>
             </div>
           </article>
 
           <article class="case-card" data-region="singapore">
-            <div class="case-card-visual" data-tone="singapore">
-              <div><span class="case-card-country">Singapore</span><span class="case-card-type">Company Visit</span></div>
+            <div class="case-card-visual has-image"><img class="case-card-img" src="../ai-3d-data/ai-3d-data.svg" alt="3D spatial data concept" loading="lazy">
+              <div><span class="case-card-country">Singapore × China</span><span class="case-card-type">AI 3D Data</span></div>
             </div>
             <div class="case-card-body">
-              <div class="case-card-meta"><span>Singapore</span><span>Company Visit</span></div>
-              <h3>Company Visit · Singapore</h3>
-              <p class="case-card-desc">A practice record focused on a company visit in Singapore.</p>
-              <div class="case-card-detail"><p><strong>Practice type:</strong> Company visit</p><p><strong>Location:</strong> Singapore</p><p>Dates, participating organisations, GTN's role and subsequent developments should be added only after verification against the corresponding activity record.</p></div>
+              <div class="case-card-meta"><span>Singapore</span><span>Resource Matching</span></div>
+              <h3>AI 3D Data Resource Matching</h3>
+              <p class="case-card-desc">Connecting AI data procurement needs with 3D capture and reconstruction resources, from sample review to delivery options.</p>
+              <div class="case-card-detail"><p><strong>Practice type:</strong> Technology resource matching</p><p><strong>Location:</strong> Singapore × China</p><p>Procurement scale, data rights and commercial terms are not disclosed. <a href="../ai-3d-data/case-ai-3d-data.html">Read the case →</a></p></div>
+            </div>
+          </article>
+
+          <article class="case-card" data-region="asean">
+            <div class="case-card-visual has-image"><img class="case-card-img" src="../aerial-logistics/aerial-logistics.svg" alt="Aerial logistics drone concept" loading="lazy">
+              <div><span class="case-card-country">Singapore × China</span><span class="case-card-type">Aerial Logistics</span></div>
+            </div>
+            <div class="case-card-body">
+              <div class="case-card-meta"><span>Southeast Asia</span><span>Technology Resource Matching</span></div>
+              <h3>Drone Technology for Aerial Logistics</h3>
+              <p class="case-card-desc">Connecting aerial logistics needs with drone technology resources, from aircraft options to configuration and quotation review.</p>
+              <div class="case-card-detail"><p><strong>Practice type:</strong> Technology resource matching</p><p><strong>Location:</strong> Singapore × China</p><p>Client and supplier identities, technical parameters and commercial terms are not disclosed. <a href="../aerial-logistics/case-aerial-logistics.html">Read the case →</a></p></div>
+            </div>
+          </article>
+
+          <article class="case-card" data-region="singapore">
+            <div class="case-card-visual has-image"><img class="case-card-img" src="../../brand/gallery-2026/%E6%96%B0%E5%8A%A0%E5%9D%A12.webp" alt="Singapore business visit" loading="lazy">
+              <div><span class="case-card-country">Singapore</span><span class="case-card-type">Business Visit</span></div>
+            </div>
+            <div class="case-card-body">
+              <div class="case-card-meta"><span>Singapore</span><span>Business Visit</span></div>
+              <h3>Business Visit to Singapore · A Regional Hub Perspective</h3>
+              <p class="case-card-desc">From 22–24 November 2026, GTN led a delegation of Chinese innovation-driven entrepreneurs to Singapore for exchanges on business networks, enterprise internationalisation, global talent and local business practices.</p>
+              <div class="case-card-detail"><p><strong>Practice type:</strong> Business visit</p><p><strong>Location:</strong> Singapore</p><p>Participants were chairpersons and general managers of Chinese innovation-driven enterprises in smart equipment, enterprise software and fintech; GTN coordinated the itinerary and engagements. <a href="../visit-41-singapore/index.html">Read the case →</a></p></div>
             </div>
           </article>
 
           <article class="case-card" data-region="africa">
-            <div class="case-card-visual" data-tone="cameroon">
+            <div class="case-card-visual has-image"><img class="case-card-img" src="../../brand/expand/%E5%96%80%E9%BA%A6%E9%9A%8610_%E6%A8%AA%E7%89%8816x9.webp" alt="Cameroon business exchange" loading="lazy">
               <div><span class="case-card-country">Cameroon</span><span class="case-card-type">Business Exchange</span></div>
             </div>
             <div class="case-card-body">
@@ -383,19 +459,152 @@ body.case-page{
           </article>
 
           <article class="case-card" data-region="asean">
-            <div class="case-card-visual" data-tone="indonesia">
+            <div class="case-card-visual has-image"><img class="case-card-img" src="../../brand/gallery-2026/%E5%8D%B0%E5%B0%BC%E6%9E%81%E5%85%94.webp" alt="Indonesia business visit" loading="lazy">
               <div><span class="case-card-country">Indonesia</span><span class="case-card-type">Industry Study Visit</span></div>
             </div>
             <div class="case-card-body">
-              <div class="case-card-meta"><span>Indonesia</span><span>Industry Study Visit</span></div>
-              <h3>Overseas Industry Visit · Indonesia</h3>
-              <p class="case-card-desc">A practice record focused on an overseas industry study visit in Indonesia.</p>
-              <div class="case-card-detail"><p><strong>Practice type:</strong> Industry study visit</p><p><strong>Location:</strong> Indonesia</p><p>Dates, participating organisations, GTN's role and subsequent developments should be added only after verification against the corresponding activity record.</p></div>
+              <div class="case-card-meta"><span>Indonesia</span><span>Business Visit</span></div>
+              <h3>Business Visit to Jakarta · Into the Industrial Field</h3>
+              <p class="case-card-desc">From 18–22 November 2026, GTN led a delegation of Chinese innovation-driven entrepreneurs to Jakarta for chamber exchanges, industrial park visits, company meetings and international business events.</p>
+              <div class="case-card-detail"><p><strong>Practice type:</strong> Business visit</p><p><strong>Location:</strong> Indonesia · Jakarta</p><p>Participants were chairpersons and general managers of Chinese innovation-driven enterprises in smart equipment, enterprise software, IoT and environmental technology; GTN coordinated the itinerary and engagements. <a href="../visit-40-jakarta/index.html">Read the case →</a></p></div>
             </div>
           </article>
       </div>
       <div class="case-archive-note"><span><strong>Case record principle:</strong>We present information supported by activity or project records and do not infer partnership outcomes.</span><span>Case background, participating parties, GTN's role, process and actual progress may be added from verified project records.</span></div>
-      <div class="case-contact-band"><div><p>WORK WITH GTN</p><h2>Have a defined market or partnership objective?</h2></div><a class="case-contact-link" href="../../programs/project/index.html">Discuss a Project</a></div>
+    </div></section>
+
+    <section class="case-section where-go" id="where-we-go"><div class="case-shell">
+      <div class="where-head">
+        <p class="case-section-kicker">WHERE WE GO</p>
+        <h2>Global Business <em>Visit Destinations</em></h2>
+        <p class="where-leadline">From Southeast Asia to Central Asia, from European industrial centres to emerging markets.</p>
+        <p>GTN continues to expand its global business visit destinations, organising entrepreneurs to visit chambers of commerce, government bodies, benchmark enterprises, industrial parks and business networks across countries and regions—focusing on internationalisation, industrial investment, technological innovation, supply-chain lay-out and market expansion.</p>
+      </div>
+      <div class="where-grid">
+        <article class="dest-card">
+          <div class="dest-media"><img src="../../brand/GTN-Global-Trip/%E8%B6%8A%E5%8D%97%20Vietnam.webp" alt="Vietnam business visit" loading="lazy">
+            <span class="dest-index">01</span><span class="dest-flags" aria-hidden="true">🇻🇳</span><span class="dest-city-overlay">Hanoi · Ho Chi Minh City</span>
+          </div>
+          <div class="dest-body">
+            <p class="dest-code">01 / VIETNAM</p>
+            <h3 class="dest-name">Vietnam</h3><span class="dest-rule"></span>
+            <div class="dest-block"><span class="dest-label">Main cities</span><p>Hanoi, Ho Chi Minh City</p></div>
+            <div class="dest-block"><span class="dest-label">Key institutions &amp; industrial resources</span>
+              <div class="dest-groups">
+                <div class="dest-group"><h4>New energy vehicles &amp; automotive chain</h4><ul><li>VinFast (Vietnamese local NEV company)</li><li>Chery Vietnam showroom &amp; office base</li><li>Chery vehicle manufacturing project</li></ul></div>
+                <div class="dest-group"><h4>Industrial parks &amp; investment</h4><ul><li>Hung Phu Industrial Park, Hung Yen Province</li><li>BECAMEX Group</li></ul></div>
+                <div class="dest-group"><h4>Local industrial groups</h4><ul><li>Dragon Group</li></ul></div>
+                <div class="dest-group"><h4>Electronics &amp; automotive industry</h4><ul><li>BOE</li><li>Anton Auto Parts Market</li></ul></div>
+                <div class="dest-group"><h4>Chambers &amp; business networks</h4><ul><li>China Vietnam Ho Chi Minh City Branch</li></ul></div>
+              </div>
+            </div>
+            <div class="dest-direction"><span class="dest-label">Key industries</span><p>NEVs, vehicle manufacturing, auto parts, electronics, industrial parks, industrial real estate, infrastructure, investment and business establishment.</p></div>
+            <span class="dest-status">Planned route</span>
+          </div>
+        </article>
+
+        <article class="dest-card">
+          <div class="dest-media"><img src="../../brand/GTN-Global-Trip/%E5%8D%B0%E5%BA%A6%E5%B0%BC%E8%A5%BF%E4%BA%9A%20Indonesia.webp" alt="Indonesia business visit" loading="lazy">
+            <span class="dest-index">02</span><span class="dest-flags" aria-hidden="true">🇮🇩</span><span class="dest-city-overlay">Jakarta · Indonesia</span>
+          </div>
+          <div class="dest-body">
+            <p class="dest-code">02 / INDONESIA</p>
+            <h3 class="dest-name">Indonesia</h3><span class="dest-rule"></span>
+            <div class="dest-block"><span class="dest-label">Main cities</span><p>Jakarta and surrounding industrial areas</p></div>
+            <div class="dest-block"><span class="dest-label">Key institutions &amp; industrial resources</span>
+              <div class="dest-groups">
+                <div class="dest-group"><h4>Chambers &amp; enterprise networks</h4><ul><li>China Chamber of Commerce in Indonesia (Bank of China Jakarta Branch, Huayou Indonesia Regional Management Centre, StarSpark Technology, China Telecom Indonesia, Zhongtian Technology Indonesia, Indonesia Dahua)</li><li>Shanghai Chamber of Commerce in Indonesia</li><li>Guangdong Chamber of Commerce in Indonesia</li><li>Indonesia Guangdong Chamber of Commerce</li></ul></div>
+                <div class="dest-group"><h4>Industrial parks &amp; business establishment</h4><ul><li>Wanhuida Group (WIPC)</li></ul></div>
+                <div class="dest-group"><h4>AI &amp; digital technology</h4><ul><li>iFlytek Jakarta Pilot Base</li></ul></div>
+                <div class="dest-group"><h4>Enterprise digitalisation</h4><ul><li>Yonyou (Indonesia)</li></ul></div>
+                <div class="dest-group"><h4>Logistics &amp; supply chain</h4><ul><li>J&amp;T Express Indonesia</li></ul></div>
+                <div class="dest-group"><h4>International business networks</h4><ul><li>WTCA Asia-Pacific Conference</li><li>WTCA global member business matching network</li></ul></div>
+              </div>
+            </div>
+            <div class="dest-direction"><span class="dest-label">Key industries</span><p>Industrial investment, industrial parks, manufacturing, business establishment, AI, enterprise digitalisation, telecoms, logistics &amp; supply chain, cross-border trade.</p></div>
+            <span class="dest-status is-experienced">Prior visit experience</span>
+          </div>
+        </article>
+
+        <article class="dest-card">
+          <div class="dest-media"><img src="../../brand/GTN-Global-Trip/%E6%96%B0%E5%8A%A0%E5%9D%A1%20Singapore%20%20Tuas%20Port%20%E8%87%AA%E5%8A%A8%E5%8C%96%E6%B8%AF%E5%8F%A3%E5%85%A8%E6%99%AF.webp" alt="Singapore business visit" loading="lazy">
+            <span class="dest-index">03</span><span class="dest-flags" aria-hidden="true">🇸🇬</span><span class="dest-city-overlay">Singapore</span>
+          </div>
+          <div class="dest-body">
+            <p class="dest-code">03 / SINGAPORE</p>
+            <h3 class="dest-name">Singapore</h3><span class="dest-rule"></span>
+            <div class="dest-block"><span class="dest-label">Main areas</span><p>Singapore's core business districts and industry institutions</p></div>
+            <div class="dest-block"><span class="dest-label">Key institutions &amp; industrial resources</span>
+              <div class="dest-groups">
+                <div class="dest-group"><h4>Chambers &amp; enterprise networks</h4><ul><li>Singapore Chinese Chamber of Commerce &amp; Industry (Rajah &amp; Tann, Haidilao International, Xiangsheng Infrastructure, United Overseas Bank, GoGoX Singapore, Yuhui Capital, Oversea-Chinese Banking Corporation, Red Element Health International, SYMMATRIX, Tairui International, CLA Southeast Asia)</li></ul></div>
+                <div class="dest-group"><h4>Internationalisation &amp; investment promotion</h4><ul><li>Enterprise Singapore</li></ul></div>
+                <div class="dest-group"><h4>Global talent &amp; business connections</h4><ul><li>LinkedIn Singapore office</li></ul></div>
+                <div class="dest-group"><h4>Cross-border development &amp; professional services</h4><ul><li>Cross-border setup thematic briefing</li><li>Dr. Wu Wei thematic exchange</li></ul></div>
+                <div class="dest-group"><h4>Technology &amp; innovation companies</h4><ul><li>AIDX Tech</li><li>New Hope</li></ul></div>
+                <div class="dest-group"><h4>Business operations &amp; technology adoption</h4><ul><li>Bodynetic</li></ul></div>
+              </div>
+            </div>
+            <div class="dest-direction"><span class="dest-label">Key industries</span><p>Internationalisation, regional headquarters, cross-border investment, financial services, technology innovation, AI, global talent, professional services, logistics and Southeast Asia market expansion.</p></div>
+            <span class="dest-status is-experienced">Prior visit experience</span>
+          </div>
+        </article>
+
+        <article class="dest-card">
+          <div class="dest-media"><img src="../../brand/GTN-Global-Trip/%E4%B8%AD%E4%BA%9A%20Central%20Asia.webp" alt="Central Asia business visit" loading="lazy">
+            <span class="dest-index">04</span><span class="dest-flags" aria-hidden="true">🇺🇿 🇰🇿</span><span class="dest-city-overlay">Tashkent · Almaty</span>
+          </div>
+          <div class="dest-body">
+            <p class="dest-code">04 / CENTRAL ASIA</p>
+            <h3 class="dest-name">Central Asia</h3><span class="dest-rule"></span>
+            <div class="dest-block"><span class="dest-label">Main countries &amp; cities</span><p>Tashkent, Uzbekistan; Almaty, Kazakhstan</p></div>
+            <div class="dest-block"><span class="dest-label">Key institutions &amp; industrial resources</span>
+              <div class="dest-groups">
+                <div class="dest-group"><h4>Government &amp; investment promotion</h4><ul><li>Uzbekistan Chamber of Commerce &amp; investment promotion agencies</li><li>Kazakhstan Chamber of Commerce &amp; investment promotion agencies</li></ul></div>
+                <div class="dest-group"><h4>Industrial parks &amp; manufacturing</h4><ul><li>Pengsheng Industrial Park</li><li>Local Chinese-invested enterprises &amp; industrial park resources</li></ul></div>
+                <div class="dest-group"><h4>Cross-border logistics &amp; supply chain</h4><ul><li>YTO International</li><li>Local cross-border logistics companies</li></ul></div>
+                <div class="dest-group"><h4>Local enterprises &amp; Chinese business networks</h4><ul><li>Almaty W.S.</li><li>Local Chinese businesses &amp; commercial networks</li></ul></div>
+                <div class="dest-group"><h4>Industrial cooperation &amp; education</h4><ul><li>Local chambers of commerce</li><li>Universities &amp; colleges</li><li>Industrial cooperation institutions</li></ul></div>
+              </div>
+            </div>
+            <div class="dest-direction"><span class="dest-label">Key industries</span><p>New energy, new materials, industrial manufacturing, electronics, vehicle assembly, infrastructure, cross-border logistics, digital technology, fintech, energy and the Eurasian market.</p></div>
+            <span class="dest-status is-experienced">Two-country visit experience</span>
+          </div>
+        </article>
+
+        <article class="dest-card">
+          <div class="dest-media"><img src="../../brand/GTN-Global-Trip/%E5%BE%B7%E5%9B%BD%20Germany.webp" alt="Germany business visit" loading="lazy">
+            <span class="dest-index">05</span><span class="dest-flags" aria-hidden="true">🇩🇪</span><span class="dest-city-overlay">Frankfurt · Hannover · Berlin · Blomberg · Stuttgart · Wolfsburg · Munich</span>
+          </div>
+          <div class="dest-body">
+            <p class="dest-code">05 / GERMANY</p>
+            <h3 class="dest-name">Germany</h3><span class="dest-rule"></span>
+            <div class="dest-block"><span class="dest-label">Main cities</span><p>Frankfurt, Hannover, Berlin, Blomberg, Stuttgart, Wolfsburg, Munich and surrounding industrial regions</p></div>
+            <div class="dest-block"><span class="dest-label">Key companies &amp; industrial resources</span>
+              <div class="dest-groups">
+                <div class="dest-group"><h4>Industrial &amp; technology trade fairs</h4><ul><li>HANNOVER MESSE</li><li>IFA (Berlin Consumer Electronics Show)</li><li>IAA MOBILITY (Munich mobility show)</li></ul></div>
+                <div class="dest-group"><h4>Vehicle manufacturing &amp; mobility</h4><ul><li>Volkswagen</li><li>Mercedes-Benz</li><li>BMW</li><li>Mercedes-Benz Sindelfingen plant</li></ul></div>
+                <div class="dest-group"><h4>Industrial automation &amp; electrical technology</h4><ul><li>Phoenix Contact</li></ul></div>
+                <div class="dest-group"><h4>Cleaning equipment &amp; industrial technology</h4><ul><li>Kärcher</li></ul></div>
+                <div class="dest-group"><h4>Energy &amp; chemicals</h4><ul><li>Siemens Energy</li><li>BASF</li></ul></div>
+                <div class="dest-group"><h4>Industrial software &amp; smart manufacturing</h4><ul><li>MPDV</li></ul></div>
+                <div class="dest-group"><h4>Sino-German industrial cooperation</h4><ul><li>Sino-German Science &amp; Technology Park</li></ul></div>
+              </div>
+            </div>
+            <div class="dest-direction"><span class="dest-label">Key industries</span><p>Industry 4.0, smart manufacturing, vehicle production, mobility, industrial automation, industrial software, consumer electronics, energy transition, chemicals, industrial equipment and global operations.</p></div>
+            <span class="dest-status">Planned route</span>
+          </div>
+        </article>
+
+        <article class="dest-cta">
+          <span class="dcta-kicker">BEYOND BORDERS. INTO BUSINESS.</span>
+          <h3>Into global markets,<br>connected to industrial opportunity.</h3>
+          <p>From manufacturing and emerging markets in Southeast Asia, to industrial investment and the Eurasian market in Central Asia, to Germany's industrial system and global technology platforms, GTN organises international business visits across different themes.</p>
+          <p>Through visits to local institutions, industrial parks, benchmark companies, chambers and business networks, entrepreneurs step into real international business environments—understanding markets, observing industries, expanding resources and exploring cooperation.</p>
+          <p style="margin-top:18px;font-weight:700;color:#10231a">Interested in a country, region or industry? Talk with GTN about a business visit programme tailored to your company.</p>
+          <a href="../../programs/project/index.html">Talk with GTN <span aria-hidden="true">→</span></a>
+          <span class="dcta-sign">GTN · GATEWAY TO NEW</span>
+        </article>
+      </div>
     </div></section>
   </main>
 

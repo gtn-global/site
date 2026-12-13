@@ -32,8 +32,9 @@
 .product-figure img{width:100%;height:auto;border-radius:12px;box-shadow:0 10px 30px color-mix(in srgb, var(--dark) 14%, transparent);display:block;}
 .poster-embed{max-width:860px;margin:46px auto 6px;}
 .poster-embed iframe{width:100%;height:1100px;border:0;border-radius:12px;display:block;background:var(--dark);box-shadow:0 10px 30px color-mix(in srgb, var(--dark) 14%, transparent);}
-.profile-embed{max-width:1280px;margin:24px auto 6px;}
-.profile-embed iframe{width:100%;height:auto;aspect-ratio:16/9;border:0;border-radius:12px;display:block;box-shadow:0 10px 30px color-mix(in srgb, var(--dark) 14%, transparent);}
+.profile-embed{max-width:1280px;margin:24px auto 6px;overflow:hidden;border-radius:12px;box-shadow:0 10px 30px color-mix(in srgb, var(--dark) 14%, transparent);}
+.profile-embed img,.profile-embed iframe{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border:0;border-radius:12px;display:block;}
+.profile-embed img{transform:scale(1.04);}
 .evidence-block{margin-top:36px;}
 .product-banner-bottom{max-width:860px;margin:40px auto 8px;cursor:pointer;transition:transform .2s ease, box-shadow .2s ease;}
 .product-banner-bottom img{width:100%;height:auto;border-radius:12px;box-shadow:0 10px 30px color-mix(in srgb, var(--dark) 14%, transparent);display:block;}
@@ -137,7 +138,7 @@
   <div class="eyebrow">概览 / OVERVIEW</div>
   <h1 class="headline reveal">海鑫汇全球行</h1>
   <div class="profile-embed">
-    <iframe src="images/bruce-profile.html" title="Bruce Dong · 国际考察顾问"></iframe>
+    <img src="global-trip-gallery.webp" alt="海鑫汇全球行 · 海外考察图集" loading="lazy">
   </div>
 <section class="evidence-block">
   <h2 class="evidence-title">实证 · 海外考察</h2>
