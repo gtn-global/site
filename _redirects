@@ -139,6 +139,27 @@ https://www.gatewaytonew.com/*    https://gatewaytonew.com/:splat    301
 /questions/first-market/index.html   /diagnose/first-market/index.html   301
 /questions/overseas-risks/index.html   /diagnose/overseas-risks/index.html   301
 /questions/ready-to-go-global/index.html   /diagnose/ready-to-go-global/index.html   301
+# B 组历史 URL 301（2026-12-15）
+/experts/chen-jiale/    /advisors/chen-jiale/    301
+/experts/chen-junwen/    /advisors/chen-junwen/    301
+/experts/donglixin/en/    /operations/donglixin/en/    301
+/experts/donglixin/    /operations/donglixin/    301
+/experts/li-guo/    /advisors/li-guo/    301
+/experts/tian-guo/    /advisors/tian-guo/    301
+/experts/wang-gaoge/    /advisors/wang-gaoge/    301
+/experts/zhang-chenggang/    /advisors/zhang-chenggang/    301
+/experts/zhang-guanghui/    /advisors/zhang-guanghui/    301
+/experts/zhang-guo/    /advisors/zhang-guo/    301
+/experts/zhang-guosheng/    /members/zhang-guosheng/    301
+/experts/zhang-yali/    /advisors/zhang-yali/    301
+/experts/zhao-weidong/    /advisors/zhao-weidong/    301
+/operations/donglixin.html    /operations/donglixin/    301
+/operations/en/donglixin.html    /operations/donglixin/en/    301
+/operations/ops-beijing.html    /operations/ops-beijing/    301
+/operations/ops-hangzhou.html    /operations/ops-hangzhou/    301
+/operations/ops-ningbo.html    /operations/ops-ningbo/    301
+/operations/ops-shenzhen.html    /operations/ops-shenzhen/    301
+/operations/ops-suzhou.html    /operations/ops-suzhou/    301
 /matrix/*    /research/matrix/:splat    301
 /markets/*    /research/markets/:splat    301
 /advisors-index.html    /advisors/    301

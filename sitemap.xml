@@ -296,7 +296,7 @@
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/brucedong</loc>
+    <loc>https://gatewaytonew.com/courses/brucedong/</loc>
     <lastmod>2026-11-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -959,46 +959,6 @@
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/experts/chen-jiale/</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/experts/chen-junwen/</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/experts/donglixin/en/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/experts/donglixin/en/"/>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/experts/donglixin/"/>
-    <lastmod>2026-11-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/experts/donglixin/</loc>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/experts/donglixin/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/experts/donglixin/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/experts/donglixin/"/>
-    <lastmod>2026-11-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/experts/li-guo/</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
     <loc>https://gatewaytonew.com/experts/tang-zhaobo/</loc>
     <lastmod>2026-10-26</lastmod>
     <changefreq>monthly</changefreq>
@@ -1006,63 +966,7 @@
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/experts/tian-guo/</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/experts/wang-gaoge/</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/experts/zhang-chenggang/</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/experts/zhang-guanghui/</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/experts/zhang-guo/</loc>
-    <lastmod>2026-11-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/experts/zhang-guosheng/</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
     <loc>https://gatewaytonew.com/experts/zhang-le/</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/experts/zhang-yali/</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/experts/zhao-weidong/</loc>
     <lastmod>2026-10-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -1276,133 +1180,124 @@
     <priority>0.7</priority>
   </url>
 
-
   <url>
-    <loc>https://gatewaytonew.com/chenjunwen.html</loc>
-    <lastmod>2026-11-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/courses/ai-organization.html</loc>
+    <loc>https://gatewaytonew.com/courses/chenjunwen/ai-organization.html</loc>
     <lastmod>2026-11-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/courses/annual-business-planning.html</loc>
+    <loc>https://gatewaytonew.com/courses/chenjunwen/annual-business-planning.html</loc>
     <lastmod>2026-11-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/courses/business-top-design.html</loc>
+    <loc>https://gatewaytonew.com/courses/chenjunwen/business-top-design.html</loc>
     <lastmod>2026-11-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/courses/consultative-selling.html</loc>
+    <loc>https://gatewaytonew.com/courses/chenjunwen/consultative-selling.html</loc>
     <lastmod>2026-11-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/courses/customer-lifecycle.html</loc>
+    <loc>https://gatewaytonew.com/courses/chenjunwen/customer-lifecycle.html</loc>
     <lastmod>2026-11-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/courses/key-account-management.html</loc>
+    <loc>https://gatewaytonew.com/courses/chenjunwen/key-account-management.html</loc>
     <lastmod>2026-11-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/courses/key-account.html</loc>
+    <loc>https://gatewaytonew.com/courses/chenjunwen/key-account.html</loc>
     <lastmod>2026-11-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/courses/marketing-management.html</loc>
+    <loc>https://gatewaytonew.com/courses/chenjunwen/marketing-management.html</loc>
     <lastmod>2026-11-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/courses/negotiation.html</loc>
+    <loc>https://gatewaytonew.com/courses/chenjunwen/negotiation.html</loc>
     <lastmod>2026-11-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/courses/organization-team.html</loc>
+    <loc>https://gatewaytonew.com/courses/chenjunwen/organization-team.html</loc>
     <lastmod>2026-11-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/courses/overseas-channel.html</loc>
+    <loc>https://gatewaytonew.com/courses/chenjunwen/overseas-channel.html</loc>
     <lastmod>2026-11-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/courses/overseas-market-layout.html</loc>
+    <loc>https://gatewaytonew.com/courses/chenjunwen/overseas-market-layout.html</loc>
     <lastmod>2026-11-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/courses/process-review.html</loc>
+    <loc>https://gatewaytonew.com/courses/chenjunwen/process-review.html</loc>
     <lastmod>2026-11-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/courses/product-selection.html</loc>
+    <loc>https://gatewaytonew.com/courses/chenjunwen/product-selection.html</loc>
     <lastmod>2026-11-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/courses/strategy-decoding.html</loc>
+    <loc>https://gatewaytonew.com/courses/chenjunwen/strategy-decoding.html</loc>
     <lastmod>2026-11-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/courses/trade-show-field-marketing.html</loc>
+    <loc>https://gatewaytonew.com/courses/chenjunwen/trade-show-field-marketing.html</loc>
     <lastmod>2026-11-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/courses/value-marketing-system.html</loc>
+    <loc>https://gatewaytonew.com/courses/chenjunwen/value-marketing-system.html</loc>
     <lastmod>2026-11-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-
 
   <url>
     <loc>https://gatewaytonew.com/advisors/</loc>
@@ -1671,35 +1566,7 @@
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/operations/donglixin.html</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/operations/en/donglixin.html</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/operations/ops-beijing.html</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
     <loc>https://gatewaytonew.com/operations/en/ops-beijing.html</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/operations/ops-hangzhou.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -1726,10 +1593,6 @@
     <priority>0.7</priority>
   </url>
 
-  
-
-  
-
   <url>
     <loc>https://gatewaytonew.com/advisors/sun-yuaner/</loc>
     <lastmod>2026-11-27</lastmod>
@@ -1739,13 +1602,6 @@
 
   <url>
     <loc>https://gatewaytonew.com/advisors/en/ops-mena.html</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/operations/ops-ningbo.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -1773,25 +1629,7 @@
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/operations/ops-shenzhen.html</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
     <loc>https://gatewaytonew.com/operations/en/ops-shenzhen.html</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  
-
-  
-
-  <url>
-    <loc>https://gatewaytonew.com/operations/ops-suzhou.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -1887,6 +1725,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+
   <url>
     <loc>https://gatewaytonew.com/strategic-partners/hejun.html</loc>
     <lastmod>2026-11-27</lastmod>
@@ -1925,6 +1764,96 @@
   <url>
     <loc>https://gatewaytonew.com/strategic-partners/en/uibe.html</loc>
     <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/advisors/chen-junwen/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/operations/donglixin/en/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/operations/donglixin/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/advisors/li-guo/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/advisors/tian-guo/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/advisors/wang-gaoge/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/advisors/zhang-chenggang/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/advisors/zhang-guo/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/advisors/zhang-yali/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/advisors/zhao-weidong/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/operations/ops-beijing/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/operations/ops-hangzhou/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/operations/ops-ningbo/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/operations/ops-shenzhen/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/operations/ops-suzhou/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
