@@ -291,15 +291,15 @@ syncEventBreakdown();
 
 // ---- 统一 footer：内容只在这里定义一次，所有页面（含三级页）共用 ----
 const FOOTER_LINKS = [
-  { label: '产业出海研究报告', en: 'Industry Research Reports', href: 'research/reports/index.html' },
-  { label: '出海日程', en: 'Global Events', href: 'calendar.html' },
+  { label: '产业出海研究报告', en: 'Industry Research Reports', href: 'research/reports/index.html', hrefEn: 'research/reports/en/index.html' },
+  { label: '出海日程', en: 'Global Events', href: 'calendar.html', hrefEn: 'calendar-en.html' },
 
-  { label: '全球 CEO 中国行', en: 'Global CEO China Tour', href: 'programs/GTN-China-Tour/index.html' },
+  { label: '全球 CEO 中国行', en: 'Global CEO China Tour', href: 'programs/GTN-China-Tour/index.html', hrefEn: 'programs/GTN-China-Tour/en/index.html' },
   { label: '常见问题', en: 'FAQ', href: 'about/faq/index.html' },
-  { label: '专家顾问', en: 'Expert Advisors', href: 'advisors/index.html' },
-  { label: '战略合作伙伴与生态', en: 'Strategic Partners and Ecosystem', href: 'strategic-partners/index.html' },
+  { label: '专家顾问', en: 'Expert Advisors', href: 'advisors/index.html', hrefEn: 'advisors/en/index.html' },
+  { label: '战略合作伙伴与生态', en: 'Strategic Partners and Ecosystem', href: 'strategic-partners/index.html', hrefEn: 'strategic-partners/en/index.html' },
   { label: '全球生态', en: 'Global Ecosystem', href: 'https://gatewaytonew.com/#network' },
-  { label: '出海调研', en: 'Global Field Research', href: 'events/' },
+  { label: '出海调研', en: 'Global Field Research', href: 'events/', hrefEn: 'events/en/index.html' },
   { label: '新闻报道', en: 'News and Insights', href: 'strategic-partners/news/index.html' }
 ];
 const FOOTER_SOCIAL = [
@@ -333,10 +333,11 @@ function renderFooter(){
       '<em>' + (en ? 'Scan with WeChat' : '微信扫一扫关注') + '</em></span></span>';
   });
 
+  const linkHref = l => prefix + ((en && l.hrefEn) ? l.hrefEn : l.href);
   const colA = FOOTER_LINKS.slice(0, 5).map(l =>
-    '<a href="' + prefix + l.href + '">' + (en ? l.en : l.label) + '</a>').join('');
+    '<a href="' + linkHref(l) + '">' + (en ? l.en : l.label) + '</a>').join('');
   const colB = FOOTER_LINKS.slice(5).map(l =>
-    '<a href="' + prefix + l.href + '">' + (en ? l.en : l.label) + '</a>').join('');
+    '<a href="' + linkHref(l) + '">' + (en ? l.en : l.label) + '</a>').join('');
   const extra = (social.friendlyLinks || []).filter(x => x && x.label && x.url)
     .map(x => '<a href="' + x.url + '" target="_blank" rel="noopener">' + x.label + '</a>').join(' · ');
 
@@ -358,7 +359,7 @@ function renderFooter(){
     '<div class="ft-rule"></div>' +
     '<div class="ft-main">' +
       '<div class="ft-brand">' +
-        '<a href="' + prefix + 'index.html"><img src="' + prefix + 'assets/img/logo-primary.svg" alt="' + (en ? 'Gateway To New (GTN)' : '海鑫汇 Gateway To New') + '"></a>' +
+        '<a href="' + prefix + (en ? 'en/index.html' : 'index.html') + '"><img src="' + prefix + 'assets/img/logo-primary.svg" alt="' + (en ? 'Gateway To New (GTN)' : '海鑫汇 Gateway To New') + '"></a>' +
         '<div class="ft-copy">© 2026 Gateway To New (GTN)<br>All rights reserved.</div>' +
       '</div>' +
       '<nav class="ft-nav"><div class="ft-nav-col">' + colA + '</div><div class="ft-nav-col">' + colB + '<a href="' + prefix + 'privacy.html">' + (en ? 'Privacy Policy' : '隐私政策') + '</a></div></nav>' +

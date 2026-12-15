@@ -60,6 +60,8 @@
   .nav-item .nav-drop.open{display:block}
   .nav-cta{align-self:flex-start;margin-top:12px;padding:12px 18px!important}
 }
+/* 本页弹窗需高于英文顶栏（.gtn-en-page .topbar z-index:100） */
+#intentModal{position:fixed;z-index:110}
 </style>
 <nav class="nav-links" id="primary-nav">
 <div class="nav-item"><span class="nav-row"><a class="nav-top" href="en/index.html#about">About GTN</a><button aria-expanded="false" aria-label="Expand「About GTN」子菜单" class="nav-caret" type="button">▾</button></span>
@@ -106,7 +108,26 @@
 </div>
 </header>
 <main>
-<section class="en-hero"><div class="en-wrap"><p class="en-kicker">05 / Calendar</p><h1>The next <em>90 days.</em></h1><p class="en-lead">Only confirmed entries appear here. Each item shows the date, location, status and how to register or express interest.</p><div class="en-hero-meta"><span>Confirmed only</span><i></i><span>Updated regularly</span><i></i><span>Field visits & programmes</span></div></div></section><section class="en-section en-paper"><div class="en-wrap"><span class="en-index">01 / Schedule</span><div id="calWrap" class="en-cal-grid"></div><p class="en-lead-copy" style="margin-top:20px">Showing confirmed entries from the calendar data. Expired entries are hidden automatically.</p></div></section><section class="en-cta en-paper"><div class="en-wrap"><h2>No dates that fit?</h2><p>Register your interest and we will notify you when a relevant programme is confirmed.</p><a class="en-btn en-btn--primary" href="programs/project/en/index.html">Register interest →</a><a class="en-btn en-btn--outline" href="en/index.html" style="color:var(--en-ink);border-color:var(--en-line)">Back to Home</a></div></section>
+<section class="en-hero"><div class="en-wrap"><p class="en-kicker">05 / Calendar</p><h1>The next <em>90 days.</em></h1><p class="en-lead">Open, in-preparation and planned activities and programmes are listed here, each with its current status and how to register or express interest.</p><div class="en-hero-meta"><span>Clear status</span><i></i><span>Updated regularly</span><i></i><span>Field visits & programmes</span></div></div></section><section class="en-section en-paper"><div class="en-wrap"><span class="en-index">01 / Schedule</span><div id="calWrap" class="en-cal-grid"></div><p class="en-lead-copy" style="margin-top:20px">Open, in-preparation and planned entries are shown; the current status of each is stated on its card.</p></div></section>
+<div class="intent-modal" id="intentModal" hidden>
+  <div class="intent-backdrop" data-close="1"></div>
+  <div class="intent-box" role="dialog" aria-modal="true" aria-label="Register interest">
+    <button class="intent-x" type="button" data-close="1" aria-label="Close">✕</button>
+    <h3 class="intent-title" id="intentTitle">Register interest</h3>
+    <p class="intent-sub" id="intentSub"></p>
+    <form class="intent-form" id="intentForm">
+      <input type="hidden" name="product" id="intentProduct">
+      <input type="hidden" name="source" id="intentSource">
+      <div class="field"><label for="intentName">Name (optional)</label><input type="text" name="name" id="intentName" placeholder="Your name"></div>
+      <div class="field"><label for="intentCompany">Company (optional)</label><input type="text" name="company" id="intentCompany" placeholder="Company name"></div>
+      <div class="field full"><label for="intentContact">Contact (required)</label><input type="text" name="contact" id="intentContact" placeholder="Mobile or WeChat ID" required></div>
+      <div class="field full"><label class="consent"><input type="checkbox" id="intentConsent" required> I have read and agree to the <a href="privacy.html" target="_blank" rel="noopener">privacy notice</a></label></div>
+      <div class="form-submit"><button type="submit" class="btn-submit btn-seal">Submit enquiry</button></div>
+      <p class="form-error" id="intentError" hidden></p>
+    </form>
+  </div>
+</div>
+<section class="en-cta en-paper"><div class="en-wrap"><h2>No dates that fit?</h2><p>Register your interest and we will notify you when a relevant programme is confirmed.</p><a class="en-btn en-btn--primary" href="programs/project/en/index.html">Register interest →</a><a class="en-btn en-btn--outline" href="en/index.html" style="color:var(--en-ink);border-color:var(--en-line)">Back to Home</a></div></section>
 </main>
 <script src="data/calendar.js"></script>
 <footer class="footer" data-depth="0"></footer>
@@ -117,6 +138,90 @@
   var nav=document.getElementById('primary-nav'),toggle=document.querySelector('.nav-toggle');
   if(toggle&&nav){toggle.addEventListener('click',function(){var open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',open?'true':'false');});}
   document.querySelectorAll('.nav-caret').forEach(function(btn){btn.addEventListener('click',function(e){e.preventDefault();var item=btn.closest('.nav-item');var drop=item?item.querySelector('.nav-drop'):null;if(drop)drop.classList.toggle('open');});});
+
+  function esc(s){ return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
+  function monthOnly(t){ if(!t) return ''; var m=String(t).match(/(\d{4})\s*年\s*(\d{1,2})\s*月/); return m ? (m[1]+' / '+('0'+parseInt(m[2],10)).slice(-2)) : t; }
+
+  var modal=document.getElementById('intentModal'), form=document.getElementById('intentForm');
+  var titleEl=document.getElementById('intentTitle'), subEl=document.getElementById('intentSub');
+  var productEl=document.getElementById('intentProduct'), sourceEl=document.getElementById('intentSource');
+  var errEl=document.getElementById('intentError');
+  function openIntent(product, source, label){
+    if(!modal||!form) return;
+    productEl.value=product||''; sourceEl.value=source||'calendar-interest';
+    titleEl.textContent=label||'Register interest'; subEl.textContent=product?('Interest: '+product):'';
+    if(errEl){ errEl.hidden=true; errEl.textContent=''; }
+    var btn=form.querySelector('button[type=submit]'); if(btn){ btn.disabled=false; btn.textContent='Submit enquiry'; }
+    modal.hidden=false;
+  }
+  window.openIntent=openIntent;
+  if(modal){
+    modal.addEventListener('click',function(e){ if(e.target.getAttribute('data-close')) modal.hidden=true; });
+    document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&!modal.hidden) modal.hidden=true; });
+  }
+  if(form){
+    form.addEventListener('submit',function(ev){
+      ev.preventDefault();
+      var f=this; if(f.dataset.busy) return; f.dataset.busy='1';
+      var btn=f.querySelector('button[type=submit]'); if(btn){ btn.disabled=true; btn.textContent='Submitting…'; }
+      if(errEl){ errEl.hidden=true; errEl.textContent=''; }
+      var consent=document.getElementById('intentConsent');
+      if(consent&&!consent.checked){ if(errEl){errEl.textContent='Please accept the privacy notice.';errEl.hidden=false;} if(btn){btn.disabled=false;btn.textContent='Submit enquiry';} f.dataset.busy=''; return; }
+      var brief = (window.GTN_SRC_BRIEF?window.GTN_SRC_BRIEF('Product interest: '+(productEl.value||'')):('Product interest: '+(productEl.value||'')));
+      var d={ name:f.name.value, company:f.company.value, contact:f.contact.value, brief:brief, source:sourceEl.value };
+      fetch('/feishu-proxy',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)})
+        .then(function(r){ if(!r.ok) throw new Error('server:'+r.status); return r.json(); })
+        .then(function(j){ if(!j.ok) throw new Error(j.error||'feishu error'); if(btn) btn.textContent='Submitted — we will be in touch'; f.dataset.busy=''; })
+        .catch(function(e){ console.error(e); if(errEl){ errEl.textContent='Submission failed. Please try again later.'; errEl.hidden=false; } if(btn){ btn.disabled=false; btn.textContent='Submit enquiry'; } f.dataset.busy=''; });
+    });
+  }
+
+  var LABELS = {
+    'r-energy':  { name:'New Energy Power & Electrical Global Expansion Research Report', date:'September 2026 (published)', location:'Online / request access', cta:'Request access', url:'research/reports/cleantech/en/index.html' },
+    'r-ai':      { name:'AI Industry Global Expansion Research Report', date:'Expected January 2027', location:'Online / request access', cta:'Register interest' },
+    'r-ev':      { name:'New Energy Vehicle & Smart Mobility Global Expansion Research Report (expected)', date:'November 2026', location:'Online / request access', cta:'Register interest' },
+    't-jakarta': { name:'GTN Global Trip · Jakarta + Singapore', date:'November 2026', location:'', cta:'Register interest' },
+    'e-mba20':   { name:'Hejun Business School Global Expansion Programme · Cohort 20', date:'From January 2027', location:'', cta:'Register interest' },
+    'w-6800':    { name:'6,800 Training Camp (Chen Junwen)', date:'', location:'Online', cta:'Register interest' },
+    'c-ceo':     { name:'CEO Tour inbound industry visits (host company applications open)', date:'', location:'China · multiple cities', cta:'Apply to host' }
+  };
+  var STATUS = { open:'Open', full:'Full — waitlist', planning:'In preparation · register interest', few:'Limited places', ended:'Ended' };
+  function statusLabel(it){
+    if(it.id==='r-energy') return 'Published';
+    if(it.status==='few'){ return 'Only '+(it.quota_left!=null?it.quota_left:'')+' places left'; }
+    return STATUS[it.status]||it.status||'';
+  }
+  function ctaSourceFor(type){ return type==='apply' ? 'ceo-tour-company' : 'calendar-interest'; }
+  function ctaOf(it,L){
+    var type = it.cta_type, label = L.cta || it.cta_label || 'Register interest';
+    if(type==='pay' && !it.cta_url) type='register_interest';
+    if(type==='pay'){ return '<a class="btn-submit btn-seal en-cal-cta" href="'+esc(L.url||it.cta_url)+'">'+esc(label)+'</a>'; }
+    return '<button type="button" class="btn-submit btn-seal en-cal-cta" data-product="'+esc(L.name||it.product)+'" data-source="'+esc(ctaSourceFor(type))+'">'+esc(label)+'</button>';
+  }
+  function card(it){
+    var L = LABELS[it.id] || {};
+    var d = L.date || it.date_text || '';
+    var loc = L.location || it.location || '';
+    var meta = []; if(d) meta.push(monthOnly(d)); if(loc) meta.push(loc);
+    return '<article class="en-cal-card cal-'+esc(it.status)+'">'
+      + '<div class="d">'+esc(monthOnly(d)||'')+'</div>'
+      + '<span class="s">'+esc(statusLabel(it))+'</span>'
+      + '<h4>'+esc(L.name||it.product)+'</h4>'
+      + (meta.length?('<div class="m">'+meta.map(esc).join(' · ')+'</div>'):'')
+      + (it.price_text?('<div class="m">'+esc(it.price_text)+'</div>'):'')
+      + '<div class="cta">'+ctaOf(it,L)+'</div></article>';
+  }
+  var wrap=document.getElementById('calWrap');
+  if(wrap){
+    var items=((window.GTN&&window.GTN.calendar)||[]).filter(function(it){ return it.visible!==false; });
+    items.sort(function(a,b){ return String(a.date_start||'').localeCompare(String(b.date_start||'')); });
+    wrap.innerHTML = items.length
+      ? items.map(card).join('')
+      : '<p class="en-lead-copy">No confirmed dates at the moment — register your interest and we will notify you.</p>';
+    wrap.querySelectorAll('.en-cal-cta[data-product]').forEach(function(b){
+      b.addEventListener('click',function(){ openIntent(b.getAttribute('data-product'), b.getAttribute('data-source')||'calendar-interest', b.textContent.trim()); });
+    });
+  }
 })();
 </script>
 </body>

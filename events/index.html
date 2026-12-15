@@ -196,7 +196,7 @@
   <div class="category-block reveal" id="industry-research">
     <div class="category-head">
       <h3>出海企业游学与产业调研<span class="en">OUTBOUND CORPORATE STUDY TOURS &amp; INDUSTRY RESEARCH</span></h3>
-      <span class="count">15 场 / 15 EVENTS</span>
+      <span class="count">16 场 / 16 EVENTS</span>
     </div>
   <!-- support:start --><div class="support-product">支撑项目：<a href="../programs/GTN-Research/index.html">海鑫汇调研 →</a></div><!-- support:end -->
   <table class="index-table">
@@ -218,6 +218,7 @@
         <tr data-fill="SALON-14" data-industry="消费品牌与生活方式"><td class="key">SALON-14</td><td title="出海沙龙--杭州·企业出海：跨境电商与数字贸易的全球化打法">杭州·企业出海：跨境电商与数字贸易的全球化打法</td><td class="mono">2025-03</td><td><a href="salon-14-hangzhou/index.html" class="ext-link">查看原文 View source &color-mix(in srgb, var(--ink-soft) 60%, transparent);</a></td></tr>
         <tr data-fill="SALON-15" data-industry="消费品牌与生活方式"><td class="key">SALON-15</td><td title="出海沙龙--赣州·企业出海：家具家居产业如何打开海外渠道">赣州·企业出海：家具家居产业如何打开海外渠道</td><td class="mono">2025-03</td><td><a href="salon-15-ganzhou/index.html" class="ext-link">查看原文 View source &color-mix(in srgb, var(--ink-soft) 60%, transparent);</a></td></tr>
         <tr data-fill="SALON-16" data-industry="消费品牌与生活方式"><td class="key">SALON-16</td><td title="出海沙龙--福州·跨境电商出海联动：企业如何借力平台打通海外市场">福州·跨境电商出海联动：企业如何借力平台打通海外市场</td><td class="mono">2025-03</td><td><a href="salon-16-fuzhou/index.html" class="ext-link">查看原文 View source &color-mix(in srgb, var(--ink-soft) 60%, transparent);</a></td></tr>
+        <tr data-fill="SALON-17" data-industry="人工智能与数字科技"><td class="key">SALON-17</td><td title="海鑫汇·与君出海 第49期｜AI 赋能跨境出海，走进环球慧思">海鑫汇·与君出海 第49期｜AI 赋能跨境出海，走进环球慧思</td><td class="mono">2026-06</td><td><a href="salon-17-huixing-ai-outbound/index.html" class="ext-link">查看原文 View source &color-mix(in srgb, var(--ink-soft) 60%, transparent);</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -468,7 +469,7 @@
   var params = new URLSearchParams(location.search);
   var pInd = params.get('industry') || 'all';
   var pCty = params.get('country') || 'all';
-  fetch('data/filters.json').then(function(r){return r.json();}).then(function(c){
+  fetch('../data/filters.json').then(function(r){return r.json();}).then(function(c){
     cfg = c;
     if(pInd!=='all'){ var o=(c.industries||[]).filter(function(x){return x.slug===pInd;})[0]; if(o) industry=o.name; }
     if(pCty!=='all'){ var o2=(c.countries||[]).filter(function(x){return x.slug===pCty;})[0]; if(o2) country=o2.name; }

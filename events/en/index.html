@@ -471,7 +471,7 @@
   var params = new URLSearchParams(location.search);
   var pInd = params.get('industry') || 'all';
   var pCty = params.get('country') || 'all';
-  fetch('data/filters.json').then(function(r){return r.json();}).then(function(c){
+  fetch('../../data/filters.json').then(function(r){return r.json();}).then(function(c){
     cfg = c;
     if(pInd!=='all'){ var o=(c.industries||[]).filter(function(x){return x.slug===pInd;})[0]; if(o) industry=o.name; }
     if(pCty!=='all'){ var o2=(c.countries||[]).filter(function(x){return x.slug===pCty;})[0]; if(o2) country=o2.name; }

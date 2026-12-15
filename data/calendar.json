@@ -15,8 +15,8 @@
   {
     "id": "r-ai",
     "product": "AI 产业出海研究报告",
-    "date_start": "2026-10-01",
-    "date_text": "预计 2026 年 10 月",
+    "date_start": "2027-01-01",
+    "date_text": "预计 2027 年 1 月",
     "location": "线上 / 留资获取",
     "status": "planning",
     "cta_type": "register_interest",
@@ -36,7 +36,7 @@
     "cta_label": "登记意向",
     "cta_url": "",
     "price_text": "",
-    "visible": true
+    "visible": false
   },
   {
     "id": "t-jakarta",
@@ -48,7 +48,7 @@
     "cta_type": "register_interest",
     "cta_label": "登记意向",
     "price_text": "",
-    "visible": true
+    "visible": false
   },
   {
     "id": "e-mba20",
