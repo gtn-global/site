@@ -5,11 +5,9 @@ window.GTN=window.GTN||{};window.GTN.advisors={
     {id:"sun-yuaner",name:"孙圆儿",nameEn:"Sun Yuaner",role:"Advisor",roleCn:"顾问",photo:"advisors/sun-yuaner/sun-yuaner.webp",pills:[7,10],detail:"/advisors/sun-yuaner/"},
     {id:"zhang-guo",name:"张果",nameEn:"Zhang Guo",role:"Advisor",roleCn:"顾问",photo:"advisors/zhang-guo/zhangguo.webp",pills:[7,8],detail:"/advisors/zhang-guo/"},
     {id:"wang-gaoge",name:"王高歌",nameEn:"Wang Gaoge",role:"Advisor",roleCn:"顾问",photo:"advisors/wang-gaoge/adv-02.webp",pills:[0,1],detail:"/advisors/wang-gaoge/"},
-    {id:"chen-junwen",name:"陈俊文",nameEn:"Chen Junwen",role:"Advisor",roleCn:"顾问",photo:"advisors/chen-junwen/chen-junwen.webp",pills:[14,15],detail:"/advisors/chen-junwen/"},
+    {id:"donglixin",name:"董立鑫",nameEn:"Bruce Dong (Dong Lixin)",role:"Founder & CEO",roleCn:"创始人兼CEO",photo:"operations/donglixin/donglixin.webp",pills:[14,15],detail:"/operations/donglixin/"},
     {id:"zhao-weidong",name:"赵伟栋",nameEn:"Zhao Weidong",role:"Investor",roleCn:"投资人",photo:"advisors/zhao-weidong/adv-03.webp",pills:[18,19],detail:"/advisors/zhao-weidong/"},
     {id:"tian-guo",name:"田果",nameEn:"Tian Guo",role:"Investor",roleCn:"投资人",photo:"advisors/tian-guo/adv-07.webp",pills:[17,20],detail:"/advisors/tian-guo/"},
-    {id:"chi-wenjie",name:"迟文劼",nameEn:"Helen Chi",role:"Advisor",roleCn:"顾问",photo:"advisors/chi-wenjie/secretary-general.webp",pills:[5,6],detail:"/advisors/chi-wenjie/",more:true},
-    {id:"li-guo",name:"李果",nameEn:"Li Guo",role:"Advisor",roleCn:"顾问",photo:"advisors/li-guo/adv-09.webp",pills:[12,2],detail:"/advisors/li-guo/",more:true},
-    {id:"zhang-chenggang",name:"张成刚",nameEn:"Zhang Chenggang",role:"Advisor",roleCn:"顾问",photo:"advisors/zhang-chenggang/adv-08.webp",pills:[23,24],detail:"/advisors/zhang-chenggang/",more:true}
+    {id:"chi-wenjie",name:"迟文劼",nameEn:"Helen Chi",role:"Advisor",roleCn:"顾问",photo:"advisors/chi-wenjie/secretary-general.webp",pills:[5,6],detail:"/advisors/chi-wenjie/",more:true}
   ]
 };
