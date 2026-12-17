@@ -23,6 +23,10 @@
 /cases/cases-index-en.html    /cases/en/index.html    301
 /cases/    /cases/index.html    301
 /cases/en/    /cases/en/index.html    301
+/cases/visit-41-singapore/    /events/visit-41-2026-Singapore/    301
+/cases/visit-41-singapore/*    /events/visit-41-2026-Singapore/:splat    301
+/cases/visit-40-jakarta/    /events/visit-40-2026-indonesia/    301
+/cases/visit-40-jakarta/*    /events/visit-40-2026-indonesia/:splat    301
 /faq    /about/faq/   301
 /faq.html    /about/faq/   301
 /club    /join/club/   301

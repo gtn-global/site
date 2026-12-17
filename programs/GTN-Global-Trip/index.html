@@ -13,6 +13,9 @@
 <meta property="og:site_name" content="Gateway To New (GTN)">
 <link rel="stylesheet" href="../../style.css">
 <link rel="canonical" href="https://gatewaytonew.com/programs/GTN-Global-Trip/">
+<link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/programs/GTN-Global-Trip/">
+<link rel="alternate" hreflang="en" href="https://gatewaytonew.com/programs/GTN-Global-Trip/en/">
+<link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/programs/GTN-Global-Trip/">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebPage","name":"海鑫汇全球行｜海鑫汇 GTN","description":"海鑫汇全球行","url":"https://gatewaytonew.com/programs/GTN-Global-Trip/"}
 </script>
@@ -45,6 +48,87 @@
 .evidence-recent a:hover{text-decoration:none;}
 </style>
   <link rel="stylesheet" href="../../zh-pages.css">
+
+<style id="gtn-completed-tours">
+.completed-visits{margin:34px 0 8px;padding:0;max-width:1160px}
+.completed-visits-head{max-width:760px;margin:0 0 20px}
+.completed-visits-head .eyebrow{margin-bottom:8px}
+.completed-visits-head h2{margin:0;color:#0c1f1e;font-family:Georgia,"Noto Serif SC",serif;font-size:clamp(26px,3.2vw,36px);line-height:1.25;font-weight:600}
+.completed-visits-head p{margin:10px 0 0;color:#5a6861;font-size:13px;line-height:1.8}
+.completed-visits-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cv-card{display:flex;flex-direction:column;min-width:0;background:#fffefa;border:1px solid rgba(30,49,41,.14);border-radius:12px;overflow:hidden;text-decoration:none;color:#0c1f1e;box-shadow:0 12px 30px rgba(24,43,34,.08);transition:transform .2s ease,box-shadow .2s ease}
+.cv-card:hover{transform:translateY(-3px);box-shadow:0 18px 38px rgba(24,43,34,.13)}
+.cv-media{position:relative;aspect-ratio:16/9;overflow:hidden;background:#173a30}
+.cv-media img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.cv-card:hover .cv-media img{transform:scale(1.04)}
+.cv-badge{position:absolute;left:14px;top:14px;padding:6px 10px;border-radius:999px;background:rgba(12,31,30,.86);color:#e8d6ad;font-size:10px;font-weight:700;letter-spacing:.08em}
+.cv-body{display:flex;flex-direction:column;flex:1;padding:18px 20px 20px}
+.cv-code{margin:0 0 8px;color:#9a7c4a;font-size:10px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+.cv-body h3{margin:0;color:#153a30;font-family:Georgia,"Noto Serif SC",serif;font-size:20px;line-height:1.35;font-weight:600}
+.cv-body>p{margin:10px 0 0;color:#5a6861;font-size:12.5px;line-height:1.75}
+.cv-link{margin-top:auto;padding-top:16px;color:#153a30;font-size:12px;font-weight:700;letter-spacing:.03em}
+@media(max-width:760px){.completed-visits-grid{grid-template-columns:1fr}.completed-visits{margin-top:26px}}
+</style>
+<style id="gtn-where-go">
+.where-go{position:relative;isolation:isolate;overflow:hidden;padding:clamp(74px,9vw,116px) 0 clamp(80px,9vw,124px);color:#f4eee1;background:radial-gradient(ellipse at 82% 6%,rgba(196,161,106,.17),transparent 42%),radial-gradient(ellipse at 8% 94%,rgba(71,125,112,.26),transparent 42%),linear-gradient(150deg,#0c1f1e 0%,#173a30 58%,#0e2622 100%)}
+.where-go:before{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(rgba(255,255,255,.022) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.022) 1px,transparent 1px);background-size:66px 66px;-webkit-mask-image:linear-gradient(to bottom,transparent,black 18%,black 82%,transparent);mask-image:linear-gradient(to bottom,transparent,black 18%,black 82%,transparent)}
+.where-go .case-section-kicker{color:var(--gtn-gold-light)}
+.where-head{max-width:760px;margin:0 0 clamp(38px,5vw,58px)}
+.where-head h2{margin:0;color:#f6f0e4;font-size:clamp(34px,5vw,58px);line-height:1.14;letter-spacing:-.045em;font-weight:620}
+.where-head h2 em{font-style:normal;color:var(--gtn-gold-light)}
+.where-head>p{margin:20px 0 0;color:rgba(244,238,225,.74);font-size:15px;line-height:1.95}
+.where-grid{display:grid;grid-template-columns:1fr;gap:16px;align-items:stretch}
+.dest-card{display:flex;flex-direction:row;min-width:0;background:rgba(255,254,250,.97);border-radius:12px;overflow:hidden;box-shadow:0 18px 44px rgba(0,0,0,.2);color:var(--gtn-ink)}
+.dest-media{position:relative;flex:0 0 182px;width:182px;overflow:hidden;background:#173a30;align-self:stretch}
+.dest-media img{display:block;width:100%;height:100%;object-fit:cover;filter:saturate(.7) contrast(.95);transform:scale(1.08);transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.dest-card:hover .dest-media img{transform:scale(1.14)}
+.dest-media:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,24,20,.44) 0%,rgba(8,24,20,.14) 42%,rgba(8,24,20,.86) 100%)}
+.dest-index{position:absolute;top:20px;left:18px;z-index:2;color:#f6efdf;font-family:Georgia,serif;font-size:36px;line-height:1;letter-spacing:-.03em;text-shadow:0 2px 14px rgba(0,0,0,.35)}
+.dest-flags{position:absolute;top:24px;right:16px;z-index:2;font-size:18px;line-height:1;letter-spacing:1px;filter:drop-shadow(0 2px 6px rgba(0,0,0,.4))}
+.dest-city-overlay{position:absolute;left:18px;right:18px;bottom:20px;z-index:2;color:rgba(246,239,223,.94);font-size:9px;font-weight:700;line-height:1.5;letter-spacing:.12em;text-transform:uppercase;max-width:none}
+.dest-body{display:flex;flex-direction:column;flex:1;padding:24px 30px 26px}
+.dest-code{margin:0 0 5px;color:#9a7c4a;font-size:10px;font-weight:800;letter-spacing:.18em;text-transform:uppercase}
+.dest-name{margin:0;color:#153a30;font-family:Georgia,"Noto Serif SC",serif;font-size:30px;line-height:1.2;font-weight:600;letter-spacing:.02em}
+.dest-rule{width:46px;height:2px;background:var(--gtn-gold);margin:15px 0 2px}
+.dest-block{margin-top:16px}
+.dest-label{display:block;margin:0 0 8px;color:#9a7c4a;font-size:10px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+.dest-block p{margin:0;color:#43564c;font-size:13px;line-height:1.8}
+.dest-list{list-style:none;margin:0;padding:0}
+.dest-list li{position:relative;padding:7px 0 7px 15px;border-bottom:1px solid rgba(30,49,41,.08);color:#55645b;font-size:12.5px;line-height:1.7}
+.dest-list li:before{content:"";position:absolute;left:0;top:15px;width:5px;height:5px;border-radius:50%;background:var(--gtn-gold)}
+.dest-list li:last-child{border-bottom:0}
+.dest-list strong{color:#1e3a30;font-weight:700}
+.dest-groups{margin-top:2px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:20px}
+.dest-group{padding-top:10px;break-inside:avoid}
+.dest-group h4{margin:0 0 5px;color:#1e3a30;font-size:12px;font-weight:700;letter-spacing:.01em}
+.dest-group ul{list-style:none;margin:0;padding:0}
+.dest-group li{position:relative;padding:2px 0 2px 13px;color:#55645b;font-size:12px;line-height:1.65}
+.dest-group li:before{content:"";position:absolute;left:0;top:10px;width:4px;height:4px;border-radius:50%;background:var(--gtn-gold)}
+.dest-city-overlay{max-width:calc(100% - 110px);line-height:1.45}
+.where-head .where-leadline{margin:18px 0 0;color:#e8d6ad;font-size:15px;font-weight:600;letter-spacing:.01em}
+.where-head .where-leadline+p{margin-top:10px}
+.dest-cta .dcta-sign{margin-top:18px;color:rgba(16,35,26,.7);font-size:11px;font-weight:800;letter-spacing:.14em}
+.direction{margin-top:auto;padding-top:18px}
+.dest-direction{margin-top:auto;padding-top:18px}
+.dest-direction p{margin:0;color:#204536;font-size:13px;line-height:1.75;font-weight:600}
+.dest-status{display:inline-flex;align-self:flex-start;margin-top:18px;padding:7px 13px;border:1px solid rgba(154,124,74,.45);border-radius:999px;color:#8a6d3f;font-size:10px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.dest-status.is-experienced{background:#153a30;color:#e8d6ad;border-color:#153a30}
+.dest-cta{display:flex;flex-direction:column;justify-content:center;padding:clamp(34px,4vw,52px);border-radius:12px;background:linear-gradient(150deg,#cba971,#a2814a);color:#15291f;box-shadow:0 22px 60px rgba(0,0,0,.22)}
+.dest-cta .dcta-kicker{font-size:11px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:rgba(21,41,31,.72)}
+.dest-cta h3{margin:14px 0 0;color:#10231a;font-family:Georgia,"Noto Serif SC",serif;font-size:clamp(26px,3vw,38px);line-height:1.25;font-weight:600}
+.dest-cta p{margin:16px 0 0;font-size:13.5px;line-height:1.9;color:rgba(16,35,26,.84)}
+.dest-cta a{align-self:flex-start;margin-top:26px;display:inline-flex;align-items:center;gap:10px;padding:13px 20px;background:#10231a;color:#f3e6cb;border-radius:4px;font-size:12px;font-weight:700;text-decoration:none;letter-spacing:.04em;transition:transform .2s}
+.dest-cta a:hover{transform:translateY(-2px)}
+@media(max-width:850px){.dest-card{flex-direction:column}.dest-media{flex:0 0 auto;width:100%;height:160px;align-self:auto}.dest-media img{transform:scale(1.02)}.dest-body{padding:24px 22px 26px}.dest-groups{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.dest-groups{grid-template-columns:1fr}}
+
+.where-go{--gtn-forest:#153a30;--gtn-gold:#c4a16a;--gtn-gold-light:#dfc79c;--gtn-ink:#202b26}
+.where-go .case-shell{width:min(1210px,calc(100% - 64px));margin:0 auto}
+.where-head .where-status-note{margin-top:12px;color:rgba(244,238,225,.64);font-size:12.5px;line-height:1.8}
+.dest-status{max-width:100%;white-space:normal;line-height:1.55}
+@media(max-width:1080px){.where-go .case-shell{width:calc(100% - 48px)}}
+@media(max-width:600px){.where-go .case-shell{width:calc(100% - 36px)}}
+</style>
 </head>
 <body class="gtn-zh-page">
 <header class="topbar">
@@ -141,28 +225,222 @@
     <img src="global-trip-gallery.webp" alt="海鑫汇全球行 · 海外考察图集" loading="lazy">
   </div>
 <section class="evidence-block">
-  <h2 class="evidence-title">实证 · 精选海外考察</h2>
-  <p class="evidence-stat">以下为不同时期、区域与产业方向的代表性考察；完整 38 场记录见 Events，各活动的组织与参与主体以详情页为准。</p>
-  <p class="evidence-stat" style="margin-top:18px;color:var(--ink);">创始团队早期国际商务实践积累（2012–2023）</p>
+  <h2 class="evidence-title">实证 · 全部海外考察记录</h2>
+  <p class="evidence-stat">以下为 2012–2026 年全部 38 场海外考察记录，逐条展开，不设折叠；各活动的组织与参与主体以详情页为准。</p>
   <ul class="evidence-recent">
-<li><a href="../../events/visit-01-2012-roto-stuttgart-germany/index.html">斯图加特·Roto：一个仓库，让我提前十年看到中国物流的未来</a> <span class="evidence-date">2012</span></li>
-<li><a href="../../events/visit-14-2016-bosch-stuttgart-germany/index.html">斯图加特·博世：一扇进不去镜头，却挡不住判断的工厂大门</a> <span class="evidence-date">2016</span></li>
-<li><a href="../../events/visit-24-2017-budapest-hungary/index.html">布达佩斯·河与夜——从国会大厦到“新能源匈牙利” 报告收录</a> <span class="evidence-date">2017</span></li>
-<li><a href="../../events/visit-29-2019-jeju-korea/index.html">济州岛：一座火山岛，一间免税店，和一代人的青春记忆</a> <span class="evidence-date">2019</span></li>
+    <li><a href="../../events/visit-01-2012-roto-stuttgart-germany/index.html">一个德国仓库，让我看见制造业真正的竞争力</a> <span class="evidence-date">2012</span></li>
+    <li><a href="../../events/visit-02-2012-cologne-heidelberg-germany/index.html">看懂德国，不能只看工厂：科隆与海德堡给我的另一种启发</a> <span class="evidence-date">2012</span></li>
+    <li><a href="../../events/visit-03-2013-maldives/index.html">马尔代夫最厉害的生意，竟然是卖一座岛</a> <span class="evidence-date">2013</span></li>
+    <li><a href="../../events/visit-04-2014-kuala-lumpur-malaysia/index.html">吉隆坡最早的生意，是华人矿工挖出来的</a> <span class="evidence-date">2014</span></li>
+    <li><a href="../../events/visit-05-2014-fensterbau-germany/index.html">纽伦堡归来：中国制造的差距，原来不在产品上</a> <span class="evidence-date">2014</span></li>
+    <li><a href="../../events/visit-06-2014-stuttgart-germany/index.html">斯图加特：一座从"养马场"长出来的德国工业心脏</a> <span class="evidence-date">2014</span></li>
+    <li><a href="../../events/visit-07-2015-brussels-belgium/index.html">布鲁塞尔最强的权力，未必在欧盟大楼里</a> <span class="evidence-date">2015</span></li>
+    <li><a href="../../events/visit-08-2015-amsterdam-netherlands/index.html">阿姆斯特丹真正的底牌，不是风车，而是资本市场</a> <span class="evidence-date">2015</span></li>
+    <li><a href="../../events/visit-09-2015-paris-france/index.html">巴黎给我的一课：什么该坚守，什么该改变</a> <span class="evidence-date">2015</span></li>
+    <li><a href="../../events/visit-10-2015-luxembourg/index.html">卢森堡：这个小国不大，却让欧洲金融绕不开它</a> <span class="evidence-date">2015</span></li>
+    <li><a href="../../events/visit-11-2015-okinawa-japan/index.html">冲绳：一个把"海洋"做成产业、把"现金"活成信任的地方</a> <span class="evidence-date">2015</span></li>
+    <li><a href="../../events/visit-12-2016-nuremberg-germany/index.html">2016 年，又一次纽伦堡——诺托之夜，和这座城市的前世今生</a> <span class="evidence-date">2016</span></li>
+    <li><a href="../../events/visit-13-2016-munich-germany/index.html">慕尼黑：宝马的大腕，和中国车企正在补的全球化课</a> <span class="evidence-date">2016</span></li>
+    <li><a href="../../events/visit-14-2016-bosch-stuttgart-germany/index.html">斯图加特·博世：一扇进不去镜头，却挡不住判断的工厂大门</a> <span class="evidence-date">2016</span></li>
+    <li><a href="../../events/visit-15-2016-mercedes-museum-stuttgart-germany/index.html">斯图加特·奔驰博物馆：一座从 2006 年开馆后，骨架就没怎么变过的博物馆</a> <span class="evidence-date">2016</span></li>
+    <li><a href="../../events/visit-16-2016-roto-stuttgart-germany/index.html">斯图加特·诺托：从"创纪录"到"不满意"，两年里公司发生了什么</a> <span class="evidence-date">2016</span></li>
+    <li><a href="../../events/visit-17-2016-frankfurt-germany/index.html">法兰克福：一半是欧洲央行，一半是华人生意场，中间还夹着两家我去调研的零售巨头</a> <span class="evidence-date">2016</span></li>
+    <li><a href="../../events/visit-18-2017-vienna-austria/index.html">维也纳：一座靠音乐和购物两种方式"走出去"的城市</a> <span class="evidence-date">2017</span></li>
+    <li><a href="../../events/visit-19-2017-karlovy-vary-czech/index.html">卡罗维发利：一座把温泉和瓷器都做成产业的波西米亚小城</a> <span class="evidence-date">2017</span></li>
+    <li><a href="../../events/visit-20-2017-prague-czech/index.html">布拉格：从查理大桥到斯柯达，一座城市的全球化两面</a> <span class="evidence-date">2017</span></li>
+    <li><a href="../../events/visit-21-2017-ck-czech/index.html">CK 小镇：一座活在中世纪里的波西米亚童话</a> <span class="evidence-date">2017</span></li>
+    <li><a href="../../events/visit-22-2017-budweiser-czech/index.html">百威小镇：一座广场装下半座城，一条走去迪卡侬的路装下了捷克的三个时代</a> <span class="evidence-date">2017</span></li>
+    <li><a href="../../events/visit-23-2017-bratislava-slovakia/index.html">布拉迪斯拉发：多瑙河走廊上的一座小而倔强的首都</a> <span class="evidence-date">2017</span></li>
+    <li><a href="../../events/visit-24-2017-budapest-hungary/index.html">布达佩斯·河与夜——从国会大厦到"新能源匈牙利" 报告收录</a> <span class="evidence-date">2017</span></li>
+    <li><a href="../../events/visit-25-2017-budapest-old-palace-hungary/index.html">布达城堡——一座宫殿的三次死亡与重生，和一部匈牙利产业史</a> <span class="evidence-date">2017</span></li>
+    <li><a href="../../events/visit-26-2018-nuremberg-germany/index.html">纽伦堡：第三次站在这里，看到的不再只是产品，是中国企业的腰板</a> <span class="evidence-date">2018</span></li>
+    <li><a href="../../events/visit-27-2018-munich-germany/index.html">慕尼黑：一座"很德国"的城市，和宝马刚刚亮出的电动化底牌</a> <span class="evidence-date">2018</span></li>
+    <li><a href="../../events/visit-28-2018-stuttgart-germany/index.html">斯图加特·诺托：家族退到幕后，一位中国工程师，和一道 U 槽与 C 槽之间的鸿沟</a> <span class="evidence-date">2018</span></li>
+    <li><a href="../../events/visit-29-2019-jeju-korea/index.html">济州岛：一座火山岛，一间免税店，和一代人的青春记忆</a> <span class="evidence-date">2019</span></li>
+    <li><a href="../../events/visit-30-2025-hochiminh-vietnam/index.html">越南胡志明市产业考察｜中国企业全球化实践调研报告</a> <span class="evidence-date">2025-10</span></li>
+    <li><a href="../../events/visit-31-2025-tiktok-kuala-lumpur-malaysia/index.html">TikTok马来西亚考察｜中国互联网企业全球化实践研究</a> <span class="evidence-date">2025-10</span></li>
+    <li><a href="../../events/visit-32-2025-johor-malaysia/index.html">马来西亚新山市场考察｜东南亚产业与商业机会调研</a> <span class="evidence-date">2025-08</span></li>
+    <li><a href="../../events/visit-33-2025-beyondsoft-singapore/index.html">博彦科技新加坡考察｜中国IT服务企业全球化实践启发</a> <span class="evidence-date">2025-08</span></li>
+    <li><a href="../../events/visit-34-2025-coohom-bangkok-thailand/index.html">泰国曼谷产业考察｜群核科技（00068.HK）东南亚市场实践研究</a> <span class="evidence-date">2025-08</span></li>
+    <li><a href="../../events/visit-35-2026-kazakhstan/index.html">哈萨克斯坦国际交流｜中亚市场考察与中国企业出海合作</a> <span class="evidence-date">2026-05</span></li>
+    <li><a href="../../events/visit-36-2026-budapest-hungary/index.html">匈牙利产业考察｜中国企业进入中东欧市场的真实落地路径 报告收录</a> <span class="evidence-date">2026-01</span></li>
+    <li><a href="../../events/visit-40-2026-indonesia/index.html">雅加达｜走进印尼市场，把企业落地的关键问题问到现场</a> <span class="evidence-date">2026-11</span></li>
+    <li><a href="../../events/visit-41-2026-Singapore/index.html">新加坡｜以区域枢纽思维，重新理解企业出海的下一步</a> <span class="evidence-date">2026-11</span></li>
   </ul>
-  <p class="evidence-stat" style="margin-top:22px;color:var(--ink);">GTN 品牌成立后的组织实践（2024 年以后）</p>
-  <ul class="evidence-recent">
-<li><a href="../../events/visit-30-2025-hochiminh-vietnam/index.html">越南胡志明市产业考察｜中国企业全球化实践调研报告</a> <span class="evidence-date">2025-10</span></li>
-<li><a href="../../events/visit-31-2025-tiktok-kuala-lumpur-malaysia/index.html">TikTok马来西亚考察｜中国互联网企业全球化实践研究</a> <span class="evidence-date">2025-10</span></li>
-<li><a href="../../events/visit-35-2026-kazakhstan/index.html">哈萨克斯坦国际交流｜中亚市场考察与中国企业出海合作</a> <span class="evidence-date">2026-05</span></li>
-<li><a href="../../events/visit-41-2026-Singapore/index.html">新加坡｜以区域枢纽思维，重新理解企业出海的下一步</a> <span class="evidence-date">2026-11</span></li>
-  </ul>
-  <p style="margin:18px 0 0;font-size:14px;"><a class="inline-link" href="../../events/index.html#global-trip">查看完整 38 场海外考察记录 → EVENTS</a></p>
 </section>
+  <section class="completed-visits" aria-labelledby="completedVisitsTitle">
+    <div class="completed-visits-head">
+      <div class="eyebrow">RECENT COMPLETED VISITS</div>
+      <h2 id="completedVisitsTitle">近期已完成海外考察</h2>
+      <p>以下为已有完整活动记录的近期考察项目，点击卡片进入 Events 查看逐站行程与现场记录。</p>
+    </div>
+    <div class="completed-visits-grid">
+      <a class="cv-card" href="../../events/visit-41-2026-Singapore/index.html">
+        <div class="cv-media">
+          <img src="../../events/visit-41-2026-Singapore/新加坡中华总商会2.jpg" alt="新加坡商务考察现场" loading="lazy">
+          <span class="cv-badge">已完成考察 · 2026.11</span>
+        </div>
+        <div class="cv-body">
+          <p class="cv-code">VISIT-41 / SINGAPORE</p>
+          <h3>新加坡｜以区域枢纽思维，重新理解企业出海的下一步</h3>
+          <p>2026 年 11 月 22—24 日，围绕商业网络、企业国际化支持、全球人才连接、跨境金融与本地企业实践开展参访交流。</p>
+          <span class="cv-link">查看完整活动记录 →</span>
+        </div>
+      </a>
+      <a class="cv-card" href="../../events/visit-40-2026-indonesia/index.html">
+        <div class="cv-media">
+          <img src="../../events/visit-40-2026-indonesia/印尼上海总商会.jpg" alt="印尼雅加达商务考察现场" loading="lazy">
+          <span class="cv-badge">已完成考察 · 2026.11</span>
+        </div>
+        <div class="cv-body">
+          <p class="cv-code">VISIT-40 / INDONESIA</p>
+          <h3>雅加达｜走进印尼市场，把企业落地的关键问题问到现场</h3>
+          <p>2026 年 11 月 18—22 日，围绕商会交流、产业园区、人工智能与数字科技、企业落地及物流供应链开展考察。</p>
+          <span class="cv-link">查看完整活动记录 →</span>
+        </div>
+      </a>
+    </div>
+  </section>
   <div class="product-cta">
     <button type="button" class="btn-submit btn-seal" data-product="海鑫汇全球行" data-source="product-interest">预约沟通</button>
   </div>
 </section>
+
+<section class="case-section where-go" id="where-we-go"><div class="case-shell">
+      <div class="where-head">
+        <p class="case-section-kicker">WHERE WE GO</p>
+        <h2>全球商务考察<em>目的地</em></h2>
+        <p class="where-leadline">从东南亚到中亚，从欧洲工业中心到新兴市场。</p>
+        <p>GTN 持续拓展全球商务考察目的地，围绕企业国际化、产业投资、技术创新、供应链布局及市场拓展，组织企业家走进不同国家和地区的商协会、政府机构、标杆企业、产业园区与商业网络。</p>
+        <p class="where-status-note">已完成考察以 Events 活动记录为准；规划中线路与目的地资源不代表 GTN 已经组织的活动。</p>
+      </div>
+      <div class="where-grid">
+        <article class="dest-card">
+          <div class="dest-media"><img src="../../brand/GTN-Global-Trip/%E8%B6%8A%E5%8D%97%20Vietnam.webp" alt="越南商务考察" loading="lazy">
+            <span class="dest-index">01</span><span class="dest-flags" aria-hidden="true">🇻🇳</span><span class="dest-city-overlay">Hanoi · Ho Chi Minh City</span>
+          </div>
+          <div class="dest-body">
+            <p class="dest-code">01 / VIETNAM</p>
+            <h3 class="dest-name">越南</h3><span class="dest-rule"></span>
+            <div class="dest-block"><span class="dest-label">主要考察城市</span><p>河内、胡志明市</p></div>
+            <div class="dest-block"><span class="dest-label">主要考察机构与产业资源</span>
+              <div class="dest-groups">
+                <div class="dest-group"><h4>新能源汽车与汽车产业链</h4><ul><li>VinFast（越南本土新能源汽车企业）</li><li>奇瑞汽车越南展厅及办公基地</li><li>奇瑞汽车制造项目</li></ul></div>
+                <div class="dest-group"><h4>工业园区与产业投资</h4><ul><li>兴安省兴富工业园区</li><li>BECAMEX 集团</li></ul></div>
+                <div class="dest-group"><h4>本土综合产业集团</h4><ul><li>Dragon Group（升龙集团）</li></ul></div>
+                <div class="dest-group"><h4>电子制造与汽车产业</h4><ul><li>BOE 京东方</li><li>安东汽配市场</li></ul></div>
+                <div class="dest-group"><h4>商协会与商业网络</h4><ul><li>中国越南胡志明市分会</li></ul></div>
+              </div>
+            </div>
+            <div class="dest-direction"><span class="dest-label">重点考察产业</span><p>新能源汽车、汽车制造、汽车零部件、电子制造、工业园区、工业地产、基础设施建设、投资与企业落地。</p></div>
+            <span class="dest-status">规划考察线路</span>
+          </div>
+        </article>
+
+        <article class="dest-card">
+          <div class="dest-media"><img src="../../brand/GTN-Global-Trip/%E5%8D%B0%E5%BA%A6%E5%B0%BC%E8%A5%BF%E4%BA%9A%20Indonesia.webp" alt="印度尼西亚商务考察" loading="lazy">
+            <span class="dest-index">02</span><span class="dest-flags" aria-hidden="true">🇮🇩</span><span class="dest-city-overlay">Jakarta · Indonesia</span>
+          </div>
+          <div class="dest-body">
+            <p class="dest-code">02 / INDONESIA</p>
+            <h3 class="dest-name">印度尼西亚</h3><span class="dest-rule"></span>
+            <div class="dest-block"><span class="dest-label">主要考察城市</span><p>雅加达及周边产业区域</p></div>
+            <div class="dest-block"><span class="dest-label">主要考察机构与产业资源</span>
+              <div class="dest-groups">
+                <div class="dest-group"><h4>商协会与企业网络</h4><ul><li>印尼中国总商会（中国银行雅加达分行、华友印尼区域管理中心、星火科技、中国电信印尼、中天科技印尼、印尼大华）</li><li>印尼上海总商会</li><li>印尼广东商会</li><li>印尼粤商会</li></ul></div>
+                <div class="dest-group"><h4>产业园区与企业落地</h4><ul><li>万信达集团（WIPC）</li></ul></div>
+                <div class="dest-group"><h4>人工智能与数字科技</h4><ul><li>科大讯飞雅加达试验基地</li></ul></div>
+                <div class="dest-group"><h4>企业数字化</h4><ul><li>用友（印尼）</li></ul></div>
+                <div class="dest-group"><h4>物流与供应链</h4><ul><li>J&amp;T Express Indonesia（极兔速递）</li></ul></div>
+                <div class="dest-group"><h4>国际商务网络</h4><ul><li>WTCA 亚太会议</li><li>WTCA 全球成员商务对接网络</li></ul></div>
+              </div>
+            </div>
+            <div class="dest-direction"><span class="dest-label">重点考察产业</span><p>产业投资、工业园区、制造业、企业落地、人工智能、企业数字化、通信技术、物流与供应链、跨境贸易。</p></div>
+            <span class="dest-status is-experienced">已有考察经验</span>
+          </div>
+        </article>
+
+        <article class="dest-card">
+          <div class="dest-media"><img src="../../brand/GTN-Global-Trip/%E6%96%B0%E5%8A%A0%E5%9D%A1%20Singapore%20%20Tuas%20Port%20%E8%87%AA%E5%8A%A8%E5%8C%96%E6%B8%AF%E5%8F%A3%E5%85%A8%E6%99%AF.webp" alt="新加坡商务考察" loading="lazy">
+            <span class="dest-index">03</span><span class="dest-flags" aria-hidden="true">🇸🇬</span><span class="dest-city-overlay">Singapore</span>
+          </div>
+          <div class="dest-body">
+            <p class="dest-code">03 / SINGAPORE</p>
+            <h3 class="dest-name">新加坡</h3><span class="dest-rule"></span>
+            <div class="dest-block"><span class="dest-label">主要考察区域</span><p>新加坡核心商业区及产业机构</p></div>
+            <div class="dest-block"><span class="dest-label">主要考察机构与产业资源</span>
+              <div class="dest-groups">
+                <div class="dest-group"><h4>商协会与企业网络</h4><ul><li>新加坡中华总商会（立杰律师事务所、海底捞国际控股、翔晟基建工程、大华银行、GoGoX 新加坡、禹徽资本、华侨银行、红元素健康国际、SYMMATRIX、泰睿国际、CLA Southeast Asia）</li></ul></div>
+                <div class="dest-group"><h4>企业国际化与投资促进</h4><ul><li>Enterprise Singapore（新加坡企业发展局）</li></ul></div>
+                <div class="dest-group"><h4>全球人才与商业连接</h4><ul><li>LinkedIn 新加坡办公室</li></ul></div>
+                <div class="dest-group"><h4>跨境发展与专业服务</h4><ul><li>企业跨境落地专题分享</li><li>吴伟博士专题交流</li></ul></div>
+                <div class="dest-group"><h4>科技与创新企业</h4><ul><li>AIDX Tech</li><li>新希望</li></ul></div>
+                <div class="dest-group"><h4>企业经营与技术应用</h4><ul><li>Bodynetic</li></ul></div>
+              </div>
+            </div>
+            <div class="dest-direction"><span class="dest-label">重点考察产业</span><p>企业国际化、区域总部布局、跨境投资、金融服务、科技创新、人工智能、全球人才连接、专业服务、物流与东南亚市场拓展。</p></div>
+            <span class="dest-status is-experienced">已有考察经验</span>
+          </div>
+        </article>
+
+        <article class="dest-card">
+          <div class="dest-media"><img src="../../brand/GTN-Global-Trip/%E4%B8%AD%E4%BA%9A%20Central%20Asia.webp" alt="中亚商务考察" loading="lazy">
+            <span class="dest-index">04</span><span class="dest-flags" aria-hidden="true">🇺🇿 🇰🇿</span><span class="dest-city-overlay">Tashkent · Almaty</span>
+          </div>
+          <div class="dest-body">
+            <p class="dest-code">04 / CENTRAL ASIA</p>
+            <h3 class="dest-name">中亚</h3><span class="dest-rule"></span>
+            <div class="dest-block"><span class="dest-label">主要考察国家与城市</span><p>乌兹别克斯坦·塔什干、哈萨克斯坦·阿拉木图</p></div>
+            <div class="dest-block"><span class="dest-label">主要考察机构与产业资源</span>
+              <div class="dest-groups">
+                <div class="dest-group"><h4>政府与投资促进机构</h4><ul><li>乌兹别克斯坦工商会及投资促进机构</li><li>哈萨克斯坦工商会及投资促进机构</li></ul></div>
+                <div class="dest-group"><h4>产业园区与制造业</h4><ul><li>鹏盛工业园</li><li>当地中资企业及产业园区资源</li></ul></div>
+                <div class="dest-group"><h4>跨境物流与供应链</h4><ul><li>圆通国际</li><li>当地跨境物流企业</li></ul></div>
+                <div class="dest-group"><h4>当地企业与华商网络</h4><ul><li>Almaty W.S.</li><li>当地华商企业与商业网络</li></ul></div>
+                <div class="dest-group"><h4>产业合作与教育资源</h4><ul><li>当地商协会</li><li>高等院校</li><li>产业合作机构</li></ul></div>
+              </div>
+            </div>
+            <div class="dest-direction"><span class="dest-label">重点考察产业</span><p>新能源、新材料、工业制造、电子制造、汽车组装、基础设施建设、跨境物流、数字科技、金融科技、能源及欧亚市场。</p></div>
+            <span class="dest-status is-experienced">哈萨克斯坦已考察 · 乌兹别克斯坦规划中</span>
+          </div>
+        </article>
+
+        <article class="dest-card">
+          <div class="dest-media"><img src="../../brand/GTN-Global-Trip/%E5%BE%B7%E5%9B%BD%20Germany.webp" alt="德国商务考察" loading="lazy">
+            <span class="dest-index">05</span><span class="dest-flags" aria-hidden="true">🇩🇪</span><span class="dest-city-overlay">Frankfurt · Hannover · Berlin · Blomberg · Stuttgart · Wolfsburg · Munich</span>
+          </div>
+          <div class="dest-body">
+            <p class="dest-code">05 / GERMANY</p>
+            <h3 class="dest-name">德国</h3><span class="dest-rule"></span>
+            <div class="dest-block"><span class="dest-label">主要考察城市</span><p>法兰克福、汉诺威、柏林、布隆贝格、斯图加特、沃尔夫斯堡、慕尼黑及周边工业区域</p></div>
+            <div class="dest-block"><span class="dest-label">主要考察企业与产业资源</span>
+              <div class="dest-groups">
+                <div class="dest-group"><h4>国际工业及科技展会</h4><ul><li>HANNOVER MESSE（汉诺威工业博览会）</li><li>IFA（柏林国际消费电子展）</li><li>IAA MOBILITY（慕尼黑国际汽车及智慧出行展览会）</li></ul></div>
+                <div class="dest-group"><h4>汽车制造与智慧出行</h4><ul><li>Volkswagen（大众）</li><li>Mercedes-Benz（奔驰）</li><li>BMW（宝马）</li><li>Mercedes-Benz Sindelfingen（奔驰辛德芬根工厂）</li></ul></div>
+                <div class="dest-group"><h4>工业自动化与电气技术</h4><ul><li>Phoenix Contact（菲尼克斯电气）</li></ul></div>
+                <div class="dest-group"><h4>清洁设备与工业技术</h4><ul><li>Kärcher（卡赫）</li></ul></div>
+                <div class="dest-group"><h4>能源与化工</h4><ul><li>Siemens Energy（西门子能源）</li><li>BASF（巴斯夫）</li></ul></div>
+                <div class="dest-group"><h4>工业软件与智能制造</h4><ul><li>MPDV</li></ul></div>
+                <div class="dest-group"><h4>中德产业合作</h4><ul><li>中德科技园</li></ul></div>
+              </div>
+            </div>
+            <div class="dest-direction"><span class="dest-label">重点考察产业</span><p>德国工业4.0、智能制造、汽车制造、智慧出行、工业自动化、工业软件、消费电子、能源转型、化工、工业设备及全球化经营。</p></div>
+            <span class="dest-status">规划考察线路</span>
+          </div>
+        </article>
+
+        <article class="dest-cta">
+          <span class="dcta-kicker">BEYOND BORDERS. INTO BUSINESS.</span>
+          <h3>走进全球市场，<br>连接产业与商业机会。</h3>
+          <p>从东南亚制造业与新兴市场，到中亚产业投资与欧亚市场，再到德国工业体系与全球技术创新平台，GTN 持续组织不同主题的国际商务考察。</p>
+          <p>通过走访当地机构、产业园区、标杆企业、商协会及商业网络，让企业家走进真实的国际商业环境，了解市场、观察产业、拓展资源、探索合作机会。</p>
+          <p style="margin-top:18px;font-weight:700;color:#10231a">有意向考察的国家、地区或产业方向？欢迎与 GTN 沟通，探索适合企业发展需求的国际商务考察计划。</p>
+          <a href="../project/index.html">与 GTN 沟通 <span aria-hidden="true">→</span></a>
+          <span class="dcta-sign">GTN · GATEWAY TO NEW</span>
+        </article>
+      </div>
+    </div></section>
+
 <div class="intent-modal" id="intentModal" hidden>
   <div class="intent-backdrop" data-close="1"></div>
   <div class="intent-box" role="dialog" aria-modal="true" aria-label="登记意向">

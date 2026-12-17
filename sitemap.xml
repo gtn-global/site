@@ -254,15 +254,15 @@
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/cases/visit-41-singapore/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <loc>https://gatewaytonew.com/cases/buns-construction-cameroon/</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/cases/visit-40-jakarta/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <loc>https://gatewaytonew.com/cases/en/buns-construction-cameroon/</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -954,6 +954,34 @@
   <url>
     <loc>https://gatewaytonew.com/events/visit-39-hcmc-vietnam/</loc>
     <lastmod>2026-11-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/events/visit-40-2026-indonesia/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/events/visit-40-2026-indonesia/en/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/events/visit-41-2026-Singapore/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/events/visit-41-2026-Singapore/en/</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
