@@ -299,11 +299,10 @@ const FOOTER_LINKS = [
   { label: '专家顾问', en: 'Expert Advisors', href: 'advisors/index.html', hrefEn: 'advisors/en/index.html' },
   { label: '战略合作伙伴与生态', en: 'Strategic Partners and Ecosystem', href: 'strategic-partners/index.html', hrefEn: 'strategic-partners/en/index.html' },
   { label: '全球生态', en: 'Global Ecosystem', href: 'https://gatewaytonew.com/#network' },
-  { label: '出海调研', en: 'Global Field Research', href: 'events/', hrefEn: 'events/en/index.html' },
+  { label: '出海调研', en: 'Global Field Research', href: 'events/index.html', hrefEn: 'events/en/index.html' },
   { label: '新闻报道', en: 'News and Insights', href: 'strategic-partners/news/index.html' }
 ];
 const FOOTER_SOCIAL = [
-  { label: '关注公众号', en: 'Follow Our WeChat', url: 'https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzkyODczNTkxMQ==#wechat_redirect', qr: 'wechat-qr.png' },
   { label: 'LinkedIn', en: 'LinkedIn', url: 'https://www.linkedin.com/company/gatewaytonew' },
   { label: 'X', en: 'X', url: 'https://x.com/BruceDongGTN' },
   { label: '今日头条', en: 'Toutiao', url: 'https://www.toutiao.com/c/user/token/CibxivXEaZigI2NJ8r3tA3uAWYIM3aZ4EQ4JEzXwbKKUTdE6I155QxpJCjwAAAAAAAAAAAAAUTILED_ohvvdiGwnoXm82vAm4t7JNr450RXl_NXAor76KZlseEQsJiLaIYRWC2ktuYYQ1vWiDhjDxYPqBCIBA49HIOo=/?enter_from=mp_profile' },

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Global Trip Gallery</title>
+<style>
+  :root{
+    --dark:#1B2A4A; --paper:#F7F4EC; --paper-alt:#EFE9DA;
+    --seal:#9C7A3C; --brass:#B08D4F; --ink-soft:#6B6455;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { height:100%; background:var(--dark); overflow:hidden; }
+  .stage { width:100vw; height:100vh; display:flex; align-items:center; justify-content:center; }
+  .slide {
+    width:1600px; height:900px; flex:0 0 auto;
+    transform:scale(var(--s,1)); transform-origin:center center;
+    background:var(--paper); border-radius:18px; overflow:hidden;
+    box-shadow:0 40px 120px color-mix(in srgb, var(--dark) 55%, transparent);
+    padding:30px;
+  }
+  .grid {
+    width:100%; height:100%;
+    display:grid;
+    grid-template-columns:repeat(6,1fr);
+    grid-template-rows:repeat(4,1fr);
+    gap:12px;
+  }
+  .tile {
+    position:relative; border-radius:10px; overflow:hidden;
+    box-shadow:0 4px 14px color-mix(in srgb, var(--dark) 14%, transparent);
+    background:var(--paper-alt);
+  }
+  .tile img.photo { width:100%; height:100%; object-fit:cover; display:block; transition:transform .5s ease; }
+  .tile:hover img.photo { transform:scale(1.06); }
+  .tile img.flag {
+    position:absolute; top:8px; left:8px; z-index:2;
+    width:34px; height:23px; object-fit:cover; border-radius:3px;
+    box-shadow:0 1px 6px color-mix(in srgb, var(--dark) 50%, transparent);
+    transform:none !important;
+  }
+</style>
+</head>
+<body>
+  <div class="stage">
+    <div class="slide">
+      <div class="grid">
+        <figure class="tile" title="Cameroon"><img class="photo" src="images/喀麦隆10.jpg" alt="" loading="lazy"><img class="flag" src="../../flags/cm.svg" alt=""></figure>
+        <figure class="tile" title="Philippines"><img class="photo" src="images/菲律宾.jpg" alt="" loading="lazy"><img class="flag" src="../../flags/ph.svg" alt=""></figure>
+        <figure class="tile" title="El Salvador"><img class="photo" src="images/萨尔瓦多.jpg" alt="" loading="lazy"><img class="flag" src="../../flags/sv.svg" alt=""></figure>
+        <figure class="tile" title="Shanghai Chamber of Commerce in Indonesia"><img class="photo" src="images/印尼上海总商会2.jpg" alt="" loading="lazy"><img class="flag" src="../../flags/id.svg" alt=""></figure>
+        <figure class="tile" title="J&T Express Indonesia"><img class="photo" src="images/印尼极兔.jpg" alt="" loading="lazy"><img class="flag" src="../../flags/id.svg" alt=""></figure>
+        <figure class="tile" title="Vienna, Austria"><img class="photo" src="images/奥地利维也纳.jpg" alt="" loading="lazy"><img class="flag" src="../../flags/at.svg" alt=""></figure>
+        <figure class="tile" title="Stuttgart, Germany"><img class="photo" src="images/德国斯图加特4.jpg" alt="" loading="lazy"><img class="flag" src="../../flags/de.svg" alt=""></figure>
+        <figure class="tile" title="Bosch, Stuttgart Germany"><img class="photo" src="images/德国斯图加特博世.webp" alt="" loading="lazy"><img class="flag" src="../../flags/de.svg" alt=""></figure>
+        <figure class="tile" title="Nuremberg, Germany"><img class="photo" src="images/德国纽伦堡.jpg" alt="" loading="lazy"><img class="flag" src="../../flags/de.svg" alt=""></figure>
+        <figure class="tile" title="Singapore 1"><img class="photo" src="images/新加坡1.jpg" alt="" loading="lazy"><img class="flag" src="../../flags/sg.svg" alt=""></figure>
+        <figure class="tile" title="Singapore 2"><img class="photo" src="images/新加坡2.jpg" alt="" loading="lazy"><img class="flag" src="../../flags/sg.svg" alt=""></figure>
+        <figure class="tile" title="Singapore Business Lunch"><img class="photo" src="images/新加坡午餐.jpg" alt="" loading="lazy"><img class="flag" src="../../flags/sg.svg" alt=""></figure>
+        <figure class="tile" title="Beyondsoft Singapore"><img class="photo" src="images/新加坡博彦科技.png" alt="" loading="lazy"><img class="flag" src="../../flags/sg.svg" alt=""></figure>
+        <figure class="tile" title="Singapore Business Dinner"><img class="photo" src="images/新加坡晚餐.jpg" alt="" loading="lazy"><img class="flag" src="../../flags/sg.svg" alt=""></figure>
+        <figure class="tile" title="Okinawa, Japan"><img class="photo" src="images/日本冲绳1.webp" alt="" loading="lazy"><img class="flag" src="../../flags/jp.svg" alt=""></figure>
+        <figure class="tile" title="Paris, France"><img class="photo" src="images/法国巴黎2.jpg" alt="" loading="lazy"><img class="flag" src="../../flags/fr.svg" alt=""></figure>
+        <figure class="tile" title="Thailand"><img class="photo" src="images/泰国5-2.jpg" alt="" loading="lazy"><img class="flag" src="../../flags/th.svg" alt=""></figure>
+        <figure class="tile" title="Ho Chi Minh City, Vietnam"><img class="photo" src="images/越南胡志明.jpg" alt="" loading="lazy"><img class="flag" src="../../flags/vn.svg" alt=""></figure>
+        <figure class="tile" title="Hallasan, South Korea"><img class="photo" src="images/韩国汉拿山2.jpg" alt="" loading="lazy"><img class="flag" src="../../flags/kr.svg" alt=""></figure>
+        <figure class="tile" title="Kuala Lumpur, Malaysia"><img class="photo" src="images/马来西亚吉隆坡.jpg" alt="" loading="lazy"><img class="flag" src="../../flags/my.svg" alt=""></figure>
+        <figure class="tile" title="Budapest, Hungary"><img class="photo" src="images/匈牙利布达佩斯.JPG" alt="" loading="lazy"><img class="flag" src="../../flags/hu.svg" alt=""></figure>
+        <figure class="tile" title="Munich, Germany"><img class="photo" src="images/德国慕尼黑.png" alt="" loading="lazy"><img class="flag" src="../../flags/de.svg" alt=""></figure>
+        <figure class="tile" title="Brussels, Belgium"><img class="photo" src="images/比利时布鲁塞尔2.jpg" alt="" loading="lazy"><img class="flag" src="../../flags/be.svg" alt=""></figure>
+        <figure class="tile" title="Bernardo, Portugal"><img class="photo" src="images/葡萄牙伯纳德Bernardo.JPG" alt="" loading="lazy"><img class="flag" src="../../flags/pt.svg" alt=""></figure>
+      </div>
+    </div>
+  </div>
+  <script>
+    function fit() {
+      var s = Math.min(window.innerWidth/1600, window.innerHeight/900) * 0.98;
+      document.documentElement.style.setProperty('--s', s);
+    }
+    window.addEventListener('resize', fit); fit();
+  </script>
+</body>
+</html>

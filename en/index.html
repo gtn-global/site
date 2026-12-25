@@ -866,7 +866,7 @@
 <h1>Connecting Chinese-Speaking Entrepreneurs Worldwide. <em>Advancing Cross-Border Business.</em></h1>
 <p class="gtn-home-hero-lead">Gateway To New (GTN) connects entrepreneurs, companies and industry organisations across countries and markets. Built around a global entrepreneur network, GTN convenes business exchanges, company visits and industry collaboration around international growth and cross-border opportunities. Current priority regions include China, Singapore and ASEAN, Germany and wider Europe, with connections to the Middle East and other markets developed according to industry and company needs.</p>
 <div class="gtn-home-hero-actions">
-<a class="gtn-home-btn gtn-home-btn-primary" href="#join">Become a Member <span>↘</span></a>
+<a class="gtn-home-btn gtn-home-btn-primary" href="../club/en/index.html">Learn About the Club <span>↘</span></a>
 <a class="gtn-home-btn gtn-home-btn-ghost" href="#about">Explore GTN’s Work &amp; Partnerships <span>↗</span></a>
 </div>
 <div class="gtn-home-hero-meta"><span>Global Network</span><i></i><span>Priority Regions: China · Singapore &amp; ASEAN · Germany &amp; Europe · Middle East and Other Markets</span></div>
@@ -1502,7 +1502,7 @@ body a{-webkit-tap-highlight-color:transparent}
 .gtn-home-hero-copy{position:relative;z-index:2;padding:12px 0 30px;max-width:680px}
 .gtn-home-kicker,.gtn-home-section-kicker{display:flex;align-items:center;gap:11px;margin:0 0 24px;color:var(--gold-light);font:700 10px/1.5 'IBM Plex Mono',monospace;letter-spacing:.14em;text-transform:uppercase}
 .gtn-home-kicker:before,.gtn-home-section-kicker:before{content:"";width:26px;height:1px;background:currentColor;flex:0 0 auto}
-.gtn-home-hero h1{margin:0;color:var(--cream);font:600 clamp(26px,2.2vw,30px)/1.15 'Noto Serif SC','Songti SC',serif;letter-spacing:-.055em;max-width:840px}
+.gtn-home-hero h1{margin:0;color:var(--cream);font:600 clamp(28px,2.6vw,38px)/1.15 'Noto Serif SC','Songti SC',serif;letter-spacing:-.055em;max-width:840px;font-size:clamp(28px,2.6vw,38px)!important}
 .gtn-home-hero h1 em{display:block;color:var(--gold-light);font-style:normal;padding-left:clamp(8px,1.6vw,22px)}
 .gtn-home-hero-lead{max-width:600px;margin:25px 0 0;color:rgba(255,254,249,.72);font-size:15px;line-height:2}
 .gtn-home-hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:31px}
@@ -1590,7 +1590,7 @@ body a{-webkit-tap-highlight-color:transparent}
 #connected .tri-card:hover{border-color:rgba(226,201,154,.55)}
 #connected .tri-card-link{position:absolute;inset:0;z-index:2;text-decoration:none}
 #connected .tri-card-link:focus-visible{outline:2px solid var(--gtn-gold-light);outline-offset:-3px}
-#connected .tri-card>img{width:100%;aspect-ratio:4/3;object-fit:contain;display:block;filter:saturate(.88)}
+#connected .tri-card>img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;filter:saturate(.88)}
 #connected .tri-card .meta{padding:18px 18px 20px}
 #connected .tri-card h4{margin:0 0 22px;color:var(--cream);font:500 18px/1.4 'Noto Serif SC','Songti SC',serif;text-align:center}
 #connected .tri-card .meta-brands h4::after{content:"";display:block;width:26px;height:1px;background:var(--seal);opacity:.85;margin:12px auto 0}
@@ -1695,7 +1695,7 @@ body a{-webkit-tap-highlight-color:transparent}
 #feature .gn-track{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:12px;counter-reset:gnc}
 #feature .gn-card{position:relative;box-sizing:border-box;min-width:0;height:258px;clip-path:polygon(24px 0,100% 0,100% calc(100% - 24px),calc(100% - 24px) 100%,0 100%,0 24px);display:flex;flex-direction:column;padding:20px 12px 14px;text-decoration:none;background:var(--paper);color:var(--ink);counter-increment:gnc;transition:transform .2s}
 #feature .gn-card:hover{transform:translateY(-3px)}
-#feature .gn-card::after{content:counter(gnc,decimal-leading-zero);position:absolute;right:26px;bottom:8px;font:9px 'IBM Plex Mono',monospace;opacity:.5}
+#feature .gn-card::after{content:none}
 #feature .gn-person{display:flex;flex-direction:column;align-items:flex-start;gap:7px;max-width:100%;overflow:hidden}
 #feature .gn-avatar{width:40px;height:40px;flex:0 0 40px;border-radius:50%;object-fit:cover;border:1px solid var(--brass)}
 #feature .gn-avatar.ph{display:flex;align-items:center;justify-content:center;background:var(--paper-alt);color:var(--seal);font-size:15px}
@@ -1703,7 +1703,7 @@ body a{-webkit-tap-highlight-color:transparent}
 #feature .gn-roles{display:flex;flex-wrap:wrap;gap:3px;max-width:100%;overflow:hidden}
 #feature .gn-role{font-size:8px;line-height:1;padding:3px 4px;border:1px solid var(--brass);color:var(--seal);opacity:.9;white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis}
 #feature .gn-focus{display:block;margin:auto 0;max-height:3.8em;overflow:hidden;word-break:break-word;overflow-wrap:anywhere;font:600 14px/1.25 'Noto Serif SC','Songti SC',serif;color:var(--ink)}
-#feature .gn-meta{display:block;margin-top:9px;padding-top:8px;border-top:1px solid var(--brass);font-size:9px;line-height:1.5;opacity:.8;min-height:2em}
+#feature .gn-meta{display:none}
 #feature .gn-next{display:none}
 @media(max-width:760px){#feature .gn-track{display:flex;flex-wrap:nowrap;gap:12px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;-ms-overflow-style:none;padding:4px 34px 16px 4px;margin:0 -4px;cursor:grab}#feature .gn-track::-webkit-scrollbar{display:none}#feature .gn-card{flex:0 0 164px;width:164px;height:284px;padding:22px 17px 18px;clip-path:polygon(18px 0,100% 0,100% calc(100% - 18px),calc(100% - 18px) 100%,0 100%,0 18px)}#feature .gn-avatar{width:46px;height:46px;flex-basis:46px}#feature .gn-name{font-size:14px}#feature .gn-focus{font-size:19px;max-height:2.6em}#feature .gn-role{font-size:9.5px;padding:4px 6px}#feature .gn-meta{font-size:10.5px}#feature .gn-next{display:block;position:absolute;right:0;top:50%;transform:translateY(-50%);width:32px;height:32px;border:1px solid var(--brass);background:var(--paper);color:var(--seal);border-radius:50%;font-size:16px;line-height:1;cursor:pointer;z-index:2}}
 

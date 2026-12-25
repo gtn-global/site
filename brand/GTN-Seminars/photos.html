@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GTN Seminars — Photo Gallery</title>
+<style>
+  :root{
+    --dark:#1B2A4A; --paper:#F7F4EC; --paper-alt:#EFE9DA;
+    --seal:#9C7A3C; --brass:#B08D4F; --ink-soft:#6B6455;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { height:100%; background:var(--paper); overflow:hidden;
+    font-family:"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif; }
+  .stage { width:100vw; height:100vh; display:flex; align-items:center; justify-content:center; }
+  .slide {
+    width:1600px; height:900px; flex:0 0 auto;
+    transform:scale(var(--s,1)); transform-origin:center center;
+    background:var(--paper); overflow:hidden;
+    padding:14px;
+  }
+  .rows { width:100%; height:100%; display:flex; flex-direction:column; gap:12px; }
+  .row { flex:1; min-height:0; display:flex; gap:12px; }
+  .tile {
+    flex:1; min-width:0; display:flex; flex-direction:column;
+    border-radius:10px; overflow:hidden; background:var(--paper-alt);
+    box-shadow:0 4px 14px color-mix(in srgb, var(--dark) 14%, transparent);
+    border:2px solid transparent;
+    transition:border-color .25s ease, box-shadow .25s ease, transform .25s ease;
+  }
+  .tile .pic { flex:1; min-height:0; overflow:hidden; }
+  .tile img.photo { width:100%; height:100%; object-fit:cover; display:block;
+    transition:transform .5s ease; }
+  .tile .cap {
+    flex:0 0 30px; display:flex; align-items:center; justify-content:center;
+    padding:0 8px; background:var(--paper); color:var(--ink-soft);
+    font-size:11.5px; letter-spacing:.3px; white-space:nowrap;
+    overflow:hidden; text-overflow:ellipsis;
+    border-top:1px solid color-mix(in srgb, var(--seal) 18%, transparent);
+    transition:background .25s ease, color .25s ease;
+  }
+  .tile:hover {
+    border-color:var(--brass);
+    box-shadow:0 10px 26px color-mix(in srgb, var(--dark) 26%, transparent);
+    transform:translateY(-2px);
+  }
+  .tile:hover img.photo { transform:scale(1.06); }
+  .tile:hover .cap { background:var(--dark); color:#E7C274; }
+</style>
+</head>
+<body>
+  <div class="stage">
+    <div class="slide">
+      <div class="rows">
+        <div class="row">
+          <figure class="tile" title="中关村保税区 · 1/2"><div class="pic"><img class="photo" src="中关村保税区1.webp" alt="中关村保税区" loading="lazy"></div><figcaption class="cap">中关村保税区</figcaption></figure>
+          <figure class="tile" title="中关村保税区 · 2/2"><div class="pic"><img class="photo" src="中关村保税区2.webp" alt="中关村保税区" loading="lazy"></div><figcaption class="cap">中关村保税区</figcaption></figure>
+          <figure class="tile" title="出海沙龙 · 和君咨询 · 1/2"><div class="pic"><img class="photo" src="出海沙龙-和君咨询1.webp" alt="出海沙龙 · 和君咨询" loading="lazy"></div><figcaption class="cap">出海沙龙 · 和君咨询</figcaption></figure>
+          <figure class="tile" title="出海沙龙 · 和君咨询 · 2/2"><div class="pic"><img class="photo" src="出海沙龙-和君咨询2.webp" alt="出海沙龙 · 和君咨询" loading="lazy"></div><figcaption class="cap">出海沙龙 · 和君咨询</figcaption></figure>
+        </div>
+        <div class="row">
+          <figure class="tile" title="出海论坛 · 和君小镇 · 1/2"><div class="pic"><img class="photo" src="出海论坛-和君小镇1.webp" alt="出海论坛 · 和君小镇" loading="lazy"></div><figcaption class="cap">出海论坛 · 和君小镇</figcaption></figure>
+          <figure class="tile" title="出海论坛 · 和君小镇 · 2/2"><div class="pic"><img class="photo" src="出海论坛-和君小镇2.webp" alt="出海论坛 · 和君小镇" loading="lazy"></div><figcaption class="cap">出海论坛 · 和君小镇</figcaption></figure>
+          <figure class="tile" title="出海闭门会 · 大兴侨联 · 1/2"><div class="pic"><img class="photo" src="出海闭门会-大兴侨联1.webp" alt="出海闭门会 · 大兴侨联" loading="lazy"></div><figcaption class="cap">出海闭门会 · 大兴侨联</figcaption></figure>
+          <figure class="tile" title="出海闭门会 · 大兴侨联 · 2/2"><div class="pic"><img class="photo" src="出海闭门会-大兴侨联2.webp" alt="出海闭门会 · 大兴侨联" loading="lazy"></div><figcaption class="cap">出海闭门会 · 大兴侨联</figcaption></figure>
+        </div>
+        <div class="row">
+          <figure class="tile" title="出海闭门会 · 青岛市服务贸易协会 · 1/2"><div class="pic"><img class="photo" src="出海闭门会-青岛市服务贸易协会1.webp" alt="出海闭门会 · 青岛市服务贸易协会" loading="lazy"></div><figcaption class="cap">出海闭门会 · 青岛市服务贸易协会</figcaption></figure>
+          <figure class="tile" title="出海闭门会 · 青岛市服务贸易协会 · 2/2"><div class="pic"><img class="photo" src="出海闭门会-青岛市服务贸易协会2.webp" alt="出海闭门会 · 青岛市服务贸易协会" loading="lazy"></div><figcaption class="cap">出海闭门会 · 青岛市服务贸易协会</figcaption></figure>
+          <figure class="tile" title="国际交流 · 国际大厦 · 1/2"><div class="pic"><img class="photo" src="国际交流-国际大厦1.webp" alt="国际交流 · 国际大厦" loading="lazy"></div><figcaption class="cap">国际交流 · 国际大厦</figcaption></figure>
+          <figure class="tile" title="国际交流 · 国际大厦 · 2/2"><div class="pic"><img class="photo" src="国际交流-国际大厦2.webp" alt="国际交流 · 国际大厦" loading="lazy"></div><figcaption class="cap">国际交流 · 国际大厦</figcaption></figure>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script>
+    function fit() {
+      var s = Math.min(window.innerWidth/1600, window.innerHeight/900);
+      document.documentElement.style.setProperty('--s', s);
+    }
+    window.addEventListener('resize', fit); fit();
+  </script>
+</body>
+</html>

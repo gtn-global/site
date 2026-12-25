@@ -147,6 +147,9 @@ body{overflow-x:hidden;}
 /* ---- hub-only ---- */
 .cj-hub-sub{font-family:'Noto Serif SC',serif;font-size:clamp(18px,2.2vw,24px);color:var(--brass);margin:0 0 26px;letter-spacing:.08em;}
 .cj-hub-lead{font-size:15px;line-height:1.9;color:var(--ink-soft);max-width:60em;margin:0 0 10px;}
+.cj-photo-band .cj-inner{padding-top:20px;padding-bottom:20px;}
+.cj-photo-embed{max-width:1600px;margin:0 auto;}
+.cj-photo-embed iframe{width:100%;height:auto;aspect-ratio:16/9;border:0;display:block;background:var(--paper);}
 .cj-hub-grid{display:grid;grid-template-columns:1fr;gap:24px;}
 .cj-hub-card{display:block;text-decoration:none;color:inherit;background:var(--paper);border:1px solid var(--rule);border-top:3px solid var(--seal);border-radius:3px;box-shadow:0 1px 3px color-mix(in srgb, var(--ink) 6%, transparent), 0 8px 24px color-mix(in srgb, var(--ink) 4%, transparent);overflow:hidden;min-height:44px;transition:transform .2s,box-shadow .2s;}
 .cj-hub-card:hover{transform:translateY(-3px);box-shadow:0 10px 28px color-mix(in srgb, var(--dark) 12%, transparent);}
@@ -171,7 +174,7 @@ body{overflow-x:hidden;}
 
 <header class="topbar">
   <div class="topbar-inner">
-    <a href="../index.html" class="wordmark"><img src="../assets/img/logo-g.svg" alt="海鑫汇" class="logo-wordmark" fetchpriority="high"><span class="wm-text"><span class="sub">新媒在线</span><span class="slogan">GATEWAY TO NEW</span></span></a>
+    <a href="../index.html" class="wordmark"><img src="../assets/img/logo-g.svg" alt="海鑫汇" class="logo-wordmark" fetchpriority="high"><span class="wm-text"><span class="sub">海鑫汇</span><span class="slogan">GATEWAY TO NEW</span></span></a>
     <div class="lang-switch inline" aria-label="Language"><b class="lang-current" aria-current="true">CN</b><span class="lang-sep">|</span><a class="lang-link" href="en/index.html" hreflang="en" lang="en">EN</a></div>
     <button type="button" class="nav-toggle" aria-label="打开导航菜单" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span></button>
     <!-- NAV-SYNC:START -->
@@ -206,10 +209,9 @@ body{overflow-x:hidden;}
 }
 </style>
 <nav class="nav-links" id="primary-nav">
-  <div class="nav-item"><span class="nav-row"><a href="../index.html#about" class="nav-top">关于我们</a><button type="button" class="nav-caret" aria-expanded="false" aria-label="展开「关于我们」子菜单">▾</button></span>
+  <div class="nav-item"><span class="nav-row"><a href="../index.html#home-top" class="nav-top">关于我们</a><button type="button" class="nav-caret" aria-expanded="false" aria-label="展开「关于我们」子菜单">▾</button></span>
     <div class="nav-drop">
       <span class="drop-group">关于我们</span>
-      <a href="../index.html#about">我们是谁</a>
       <a href="../index.html#connected">活动与合作记录</a>
       <a href="../index.html#gallery">发展历程</a>
     </div>
@@ -257,14 +259,11 @@ body{overflow-x:hidden;}
 </div></section>
 
 
-<section class="cj-band cj-hero">
+<section class="cj-band cj-hero cj-photo-band">
   <div class="section cj-inner">
-    <div class="eyebrow">GROW WITH GTN / 主讲老师</div>
-    <h1 class="cj-name">出海增长陪伴</h1>
-    <p class="cj-hub-sub">主讲老师</p>
-    <p class="cj-hub-lead">不止于进入海外市场，更要建立持续增长的业务能力。</p>
-    <p class="cj-hub-lead">面向全球业务额约为新币400万至4,000万（约人民币2,000万至2亿元）的成长型企业及其创始人、董事长和核心经营决策者。</p>
-    <p class="cj-hub-lead">聚焦海外市场布局、客户与渠道开发、大客户经营、营销体系及团队建设，GTN 汇聚实战导师、产业顾问与跨境企业家资源，通过实战学习、经验交流和商业连接，帮助企业明确出海路径、提升海外经营能力，推动国际化战略落地。</p>
+    <div class="cj-photo-embed">
+      <iframe src="../brand/GTN-Seminars/photos.html" title="GTN Seminars 活动照片" loading="lazy"></iframe>
+    </div>
   </div>
 </section>
 

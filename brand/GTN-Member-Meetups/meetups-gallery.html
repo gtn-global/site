@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GTN Member Meetups</title>
+<style>
+  :root{
+    --dark:#1B2A4A; --paper:#F7F4EC;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { height:100%; background:var(--dark); overflow:hidden; }
+  .stage { width:100vw; height:100vh; display:flex; align-items:center; justify-content:center; }
+  .slide {
+    width:1600px; height:900px; flex:0 0 auto;
+    transform:scale(var(--s,1)); transform-origin:center center;
+    background:var(--paper); border-radius:18px; overflow:hidden;
+    box-shadow:0 40px 120px color-mix(in srgb, var(--dark) 55%, transparent);
+    padding:24px;
+  }
+  .grid {
+    width:100%; height:100%;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    grid-template-rows:repeat(3,1fr);
+    gap:12px;
+  }
+  .tile {
+    min-width:0; min-height:0; border-radius:10px; overflow:hidden;
+    box-shadow:0 4px 14px color-mix(in srgb, var(--dark) 14%, transparent);
+    background:var(--paper);
+  }
+  .tile.wide { grid-column:span 2; }
+  .tile img {
+    width:100%; height:100%; object-fit:cover; display:block;
+    transition:transform .5s ease;
+  }
+  .tile:hover img { transform:scale(1.06); }
+  .tile.trim img { transform:scale(1.32); transform-origin:50% 22%; }
+  .tile.trim:hover img { transform:scale(1.38); transform-origin:50% 22%; }
+</style>
+</head>
+<body>
+  <div class="stage">
+    <div class="slide">
+      <div class="grid">
+        <figure class="tile wide"><img src="北京和君.webp" alt="" loading="lazy"></figure>
+        <figure class="tile"><img src="宁波1.webp" alt="" loading="lazy"></figure>
+        <figure class="tile"><img src="杭州2.1.webp" alt="" loading="lazy"></figure>
+
+        <figure class="tile"><img src="福州.webp" alt="" loading="lazy"></figure>
+        <figure class="tile"><img src="群核科技.webp" alt="" loading="lazy"></figure>
+        <figure class="tile"><img src="走进环球慧思.webp" alt="" loading="lazy"></figure>
+        <figure class="tile"><img src="越南4.2.webp" alt="" loading="lazy"></figure>
+
+        <figure class="tile"><img src="carousel-06.webp" alt="" loading="lazy"></figure>
+        <figure class="tile"><img src="北京和君7.2.webp" alt="" loading="lazy"></figure>
+        <figure class="tile trim"><img src="和君小镇.webp" alt="" loading="lazy"></figure>
+        <figure class="tile"><img src="深圳6.webp" alt="" loading="lazy"></figure>
+      </div>
+    </div>
+  </div>
+  <script>
+    function fit() {
+      var s = Math.min(window.innerWidth/1600, window.innerHeight/900) * 0.98;
+      document.documentElement.style.setProperty('--s', s);
+    }
+    window.addEventListener('resize', fit); fit();
+  </script>
+</body>
+</html>

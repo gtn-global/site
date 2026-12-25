@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GTN Company Visits</title>
+<style>
+  :root{
+    --dark:#1B2A4A; --paper:#F7F4EC; --paper-alt:#EFE9DA;
+    --seal:#9C7A3C; --gold:#C9A75F;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html,body{height:100%;background:var(--dark);overflow:hidden;}
+  .stage{width:100vw;height:100vh;display:flex;align-items:center;justify-content:center;}
+  .slide{width:1280px;height:720px;flex:0 0 auto;
+    transform:scale(var(--s,1));transform-origin:center center;
+    background:var(--paper);border-radius:18px;overflow:hidden;
+    box-shadow:0 40px 120px color-mix(in srgb, var(--dark) 55%, transparent);
+    padding:24px;}
+
+  /* ---------- GRID ---------- */
+  .frame{width:100%;height:100%;
+    border:1px solid rgba(156,122,60,.35);border-radius:12px;
+    padding:11px;background:var(--paper);}
+  .grid{width:100%;height:100%;display:grid;
+    grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(3,1fr);gap:10px;}
+  .tile{position:relative;border-radius:9px;overflow:hidden;cursor:zoom-in;
+    box-shadow:0 4px 14px rgba(27,42,74,.14);background:#fff;
+    display:flex;flex-direction:column;}
+  .tile.wide{grid-column:span 2;}
+  .pic{flex:1;min-height:0;overflow:hidden;background:var(--paper-alt);}
+  .pic img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s ease;}
+  .tile:hover .pic img{transform:scale(1.03);}
+  .cap{flex:0 0 34px;display:flex;align-items:center;justify-content:center;gap:7px;
+    padding:0 8px;background:#fff;border-top:1px solid rgba(156,122,60,.25);
+    white-space:nowrap;overflow:hidden;}
+  .cap .nm{font:700 14px/1 "Microsoft YaHei","PingFang SC",sans-serif;
+    color:var(--dark);letter-spacing:.02em;}
+  .cap .cd{font:600 12px/1 "Arial","Microsoft YaHei",sans-serif;
+    color:var(--seal);letter-spacing:.02em;}
+  .tile:hover .cap{background:var(--dark);}
+  .tile:hover .cap .nm{color:#fff;}
+  .tile:hover .cap .cd{color:var(--gold);}
+
+  /* ---------- LIGHTBOX ---------- */
+  .lb{position:fixed;inset:0;background:rgba(10,13,18,.92);z-index:100;display:none;
+    align-items:center;justify-content:center;}
+  .lb.on{display:flex;}
+  .lb img{max-width:92vw;max-height:92vh;object-fit:contain;border-radius:6px;
+    box-shadow:0 24px 80px rgba(0,0,0,.5);}
+</style>
+</head>
+<body>
+  <div class="stage">
+    <div class="slide">
+      <div class="frame">
+        <div class="grid">
+          <figure class="tile" title="LinkedIn · 微软旗下"><div class="pic"><img src="linkedin.webp" alt="LinkedIn"></div><figcaption class="cap"><span class="nm">LinkedIn</span><span class="cd">微软旗下</span></figcaption></figure>
+          <figure class="tile" title="雅加达世贸中心 · PT Jakarta Land"><div class="pic"><img src="PT Jakarta Land.webp" alt="雅加达世贸中心"></div><figcaption class="cap"><span class="nm">雅加达世贸中心</span><span class="cd">PT Jakarta Land</span></figcaption></figure>
+          <figure class="tile" title="京东集团 · NASDAQ: JD"><div class="pic"><img src="京东.webp" alt="京东集团"></div><figcaption class="cap"><span class="nm">京东集团</span><span class="cd">NASDAQ: JD</span></figcaption></figure>
+          <figure class="tile" title="博彦科技 · 002649.SZ"><div class="pic"><img src="博彦科技.webp" alt="博彦科技"></div><figcaption class="cap"><span class="nm">博彦科技</span><span class="cd">002649.SZ</span></figcaption></figure>
+          <figure class="tile" title="智谱 · 02513.HK"><div class="pic"><img src="智谱Z.AI.webp" alt="智谱"></div><figcaption class="cap"><span class="nm">智谱</span><span class="cd">02513.HK</span></figcaption></figure>
+          <figure class="tile" title="极兔速递 · 01519.HK"><div class="pic"><img src="极兔-印尼.webp" alt="极兔速递"></div><figcaption class="cap"><span class="nm">极兔速递</span><span class="cd">01519.HK</span></figcaption></figure>
+          <figure class="tile" title="环球慧思 · 北京市专精特新"><div class="pic"><img src="环球慧思-北京专精特新.webp" alt="环球慧思"></div><figcaption class="cap"><span class="nm">环球慧思</span><span class="cd">北京市专精特新</span></figcaption></figure>
+          <figure class="tile" title="科大讯飞 · 印尼培训基地"><div class="pic"><img src="科大讯飞印尼培训基地.webp" alt="科大讯飞"></div><figcaption class="cap"><span class="nm">科大讯飞</span><span class="cd">印尼培训基地</span></figcaption></figure>
+          <figure class="tile wide" title="群核科技 · 00068.HK"><div class="pic"><img src="群核科技.webp" alt="群核科技"></div><figcaption class="cap"><span class="nm">群核科技</span><span class="cd">00068.HK</span></figcaption></figure>
+          <figure class="tile wide" title="群核科技 · 00068.HK"><div class="pic"><img src="新建文件夹/群核科技2.webp" alt="群核科技"></div><figcaption class="cap"><span class="nm">群核科技</span><span class="cd">00068.HK</span></figcaption></figure>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="lb" id="lb"><img id="lbimg" src="" alt=""></div>
+
+  <script>
+    function fit(){var s=Math.min(window.innerWidth/1280,window.innerHeight/720);
+      document.documentElement.style.setProperty('--s',s);}
+    window.addEventListener('resize',fit);fit();
+
+    const tiles=[...document.querySelectorAll('.tile')];
+    const lb=document.getElementById('lb'),lbimg=document.getElementById('lbimg');
+    let cur=0;
+    function show(i){
+      cur=(i+tiles.length)%tiles.length;
+      lbimg.src=tiles[cur].querySelector('img').getAttribute('src');
+      lb.classList.add('on');
+    }
+    tiles.forEach((t,i)=>t.addEventListener('click',()=>show(i)));
+    lb.addEventListener('click',()=>lb.classList.remove('on'));
+    document.addEventListener('keydown',e=>{
+      if(!lb.classList.contains('on'))return;
+      if(e.key==='Escape')lb.classList.remove('on');
+      if(e.key==='ArrowLeft')show(cur-1);
+      if(e.key==='ArrowRight')show(cur+1);
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <!-- 专属深海蓝至极暗夜过渡背景 -->
+    <linearGradient id="wtc-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F2042" />
+      <stop offset="100%" stop-color="#061026" />
+    </linearGradient>
+
+    <!-- 品牌质感金色光晕 -->
+    <radialGradient id="gold-glow" cx="85%" cy="15%" r="65%">
+      <stop offset="0%" stop-color="#C5A059" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#061026" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- 1. 背景层 -->
+  <rect width="1200" height="630" fill="url(#wtc-bg)" />
+  <rect width="1200" height="630" fill="url(#gold-glow)" />
+
+  <!-- 2. 智库风格精致边框 -->
+  <rect x="24" y="24" width="1152" height="582" fill="none" stroke="#C5A059" stroke-opacity="0.25" stroke-width="1" />
+  <rect x="32" y="32" width="1136" height="566" fill="none" stroke="#C5A059" stroke-opacity="0.1" stroke-width="1" />
+
+  <!-- 3. 页头区域 -->
+  <g transform="translate(100, 100)">
+    <!-- ⬇️ 你的反色 LOGO 替换区 ⬇️ -->
+    <g id="REPLACE_WITH_YOUR_LOGO">
+      <!-- 请将 logo-reverse.svg 中那段冗长的 <path ... /> 代码直接粘贴覆盖掉下方这行文字 -->
+      <text x="0" y="25" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="28" font-weight="800" letter-spacing="1">YOUR LOGO</text>
+    </g>
+
+    <!-- 全球运营中心标签 -->
+    <g transform="translate(820, 0)">
+      <rect width="180" height="36" fill="none" stroke="#C5A059" stroke-opacity="0.4" stroke-width="1" />
+      <text x="90" y="23" fill="#C5A059" font-family="system-ui, sans-serif" font-size="13" font-weight="600" text-anchor="middle" letter-spacing="2">GLOBAL OPERATIONS</text>
+    </g>
+  </g>
+
+  <!-- 4. 主体文本排版 -->
+  <g transform="translate(100, 260)">
+    <text fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="60" font-weight="800" letter-spacing="-1">
+      <tspan x="0" dy="0">海新汇 · 专家智库平台</tspan>
+      <tspan x="0" dy="80" fill="#C5A059">数字部署与战略蓝图</tspan>
+    </text>
+    
+    <!-- 品牌装饰金线 -->
+    <rect x="0" y="140" width="60" height="4" fill="#C5A059" />
+
+    <text fill="#A3B1C6" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="400" line-height="1.6">
+      <tspan x="0" dy="210">构建 WTC Singapore 系列标准化的全端组件体系，</tspan>
+      <tspan x="0" dy="40">驱动高频交互与响应式架构的高效交付。</tspan>
+    </text>
+  </g>
+
+  <!-- 5. 底部链接/域名 -->
+  <g transform="translate(100, 520)">
+    <text x="0" y="0" fill="#C5A059" font-family="system-ui, sans-serif" font-size="18" font-weight="500" letter-spacing="1.5">
+      GTN-GLOBAL.NETLIFY.APP
+    </text>
+  </g>
+</svg>

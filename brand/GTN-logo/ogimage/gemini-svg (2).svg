@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <!-- 高端品牌深色渐变 -->
+    <linearGradient id="bg-grad-2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0F19" />
+      <stop offset="100%" stop-color="#1A202C" />
+    </linearGradient>
+
+    <!-- 对称的柔和背景光 -->
+    <radialGradient id="glow-left" cx="20%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#0B0F19" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow-right" cx="80%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#1A202C" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- 1. 基础背景 -->
+  <rect width="1200" height="630" fill="url(#bg-grad-2)" />
+  <rect width="1200" height="630" fill="url(#glow-left)" />
+  <rect width="1200" height="630" fill="url(#glow-right)" />
+
+  <!-- 2. 中央玻璃质感外框 -->
+  <rect x="40" y="40" width="1120" height="550" rx="20" fill="#FFFFFF" fill-opacity="0.02" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1.5" />
+
+  <!-- 3. 居中排版体系 -->
+  <g transform="translate(600, 160)">
+    
+    <!-- ⬇️ 你的反色 LOGO 替换区 ⬇️ -->
+    <g id="REPLACE_WITH_YOUR_LOGO" transform="translate(-100, 0)">
+      <!-- 将你的巨大 path 代码贴在这里后，删掉下面这行 text -->
+      <text x="100" y="0" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="32" font-weight="900" text-anchor="middle" letter-spacing="2">WTC SINGAPORE</text>
+    </g>
+    <!-- ⬆️ 你的反色 LOGO 替换区 ⬆️ -->
+
+    <!-- 分类徽章 -->
+    <rect x="-80" y="60" width="160" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.05" />
+    <text y="81" fill="#9CA3AF" font-family="system-ui, sans-serif" font-size="12" font-weight="600" text-anchor="middle" letter-spacing="3">STRATEGIC BLUEPRINT</text>
+
+    <!-- 核心标题区 -->
+    <text y="180" fill="#F3F4F6" font-family="system-ui, -apple-system, sans-serif" font-size="56" font-weight="800" text-anchor="middle" letter-spacing="1">
+      体系化前端与视觉规范
+    </text>
+
+    <!-- 副标题 -->
+    <text y="260" fill="#9CA3AF" font-family="system-ui, sans-serif" font-size="22" font-weight="400" text-anchor="middle" line-height="1.7">
+      <tspan x="0" dy="0">融合 GitHub 版本控制与 Netlify 自动化构建，</tspan>
+      <tspan x="0" dy="38">实现高频交互与响应式架构的无缝落地。</tspan>
+    </text>
+
+    <!-- 底部标识 -->
+    <line x1="-60" y1="350" x2="60" y2="350" stroke="#FFFFFF" stroke-opacity="0.15" stroke-width="2" />
+    <text y="400" fill="#6B7280" font-family="system-ui, sans-serif" font-size="16" font-weight="600" text-anchor="middle" letter-spacing="2">
+      GTN-GLOBAL.NETLIFY.APP
+    </text>
+  </g>
+</svg>

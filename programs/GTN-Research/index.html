@@ -44,13 +44,46 @@
 </style>
 <style>
 .evidence-cover{display:block;width:100%;height:auto;margin:0 0 20px;border-radius:4px;}
+/* SELECTED COMPANY VISITS / 企业参访实践（自 GTN-China-Tour 迁入） */
+#track-record{padding:92px 28px;position:relative;background:#f6f4ee}
+#track-record .section-inner{max-width:1240px;margin:0 auto}
+#track-record .section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:42px!important}
+#track-record .section-label{font-size:10px;letter-spacing:.21em;text-transform:uppercase;color:#9c7c48;margin-bottom:15px;display:flex;align-items:center;gap:12px}
+#track-record .section-label:before{content:"";width:28px;height:1px;background:#c7a66b}
+#track-record .section-title{font-family:Georgia,"Noto Serif SC",serif;font-size:clamp(31px,4.1vw,52px)!important;line-height:1.18;font-weight:500;letter-spacing:-.025em;margin:0;color:#172f29}
+#track-record .section-desc{max-width:470px;font-size:13px;line-height:1.9;color:#748078;margin:0 0 4px}
+#track-record .proof-gallery{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,220px);gap:14px}
+#track-record .proof-card{position:relative;overflow:hidden;background:#183b32;color:#fff;min-height:180px;text-decoration:none;isolation:isolate}
+#track-record .proof-card--wide{grid-column:span 2}
+#track-record .proof-card img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;z-index:-2;transition:transform .6s ease;filter:saturate(.86)}
+#track-record .proof-card--wide img{object-position:center bottom}
+#track-record .proof-card:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(5,24,21,.03) 18%,rgba(5,24,21,.82) 100%)}
+#track-record .proof-card:hover img{transform:scale(1.05)}
+#track-record .proof-card-copy{position:absolute;left:22px;right:20px;bottom:20px}
+#track-record .proof-card .meta{font-size:10px;letter-spacing:.13em;color:#ead6a9;margin-bottom:10px;text-transform:uppercase}
+#track-record .proof-card h3{font-family:Georgia,"Noto Serif SC",serif;font-size:23px!important;line-height:1.25;font-weight:500;margin:0 0 8px}
+#track-record .proof-card p{font-size:11px;line-height:1.65;color:rgba(255,255,255,.79);margin:0;max-width:440px}
+#track-record .proof-card .arrow{position:absolute;right:20px;top:18px;width:31px;height:31px;border:1px solid rgba(255,255,255,.6);border-radius:50%;display:grid;place-items:center;font-size:15px;color:#fff}
+#track-record .proof-note{margin-top:20px;font-size:11px;color:#7c877f;line-height:1.8}
+@media(max-width:760px){
+ #track-record .section-head{display:block}
+ #track-record .section-desc{margin-top:18px}
+ #track-record .proof-gallery{grid-template-columns:1fr;grid-template-rows:repeat(5,220px)}
+ #track-record .proof-card--wide{grid-column:auto}
+ #track-record .proof-card-copy{left:18px;bottom:18px}
+ #track-record .proof-card h3{font-size:21px!important}
+}
+/* 收紧「精选活动记录」上方的重复留白（仅本页） */
+#track-record + .section{padding-top:0}
+#track-record + .section::before{display:none}
+#track-record + .section .evidence-block{margin-top:0;padding-top:0;border-top:0}
 </style>
   <link rel="stylesheet" href="../../zh-pages.css">
 </head>
 <body class="gtn-zh-page">
 <header class="topbar">
   <div class="topbar-inner">
-    <a href="../../index.html" class="wordmark"><img src="../../assets/img/logo-g.svg" alt="海鑫汇" class="logo-wordmark" fetchpriority="high"><span class="wm-text"><span class="sub">新媒在线</span><span class="slogan">GATEWAY TO NEW</span></span></a>
+    <a href="../../index.html" class="wordmark"><img src="../../assets/img/logo-g.svg" alt="海鑫汇" class="logo-wordmark" fetchpriority="high"><span class="wm-text"><span class="sub">海鑫汇</span><span class="slogan">GATEWAY TO NEW</span></span></a>
     <div class="lang-switch inline" aria-label="Language"><b class="lang-current" aria-current="true">CN</b><span class="lang-sep">|</span><a class="lang-link" href="en/index.html" hreflang="en" lang="en">EN</a></div>
     <button type="button" class="nav-toggle" aria-label="打开导航菜单" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span></button>
     <!-- NAV-SYNC:START -->
@@ -85,10 +118,9 @@
 }
 </style>
 <nav class="nav-links" id="primary-nav">
-  <div class="nav-item"><span class="nav-row"><a href="../../index.html#about" class="nav-top">关于我们</a><button type="button" class="nav-caret" aria-expanded="false" aria-label="展开「关于我们」子菜单">▾</button></span>
+  <div class="nav-item"><span class="nav-row"><a href="../../index.html#home-top" class="nav-top">关于我们</a><button type="button" class="nav-caret" aria-expanded="false" aria-label="展开「关于我们」子菜单">▾</button></span>
     <div class="nav-drop">
       <span class="drop-group">关于我们</span>
-      <a href="../../index.html#about">我们是谁</a>
       <a href="../../index.html#connected">活动与合作记录</a>
       <a href="../../index.html#gallery">发展历程</a>
     </div>
@@ -135,12 +167,39 @@
   <div class="zh-hero-meta"><span>闭门研讨</span><i></i><span>产业</span><i></i><span>判断</span></div>
 </div></section>
 
+<section class="section-cn alt" id="track-record">
+ <div class="section-inner">
+  <div class="section-head">
+   <div><div class="section-label">SELECTED COMPANY VISITS / 企业参访实践</div><h2 class="section-title">先看我们走进过<br>哪些中国企业。</h2></div>
+   <p class="section-desc">以下为海鑫汇及合作方已有公开记录的企业参访、产业游学与交流活动。它们展示的是组织企业走访和产业交流的实践，不代表这些活动均为海外 CEO 专团。</p>
+  </div>
+  <div class="proof-gallery">
+   <a class="proof-card" href="https://gatewaytonew.com/events/tour-05-zhipu/" target="_blank" rel="noopener">
+    <img src="https://gatewaytonew.com/events/tour-05-zhipu/hero-group.webp" alt="海鑫汇与合作企业家代表参访智谱AI北京总部" loading="lazy">
+    <span class="arrow">↗</span><div class="proof-card-copy"><div class="meta">2026.04 · 北京 · 人工智能</div><h3>走进智谱 Z.AI</h3><p>参观企业展厅，了解 GLM 系列大模型技术与产业应用，并开展企业家交流。</p></div>
+   </a>
+   <a class="proof-card" href="https://gatewaytonew.com/events/tour-03-manycore/" target="_blank" rel="noopener">
+    <img src="https://gatewaytonew.com/events/tour-03-manycore/manycore-1.webp" alt="海鑫汇企业家代表参访群核科技" loading="lazy">
+    <span class="arrow">↗</span><div class="proof-card-copy"><div class="meta">2026.05 · 杭州 · 空间智能</div><h3>走进群核科技</h3><p>围绕空间智能、数字化营销与科技企业全球化实践展开交流。</p></div>
+   </a>
+   <a class="proof-card" href="https://gatewaytonew.com/events/tour-04-neway/" target="_blank" rel="noopener">
+    <img src="https://gatewaytonew.com/events/tour-04-neway/nw.webp" alt="纽威股份企业展厅" loading="lazy">
+    <span class="arrow">↗</span><div class="proof-card-copy"><div class="meta">2026.05 · 苏州 · 高端装备</div><h3>走进纽威股份</h3><p>了解工业阀门制造、企业战略布局与全球市场运营实践。</p></div>
+   </a>
+   <a class="proof-card proof-card--wide" href="https://gatewaytonew.com/events/tour-07-beyondsoft/" target="_blank" rel="noopener">
+    <img src="https://gatewaytonew.com/events/tour-07-beyondsoft/gallery-outdoor.webp" alt="博彦科技总部参访交流合影" loading="lazy">
+    <span class="arrow">↗</span><div class="proof-card-copy"><div class="meta">2025.10 · 中国 · AI 数智技术</div><h3>走进博彦科技</h3><p>围绕 AI、数智技术、企业全球化和跨境投资开展专题交流。</p></div>
+   </a>
+   <a class="proof-card" href="https://gatewaytonew.com/events/tour-01-peidi/" target="_blank" rel="noopener">
+    <img src="https://gatewaytonew.com/events/tour-01-peidi/all.webp" alt="海鑫汇与合作方走进佩蒂股份企业游学" loading="lazy">
+    <span class="arrow">↗</span><div class="proof-card-copy"><div class="meta">2026.06 · 杭州 · 消费品牌</div><h3>走进佩蒂股份</h3><p>了解宠物食品企业全球化产能布局、合规经营与跨境业务实践。</p></div>
+   </a>
+  </div>
+  <p class="proof-note">以上为已公开活动记录。具体主办、联合主办及参与机构以各活动详情页披露为准。点击图片可查看完整活动记录。</p>
+ </div>
+</section>
 <section class="section">
-  <div class="eyebrow">概览 / OVERVIEW</div>
-  <h1 class="headline reveal">海鑫汇调研</h1>
-  <p style="max-width:760px;margin:14px 0 4px;font-size:15px;line-height:1.75;color:var(--ink-soft,#566);">海鑫汇调研围绕具体的产业与市场问题组织企业游学、产业沙龙与闭门研讨，把经营者、产业顾问与机构放在同一议题下交流，帮助参与者形成可落地的判断。</p>
   <section class="evidence-block">
-  <img class="evidence-cover" src="study-tour-cover.webp" alt="出海企业游学与产业调研活动头图合集" width="1202" height="354">
   <h2 class="evidence-title">精选活动记录</h2>
   <p class="evidence-stat">精选 15 场活动记录 · 完整历史以 Events 为准</p>
     <ul class="evidence-recent">

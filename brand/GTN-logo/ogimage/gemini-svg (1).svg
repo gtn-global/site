@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <!-- 高级灰黑渐变 -->
+    <linearGradient id="corp-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#1F2937" />
+    </linearGradient>
+
+    <!-- 柔和的顶部紫/青双色光晕 -->
+    <radialGradient id="corp-glow-1" cx="30%" cy="0%" r="50%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#111827" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="corp-glow-2" cx="70%" cy="0%" r="50%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#1F2937" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- 基础背景 -->
+  <rect width="1200" height="630" fill="url(#corp-bg)" />
+  <rect width="1200" height="630" fill="url(#corp-glow-1)" />
+  <rect width="1200" height="630" fill="url(#corp-glow-2)" />
+
+  <!-- 中央毛玻璃质感卡片区域 -->
+  <rect x="60" y="60" width="1080" height="510" rx="24" fill="#FFFFFF" fill-opacity="0.02" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1.5" />
+
+  <!-- 居中排版结构 -->
+  <g transform="translate(600, 140)">
+    <!-- 居中 Logo 容器 -->
+    <g id="logo-container" transform="translate(-70, 0)">
+      <rect width="140" height="40" fill="#FFFFFF" fill-opacity="0.1" rx="4" />
+      <!-- 请将下方的 text 替换为你的 logo-reverse.svg 内容 -->
+      <text x="70" y="25" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">YOUR LOGO</text>
+    </g>
+
+    <!-- 主标题区域 -->
+    <text y="140" fill="#F9FAFB" font-family="system-ui, -apple-system, BlinkMacSystemFont, sans-serif" font-size="48" font-weight="800" text-anchor="middle" letter-spacing="1">
+      全球运营中心 · 数字升级
+    </text>
+
+    <!-- 副标题区域 -->
+    <text y="210" fill="#9CA3AF" font-family="system-ui, sans-serif" font-size="22" font-weight="400" text-anchor="middle" line-height="1.6">
+      <tspan x="0" dy="0">聚焦高频交互与响应式布局，构建标准化的全端视觉体系，</tspan>
+      <tspan x="0" dy="34">以数据驱动业务增长与服务体验升级。</tspan>
+    </text>
+
+    <!-- 分割线与底部标识 -->
+    <line x1="-100" y1="300" x2="100" y2="300" stroke="#FFFFFF" stroke-opacity="0.15" stroke-width="2" />
+    
+    <text y="350" fill="#6B7280" font-family="system-ui, sans-serif" font-size="16" font-weight="600" text-anchor="middle" letter-spacing="2">
+      WWW.DOMAIN.COM
+    </text>
+  </g>
+</svg>
