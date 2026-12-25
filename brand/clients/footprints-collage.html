@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GTN 全球足迹 · footprints-collage</title>
+<meta name="description" content="GTN 全球足迹 8×5 照片拼图，与 footprints-collage.webp 同构，由 wall/client-01~40.webp 直接排版。">
+<style>
+  :root{--gold:#E7C274;--s:1;}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html,body{height:100%;background:#1B2A4A;overflow:hidden;
+    font-family:"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;}
+  .stage{width:100vw;height:100vh;display:flex;align-items:center;justify-content:center;}
+  .slide{width:1600px;height:900px;flex:0 0 auto;transform:scale(var(--s));
+    transform-origin:center center;overflow:hidden;background:#F7F4EC;
+    box-shadow:0 36px 110px rgba(6,10,20,.55);}
+  .grid{width:100%;height:100%;display:grid;
+    grid-template-columns:repeat(8,1fr);grid-template-rows:repeat(5,1fr);gap:0;}
+  .tile{position:relative;min-width:0;min-height:0;overflow:hidden;cursor:zoom-in;background:#EFE9DA;}
+  .tile img{width:100%;height:100%;object-fit:cover;object-position:center;display:block;
+    transition:transform .45s ease;}
+  .tile:hover img{transform:scale(1.05);}
+  .tile::after{content:"";position:absolute;inset:0;border:0 solid var(--gold);
+    pointer-events:none;transition:border-width .2s;}
+  .tile:hover::after{border-width:3px;}
+
+  .lb{position:fixed;inset:0;z-index:50;background:rgba(8,11,18,.94);display:none;
+    align-items:center;justify-content:center;flex-direction:column;gap:14px;}
+  .lb.on{display:flex;}
+  .lb img{max-width:92vw;max-height:82vh;object-fit:contain;border-radius:6px;
+    box-shadow:0 24px 80px rgba(0,0,0,.6);}
+  .lb .cap{color:var(--gold);font-size:12px;letter-spacing:.12em;}
+  .lb button.nav{position:absolute;top:50%;transform:translateY(-50%);border:0;
+    background:rgba(255,255,255,.08);color:#fff;width:44px;height:64px;border-radius:8px;
+    font-size:26px;cursor:pointer;}
+  .lb button.nav:hover{background:rgba(231,194,116,.28);}
+  .lb .prev{left:18px;} .lb .next{right:18px;}
+  .lb .close{position:absolute;top:14px;right:18px;border:0;background:transparent;
+    color:#fff;font-size:28px;cursor:pointer;line-height:1;}
+</style>
+</head>
+<body>
+  <div class="stage">
+    <div class="slide">
+      <div class="grid" id="grid">
+        <figure class="tile"><img src="wall/client-01.webp" alt="GTN 全球足迹 01" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-02.webp" alt="GTN 全球足迹 02" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-03.webp" alt="GTN 全球足迹 03" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-04.webp" alt="GTN 全球足迹 04" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-05.webp" alt="GTN 全球足迹 05" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-06.webp" alt="GTN 全球足迹 06" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-07.webp" alt="GTN 全球足迹 07" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-08.webp" alt="GTN 全球足迹 08" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-09.webp" alt="GTN 全球足迹 09" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-10.webp" alt="GTN 全球足迹 10" loading="lazy"></figure>
+
+        <figure class="tile"><img src="wall/client-11.webp" alt="GTN 全球足迹 11" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-12.webp" alt="GTN 全球足迹 12" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-13.webp" alt="GTN 全球足迹 13" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-14.webp" alt="GTN 全球足迹 14" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-15.webp" alt="GTN 全球足迹 15" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-16.webp" alt="GTN 全球足迹 16" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-17.webp" alt="GTN 全球足迹 17" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-18.webp" alt="GTN 全球足迹 18" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-19.webp" alt="GTN 全球足迹 19" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-20.webp" alt="GTN 全球足迹 20" loading="lazy"></figure>
+
+        <figure class="tile"><img src="wall/client-21.webp" alt="GTN 全球足迹 21" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-22.webp" alt="GTN 全球足迹 22" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-23.webp" alt="GTN 全球足迹 23" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-24.webp" alt="GTN 全球足迹 24" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-25.webp" alt="GTN 全球足迹 25" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-26.webp" alt="GTN 全球足迹 26" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-27.webp" alt="GTN 全球足迹 27" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-28.webp" alt="GTN 全球足迹 28" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-29.webp" alt="GTN 全球足迹 29" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-30.webp" alt="GTN 全球足迹 30" loading="lazy"></figure>
+
+        <figure class="tile"><img src="wall/client-31.webp" alt="GTN 全球足迹 31" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-32.webp" alt="GTN 全球足迹 32" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-33.webp" alt="GTN 全球足迹 33" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-34.webp" alt="GTN 全球足迹 34" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-35.webp" alt="GTN 全球足迹 35" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-36.webp" alt="GTN 全球足迹 36" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-37.webp" alt="GTN 全球足迹 37" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-38.webp" alt="GTN 全球足迹 38" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-39.webp" alt="GTN 全球足迹 39" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-40.webp" alt="GTN 全球足迹 40" loading="lazy"></figure>
+      </div>
+    </div>
+  </div>
+
+  <div class="lb" id="lb">
+    <button class="close" type="button" id="lb-close" aria-label="关闭">&times;</button>
+    <button class="nav prev" type="button" id="lb-prev" aria-label="上一张">&#8249;</button>
+    <img id="lb-img" src="" alt="">
+    <div class="cap" id="lb-cap"></div>
+    <button class="nav next" type="button" id="lb-next" aria-label="下一张">&#8250;</button>
+  </div>
+
+<script>
+  const tiles = [...document.querySelectorAll('#grid .tile')];
+  tiles.forEach((t, i) => {
+    const n = String(i + 1).padStart(2, '0');
+    t.dataset.src = 'wall/client-' + n + '.webp';
+    t.dataset.cap = n + ' / 40 · wall/client-' + n + '.webp';
+  });
+  function fit(){
+    const s = Math.min(window.innerWidth / 1600, window.innerHeight / 900) * 0.98;
+    document.documentElement.style.setProperty('--s', s);
+  }
+  window.addEventListener('resize', fit); fit();
+
+  const lb = document.getElementById('lb'), lbImg = document.getElementById('lb-img'), lbCap = document.getElementById('lb-cap');
+  let cur = 0;
+  function show(i){
+    cur = (i + tiles.length) % tiles.length;
+    lbImg.src = tiles[cur].dataset.src;
+    lbCap.textContent = tiles[cur].dataset.cap;
+    lb.classList.add('on');
+  }
+  function closeLb(){ lb.classList.remove('on'); lbImg.src = ''; }
+  document.addEventListener('click', e => {
+    const t = e.target.closest('.tile');
+    if (t) show(tiles.indexOf(t));
+  });
+  document.getElementById('lb-close').addEventListener('click', closeLb);
+  document.getElementById('lb-prev').addEventListener('click', e => { e.stopPropagation(); show(cur - 1); });
+  document.getElementById('lb-next').addEventListener('click', e => { e.stopPropagation(); show(cur + 1); });
+  lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+  document.addEventListener('keydown', e => {
+    if (!lb.classList.contains('on')) return;
+    if (e.key === 'Escape') closeLb();
+    if (e.key === 'ArrowLeft') show(cur - 1);
+    if (e.key === 'ArrowRight') show(cur + 1);
+  });
+</script>
+</body>
+</html>

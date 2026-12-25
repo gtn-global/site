@@ -121,7 +121,6 @@ https://www.gatewaytonew.com/*    https://gatewaytonew.com/:splat    301
 /reports/EV/*   /research/reports/:splat   301
 /reports/cleantech/*   /research/reports/:splat   301
 /carousel/webp/*   /brand/carousel/webp/:splat   301
-/clients/wall/*   /brand/clients/wall/:splat   301
 /GTN_Global/webp-flag/*   /brand/webp-flag/:splat   301
 /GTN_Global/webp/*   /brand/webp/:splat   301
 /cta/self-test/*   /join/self-test/:splat   301
@@ -150,7 +149,6 @@ https://www.gatewaytonew.com/*    https://gatewaytonew.com/:splat    301
 /carousel/carousel-13.webp   /brand/carousel/carousel-13.webp   301
 /carousel/carousel-14.webp   /brand/carousel/carousel-14.webp   301
 /carousel/carousel-15.webp   /brand/carousel/carousel-15.webp   301
-/clients/footprints.webp   /brand/clients/footprints.webp   301
 /evidence/ceo-tour/index.html   /brand/evidence/ceo-tour/index.html   301
 /evidence/chuhaiban/index.html   /brand/evidence/chuhaiban/index.html   301
 /evidence/closed-door/index.html   /brand/evidence/closed-door/index.html   301

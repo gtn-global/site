@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GTN 全球足迹 · 客户照片墙</title>
+<meta name="description" content="海鑫汇 GTN 全球足迹与客户照片墙，40 张商务考察、圆桌论坛与签约交流现场影像。">
+<style>
+  :root{
+    --dark:#1B2A4A; --paper:#F7F4EC; --paper-alt:#EFE9DA;
+    --seal:#9C7A3C; --brass:#B08D4F; --gold:#E7C274; --ink-soft:#6B6455;
+    --s:1;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html,body{height:100%;background:var(--dark);color:var(--dark);
+    font-family:"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;}
+
+  /* ---------- floating controls ---------- */
+  .bar{position:fixed;top:14px;right:14px;z-index:40;display:flex;align-items:center;gap:6px;
+    padding:6px;border-radius:999px;background:rgba(27,42,74,.92);
+    box-shadow:0 8px 28px rgba(0,0,0,.28);backdrop-filter:blur(8px);}
+  .bar button{border:0;background:transparent;color:#C9CEDB;cursor:pointer;
+    padding:7px 13px;border-radius:999px;font-size:12px;letter-spacing:.04em;
+    transition:background .2s,color .2s;white-space:nowrap;}
+  .bar button:hover{color:#fff;background:rgba(255,255,255,.08);}
+  .bar button.on{background:var(--gold);color:var(--dark);font-weight:700;}
+  .hint{position:fixed;left:16px;bottom:14px;z-index:40;color:rgba(247,244,236,.62);
+    font-size:11px;letter-spacing:.06em;pointer-events:none;}
+
+  /* ---------- canvas modes (exact image reproduction) ---------- */
+  .stage{width:100vw;height:100vh;display:flex;align-items:center;justify-content:center;overflow:hidden;}
+  .slide{flex:0 0 auto;transform:scale(var(--s));transform-origin:center center;
+    background:var(--paper);overflow:hidden;box-shadow:0 40px 120px rgba(6,10,20,.55);}
+  body.mode-collage .slide{width:1600px;height:900px;}
+  body.mode-strip   .slide{width:1600px;height:639px;}
+  body.mode-flow    .stage,.body.mode-flow .slide{display:none;}
+  .grid{width:100%;height:100%;display:grid;}
+  body.mode-collage .grid{grid-template-columns:repeat(8,1fr);grid-template-rows:repeat(5,1fr);gap:0;}
+  body.mode-strip   .grid{grid-template-columns:repeat(9,1fr);grid-template-rows:repeat(4,1fr);gap:2px;background:#fff;}
+  .tile{position:relative;min-width:0;min-height:0;overflow:hidden;cursor:zoom-in;background:var(--paper-alt);}
+  .tile img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .45s ease;}
+  .tile:hover img{transform:scale(1.055);}
+  .tile::after{content:"";position:absolute;inset:0;border:0 solid var(--gold);pointer-events:none;transition:border-width .2s;}
+  .tile:hover::after{border-width:3px;}
+  body.mode-strip .tile[hidden]{display:none;}
+
+  /* ---------- responsive wall mode ---------- */
+  .flow{display:none;min-height:100vh;background:var(--paper);padding:0 0 72px;}
+  body.mode-flow .flow{display:block;overflow:auto;height:100vh;}
+  .f-hero{background:var(--dark);color:var(--paper);padding:58px 28px 44px;
+    background-image:radial-gradient(ellipse at 78% 18%,rgba(156,122,60,.24),transparent 46%);}
+  .f-inner{max-width:1440px;margin:0 auto;}
+  .f-kicker{display:flex;align-items:center;gap:10px;color:var(--gold);
+    font-size:10px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;margin-bottom:16px;}
+  .f-kicker::before{content:"";width:26px;height:1px;background:var(--gold);}
+  .f-hero h1{font-size:clamp(30px,4.4vw,54px);font-weight:400;letter-spacing:-.02em;line-height:1.12;}
+  .f-hero h1 em{color:var(--gold);font-style:normal;}
+  .f-lead{max-width:640px;margin-top:16px;color:rgba(247,244,236,.72);font-size:14px;line-height:1.9;}
+  .f-meta{display:flex;flex-wrap:wrap;gap:22px;margin-top:26px;color:rgba(247,244,236,.55);
+    font-size:10px;letter-spacing:.14em;text-transform:uppercase;}
+  .f-meta b{color:var(--gold);font-weight:700;}
+  .f-grid{max-width:1440px;margin:0 auto;padding:32px 28px 0;
+    display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:12px;}
+  .f-grid .tile{aspect-ratio:10/9;border-radius:8px;
+    box-shadow:0 3px 12px rgba(27,42,74,.13);}
+  .f-grid .tile .cap{position:absolute;left:0;right:0;bottom:0;z-index:2;
+    padding:16px 8px 6px;color:#fff;font-size:10px;letter-spacing:.08em;
+    background:linear-gradient(transparent,rgba(10,14,24,.78));}
+  @media(max-width:1100px){.f-grid{grid-template-columns:repeat(5,minmax(0,1fr));}}
+  @media(max-width:720px){
+    .f-hero{padding:72px 18px 32px;}
+    .f-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:20px 14px 0;}
+    .bar{top:auto;bottom:12px;right:12px;left:12px;justify-content:center;flex-wrap:wrap;}
+    .bar button{padding:7px 10px;font-size:11px;}
+    .hint{display:none;}
+  }
+  @media(max-width:440px){.f-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+
+  /* ---------- original image overlay ---------- */
+  .orig{position:fixed;inset:0;z-index:90;background:rgba(10,14,24,.96);display:none;
+    flex-direction:column;align-items:center;justify-content:center;padding:64px 18px 18px;gap:14px;}
+  .orig.on{display:flex;}
+  .orig .otabs{display:flex;gap:8px;}
+  .orig .otabs button{border:1px solid rgba(231,194,116,.45);background:transparent;color:var(--gold);
+    padding:7px 14px;border-radius:6px;cursor:pointer;font-size:12px;}
+  .orig .otabs button.on{background:var(--gold);color:var(--dark);font-weight:700;}
+  .orig img{max-width:100%;max-height:calc(100vh - 140px);object-fit:contain;border-radius:4px;
+    box-shadow:0 20px 60px rgba(0,0,0,.5);}
+  .orig .olink{color:rgba(247,244,236,.7);font-size:11px;text-decoration:none;letter-spacing:.04em;}
+  .orig .olink:hover{color:var(--gold);}
+  .orig .oclose{position:absolute;top:14px;right:18px;border:0;background:transparent;
+    color:#fff;font-size:26px;cursor:pointer;line-height:1;}
+
+  /* ---------- lightbox ---------- */
+  .lb{position:fixed;inset:0;z-index:100;background:rgba(8,11,18,.94);display:none;
+    align-items:center;justify-content:center;flex-direction:column;gap:14px;}
+  .lb.on{display:flex;}
+  .lb img{max-width:92vw;max-height:82vh;object-fit:contain;border-radius:6px;
+    box-shadow:0 24px 80px rgba(0,0,0,.6);}
+  .lb .lcap{color:var(--gold);font-size:12px;letter-spacing:.12em;}
+  .lb .lnav{position:absolute;top:50%;transform:translateY(-50%);border:0;
+    background:rgba(255,255,255,.08);color:#fff;width:44px;height:64px;border-radius:8px;
+    font-size:26px;cursor:pointer;}
+  .lb .lnav:hover{background:rgba(231,194,116,.28);}
+  .lb .prev{left:18px;} .lb .next{right:18px;}
+  .lb .lclose{position:absolute;top:14px;right:18px;border:0;background:transparent;
+    color:#fff;font-size:28px;cursor:pointer;line-height:1;}
+</style>
+</head>
+<body class="mode-collage">
+
+  <div class="bar" role="toolbar" aria-label="视图切换">
+    <button type="button" data-mode="collage" class="on">8×5 拼图</button>
+    <button type="button" data-mode="strip">9×4 长幅</button>
+    <button type="button" data-mode="flow">自适应照片墙</button>
+    <button type="button" id="btn-orig">原始拼图</button>
+  </div>
+  <div class="hint">点击图片放大 · ← → 切换 · Esc 关闭</div>
+
+  <!-- 16:9 / 宽幅拼图画布：与 footprints-collage.webp、footprints.jpg 同构 -->
+  <div class="stage">
+    <div class="slide">
+      <div class="grid" id="canvas-grid">
+        <figure class="tile"><img src="wall/client-01.webp" alt="GTN 客户足迹 01" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-02.webp" alt="GTN 客户足迹 02" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-03.webp" alt="GTN 客户足迹 03" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-04.webp" alt="GTN 客户足迹 04" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-05.webp" alt="GTN 客户足迹 05" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-06.webp" alt="GTN 客户足迹 06" loading="lazy"></figure>
+        <figure class="tile" data-skip-strip><img src="wall/client-07.webp" alt="GTN 客户足迹 07" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-08.webp" alt="GTN 客户足迹 08" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-09.webp" alt="GTN 客户足迹 09" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-10.webp" alt="GTN 客户足迹 10" loading="lazy"></figure>
+
+        <figure class="tile"><img src="wall/client-11.webp" alt="GTN 客户足迹 11" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-12.webp" alt="GTN 客户足迹 12" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-13.webp" alt="GTN 客户足迹 13" loading="lazy"></figure>
+        <figure class="tile" data-skip-strip><img src="wall/client-14.webp" alt="GTN 客户足迹 14" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-15.webp" alt="GTN 客户足迹 15" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-16.webp" alt="GTN 客户足迹 16" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-17.webp" alt="GTN 客户足迹 17" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-18.webp" alt="GTN 客户足迹 18" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-19.webp" alt="GTN 客户足迹 19" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-20.webp" alt="GTN 客户足迹 20" loading="lazy"></figure>
+
+        <figure class="tile"><img src="wall/client-21.webp" alt="GTN 客户足迹 21" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-22.webp" alt="GTN 客户足迹 22" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-23.webp" alt="GTN 客户足迹 23" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-24.webp" alt="GTN 客户足迹 24" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-25.webp" alt="GTN 客户足迹 25" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-26.webp" alt="GTN 客户足迹 26" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-27.webp" alt="GTN 客户足迹 27" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-28.webp" alt="GTN 客户足迹 28" loading="lazy"></figure>
+        <figure class="tile" data-skip-strip><img src="wall/client-29.webp" alt="GTN 客户足迹 29" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-30.webp" alt="GTN 客户足迹 30" loading="lazy"></figure>
+
+        <figure class="tile"><img src="wall/client-31.webp" alt="GTN 客户足迹 31" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-32.webp" alt="GTN 客户足迹 32" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-33.webp" alt="GTN 客户足迹 33" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-34.webp" alt="GTN 客户足迹 34" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-35.webp" alt="GTN 客户足迹 35" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-36.webp" alt="GTN 客户足迹 36" loading="lazy"></figure>
+        <figure class="tile" data-skip-strip><img src="wall/client-37.webp" alt="GTN 客户足迹 37" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-38.webp" alt="GTN 客户足迹 38" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-39.webp" alt="GTN 客户足迹 39" loading="lazy"></figure>
+        <figure class="tile"><img src="wall/client-40.webp" alt="GTN 客户足迹 40" loading="lazy"></figure>
+      </div>
+    </div>
+  </div>
+
+  <!-- 自适应照片墙：移动端竖屏优先 -->
+  <div class="flow">
+    <header class="f-hero">
+      <div class="f-inner">
+        <div class="f-kicker">GLOBAL FOOTPRINTS · CLIENT WALL</div>
+        <h1>GTN <em>全球足迹</em> · 客户照片墙</h1>
+        <p class="f-lead">商务考察、产业圆桌、签约仪式与国际交流现场影像。40 张客户合作瞬间，记录海鑫汇 GTN 与全球产业伙伴同行的路径。</p>
+        <div class="f-meta"><span><b>40</b> 张影像</span><span><b>8 × 5</b> 拼图矩阵</span><span><b>wall/</b> 原图素材</span></div>
+      </div>
+    </header>
+    <div class="f-grid" id="flow-grid"></div>
+  </div>
+
+  <!-- 原始静态拼图对照 -->
+  <div class="orig" id="orig">
+    <button class="oclose" type="button" id="orig-close" aria-label="关闭">&times;</button>
+    <div class="otabs">
+      <button type="button" class="on" data-src="footprints-collage.webp">footprints-collage.webp · 1600×900</button>
+      <button type="button" data-src="footprints.jpg">footprints.jpg · 1600×639</button>
+    </div>
+    <img id="orig-img" src="footprints-collage.webp" alt="footprints-collage">
+    <a class="olink" id="orig-link" href="footprints-collage.webp" target="_blank" rel="noopener">在新窗口打开原图</a>
+  </div>
+
+  <!-- 灯箱 -->
+  <div class="lb" id="lb">
+    <button class="lclose" type="button" id="lb-close" aria-label="关闭">&times;</button>
+    <button class="lnav prev" type="button" id="lb-prev" aria-label="上一张">&#8249;</button>
+    <img id="lb-img" src="" alt="">
+    <div class="lcap" id="lb-cap"></div>
+    <button class="lnav next" type="button" id="lb-next" aria-label="下一张">&#8250;</button>
+  </div>
+
+<script>
+  const canvasTiles = [...document.querySelectorAll('#canvas-grid .tile')];
+  const flowGrid = document.getElementById('flow-grid');
+  canvasTiles.forEach((t, i) => {
+    const n = String(i + 1).padStart(2, '0');
+    const fig = document.createElement('figure');
+    fig.className = 'tile';
+    fig.innerHTML = '<img src="wall/client-' + n + '.webp" alt="GTN 客户足迹 ' + n + '" loading="lazy"><figcaption class="cap">' + n + ' / 40</figcaption>';
+    fig.dataset.src = 'wall/client-' + n + '.webp';
+    fig.dataset.cap = n + ' / 40 · wall/client-' + n + '.webp';
+    flowGrid.appendChild(fig);
+  });
+  canvasTiles.forEach((t, i) => {
+    const n = String(i + 1).padStart(2, '0');
+    t.dataset.src = 'wall/client-' + n + '.webp';
+    t.dataset.cap = n + ' / 40 · wall/client-' + n + '.webp';
+  });
+
+  const modeBtns = [...document.querySelectorAll('.bar button[data-mode]')];
+  let mode = 'collage';
+  function fit(){
+    const h = mode === 'strip' ? 639 : 900;
+    const s = Math.min(window.innerWidth / 1600, window.innerHeight / h) * 0.98;
+    document.documentElement.style.setProperty('--s', s);
+  }
+  function setMode(m){
+    mode = m;
+    document.body.className = 'mode-' + m;
+    modeBtns.forEach(b => b.classList.toggle('on', b.dataset.mode === m));
+    canvasTiles.forEach(t => { t.hidden = (m === 'strip' && t.hasAttribute('data-skip-strip')); });
+    fit();
+  }
+  modeBtns.forEach(b => b.addEventListener('click', () => setMode(b.dataset.mode)));
+  window.addEventListener('resize', fit);
+  const initial = location.hash.replace('#', '');
+  setMode(['collage','strip','flow'].includes(initial) ? initial : 'collage');
+
+  // lightbox
+  const lb = document.getElementById('lb'), lbImg = document.getElementById('lb-img'), lbCap = document.getElementById('lb-cap');
+  let list = [], cur = 0;
+  function activeTiles(){ return mode === 'flow' ? [...flowGrid.querySelectorAll('.tile')] : canvasTiles.filter(t => !t.hidden); }
+  function show(i){
+    list = activeTiles();
+    cur = (i + list.length) % list.length;
+    lbImg.src = list[cur].dataset.src;
+    lbCap.textContent = list[cur].dataset.cap;
+    lb.classList.add('on');
+  }
+  function closeLb(){ lb.classList.remove('on'); lbImg.src = ''; }
+  document.addEventListener('click', e => {
+    const tile = e.target.closest('.tile');
+    if (tile) show(activeTiles().indexOf(tile));
+  });
+  document.getElementById('lb-close').addEventListener('click', closeLb);
+  document.getElementById('lb-prev').addEventListener('click', e => { e.stopPropagation(); show(cur - 1); });
+  document.getElementById('lb-next').addEventListener('click', e => { e.stopPropagation(); show(cur + 1); });
+  lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+
+  // original static images
+  const orig = document.getElementById('orig'), origImg = document.getElementById('orig-img'), origLink = document.getElementById('orig-link');
+  const origBtns = [...orig.querySelectorAll('.otabs button')];
+  document.getElementById('btn-orig').addEventListener('click', () => orig.classList.add('on'));
+  document.getElementById('orig-close').addEventListener('click', () => orig.classList.remove('on'));
+  origBtns.forEach(b => b.addEventListener('click', () => {
+    origBtns.forEach(x => x.classList.remove('on'));
+    b.classList.add('on');
+    origImg.src = b.dataset.src;
+    origLink.href = b.dataset.src;
+  }));
+  orig.addEventListener('click', e => { if (e.target === orig) orig.classList.remove('on'); });
+
+  document.addEventListener('keydown', e => {
+    if (orig.classList.contains('on')) { if (e.key === 'Escape') orig.classList.remove('on'); return; }
+    if (!lb.classList.contains('on')) return;
+    if (e.key === 'Escape') closeLb();
+    if (e.key === 'ArrowLeft') show(cur - 1);
+    if (e.key === 'ArrowRight') show(cur + 1);
+  });
+</script>
+</body>
+</html>
