@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bruce &amp; Embassy — Photo Library</title>
+<style>
+  :root{
+    --dark:#1B2A4A; --paper:#F7F4EC; --paper-alt:#EFE9DA;
+    --seal:#9C7A3C; --brass:#B08D4F; --ink-soft:#6B6455;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html,body{height:100%;background:var(--paper);overflow:hidden;
+    font-family:"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;}
+  .stage{width:100vw;height:100vh;display:flex;align-items:center;justify-content:center;}
+  .slide{width:1280px;height:720px;flex:0 0 auto;
+    transform:scale(var(--s,1));transform-origin:center center;
+    background:var(--paper);overflow:hidden;display:flex;flex-direction:column;
+    align-items:center;justify-content:center;padding:0 56px;}
+
+  /* ---------- HEADER ---------- */
+  .head{width:100%;margin-bottom:14px;display:flex;align-items:flex-end;justify-content:space-between;}
+  .kicker{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--seal);font-weight:700;}
+  .head-cn{font-size:23px;font-weight:700;color:var(--dark);margin-top:4px;letter-spacing:.5px;}
+  .count{font-size:11px;letter-spacing:2px;color:var(--seal);font-weight:700;
+    border:1px solid rgba(156,122,60,.45);border-radius:999px;padding:6px 15px;white-space:nowrap;}
+
+  /* ---------- FRAME & GRID ---------- */
+  .frame{width:100%;height:660px;flex:0 0 auto;
+    border:1px solid rgba(156,122,60,.35);border-radius:12px;
+    padding:11px;background:var(--paper);}
+  .grid{width:100%;height:100%;display:grid;
+    grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr);gap:10px;}
+  .tile{position:relative;border-radius:9px;overflow:hidden;cursor:zoom-in;
+    box-shadow:0 4px 14px rgba(27,42,74,.14);background:#fff;
+    display:flex;flex-direction:column;}
+  .pic{flex:1 1 auto;min-height:0;overflow:hidden;background:var(--paper-alt);}
+  .pic img{width:100%;height:100%;object-fit:cover;object-position:center 22%;
+    display:block;transition:transform .3s ease;}
+  .tile:hover img{transform:scale(1.03);}
+  .cap{flex:0 0 30px;background:#fff;border-top:1px solid rgba(156,122,60,.3);
+    padding:2px 6px;display:flex;align-items:center;justify-content:center;gap:5px;}
+  .idx{font-size:10px;font-weight:700;letter-spacing:.3px;color:var(--seal);
+    font-variant-numeric:tabular-nums;flex:0 0 auto;}
+  .nm{flex:1 1 auto;min-width:0;font-size:12px;color:var(--dark);line-height:1.2;font-weight:600;
+    text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+
+  /* ---------- LIGHTBOX ---------- */
+  .lb{position:fixed;inset:0;background:rgba(10,13,18,.92);z-index:100;display:none;
+    align-items:center;justify-content:center;flex-direction:column;gap:14px;}
+  .lb.on{display:flex;}
+  .lb img{max-width:92vw;max-height:84vh;object-fit:contain;border-radius:6px;
+    box-shadow:0 24px 80px rgba(0,0,0,.5);}
+  .lb-name{color:#E7C274;font-size:12px;letter-spacing:1px;text-align:center;padding:0 20px;
+    font-family:"Helvetica Neue",Arial,"PingFang SC",sans-serif;}
+</style>
+</head>
+<body>
+  <div class="stage">
+    <div class="slide">
+      <div class="frame">
+        <div class="grid">
+          <figure class="tile" data-src="%E7%8E%8B%E7%91%9E%E6%9D%B0%EF%BC%88Heng%20Swee%20Keat%EF%BC%89%EF%BC%8C%E6%9B%BE%E4%BB%BB%E6%96%B0%E5%8A%A0%E5%9D%A1%E5%89%AF%E6%80%BB%E7%90%86%E5%85%BC%E8%B4%A2%E6%94%BF%E9%83%A8%E9%95%BF.webp"><div class="pic"><img src="%E7%8E%8B%E7%91%9E%E6%9D%B0%EF%BC%88Heng%20Swee%20Keat%EF%BC%89%EF%BC%8C%E6%9B%BE%E4%BB%BB%E6%96%B0%E5%8A%A0%E5%9D%A1%E5%89%AF%E6%80%BB%E7%90%86%E5%85%BC%E8%B4%A2%E6%94%BF%E9%83%A8%E9%95%BF.webp" alt="王瑞杰（Heng Swee Keat），曾任新加坡副总理兼财政部长.webp" loading="lazy"></div><figcaption class="cap"><span class="idx">01</span><span class="nm">王瑞杰（Heng Swee Keat），曾任新加坡副总理兼财政部长</span></figcaption></figure>
+          <figure class="tile" data-src="%E8%8F%B2%E5%BE%8B%E5%AE%BE2026%E6%A0%BC%E4%BC%A6%C2%B7%E4%BD%A9%E5%B0%BC%E4%BA%9A%E5%85%B0%E8%BE%BE_%E6%A8%AA%E7%89%8816x9.webp"><div class="pic"><img src="%E8%8F%B2%E5%BE%8B%E5%AE%BE2026%E6%A0%BC%E4%BC%A6%C2%B7%E4%BD%A9%E5%B0%BC%E4%BA%9A%E5%85%B0%E8%BE%BE_%E6%A8%AA%E7%89%8816x9.webp" alt="菲律宾2026格伦·佩尼亚兰达_横版16x9.webp" loading="lazy"></div><figcaption class="cap"><span class="idx">02</span><span class="nm">菲律宾2026格伦·佩尼亚兰达</span></figcaption></figure>
+          <figure class="tile" data-src="%E8%90%A8%E5%B0%94%E7%93%A6%E5%A4%9A_Paola%20Caballero.webp"><div class="pic"><img src="%E8%90%A8%E5%B0%94%E7%93%A6%E5%A4%9A_Paola%20Caballero.webp" alt="萨尔瓦多_Paola Caballero.webp" loading="lazy"></div><figcaption class="cap"><span class="idx">03</span><span class="nm">萨尔瓦多_Paola Caballero</span></figcaption></figure>
+          <figure class="tile" data-src="%E8%91%A1%E8%90%84%E7%89%99%E4%BC%AF%E7%BA%B3%E5%BE%B7Bernardo_%E6%A8%AA%E7%89%8816x9.webp"><div class="pic"><img src="%E8%91%A1%E8%90%84%E7%89%99%E4%BC%AF%E7%BA%B3%E5%BE%B7Bernardo_%E6%A8%AA%E7%89%8816x9.webp" alt="葡萄牙伯纳德Bernardo_横版16x9.webp" loading="lazy"></div><figcaption class="cap"><span class="idx">04</span><span class="nm">葡萄牙伯纳德Bernardo</span></figcaption></figure>
+          <figure class="tile" data-src="%E9%A9%AC%E5%B0%94%E4%BB%A3%E5%A4%AB%E6%B3%95%E6%B3%BD%E5%B0%94%C2%B7%E7%BA%B3%E5%90%89%E5%B8%83_%E6%A8%AA%E7%89%8816x9.webp"><div class="pic"><img src="%E9%A9%AC%E5%B0%94%E4%BB%A3%E5%A4%AB%E6%B3%95%E6%B3%BD%E5%B0%94%C2%B7%E7%BA%B3%E5%90%89%E5%B8%83_%E6%A8%AA%E7%89%8816x9.webp" alt="马尔代夫法泽尔·纳吉布_横版16x9.webp" loading="lazy"></div><figcaption class="cap"><span class="idx">05</span><span class="nm">马尔代夫法泽尔·纳吉布</span></figcaption></figure>
+          <figure class="tile" data-src="%E4%BC%8A%E6%8B%89%E5%85%8B-%E8%89%BE%E5%93%88%E8%BF%88%E5%BE%B7%C2%B7%E8%B4%9D%E5%B0%94%E7%93%A6%E5%88%A9.webp"><div class="pic"><img src="%E4%BC%8A%E6%8B%89%E5%85%8B-%E8%89%BE%E5%93%88%E8%BF%88%E5%BE%B7%C2%B7%E8%B4%9D%E5%B0%94%E7%93%A6%E5%88%A9.webp" alt="伊拉克-艾哈迈德·贝尔瓦利.webp" loading="lazy"></div><figcaption class="cap"><span class="idx">06</span><span class="nm">伊拉克-艾哈迈德·贝尔瓦利</span></figcaption></figure>
+          <figure class="tile" data-src="%E5%A2%A8%E8%A5%BF%E5%93%A5%E9%A9%BB%E5%8D%8E%E5%8F%82%E8%B5%9ESantiago%20TOLEDO.webp"><div class="pic"><img src="%E5%A2%A8%E8%A5%BF%E5%93%A5%E9%A9%BB%E5%8D%8E%E5%8F%82%E8%B5%9ESantiago%20TOLEDO.webp" alt="墨西哥驻华参赞Santiago TOLEDO.webp" loading="lazy"></div><figcaption class="cap"><span class="idx">07</span><span class="nm">墨西哥驻华参赞Santiago TOLEDO</span></figcaption></figure>
+          <figure class="tile" data-src="%E6%96%B0%E5%8A%A0%E5%9D%A1%E9%99%88%E6%B5%B7%E6%B3%89_%E6%A8%AA%E7%89%8816x9.webp"><div class="pic"><img src="%E6%96%B0%E5%8A%A0%E5%9D%A1%E9%99%88%E6%B5%B7%E6%B3%89_%E6%A8%AA%E7%89%8816x9.webp" alt="新加坡陈海泉_横版16x9.webp" loading="lazy"></div><figcaption class="cap"><span class="idx">08</span><span class="nm">新加坡陈海泉</span></figcaption></figure>
+          <figure class="tile" data-src="%E6%9F%8F%E6%9E%97%E9%A9%BB%E5%8D%8E%E8%81%94%E7%BB%9C%E5%A4%842_%E6%A8%AA%E7%89%8816x9.webp"><div class="pic"><img src="%E6%9F%8F%E6%9E%97%E9%A9%BB%E5%8D%8E%E8%81%94%E7%BB%9C%E5%A4%842_%E6%A8%AA%E7%89%8816x9.webp" alt="柏林驻华联络处2_横版16x9.webp" loading="lazy"></div><figcaption class="cap"><span class="idx">09</span><span class="nm">柏林驻华联络处2</span></figcaption></figure>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="lb" id="lb">
+    <img id="lbimg" src="" alt="">
+    <div class="lb-name" id="lbname"></div>
+  </div>
+
+  <script>
+    function fit(){var s=Math.min(window.innerWidth/1280,window.innerHeight/720);
+      document.documentElement.style.setProperty('--s',s);}
+    function fitCaps(){
+      document.querySelectorAll('.nm').forEach(el=>{
+        var fs=12;
+        el.style.fontSize=fs+'px';
+        while(el.scrollWidth>el.clientWidth && fs>6){fs-=0.5;el.style.fontSize=fs+'px';}
+      });
+    }
+    window.addEventListener('resize',fit);fit();fitCaps();
+
+    const tiles=[...document.querySelectorAll('.tile')];
+    const lb=document.getElementById('lb'),lbimg=document.getElementById('lbimg'),lbname=document.getElementById('lbname');
+    let cur=0;
+    function show(i){
+      cur=(i+tiles.length)%tiles.length;
+      lbimg.src=tiles[cur].dataset.src;
+      lbname.textContent=tiles[cur].querySelector('.nm').textContent+'  ·  '+(cur+1)+'/'+tiles.length;
+      lb.classList.add('on');
+    }
+    tiles.forEach((t,i)=>t.addEventListener('click',()=>show(i)));
+    lb.addEventListener('click',()=>lb.classList.remove('on'));
+    document.addEventListener('keydown',e=>{
+      if(!lb.classList.contains('on'))return;
+      if(e.key==='Escape')lb.classList.remove('on');
+      if(e.key==='ArrowLeft')show(cur-1);
+      if(e.key==='ArrowRight')show(cur+1);
+    });
+  </script>
+</body>
+</html>

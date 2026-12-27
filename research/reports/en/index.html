@@ -44,10 +44,49 @@
 @media(max-width:560px){.report-showcase{gap:16px;margin:32px auto;}.report-showcase .report-card{grid-template-columns:66px 1fr;gap:10px;padding:10px;}.report-tile__cover{width:66px;height:92px;}.report-showcase .report-card h4{font-size:15px;}}
 </style>
 <link rel="stylesheet" href="../../../en-pages.css">
+  <style id="gtn-topbar-sync">.topbar.topbar--dark{position:relative!important;background:#0c1f1e!important;color:#fff!important;border-bottom:1px solid rgba(226,201,154,.22)!important;box-shadow:none!important}.topbar.topbar--dark .wordmark,.topbar.topbar--dark .nav-top,.topbar.topbar--dark .nav-links>a{color:#fff!important}.topbar.topbar--dark .logo-wordmark{filter:none!important}.topbar.topbar--dark .wm-text .sub{color:#e2c99a!important}.topbar.topbar--dark .wm-text .slogan{color:rgba(255,255,255,.7)!important}.topbar.topbar--dark .lang-switch,.topbar.topbar--dark .lang-switch a,.topbar.topbar--dark .lang-switch b{color:rgba(255,255,255,.75)!important}.topbar.topbar--dark .lang-switch b{color:#e2c99a!important}.topbar.topbar--dark .nav-toggle{border-color:rgba(255,255,255,.35)!important;color:#fff!important}</style>
+  <style id="report-cover-styles">
+    .gtn-reports-page .report-hero{--report-ink:#132a27;--report-deep:#0c1f1e;--report-gold:#e2c99a;position:relative;overflow:hidden;background:var(--report-deep);color:#f7f3e9;isolation:isolate}
+    .gtn-reports-page .report-hero *{box-sizing:border-box}
+    .gtn-reports-page .report-hero:before,.gtn-reports-page .report-hero:after{content:"";position:absolute;z-index:-1;border:1px solid rgba(226,201,154,.2);border-radius:50%;pointer-events:none}
+    .gtn-reports-page .report-hero:before{width:670px;height:670px;right:-150px;top:-370px}
+    .gtn-reports-page .report-hero:after{width:470px;height:470px;right:-50px;top:-260px}
+    .gtn-reports-page .report-shell{width:min(1180px,calc(100% - 56px));margin:0 auto}
+    .gtn-reports-page .report-hero-inner{min-height:calc(100vh - 83px);min-height:calc(100dvh - 83px);padding:64px 0 52px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(260px,.7fr);gap:54px;align-items:center}
+    .gtn-reports-page .report-eyebrow{display:flex;align-items:center;gap:12px;margin:0 0 22px;color:var(--report-gold);font:700 10px/1.4 Arial,sans-serif;letter-spacing:.17em;text-transform:uppercase}
+    .gtn-reports-page .report-eyebrow:before{content:"";width:26px;height:1px;background:currentColor}
+    .gtn-reports-page .report-hero h1{max-width:780px;margin:0;color:#f7f3e9;font:500 clamp(38px,5.3vw,64px)/1.2 "Noto Serif SC","Songti SC",serif;letter-spacing:-.04em}
+    .gtn-reports-page .report-hero h1 em{color:var(--report-gold);font-style:normal}
+    .gtn-reports-page .report-hero-copy{max-width:680px;margin:22px 0 0;color:rgba(247,243,233,.75);font-size:14px;line-height:1.95}
+    .gtn-reports-page .report-hero-actions{display:flex;flex-wrap:wrap;gap:11px;margin-top:27px}
+    .gtn-reports-page .report-btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:45px;padding:0 18px;background:var(--report-gold);border:1px solid var(--report-gold);color:var(--report-deep)!important;text-decoration:none;font-size:12px;font-weight:700;transition:transform .2s,background .2s}
+    .gtn-reports-page .report-btn:hover{transform:translateY(-2px);background:#f0d9ac}
+    .gtn-reports-page .report-btn.ghost{background:transparent;border-color:rgba(255,255,255,.36);color:#f7f3e9!important}
+    .gtn-reports-page .report-btn.ghost:hover{background:rgba(255,255,255,.07)}
+    .gtn-reports-page .report-hero-metrics{display:flex;gap:0;margin-top:37px;padding-top:20px;border-top:1px solid rgba(255,255,255,.17);max-width:650px}
+    .gtn-reports-page .report-metric{padding:0 22px}
+    .gtn-reports-page .report-metric:first-child{padding-left:0}
+    .gtn-reports-page .report-metric+.report-metric{border-left:1px solid rgba(255,255,255,.17)}
+    .gtn-reports-page .report-metric strong{display:block;font:500 27px/1 Georgia,serif;color:#fff}
+    .gtn-reports-page .report-metric span{display:block;margin-top:7px;font-size:10px;color:rgba(255,255,255,.58)}
+    .gtn-reports-page .report-orbit-wrap{display:grid;place-items:center;min-height:265px}
+    .gtn-reports-page .report-orbit{position:relative;width:min(290px,100%);aspect-ratio:1;border:1px solid rgba(226,201,154,.65);border-radius:50%;display:grid;place-items:center}
+    .gtn-reports-page .report-orbit:before,.gtn-reports-page .report-orbit:after{content:"";position:absolute;inset:22px;border:1px solid rgba(226,201,154,.35);border-radius:50%}
+    .gtn-reports-page .report-orbit:after{inset:48px}
+    .gtn-reports-page .report-orbit-core{position:relative;z-index:2;width:112px;height:112px;border-radius:50%;background:var(--report-gold);color:var(--report-deep);display:flex;align-items:center;justify-content:center;flex-direction:column}
+    .gtn-reports-page .report-orbit-core strong{font:600 25px/1 Georgia,serif}
+    .gtn-reports-page .report-orbit-core small{margin-top:7px;font:700 8px/1 Arial,sans-serif;letter-spacing:.14em}
+    .gtn-reports-page .report-orbit-point{position:absolute;z-index:2;width:43px;height:43px;border-radius:50%;border:1px solid rgba(226,201,154,.72);background:#17332e;color:var(--report-gold);display:grid;place-items:center;font-size:10px}
+    .gtn-reports-page .report-orbit-point.p1{top:7px;left:50%;transform:translateX(-50%)}
+    .gtn-reports-page .report-orbit-point.p2{right:7px;top:50%;transform:translateY(-50%)}
+    .gtn-reports-page .report-orbit-point.p3{bottom:7px;left:50%;transform:translateX(-50%)}
+    .gtn-reports-page .report-orbit-caption{position:absolute;bottom:-22px;color:rgba(247,243,233,.48);font:9px/1 Arial,sans-serif;letter-spacing:.2em;white-space:nowrap}
+    @media(max-width:780px){.gtn-reports-page .report-shell{width:min(100% - 34px,600px)}.gtn-reports-page .report-hero-inner{display:block;min-height:0;padding:58px 0 46px}.gtn-reports-page .report-hero h1{font-size:clamp(36px,9vw,49px)}.gtn-reports-page .report-hero-copy{font-size:12px}.gtn-reports-page .report-orbit-wrap{display:none}.gtn-reports-page .report-hero-metrics{margin-top:28px}.gtn-reports-page .report-metric{padding:0 13px}.gtn-reports-page .report-metric:first-child{padding-left:0}.gtn-reports-page .report-metric strong{font-size:22px}.gtn-reports-page .report-metric span{font-size:9px;line-height:1.5}}
+  </style>
 </head>
-<body class="gtn-en-page">
+<body class="gtn-en-page gtn-reports-page">
 
-<header class="topbar">
+<header class="topbar topbar--dark">
   <div class="topbar-inner">
     <a class="wordmark" href="../../../en/index.html"><img alt="Gateway To New" class="logo-wordmark" fetchpriority="high" src="../../../assets/img/logo-g.svg"><span class="wm-text"><span class="sub">GATEWAY TO NEW</span><span class="slogan">海鑫汇</span></span></a>
     <div class="lang-switch inline" aria-label="Language"><b class="lang-current" aria-current="true">EN</b><span class="lang-sep">|</span><a class="lang-link" href="../index.html" hreflang="zh-CN" lang="zh-CN">CN</a></div>
@@ -128,15 +167,15 @@
   </div>
 </header>
 
-<section class="en-hero"><div class="en-wrap">
-  <p class="en-kicker">Research / REPORTS</p>
-  <h1>Research you can <em>use.</em></h1>
-  <p class="en-lead">We keep observed evidence and judgment clearly separate, so research genuinely serves market entry and business decisions.</p>
-  <div class="en-hero-meta"><span>Industry reports</span><i></i><span>Market intelligence</span><i></i><span>Evidence</span></div>
+<section class="report-hero"><div class="report-shell report-hero-inner"><div>
+<p class="report-eyebrow">Research / Industry Reports</p><h1>Research you can<br><em>use.</em></h1><p class="report-hero-copy">We keep observed evidence and judgment clearly separate, so research genuinely serves market entry and business decisions.</p>
+<div class="report-hero-actions"><a class="report-btn" href="#report-list">Browse Reports <span aria-hidden="true">↘</span></a><a class="report-btn ghost" href="../../../en/index.html#join">Contact GTN <span aria-hidden="true">↗</span></a></div>
+<div class="report-hero-metrics"><div class="report-metric"><strong>03</strong><span>Priority Industry Sectors</span></div><div class="report-metric"><strong>02</strong><span>Published Reports</span></div><div class="report-metric"><strong>01</strong><span>Research in Progress</span></div></div></div>
+<div class="report-orbit-wrap" aria-hidden="true"><div class="report-orbit"><span class="report-orbit-point p1">Industry</span><span class="report-orbit-point p2">AI</span><span class="report-orbit-point p3">Energy</span><div class="report-orbit-core"><strong>GTN</strong><small>INSIGHTS</small></div><span class="report-orbit-caption">EVIDENCE · INSIGHT · DECISION</span></div></div>
 </div></section>
 
 
-<section class="section">
+<section class="section" id="report-list">
   <div class="eyebrow">04 — REPORTS</div>
   <h1 class="headline reveal">Industry Research Reports</h1>
   <p class="subline reveal">We focus on three priority sectors: Advanced Manufacturing | AI &amp; Digital Technology | Energy &amp; Power. We track industry developments, technology trends and market opportunities and publish regular industry research and market intelligence reports.</p>

@@ -3,14 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>93 项活动与合作实践全记录 · All 93 Events — 海鑫汇</title>
+<title>86 项活动与合作实践全记录 · All 86 Events — 海鑫汇</title>
 <meta name="description" content="海鑫汇 GTN 活动记录：会员交流会、产业出海沙龙、企业游学走访、海鑫汇全球行、出海公开课，以及海鑫汇新闻与合作交流机构。">
 <link rel="stylesheet" href="../style.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "CollectionPage",
-  "name": "海鑫汇 93 项活动与合作实践",
+  "name": "海鑫汇 86 项活动与合作实践",
   "about": {
     "@type": "Organization",
     "name": "海鑫汇",
@@ -24,7 +24,7 @@
 <link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/events/">
 <link rel="alternate" hreflang="en" href="https://gatewaytonew.com/events/en/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="93 项活动与合作实践全记录 · All 93 Events — 海鑫汇">
+  <meta property="og:title" content="86 项活动与合作实践全记录 · All 86 Events — 海鑫汇">
   <meta property="og:description" content="海鑫汇 GTN 活动记录：会员交流会、产业出海沙龙、企业游学走访、海鑫汇全球行、出海公开课，以及海鑫汇新闻与合作交流机构。">
   <meta property="og:url" content="https://gatewaytonew.com/events/">
   <meta property="og:site_name" content="Gateway To New (GTN)">
@@ -34,7 +34,7 @@
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "93 项活动与合作实践全记录 · All 93 Events — 海鑫汇",
+  "name": "86 项活动与合作实践全记录 · All 86 Events — 海鑫汇",
   "description": "海鑫汇 GTN 活动记录：会员交流会、产业出海沙龙、企业游学走访、海鑫汇全球行、出海公开课，以及海鑫汇新闻与合作交流机构。",
   "url": ""
 }
@@ -84,6 +84,30 @@
 .ev-logo-item .ev-logo-text{font-family:var(--zh-serif);font-size:19px;font-weight:600;line-height:1.35;color:var(--zh-ink)}
 .ev-logo-item .ev-logo-note{font-size:11.5px;line-height:1.6;color:var(--zh-muted)}
 .ev-logo-item img{max-height:46px;width:auto;object-fit:contain;align-self:flex-start}
+/* 封面页：五类活动分类统计 */
+.ev-cover{padding-bottom:84px}
+.ev-cover-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(380px,.9fr);gap:clamp(34px,4.6vw,70px);align-items:center}
+.ev-cover-copy h1{max-width:none;font-size:clamp(34px,3.6vw,52px)}
+.ev-cover-copy h1 em{white-space:nowrap}
+.ev-cover-copy .zh-hero-meta{margin-top:26px}
+.ev-cover-stats{position:relative;padding:22px 26px 18px;border:1px solid rgba(226,201,154,.24);background:linear-gradient(155deg,rgba(255,255,255,.075),rgba(255,255,255,.018) 55%,rgba(195,161,107,.07));backdrop-filter:blur(6px)}
+.ev-cover-stats::before{content:"";position:absolute;left:-1px;top:-1px;width:36px;height:36px;border-top:2px solid var(--zh-gold);border-left:2px solid var(--zh-gold)}
+.ev-cover-stats::after{content:"";position:absolute;right:-1px;bottom:-1px;width:36px;height:36px;border-bottom:2px solid var(--zh-gold);border-right:2px solid var(--zh-gold);opacity:.7}
+.ev-cs-head{display:flex;align-items:baseline;justify-content:space-between;gap:14px;padding-bottom:12px;border-bottom:1px solid rgba(226,201,154,.26)}
+.ev-cs-head>span:first-child{color:var(--zh-gold-light);font:700 9.5px/1.6 var(--zh-mono);letter-spacing:.16em;text-transform:uppercase}
+.ev-cs-total{display:inline-flex;align-items:baseline;gap:5px;color:var(--zh-gold-light)}
+.ev-cs-total b{font:400 38px/1 var(--zh-serif);letter-spacing:-.03em}
+.ev-cs-total small{font-size:10px;letter-spacing:.1em;color:rgba(255,255,255,.55);font-family:var(--zh-mono)}
+.ev-cs-list{list-style:none;margin:0;padding:0}
+.ev-cs-list li+li{border-top:1px solid rgba(255,255,255,.09)}
+.ev-cs-list a{display:grid;grid-template-columns:24px minmax(0,1fr) auto;align-items:baseline;gap:12px;padding:10px 2px;color:inherit;text-decoration:none;transition:background .25s,padding .25s}
+.ev-cs-list a:hover{background:rgba(226,201,154,.07);padding-left:8px}
+.ev-cs-list i{font:700 10px/1.6 var(--zh-mono);font-style:normal;color:var(--zh-gold);letter-spacing:.08em}
+.ev-cs-list b{display:block;font:500 16px/1.45 var(--zh-serif);color:var(--zh-white);letter-spacing:.02em}
+.ev-cs-list small{display:block;margin-top:1px;color:rgba(255,254,249,.52);font-size:11px;line-height:1.55}
+.ev-cs-list em{font:400 24px/1 var(--zh-serif);font-style:normal;color:var(--zh-gold-light);white-space:nowrap}
+.ev-cs-list em small{display:inline;font-size:10px;margin-left:2px;color:rgba(255,255,255,.45);font-family:var(--zh-mono)}
+@media(max-width:980px){.ev-cover-grid{grid-template-columns:1fr;gap:34px}.ev-cover-stats{padding:20px 20px 16px}}
 @media(max-width:900px){.ev-logo-wall{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){
   .ev-block-title{font-size:22px}
@@ -177,11 +201,25 @@
 <!-- NAV-SYNC:END -->
   </div>
 </header>
-<section class="zh-hero"><div class="zh-wrap">
-  <p class="zh-kicker">案例与资源 / EVENT INDEX</p>
-  <h1>93 项活动与合作实践，<em>完整记录。</em></h1>
-  <p class="zh-lead">会员交流会、产业出海沙龙、企业游学走访、海鑫汇全球行与出海公开课——按五类活动检索每一段现场记录。</p>
-  <div class="zh-hero-meta"><span>93 项活动</span><i></i><span>20+ 个国家及地区</span><i></i><span>五类活动记录</span></div>
+<section class="zh-hero ev-cover"><div class="zh-wrap">
+  <div class="ev-cover-grid">
+    <div class="ev-cover-copy">
+      <p class="zh-kicker">案例与资源 / EVENT INDEX</p>
+      <h1>86 项活动与合作实践，<em>完整记录。</em></h1>
+      <p class="zh-lead">会员交流会、产业出海沙龙、企业游学走访、海鑫汇全球行与出海公开课——按五类活动检索每一段现场记录。</p>
+      <div class="zh-hero-meta"><span>86 项活动</span><i></i><span>20+ 个国家及地区</span><i></i><span>五类活动记录</span></div>
+    </div>
+    <aside class="ev-cover-stats" aria-label="五类活动分类统计">
+      <div class="ev-cs-head"><span>分类统计 / BY CATEGORY</span><span class="ev-cs-total"><small>合计</small><b>86</b><small>场</small></span></div>
+      <ol class="ev-cs-list">
+        <li><a href="#member-exchange"><i>01</i><span><b>会员交流会</b><small>认识同行、机构与决策者，对接各国市场与机构资源</small></span><em>17<small>场</small></em></a></li>
+        <li><a href="#industry-salon"><i>02</i><span><b>产业出海沙龙</b><small>围绕市场与产业议题交流，找业务、找合作</small></span><em>15<small>场</small></em></a></li>
+        <li><a href="#corporate-tours"><i>03</i><span><b>企业游学走访</b><small>走进企业，看业务、学经验、找合作</small></span><em>8<small>场</small></em></a></li>
+        <li><a href="#global-trip"><i>04</i><span><b>海鑫汇全球行</b><small>实地考察，了解当地市场（2012–2019 年 29 场为创始团队实践）</small></span><em>38<small>场</small></em></a></li>
+        <li><a href="#open-class"><i>05</i><span><b>出海公开课</b><small>听一线经验，学出海打法</small></span><em>8<small>场</small></em></a></li>
+      </ol>
+    </aside>
+  </div>
 </div></section>
 
 
@@ -196,12 +234,12 @@
       <thead><tr><th>类别</th><th>说明</th><th class="ev-num">场次</th></tr></thead>
       <tbody>
         <tr><td class="ev-cat"><a href="#member-exchange">01 会员交流会</a></td><td>认识同行、机构与决策者，对接各国市场与机构资源</td><td class="ev-num">17 场</td></tr>
-        <tr><td class="ev-cat"><a href="#industry-salon">02 产业出海沙龙</a></td><td>围绕市场与产业议题交流，找业务、找合作</td><td class="ev-num">17 场</td></tr>
+        <tr><td class="ev-cat"><a href="#industry-salon">02 产业出海沙龙</a></td><td>围绕市场与产业议题交流，找业务、找合作</td><td class="ev-num">15 场</td></tr>
         <tr><td class="ev-cat"><a href="#corporate-tours">03 企业游学走访</a></td><td>走进企业，看业务、学经验、找合作</td><td class="ev-num">8 场</td></tr>
         <tr><td class="ev-cat"><a href="#global-trip">04 海鑫汇全球行</a></td><td>实地考察，了解当地市场（2012–2019 年 29 场为创始团队实践）</td><td class="ev-num">38 场</td></tr>
-        <tr><td class="ev-cat"><a href="#open-class">05 出海公开课</a></td><td>听一线经验，学出海打法</td><td class="ev-num">13 场</td></tr>
+        <tr><td class="ev-cat"><a href="#open-class">05 出海公开课</a></td><td>听一线经验，学出海打法</td><td class="ev-num">8 场</td></tr>
       </tbody>
-      <tfoot><tr><td colspan="2">合计</td><td class="ev-num">93 场</td></tr></tfoot>
+      <tfoot><tr><td colspan="2">合计</td><td class="ev-num">86 场</td></tr></tfoot>
     </table>
     </div>
   </div>
@@ -242,7 +280,7 @@
   <div class="category-block reveal ev-cat" id="industry-salon">
     <div class="category-head">
       <h3>02 产业出海沙龙</h3>
-      <span class="count">17 场</span>
+      <span class="count">15 场</span>
     </div>
     <p class="event-cat-note">围绕市场与产业议题交流，找业务、找合作</p>
     <div class="ev-records">
@@ -250,6 +288,9 @@
       <colgroup><col class="ev-col-date"><col class="ev-col-title"><col class="ev-col-link"></colgroup>
       <thead><tr><th>日期 DATE</th><th>活动标题 TITLE</th><th>查看详情 DETAILS</th></tr></thead>
       <tbody>
+        <tr data-fill="NEWS-18"><td class="ev-date">2026-09</td><td class="ev-title">产业沙龙｜东南亚为枢纽，AI重塑中国企业全球化增长路径</td><td class="ev-link"><a href="media-19-ciftis2026-ai/index.html" class="ext-link">查看详情</a></td></tr>
+        <tr data-fill="NEWS-17"><td class="ev-date">2026-09</td><td class="ev-title">2026 服贸会现场｜首钢园｜侨联搭桥・世贸通衢，赋能大健康产业出海既要“走出去”更要“走进去”</td><td class="ev-link"><a href="media-18-ciftis2026-healthcare/index.html" class="ext-link">查看详情</a></td></tr>
+        <tr data-fill="FORUM-04"><td class="ev-date">2026-07</td><td class="ev-title">董立鑫协办 2026 年 WTC Singapore 杨帆狮城 焕新启航</td><td class="ev-link"><a href="media-08-wtc-singapore/index.html" class="ext-link">查看详情</a></td></tr>
         <tr data-fill="SALON-17"><td class="ev-date">2026-06</td><td class="ev-title">海鑫汇·与君出海 第49期｜AI 赋能跨境出海，走进环球慧思</td><td class="ev-link"><a href="salon-17-huixing-ai-outbound/index.html" class="ext-link">查看详情</a></td></tr>
         <tr data-fill="SALON-04"><td class="ev-date">2025-12</td><td class="ev-title">北京·中国企业去巴基斯坦怎么落地？南亚市场的机会、门槛与合规要点</td><td class="ev-link"><a href="salon-04-pakistan/index.html" class="ext-link">查看详情</a></td></tr>
         <tr data-fill="SALON-07"><td class="ev-date">2025-07</td><td class="ev-title">香港·新能源企业出海的资本路径：国际资本市场如何看中国新能源</td><td class="ev-link"><a href="salon-07-hongkong/index.html" class="ext-link">查看详情</a></td></tr>
@@ -261,11 +302,16 @@
         <tr data-fill="EXCHANGE-03"><td class="ev-date">2026-01</td><td class="ev-title">法国与芬兰市场交流｜欧洲产业合作与企业出海新机遇</td><td class="ev-link"><a href="exchange-03-france-finland/index.html" class="ext-link">查看详情</a></td></tr>
         <tr data-fill="EXCHANGE-06"><td class="ev-date">2025-11</td><td class="ev-title">菲律宾市场交流｜菲律宾驻华参赞解读投资与商业机会</td><td class="ev-link"><a href="exchange-06-philippines/index.html" class="ext-link">查看详情</a></td></tr>
         <tr data-fill="FORUM-01"><td class="ev-date">2025-11</td><td class="ev-title">第二届海鑫汇出海年会｜和君小镇</td><td class="ev-link"><a href="media-04-pro-outbound/index.html" class="ext-link">查看详情</a></td></tr>
+        <tr data-fill="FORUM-05"><td class="ev-date">2025-11</td><td class="ev-title">第二届海鑫汇出海年会｜和君小镇丨陈俊文（大麦哥）</td><td class="ev-link"><a href="forum-05-hejun-town-chenjunwen/index.html" class="ext-link">查看详情</a></td></tr>
         <tr data-fill="EXCHANGE-04"><td class="ev-date">2025-10</td><td class="ev-title">走进墨西哥驻华大使馆｜中国企业进入拉美（墨西哥）市场合作交流</td><td class="ev-link"><a href="exchange-04-mexico/index.html" class="ext-link">查看详情</a></td></tr>
         <tr data-fill="EXCHANGE-05"><td class="ev-date">2025-10</td><td class="ev-title">走进伊拉克驻华大使馆｜中伊（伊拉克）产业合作与战后重建市场交流</td><td class="ev-link"><a href="exchange-05-iraq/index.html" class="ext-link">查看详情</a></td></tr>
+        <tr data-fill="WTCA-01"><td class="ev-date">2025-09</td><td class="ev-title">世界贸易中心协会 WTCA 展馆首次亮相 2025 中国国际服务贸易交易会</td><td class="ev-link"><a href="media-13-wtca-ciftis2025/index.html" class="ext-link">查看详情</a></td></tr>
+        <tr data-fill="FORUM-03"><td class="ev-date">2025-09</td><td class="ev-title">董立鑫协办 2025 年 WTC Singapore 服贸会首秀</td><td class="ev-link"><a href="media-09-yangpu-gov/index.html" class="ext-link">查看详情</a></td></tr>
+        <tr data-fill="EXCHANGE-07"><td class="ev-date">2025-09</td><td class="ev-title">世界贸易中心协会亮相服贸会｜WTC Singapore 东南亚市场合作与国际交流</td><td class="ev-link"><a href="exchange-07-wtca-servicetrade/index.html" class="ext-link">查看详情</a></td></tr>
         <tr data-fill="EXCHANGE-08"><td class="ev-date">2025-08</td><td class="ev-title">塞尔维亚市场交流｜中国企业进入欧洲的新机遇</td><td class="ev-link"><a href="exchange-08-serbia/index.html" class="ext-link">查看详情</a></td></tr>
         <tr data-fill="EXCHANGE-01"><td class="ev-date">2025</td><td class="ev-title">对话马尔代夫大使｜中马商业、投资与人才交流（英文）</td><td class="ev-link"><a href="exchange-01-maldives/index.html" class="ext-link">查看详情</a></td></tr>
         <tr data-fill="FORUM-02"><td class="ev-date">2024-12</td><td class="ev-title">第一届海鑫汇出海年会｜和君小镇</td><td class="ev-link"><a href="media-03-hejun-town-summit/index.html" class="ext-link">查看详情</a></td></tr>
+        <tr data-fill="MEDIA-01"><td class="ev-date">2024-12</td><td class="ev-title">酷家乐家居头条｜2024 家具建材高质出海峰会（群核科技·酷家乐）</td><td class="ev-link"><a href="media-05-furniture-2024/index.html" class="ext-link">查看详情</a></td></tr>
         <tr data-fill="EXCHANGE-02"><td class="ev-date">2024-09</td><td class="ev-title">非洲喀麦隆 JMJ CEO Patrice Yantho 战略合作｜共促中非商业与投资</td><td class="ev-link"><a href="exchange-02-sino-africa-jmj/index.html" class="ext-link">查看详情</a></td></tr>
       </tbody>
     </table>
@@ -353,7 +399,7 @@
   <div class="category-block reveal ev-cat" id="open-class">
     <div class="category-head">
       <h3>05 出海公开课</h3>
-      <span class="count">13 场</span>
+      <span class="count">8 场</span>
     </div>
     <p class="event-cat-note">听一线经验，学出海打法</p>
     <div class="ev-records">
@@ -362,18 +408,24 @@
       <thead><tr><th>日期 DATE</th><th>活动标题 TITLE</th><th>查看详情 DETAILS</th></tr></thead>
       <tbody>
         <tr data-fill="NEWS-16"><td class="ev-date">2026-12</td><td class="ev-title">共探出海路径 做强青岛服务｜2026青岛服务贸易产业发展交流会暨青岛市服务贸易协会年会顺利举办</td><td class="ev-link"><a href="media-17-qingdao-service-trade/index.html" class="ext-link">查看详情</a></td></tr>
-        <tr data-fill="INST-06"><td class="ev-date">2026</td><td class="ev-title">重返惠园忆韶华，融通中外启新章——国际学院举办校友返校日活动</td><td class="ev-link"><a href="media-16-uibe-alumni/index.html" class="ext-link">查看详情</a></td></tr>
+        <tr data-fill="NEWS-19"><td class="ev-date">2026-09</td><td class="ev-title">大兴企业出海专题交流聚焦全球市场布局，董立鑫分享新加坡国际枢纽新路径</td><td class="ev-link"><a href="media-20-daxing-singapore-hub/index.html" class="ext-link">查看详情</a></td></tr>
+        <tr data-fill="INST-06"><td class="ev-date">2026-09</td><td class="ev-title">重返惠园忆韶华，融通中外启新章——国际学院举办校友返校日活动</td><td class="ev-link"><a href="media-16-uibe-alumni/index.html" class="ext-link">查看详情</a></td></tr>
         <tr data-fill="INST-04"><td class="ev-date">2026-03</td><td class="ev-title">&quot;企业面对面&quot;讲座：邀请董立鑫作为和君咨询合伙人为留学生开展讲座</td><td class="ev-link"><a href="media-07-uibe-ai-lecture/index.html" class="ext-link">查看详情</a></td></tr>
         <tr data-fill="NEWS-15"><td class="ev-date">2026-11</td><td class="ev-title">科创领航・出海致远｜企业出海实操经验与出海金融服务专题活动</td><td class="ev-link"><a href="media-15-kechuang-chuhai/index.html" class="ext-link">查看详情</a></td></tr>
+        <tr data-fill="HEJUN-04"><td class="ev-date">2026-01</td><td class="ev-title">和君十九届·出海班·扬帆起航</td><td class="ev-link"><a href="media-11-hejun-19/index.html" class="ext-link">查看详情</a></td></tr>
         <tr data-fill="INST-03"><td class="ev-date">2025-12</td><td class="ev-title">留学生就业实习基地揭牌仪式：报道董立鑫获颁"校外实践导师"聘书</td><td class="ev-link"><a href="media-06-uibe-mentor/index.html" class="ext-link">查看详情</a></td></tr>
         <tr data-fill="INTERVIEW-05"><td class="ev-date">2025-10</td><td class="ev-title">中国企业出海如何避坑？28个海外市场一线考察的实战结论</td><td class="ev-link"><a href="interview-05-overseas-chenjunwen/index.html" class="ext-link">查看详情</a></td></tr>
         <tr data-fill="INTERVIEW-07"><td class="ev-date">2025-09</td><td class="ev-title">巴基斯坦：中国企业的南亚支点怎么打？</td><td class="ev-link"><a href="interview-07-pakistan/index.html" class="ext-link">查看详情</a></td></tr>
         <tr data-fill="INTERVIEW-06"><td class="ev-date">2025-08</td><td class="ev-title">新加坡：中国企业的全球市场七种打法怎么选？</td><td class="ev-link"><a href="interview-06-global-7plays/index.html" class="ext-link">查看详情</a></td></tr>
         <tr data-fill="INTERVIEW-08"><td class="ev-date">2025-07</td><td class="ev-title">泰国：中国企业的东南亚本地化经营怎么落地？</td><td class="ev-link"><a href="interview-08-thailand-narrowgate/index.html" class="ext-link">查看详情</a></td></tr>
+        <tr data-fill="HEJUN-03"><td class="ev-date">2025-05</td><td class="ev-title">和君十八届·出海班·扬帆起航</td><td class="ev-link"><a href="media-10-hejun-18/index.html" class="ext-link">查看详情</a></td></tr>
         <tr data-fill="INTERVIEW-03"><td class="ev-date">2025-04</td><td class="ev-title">喀麦隆：中国企业的非洲支点怎么打？</td><td class="ev-link"><a href="interview-03-africa/index.html" class="ext-link">查看详情</a></td></tr>
         <tr data-fill="INTERVIEW-04"><td class="ev-date">2025-04</td><td class="ev-title">安哥拉：新能源全产业链投资非洲的门槛</td><td class="ev-link"><a href="interview-04-angola/index.html" class="ext-link">查看详情</a></td></tr>
+        <tr data-fill="INST-01"><td class="ev-date">2025-04</td><td class="ev-title">政府管理学院参访和君集团：报道董立鑫作为校友分享职业经历</td><td class="ev-link"><a href="media-01-uibe-career/index.html" class="ext-link">查看详情</a></td></tr>
         <tr data-fill="INTERVIEW-01"><td class="ev-date">2025-03</td><td class="ev-title">环世物流：中国物流企业如何服务中国企业出海？</td><td class="ev-link"><a href="interview-01-global-logistics/index.html" class="ext-link">查看详情</a></td></tr>
         <tr data-fill="INTERVIEW-02"><td class="ev-date">2025-03</td><td class="ev-title">马来西亚：中国企业的东南亚支点怎么打？</td><td class="ev-link"><a href="interview-02-malaysia/index.html" class="ext-link">查看详情</a></td></tr>
+        <tr data-fill="INST-02"><td class="ev-date">2025-01</td><td class="ev-title">深圳跨境电商研讨会：董立鑫作为组织者参与活动</td><td class="ev-link"><a href="media-02-shenzhen-crossborder/index.html" class="ext-link">查看详情</a></td></tr>
+        <tr data-fill="INST-05"><td class="ev-date">2025-01</td><td class="ev-title">出海闭门会 · 新能源专场 全球新能源市场趋势与资本布局</td><td class="ev-link"><a href="media-12-energy-roundtable/index.html" class="ext-link">查看详情</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -382,7 +434,7 @@
   <div class="category-block reveal ev-cat" id="gtn-news">
     <div class="category-head">
       <h3>海鑫汇新闻</h3>
-      <span class="count">18 条</span>
+      <span class="count">21 条</span>
     </div>
     <p class="event-cat-note">海鑫汇相关的媒体报道、机构动态与官方发布，按日期从新到旧；中英文同一报道合并为一条。</p>
     <div class="ev-records">
@@ -392,7 +444,10 @@
       <tbody>
         <tr data-fill="NEWS-16"><td class="ev-date">2026-12</td><td class="ev-title">共探出海路径 做强青岛服务｜2026青岛服务贸易产业发展交流会暨青岛市服务贸易协会年会顺利举办</td><td class="ev-link"><a href="media-17-qingdao-service-trade/index.html" class="ext-link">查看详情</a></td></tr>
         <tr data-fill="NEWS-15"><td class="ev-date">2026-11</td><td class="ev-title">科创领航・出海致远｜企业出海实操经验与出海金融服务专题活动圆满举办</td><td class="ev-link"><a href="media-15-kechuang-chuhai/index.html" class="ext-link">查看详情</a></td></tr>
-        <tr data-fill="INST-06"><td class="ev-date">2026</td><td class="ev-title">重返惠园忆韶华，融通中外启新章——国际学院举办校友返校日活动</td><td class="ev-link"><a href="media-16-uibe-alumni/index.html" class="ext-link">查看详情</a></td></tr>
+        <tr data-fill="NEWS-19"><td class="ev-date">2026-09</td><td class="ev-title">大兴企业出海专题交流聚焦全球市场布局，董立鑫分享新加坡国际枢纽新路径</td><td class="ev-link"><a href="media-20-daxing-singapore-hub/index.html" class="ext-link">查看详情</a><span class="ev-lang-alt"> / <a href="media-20-daxing-singapore-hub/en/index.html" lang="en">EN</a></span></td></tr>
+        <tr data-fill="NEWS-18"><td class="ev-date">2026-09</td><td class="ev-title">产业沙龙｜东南亚为枢纽，AI重塑中国企业全球化增长路径</td><td class="ev-link"><a href="media-19-ciftis2026-ai/index.html" class="ext-link">查看详情</a><span class="ev-lang-alt"> / <a href="media-19-ciftis2026-ai/en/index.html" lang="en">EN</a></span></td></tr>
+        <tr data-fill="NEWS-17"><td class="ev-date">2026-09</td><td class="ev-title">2026 服贸会现场｜首钢园｜侨联搭桥・世贸通衢，赋能大健康产业出海既要“走出去”更要“走进去”</td><td class="ev-link"><a href="media-18-ciftis2026-healthcare/index.html" class="ext-link">查看详情</a><span class="ev-lang-alt"> / <a href="media-18-ciftis2026-healthcare/en/index.html" lang="en">EN</a></span></td></tr>
+        <tr data-fill="INST-06"><td class="ev-date">2026-09</td><td class="ev-title">重返惠园忆韶华，融通中外启新章——国际学院举办校友返校日活动</td><td class="ev-link"><a href="media-16-uibe-alumni/index.html" class="ext-link">查看详情</a></td></tr>
         <tr data-fill="FORUM-04"><td class="ev-date">2026-07</td><td class="ev-title">董立鑫协办 2026 年 WTC Singapore 杨帆狮城 焕新启航</td><td class="ev-link"><a href="media-08-wtc-singapore/index.html" class="ext-link">查看详情</a></td></tr>
         <tr data-fill="INST-04"><td class="ev-date">2026-03</td><td class="ev-title">&quot;企业面对面&quot;讲座：邀请董立鑫作为和君咨询合伙人为留学生开展讲座</td><td class="ev-link"><a href="media-07-uibe-ai-lecture/index.html" class="ext-link">查看详情</a></td></tr>
         <tr data-fill="HEJUN-04"><td class="ev-date">2026-01</td><td class="ev-title">和君十九届·出海班·扬帆起航</td><td class="ev-link"><a href="media-11-hejun-19/index.html" class="ext-link">查看详情</a></td></tr>
@@ -413,59 +468,6 @@
   </div>
   </div>
 
-  <div class="category-block reveal ev-cat" id="exchange-institutions">
-    <div class="category-head">
-      <h3>合作与交流机构</h3>
-      <span class="count">11 家</span>
-    </div>
-    <p class="event-cat-note">仅列入现有资料可确认合作或交流关系的机构；暂无标志文件的以文字展示。</p>
-    <div class="ev-logo-wall">
-      <div class="ev-logo-item">
-        <span class="ev-logo-text">和君集团 / 和君商学院</span>
-        <span class="ev-logo-note">出海论坛 · 和君小镇年会 · 和君商学院出海班</span>
-      </div>
-      <div class="ev-logo-item">
-        <span class="ev-logo-text">对外经济贸易大学</span>
-        <span class="ev-logo-note">国际学院 · 政府管理学院 · 校外实践导师与专题讲座</span>
-      </div>
-      <div class="ev-logo-item">
-        <span class="ev-logo-text">世界贸易中心协会（WTCA）</span>
-        <span class="ev-logo-note">服贸会展馆 · 国际交流与报道</span>
-      </div>
-      <div class="ev-logo-item">
-        <span class="ev-logo-text">新加坡世界贸易中心（WTC Singapore）</span>
-        <span class="ev-logo-note">东南亚市场合作与国际交流</span>
-      </div>
-      <div class="ev-logo-item">
-        <span class="ev-logo-text">芝加哥国际贸易俱乐部（ITCC）</span>
-        <span class="ev-logo-note">战略合作备忘录（MOU）</span>
-      </div>
-      <div class="ev-logo-item">
-        <span class="ev-logo-text">喀麦隆 JMJ</span>
-        <span class="ev-logo-note">中非商业与投资战略合作</span>
-      </div>
-      <div class="ev-logo-item">
-        <span class="ev-logo-text">马尔代夫驻华大使馆</span>
-        <span class="ev-logo-note">中马商业、投资与人才交流</span>
-      </div>
-      <div class="ev-logo-item">
-        <span class="ev-logo-text">墨西哥驻华大使馆</span>
-        <span class="ev-logo-note">拉美（墨西哥）市场合作交流</span>
-      </div>
-      <div class="ev-logo-item">
-        <span class="ev-logo-text">中国墨西哥商会</span>
-        <span class="ev-logo-note">墨西哥落地服务联动</span>
-      </div>
-      <div class="ev-logo-item">
-        <span class="ev-logo-text">伊拉克驻华大使馆</span>
-        <span class="ev-logo-note">产业合作与战后重建市场交流</span>
-      </div>
-      <div class="ev-logo-item">
-        <span class="ev-logo-text">菲律宾驻华大使馆 · PTIC-Beijing</span>
-        <span class="ev-logo-note">菲律宾贸易投资中心商务交流</span>
-      </div>
-    </div>
-  </div>
 </div>
 </section>
 
