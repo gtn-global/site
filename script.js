@@ -361,10 +361,113 @@ function renderFooter(){
         '<a href="' + prefix + (en ? 'en/index.html' : 'index.html') + '"><img src="' + prefix + 'assets/img/logo-primary.svg" alt="' + (en ? 'Gateway To New (GTN)' : '海鑫汇 Gateway To New') + '"></a>' +
         '<div class="ft-copy">© 2026 Gateway To New (GTN)<br>All rights reserved.</div>' +
       '</div>' +
-      '<nav class="ft-nav"><div class="ft-nav-col">' + colA + '</div><div class="ft-nav-col">' + colB + '<a href="' + prefix + 'privacy.html">' + (en ? 'Privacy Policy' : '隐私政策') + '</a></div></nav>' +
+      '<nav class="ft-nav"><div class="ft-nav-col">' + colA + '</div><div class="ft-nav-col">' + colB + '<a href="' + prefix + 'privacy/index.html">' + (en ? 'Privacy Policy' : '隐私政策') + '</a></div></nav>' +
     '</div>';
   const ab = document.getElementById('aboutSocial');
   if(ab){ ab.innerHTML = extra || (en ? 'Friendly links and social channels coming soon.' : '友情链接与社媒账号待公布。'); }
 }
 renderFooter();
 renderClocks();
+
+
+/* 统一返回按钮：回到来源页并恢复原滚动位置，并在顶部导航与底部自动加返回按钮 */
+(function () {
+  var KEY = 'gtn:scroll:';
+  var pathKey = function () { return location.pathname + location.search; };
+  try { if ('scrollRestoration' in history) history.scrollRestoration = 'manual'; } catch (e) {}
+  var prefix = (function () {
+    var ss = document.getElementsByTagName('script');
+    for (var i = 0; i < ss.length; i++) {
+      var src = ss[i].src || '';
+      if (/script\.js(\?|#|$)/.test(src)) {
+        try {
+          var rootPath = decodeURIComponent(new URL(src).pathname).replace(/script\.js$/, '');
+          var pageDir = decodeURIComponent(location.pathname).replace(/[^/]*$/, '');
+          if (pageDir.indexOf(rootPath) === 0) {
+            var rel = pageDir.slice(rootPath.length);
+            return new Array(rel.split('/').filter(Boolean).length + 1).join('../');
+          }
+        } catch (e) {}
+      }
+    }
+    return '';
+  })();
+  var isHome = false;
+  try {
+    var pn = decodeURIComponent(location.pathname);
+    if (prefix === '' && /(^|\/)index\.html$/i.test(pn)) isHome = true;
+  } catch (e) {}
+  var isEn = false;
+  try {
+    var lg = (document.documentElement.getAttribute('lang') || '').toLowerCase();
+    isEn = lg.indexOf('en') === 0 || /\/en\//i.test(decodeURIComponent(location.pathname));
+  } catch (e) {}
+  var save = function () {
+    try { sessionStorage.setItem(KEY + pathKey(), String(window.scrollY || window.pageYOffset || 0)); } catch (e) {}
+  };
+  var restore = function () {
+    var raw;
+    try { raw = sessionStorage.getItem(KEY + pathKey()); } catch (e) { return; }
+    if (raw == null) return;
+    var y = parseInt(raw, 10) || 0;
+    try { sessionStorage.removeItem(KEY + pathKey()); } catch (e) {}
+    var html = document.documentElement;
+    var oldSB = html.style.scrollBehavior;
+    html.style.scrollBehavior = 'auto';
+    var tries = 0;
+    var apply = function () {
+      window.scrollTo(0, y);
+      tries++;
+      if (Math.abs((window.scrollY || 0) - y) > 2 && tries < 90) {
+        requestAnimationFrame(apply);
+      } else {
+        html.style.scrollBehavior = oldSB;
+      }
+    };
+    var start = function () { apply(); setTimeout(apply, 150); setTimeout(apply, 500); };
+    if (document.readyState === 'complete') start();
+    else window.addEventListener('load', start);
+  };
+  var injectBack = function () {
+    if (isHome) return;
+    var href = prefix + 'index.html';
+    var link = '<a class="gtn-back" href="' + href + '">&larr; ' + (isEn ? 'Back to previous page' : '返回上一页') + '</a>';
+    var nav = document.querySelector('#primary-nav, #gtnNav, #gtn-nav, .gtn-nav, .nav-links, .main-nav, .bd-nav, header nav');
+    if (nav && !nav.querySelector('.gtn-back')) {
+      nav.insertAdjacentHTML('afterbegin', link);
+    } else if (!nav) {
+      var header = document.querySelector('header');
+      if (header && !header.querySelector('.gtn-back')) {
+        var top = header.querySelector('.topbar-inner, .gtn-header-inner, .site-header-inner, .header-inner') || header;
+        top.insertAdjacentHTML('beforeend', link);
+      } else if (!header) {
+        var main = document.querySelector('main');
+        if (main && !main.querySelector('.gtn-back')) main.insertAdjacentHTML('afterbegin', link);
+      }
+    }
+    var footer = document.querySelector('footer');
+    if (footer && !footer.querySelector('.gtn-back')) {
+      var holder = footer.querySelector('.ft-nav-col:last-child, .ft-nav, .site-footer-inner, .footer-inner, .footer-bottom, .footer-nav, .bottom-bar') || footer;
+      holder.insertAdjacentHTML('beforeend', link);
+    }
+  };
+  window.addEventListener('pagehide', save);
+  window.addEventListener('pageshow', function (e) { if (e.persisted) restore(); });
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    if (a.target === '_blank' || a.hasAttribute('download')) return;
+    var ahref = a.getAttribute('href') || '';
+    if (!ahref || ahref.charAt(0) === '#' || /^(mailto:|tel:|javascript:)/i.test(ahref)) return;
+    if (a.classList.contains('gtn-back')) {
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+      if (history.length > 1) { e.preventDefault(); history.back(); return; }
+      save();
+      return;
+    }
+    save();
+  }, true);
+  restore();
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', injectBack);
+  else injectBack();
+})();

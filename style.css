@@ -68,6 +68,10 @@ a{color:inherit;}
 .subpage-back{font-size:13px;color:var(--ink-soft);text-decoration:none;display:flex;align-items:center;gap:6px;}
 .subpage-back:hover{color:var(--brass);}
 .subpage-back .en{font-family:'IBM Plex Mono',monospace;font-size:9px;color:var(--ink-faint);}
+/* 统一返回按钮：全站同一套样式 */
+a.gtn-back{display:inline-flex;align-items:center;gap:6px;font:600 12px 'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;letter-spacing:.06em;line-height:1.4;color:inherit;text-decoration:none;opacity:.88;transition:color .2s,opacity .2s;cursor:pointer}
+a.gtn-back:hover{color:#c3a16b;opacity:1}
+@media(max-width:560px){a.gtn-back{font-size:11.5px}}
 
 /* person unit: small round avatar + name (used in question detail 05/06) */
 .person-row{display:flex;align-items:center;gap:12px;margin-top:12px;}

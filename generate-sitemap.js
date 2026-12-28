@@ -31,6 +31,8 @@ const BASE = 'https://gatewaytonew.com';
 const SKIP_DIRS = new Set([
   'node_modules', '.git', '.codebuddy',
   'carousel', 'clients', 'flags', 'logo',
+  // 静态资源 / 内嵌片段目录（不含独立内容页，永不进入 sitemap）
+  'brand', 'assets', 'photos', 'fonts', 'data', 'docs', 'functions', 'shared', 'tools', 'images',
   '_demo', // 各板块的样板/模板页，不是真实页面，永不收录
   // 素材总览内部工具页：仅本地查看，已 git rm --cached（不部署），扫文件系统时须显式跳过
   'asset-overview',
@@ -106,6 +108,14 @@ function collectPages(dir, relBase, pages) {
       try {
         const _c = fs.readFileSync(path.join(dir, ent.name), 'utf-8');
         if (/<meta[^>]+name=["']robots["'][^>]*noindex/i.test(_c)) continue;
+        // 只收录自引用 canonical 的页面：canonical 指向别处的（重复/合并页，如 operations/ops-*/ops-*.html、company.html）不进 sitemap
+        const _rel = rel.split(path.sep).join('/');
+        const _self = BASE + encodeUrlPath(toUrl(_rel));
+        const _can = _c.match(/<link[^>]+rel=["']canonical["'][^>]*href=["']([^"']+)["']/i) || _c.match(/<link[^>]+href=["']([^"']+)["'][^>]*rel=["']canonical["']/i);
+        if (_can) {
+          const _norm = (u) => { try { return decodeURI(u.trim()).replace(/\/+$/, ''); } catch (e) { return u.trim().replace(/\/+$/, ''); } };
+          if (_norm(_can[1]) !== _norm(_self)) continue;
+        }
       } catch (e) {}
       // 排除搜索引擎验证文件：不是内容页，且 Cloudflare 会自动 .html→无扩展名 308，无法直接 200
       if (/^(googlec337c8b7a58761fe\.html|BingSiteAuth\.xml|baidu_verify_.+\.html)$/i.test(ent.name)) continue;
@@ -163,8 +173,12 @@ function readPageMeta(relHtmlPath) {
  */
 function classify(relHtmlPath, urlPath) {
   if (urlPath === '/') return { group: 'home', priority: '1.0' };
-  if (/^experts\//.test(relHtmlPath)) return { group: 'expert', priority: '0.7' };
-  if (/^member\//.test(relHtmlPath)) return { group: 'hub', priority: '0.7' };
+  if (/^advisors\//.test(relHtmlPath)) return { group: 'expert', priority: '0.7' };
+  if (/^members\//.test(relHtmlPath)) {
+    if (/^members\/(index\.html|en\/index\.html|all\.html|en\/all\.html)$/.test(relHtmlPath)) return { group: 'index', priority: '0.7' };
+    return { group: 'expert', priority: '0.7' };
+  }
+  if (/^operations\//.test(relHtmlPath)) return { group: 'hub', priority: '0.7' };
   if (/-index\.html$/.test(relHtmlPath)) return { group: 'index', priority: '0.8' };
   return { group: 'index', priority: '0.7' };
 }
@@ -191,7 +205,7 @@ function lastmodOf(relHtmlPath) {
 }
 
 const GROUP_LABEL = {
-  expert: '## 专家顾问',
+  expert: '## 专家顾问与会员',
   hub: '## 运营中心',
   index: '## 核心页面',
   home: '## 核心页面',
@@ -224,7 +238,7 @@ function parsePerson(title) {
 function buildSchema(relHtml, meta) {
   const rel = relHtml.split('/');
   let data;
-  if (rel[0] === 'member' || rel[0] === 'experts') {
+  if (rel[0] === 'members' || rel[0] === 'advisors') {
     const { name, job } = parsePerson(meta.title);
     data = {
       '@context': 'https://schema.org', '@type': 'Person',
@@ -232,7 +246,7 @@ function buildSchema(relHtml, meta) {
       'jobTitle': job || '',
       'worksFor': { '@type': 'Organization', 'name': 'Gateway To New (GTN)', 'url': BASE + '/' }
     };
-  } else if (rel[0] === 'industries') {
+  } else if (rel[0] === 'research' && rel[1] === 'industries') {
     data = {
       '@context': 'https://schema.org', '@type': 'Service',
       'name': meta.title, 'description': meta.desc,
@@ -261,7 +275,7 @@ function injectSeoMeta() {
     const abs = path.join(ROOT, ...rel.split('/'));
     let html = fs.readFileSync(abs, 'utf-8');
     if (/^404\.html$/i.test(rel)) { skipped++; continue; } // 404 软错误页：不注入 SEO 元标签
-    if (/<link\s+rel=["']canonical["']/i.test(html)) { skipped++; continue; }
+    if (/<link[^>]+rel=["']canonical["']/i.test(html)) { skipped++; continue; }
     const canonical = BASE + encodeUrlPath(toUrl(rel));
     const meta = getPageMeta(html);
     const schemaJson = buildSchema(rel, meta).map(s => JSON.stringify(s, null, 2)).join(',\n');
@@ -445,6 +459,12 @@ function verifyAndAutoFix() {
     const relAbs = path.relative(ROOT, abs);
     const isMemberPage = relAbs.startsWith('member' + path.sep) || relAbs === 'member';
 
+    // 解析 <base href>（如 club 页）：相对链接需按 base 目录解析，否则会误报 404
+    const baseTag = content.match(/<base\s+href=["']([^"']+)["']/i);
+    const baseDirAbs = baseTag ? path.resolve(path.dirname(abs), baseTag[1]) : path.dirname(abs);
+    // 引用里的中文/空格在 src、href 中常以 %XX 编码，解析到磁盘前先解码
+    const decodeRef = (s) => { try { return decodeURIComponent(s); } catch (e) { return s; } };
+
     // --- 规则2：头像/图片 src 指向必须存在（仅报告，不自动改，避免误伤）---
     // 已知正常例外（按《运维 Handoff.md》五-A-3 铁律）：
     //   - adv-13~30.jpg：预留占位卡片，CSS display:none 隐藏，缺失属正常
@@ -456,10 +476,10 @@ function verifyAndAutoFix() {
         const src = m[1];
         if (/^(https?:)?\/\//i.test(src)) continue; // 外链跳过
         if (SRC_IGNORE.test(src)) continue; // 已知正常例外
-        // 根绝对路径（/ 开头）从 ROOT 解析，否则会被误判为盘符根路径而误报缺失
+        // 根绝对路径（/ 开头）从 ROOT 解析，否则按 base/页面目录解析
         const imgAbs = src.startsWith('/')
-          ? path.join(ROOT, src.slice(1))
-          : path.resolve(path.dirname(abs), src);
+          ? path.join(ROOT, decodeRef(src.slice(1)))
+          : path.resolve(baseDirAbs, decodeRef(src));
         if (!fs.existsSync(imgAbs)) {
           // member/ 目录下的图片由各运营中心自行提供（内容待补），缺失不阻塞部署
           const imgRel = path.relative(ROOT, imgAbs);
@@ -476,12 +496,12 @@ function verifyAndAutoFix() {
         const href = m[1];
         if (/^(https?:)?\/\//i.test(href) || href.startsWith('#') || href.startsWith('mailto:')) continue;
         // 去掉锚点
-        const clean = href.split('#')[0];
+        const clean = decodeRef(href.split('#')[0]);
         if (!clean) continue;
-        // 同上：href 以 / 开头时从站点根解析
+        // 同上：href 以 / 开头时从站点根解析，否则按 base/页面目录解析
         const targetAbs = clean.startsWith('/')
           ? path.join(ROOT, clean.slice(1))
-          : path.resolve(path.dirname(abs), clean);
+          : path.resolve(baseDirAbs, clean);
         if (!fs.existsSync(targetAbs)) {
           issues.push(`链接 404：${path.relative(ROOT, abs)} 链接到 ${href}（文件不存在）`);
         }
@@ -510,8 +530,10 @@ function verifyAndAutoFix() {
   for (const abs of htmlFiles) {
     let c;
     try { c = fs.readFileSync(abs, 'utf-8'); } catch (e) { continue; }
-    // 去掉所有 <!--TBD ...--> ... <!--/TBD--> 块（含其中内容），仅对剩余可见文本做占位符判定
-    const stripped = c.replace(/<!--\s*TBD[\s\S]*?\/TBD\s*-->/gi, '');
+    // 与主校验同口径：noindex 页面（旧稿/内部页）不参与占位符判定
+    if (/<meta[^>]+name=["']robots["'][^>]*noindex/i.test(c)) continue;
+    // 去掉所有 HTML 注释（含模板说明、<!--TBD ...--> 待补块），仅对可见文本做占位符判定
+    const stripped = c.replace(/<!--[\s\S]*?-->/g, '');
     const rel = path.relative(ROOT, abs);
     const hit = stripped.match(PLACEHOLDER);
     if (hit) {

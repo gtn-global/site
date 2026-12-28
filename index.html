@@ -913,6 +913,13 @@ html.fs-on .gtn-submit-row{margin-top:20px}
 html.fs-on .gtn-submit{font-size:14px!important;padding:15px 26px;min-height:52px}
 html.fs-on .gtn-form-note{font-size:12px!important}
 html.fs-on .gtn-form-status{font-size:13px!important}
+/* Entity lists: one line per region, no wrapping */
+.gtn-entity-row{flex-wrap:nowrap}
+.gtn-entity-label{flex:0 0 auto;min-width:115px;white-space:nowrap}
+.gtn-entity-tags{display:block;white-space:nowrap;font-size:10px;line-height:1.55;padding-top:4px;color:rgba(255,255,255,.77)}
+html.fs-on .gtn-entity-tags{font-size:10.5px!important;padding-top:3px}
+@media(min-width:701px) and (max-width:900px){.gtn-entity-tags{font-size:9.5px}}
+@media(max-width:700px){.gtn-entity-row{flex-wrap:wrap}.gtn-entity-label{flex:0 0 115px}.gtn-entity-tags{white-space:normal;font-size:11px;line-height:1.7}}
 </style>
   <script type="application/ld+json">
   {
@@ -1246,9 +1253,9 @@ html.fs-on .gtn-form-status{font-size:13px!important}
           </div>
           <div class="gtn-proof-entities gtn-reveal">
             <h3>曾经走访、交流或开展项目连接的机构与企业</h3>
-            <div class="gtn-entity-row"><div class="gtn-entity-label">新加坡</div><div class="gtn-entity-tags"><span>新加坡中华总商会</span><span>Enterprise Singapore</span><span>LinkedIn Singapore</span><span>DBS Bank</span><span>OCBC</span><span>AIDX Tech</span><span>Bodynetic</span></div></div>
-            <div class="gtn-entity-row"><div class="gtn-entity-label">雅加达／印尼</div><div class="gtn-entity-tags"><span>印尼中国总商会</span><span>印尼上海总商会</span><span>科大讯飞雅加达试验基地</span><span>WTCA亚太会议</span><span>WIPC</span><span>J&T Express Indonesia</span></div></div>
-            <div class="gtn-entity-row"><div class="gtn-entity-label">中国产业资源</div><div class="gtn-entity-tags"><span>广东省门窗协会</span><span>富轩集团</span><span>佛山市家具行业协会</span><span>华伦蒂诗家具</span><span>博彦科技</span><span>对外经济贸易大学国际学院</span></div></div>
+            <div class="gtn-entity-row"><div class="gtn-entity-label">雅加达／印尼</div><div class="gtn-entity-tags">新加坡中华总商会 · 新加坡企业发展局 · 领英新加坡 · 星展银行 · 印尼中国总商会 · 科大讯飞雅加达基地 · 极兔印尼</div></div>
+            <div class="gtn-entity-row"><div class="gtn-entity-label">德国／欧洲</div><div class="gtn-entity-tags">汉诺威工业博览会 · 柏林国际消费电子展 · 慕尼黑国际汽车及智慧出行展 · 大众汽车 · 奔驰 · 宝马 · 西门子能源 · 巴斯夫</div></div>
+            <div class="gtn-entity-row"><div class="gtn-entity-label">中国产业资源</div><div class="gtn-entity-tags">用友 · 博彦科技 · 群核科技 · 欣旺达 · 国汽智图 · 智谱 · 京东集团 · 特变电工 · 宁德时代 · 比亚迪 · 海信集团</div></div>
             <p class="gtn-proof-note">上述名称涉及实地走访、会议参与、项目交流、资源连接及已建立合作等不同关系，不代表全部属于签约合作伙伴。相关项目和具体身份以对应档案为准。数据统计截至2026年12月4日；2012—2019年29场海外考察为创始团队历史实践。</p>
           </div>
         </div>
@@ -1289,7 +1296,7 @@ html.fs-on .gtn-form-status{font-size:13px!important}
               </ul>
             </article>
             <article class="gtn-partner-card wide gtn-reveal">
-              <img class="gtn-partner-photo" src="brand/gallery-2025/曹曦夏雪瑛吴斗刘京利张光辉.webp" alt="曹曦、夏雪瑛、吴斗、刘京利、张光辉合影" loading="lazy">
+              <img class="gtn-partner-photo" src="brand/GTN-Industry-Roundtables/images/第二届出海5.webp" alt="产业平台与合作方向交流现场" loading="lazy">
               <h3>国内重点拓展的产业平台与合作方向</h3>
               <ul class="gtn-partner-list">
                 <li><strong>园区与平台：</strong>产业园区、保税区、国际合作园区及创新平台。</li>
@@ -1337,7 +1344,7 @@ html.fs-on .gtn-form-status{font-size:13px!important}
               <div class="gtn-insight-copy"><small>INDUSTRY RESEARCH</small><h3>产业研究报告</h3><p>围绕先进制造、AI、新能源等产业主题，整理产业资料、市场趋势与企业国际化案例。</p><b>查看研究报告 ↗</b></div>
             </a>
             <a class="gtn-insight-card gtn-reveal" href="research/markets/index.html">
-              <div class="gtn-insight-img"><img src="research/markets/市场进入报告2.webp" alt="国别市场洞察报告" style="object-position:top" loading="lazy"></div>
+              <div class="gtn-insight-img"><img src="research/markets/Indonesia/市场进入报告-印尼.webp" alt="国别市场洞察报告" style="object-position:top" loading="lazy"></div>
               <div class="gtn-insight-copy"><small>MARKET INTELLIGENCE</small><h3>国别市场洞察</h3><p>持续整理重点国家和地区的商业环境、产业结构、市场信息与跨区域合作机会。</p><b>查看市场洞察 ↗</b></div>
             </a>
             <a class="gtn-insight-card gtn-reveal" href="events/index.html">
@@ -1394,7 +1401,7 @@ html.fs-on .gtn-form-status{font-size:13px!important}
               <div class="gtn-insight-copy"><small>全球网络 · 2025</small><h3>跨区域企业家持续相识，在交流中建立联系。</h3><p>来自新加坡、柏林、芝加哥及中国不同产业的企业家、产业顾问与投资人士通过会员交流、企业互访和商务活动建立联系。</p><b>查看更多新闻 ↗</b></div>
             </a>
             <a class="gtn-insight-card gtn-reveal" href="events/index.html#gtn-news">
-              <div class="gtn-insight-img"><img src="brand/gallery-2024/5e6bf06a165bbeedeb799ecfb5b51104.webp" alt="首届出海峰会现场" style="object-position:50% -20px" loading="lazy"></div>
+              <div class="gtn-insight-img"><img src="brand/GTN-Industry-Roundtables/images/第一届出海4.webp" alt="首届出海峰会现场" loading="lazy"></div>
               <div class="gtn-insight-copy"><small>品牌活动 · 2024</small><h3>海鑫汇发起首届出海峰会。</h3><p>首届出海峰会汇聚制造业出海企业家、科技与跨境平台代表、产业机构及来自多个国家和地区的嘉宾，开启海鑫汇持续连接全球企业家的实践。</p><b>查看更多新闻 ↗</b></div>
             </a>
           </div>
@@ -1440,7 +1447,7 @@ html.fs-on .gtn-form-status{font-size:13px!important}
                   <div class="gtn-field"><label for="joinCompany">企业／机构</label><input id="joinCompany" name="company" type="text" placeholder="企业或机构名称" autocomplete="organization"></div>
                   <div class="gtn-field full"><label for="joinContact">联系方式（必填）</label><input id="joinContact" name="contact" type="text" placeholder="邮箱、手机或微信号" required autocomplete="email"></div>
                   <div class="gtn-field full"><label for="joinMessage">产业方向、目标市场或合作需求（选填）</label><textarea id="joinMessage" name="message" placeholder="例如：先进制造企业希望了解德国自动化产业资源；园区希望共同策划年度东盟产业交流计划……"></textarea></div>
-                  <div class="gtn-field full"><label class="gtn-consent"><input name="consent" type="checkbox" required> 我已阅读并同意 <a href="privacy.html" target="_blank" rel="noopener">隐私说明</a></label></div>
+                  <div class="gtn-field full"><label class="gtn-consent"><input name="consent" type="checkbox" required> 我已阅读并同意 <a href="privacy/index.html" target="_blank" rel="noopener">隐私说明</a></label></div>
                 </div>
                 <div class="gtn-submit-row"><button class="gtn-submit" id="gtnSubmit" type="submit">提交联系信息 ↗</button><span class="gtn-form-note">我们会根据所选联系目的安排后续沟通。</span></div>
                 <p class="gtn-form-status" id="hmJoinOk" role="status" aria-live="polite" hidden>信息已提交，我们会与您联系。</p>
@@ -1490,7 +1497,7 @@ html.fs-on .gtn-form-status{font-size:13px!important}
             <a href="/#network">全球生态</a>
             <a href="/events/index.html">出海调研</a>
             <a href="/strategic-partners/news/index.html">新闻报道</a>
-            <a href="/privacy.html">隐私政策</a>
+            <a href="/privacy/index.html">隐私政策</a>
           </div>
         </nav>
       </div>

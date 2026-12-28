@@ -767,6 +767,10 @@ html.fs-on .gtn-card-no{font-size:12px!important}
 html.fs-on .gtn-program-grid{gap:20px;flex:1 1 auto}
 html.fs-on .gtn-program-card{grid-template-columns:minmax(240px,.62fr) minmax(0,1.38fr)}
 html.fs-on .gtn-program-image{min-height:300px}
+html:not(.fs-on) .gtn-programs .gtn-program-image{overflow:visible}
+html:not(.fs-on) .gtn-programs .gtn-program-image img{inset:auto;top:0;left:0;width:100%;height:auto;min-height:100%;object-fit:cover;object-position:top center}
+@media(max-width:560px){html:not(.fs-on) .gtn-programs .gtn-program-image{overflow:hidden}}
+
 html.fs-on .gtn-program-body{padding:24px 28px 22px}
 html.fs-on .gtn-program-kicker{font-size:10.5px!important}
 html.fs-on .gtn-program-body h3{font-size:22px!important;margin:10px 0}
@@ -900,6 +904,13 @@ html.fs-on #cases .gtn-section-head{margin-bottom:0!important}
   #cases .gtn-section-head{flex-wrap:wrap}
 }
 
+/* Entity lists: one line per region, no wrapping */
+.gtn-entity-row{flex-wrap:nowrap}
+.gtn-entity-label{flex:0 0 auto;min-width:115px;white-space:nowrap}
+.gtn-entity-tags{display:block;white-space:nowrap;font-size:10px;line-height:1.55;padding-top:4px;color:rgba(255,255,255,.77)}
+html.fs-on .gtn-entity-tags{font-size:10.5px!important;padding-top:3px}
+@media(min-width:701px) and (max-width:900px){.gtn-entity-tags{font-size:9.5px}}
+@media(max-width:700px){.gtn-entity-row{flex-wrap:wrap}.gtn-entity-label{flex:0 0 115px}.gtn-entity-tags{white-space:normal;font-size:11px;line-height:1.7}}
 </style>
 </head>
 <body>
@@ -1037,7 +1048,7 @@ html.fs-on #cases .gtn-section-head{margin-bottom:0!important}
             </div>
           </article>
           <article class="gtn-program-card gtn-reveal">
-            <div class="gtn-program-image"><span class="gtn-program-image-no">PROGRAMME 04</span><img src="../brand/gallery-2024/峰会1.jpg" alt="GTN industry forum and business gathering" loading="lazy"></div>
+            <div class="gtn-program-image"><span class="gtn-program-image-no">PROGRAMME 04</span><img src="../brand/portrait/IMG_9273-1.webp" alt="GTN industry forum and business gathering" loading="lazy"></div>
             <div class="gtn-program-body">
               <span class="gtn-program-kicker">ANNUAL INSTITUTIONAL PARTNERSHIP</span>
               <h3>Annual International Industry Partnership Programme</h3>
@@ -1176,9 +1187,9 @@ html.fs-on #cases .gtn-section-head{margin-bottom:0!important}
         </div>
         <div class="gtn-proof-entities gtn-reveal">
           <h3>Selected Organisations and Companies Engaged</h3>
-          <div class="gtn-entity-row"><div class="gtn-entity-label">Singapore</div><div class="gtn-entity-tags"><span>Singapore Chinese Chamber of Commerce &amp; Industry</span><span>Enterprise Singapore</span><span>LinkedIn Singapore</span><span>DBS Bank</span><span>OCBC</span><span>AIDX Tech</span><span>Bodynetic</span></div></div>
-          <div class="gtn-entity-row"><div class="gtn-entity-label">Jakarta / Indonesia</div><div class="gtn-entity-tags"><span>Indonesia-China Chamber of Commerce</span><span>Shanghai Chamber of Commerce in Indonesia</span><span>iFLYTEK Jakarta Pilot Base</span><span>WTCA Asia-Pacific Conference</span><span>WIPC</span><span>J&amp;T Express Indonesia</span></div></div>
-          <div class="gtn-entity-row"><div class="gtn-entity-label">China</div><div class="gtn-entity-tags"><span>Guangdong Door &amp; Window Association</span><span>Fuxuan Group</span><span>Foshan Furniture Industry Association</span><span>Hualendishi Furniture</span><span>Beyondsoft</span><span>UIBE School of International Education</span></div></div>
+          <div class="gtn-entity-row"><div class="gtn-entity-label">Jakarta / Indonesia</div><div class="gtn-entity-tags">SCCCI · Enterprise Singapore · LinkedIn SG · DBS Bank · Indonesia-China Chamber · iFLYTEK Jakarta · J&amp;T Indonesia</div></div>
+          <div class="gtn-entity-row"><div class="gtn-entity-label">Germany / Europe</div><div class="gtn-entity-tags">HANNOVER MESSE · IFA Berlin · IAA MOBILITY · Volkswagen · Mercedes-Benz · BMW · Siemens Energy · BASF</div></div>
+          <div class="gtn-entity-row"><div class="gtn-entity-label">China Industry Resources</div><div class="gtn-entity-tags">Yonyou · Beyondsoft · Manycore · Sunwoda · Guoqi Zhitu · Z.AI · JD.com · TBEA · CATL · BYD · Hisense</div></div>
           <p class="gtn-proof-note">The names above reflect different types of engagement, including visits, meetings, project connections and established cooperation; they are not all formal partners. Activity records are counted as at 4 December 2026. Of the 38 overseas missions, 29 took place during 2012–2019 as part of the founding team's historical experience.</p>
         </div>
       </div>
@@ -1216,7 +1227,7 @@ html.fs-on #cases .gtn-section-head{margin-bottom:0!important}
             </ul>
           </article>
           <article class="gtn-partner-card wide gtn-reveal">
-            <img class="gtn-partner-photo" src="../brand/gallery-2025/曹曦夏雪瑛吴斗刘京利张光辉.webp" alt="Group photo of GTN partners" loading="lazy">
+            <img class="gtn-partner-photo" src="../brand/GTN-Industry-Roundtables/images/第二届出海5.webp" alt="Industry platform and cooperation exchange" loading="lazy">
             <h3>Potential Cooperation Pipeline in China</h3>
             <div class="gtn-partner-subtitle">Industrial Parks &amp; Platforms</div>
             <p>Industrial parks, free trade zones, international hubs and innovation platforms.</p>
@@ -1260,7 +1271,7 @@ html.fs-on #cases .gtn-section-head{margin-bottom:0!important}
         </div></div>
         <div class="gtn-insight-grid">
           <a class="gtn-insight-card gtn-reveal" href="../research/reports/en/index.html"><div class="gtn-insight-img"><img src="../research/reports/image.webp" alt="Industry research and report launch" style="object-position:top" loading="lazy"></div><div class="gtn-insight-copy"><small>INDUSTRY RESEARCH</small><h3>Industry Research &amp; Reports</h3><p>Research materials, market trends and international business cases across advanced manufacturing, AI, new energy and related industries.</p><b>Explore research reports ↗</b></div></a>
-          <a class="gtn-insight-card gtn-reveal" href="../research/markets/en/index.html"><div class="gtn-insight-img"><img src="../research/markets/市场进入报告2.webp" alt="Country and market insights report" style="object-position:top" loading="lazy"></div><div class="gtn-insight-copy"><small>MARKET INTELLIGENCE</small><h3>Country &amp; Market Insights</h3><p>Business environments, industry structures, market developments and cross-border cooperation opportunities in selected countries and regions.</p><b>Explore market insights ↗</b></div></a>
+          <a class="gtn-insight-card gtn-reveal" href="../research/markets/en/index.html"><div class="gtn-insight-img"><img src="../research/markets/Indonesia/市场进入报告-印尼.webp" alt="Country and market insights report" style="object-position:top" loading="lazy"></div><div class="gtn-insight-copy"><small>MARKET INTELLIGENCE</small><h3>Country &amp; Market Insights</h3><p>Business environments, industry structures, market developments and cross-border cooperation opportunities in selected countries and regions.</p><b>Explore market insights ↗</b></div></a>
           <a class="gtn-insight-card gtn-reveal" href="../events/en/"><div class="gtn-insight-img"><img src="../brand/GTN-Company-Visits/群核科技.webp" alt="Company visit to Manycore Tech" style="object-position:top" loading="lazy"></div><div class="gtn-insight-copy"><small>EVENTS &amp; PRACTICE</small><h3>Events &amp; Business Engagement</h3><p>Entrepreneur exchanges, industry roundtables, company visits, international business missions and institutional engagement.</p><b>Explore the activity archive ↗</b></div></a>
         </div>
       </div>
@@ -1300,7 +1311,7 @@ html.fs-on #cases .gtn-section-head{margin-bottom:0!important}
           <a class="gtn-insight-card gtn-reveal" href="../events/en/index.html#gtn-news"><div class="gtn-insight-img"><img src="../brand/gallery-2026/雅加达世贸.webp" alt="At the WTCA Asia Pacific Conference: Building Regional Connections." loading="lazy"></div><div class="gtn-insight-copy"><small>INTERNATIONAL EXCHANGE · 2026</small><h3>At the WTCA Asia Pacific Conference: Building Regional Connections.</h3><p>In 2026, GTN joined its partners at the World Trade Centers Association Asia Pacific Conference, engaging with regional institutions, companies and industry resources.</p><b>View more news ↗</b></div></a>
           <a class="gtn-insight-card gtn-reveal" href="../events/en/index.html#gtn-news"><div class="gtn-insight-img"><img src="../brand/GTN-Industry-Roundtables/images/现场讨论4.webp" alt="Bringing International Member Companies and Chinese Businesses Together." loading="lazy"></div><div class="gtn-insight-copy"><small>INDUSTRY COLLABORATION · 2026</small><h3>Bringing International Member Companies and Chinese Businesses Together.</h3><p>In Singapore, GTN organised face-to-face exchanges between international member companies AIDX and Bodynetic and representatives of Chinese businesses. Discussions covered company profiles, industry needs and potential directions for cross-regional collaboration.</p><b>View more news ↗</b></div></a>
           <a class="gtn-insight-card gtn-reveal" href="../events/en/index.html#gtn-news"><div class="gtn-insight-img"><img src="../brand/GTN-Industry-Roundtables/images/德国斯图加特.webp" alt="Entrepreneurs Across Regions Build Lasting Business Connections." loading="lazy"></div><div class="gtn-insight-copy"><small>GLOBAL NETWORK · 2025</small><h3>Entrepreneurs Across Regions Build Lasting Business Connections.</h3><p>Entrepreneurs, industry advisors and investors from Singapore, Berlin, Chicago and different industries across China connected through member meetups, company visits and business activities.</p><b>View more news ↗</b></div></a>
-          <a class="gtn-insight-card gtn-reveal" href="../events/en/index.html#gtn-news"><div class="gtn-insight-img"><img src="../brand/gallery-2024/5e6bf06a165bbeedeb799ecfb5b51104.webp" alt="GTN Hosted Its Inaugural Going Global Summit." style="object-position:50% -20px" loading="lazy"></div><div class="gtn-insight-copy"><small>BRAND EVENT · 2024</small><h3>GTN Hosted Its Inaugural Going Global Summit.</h3><p>The summit brought together manufacturing entrepreneurs expanding overseas, technology and cross-border commerce platforms, industry organisations and guests from multiple countries and regions — marking the beginning of GTN’s ongoing work to connect entrepreneurs worldwide.</p><b>View more news ↗</b></div></a>
+          <a class="gtn-insight-card gtn-reveal" href="../events/en/index.html#gtn-news"><div class="gtn-insight-img"><img src="../brand/GTN-Industry-Roundtables/images/第一届出海4.webp" alt="GTN Hosted Its Inaugural Going Global Summit." loading="lazy"></div><div class="gtn-insight-copy"><small>BRAND EVENT · 2024</small><h3>GTN Hosted Its Inaugural Going Global Summit.</h3><p>The summit brought together manufacturing entrepreneurs expanding overseas, technology and cross-border commerce platforms, industry organisations and guests from multiple countries and regions — marking the beginning of GTN’s ongoing work to connect entrepreneurs worldwide.</p><b>View more news ↗</b></div></a>
         </div>
         <div class="hm-news-latest">
           <a href="../events/media-17-qingdao-service-trade/en/index.html"><span>2026-12</span><b>Exploring Global Expansion and Strengthening Qingdao’s Service Trade Sector: 2026 Qingdao Service Trade Industry Development Exchange Conference and Qingdao Service Trade Association Annual Meeting.</b></a>
@@ -1344,7 +1355,7 @@ html.fs-on #cases .gtn-section-head{margin-bottom:0!important}
                 <div class="gtn-field"><label for="joinCompany">Company / Organisation</label><input id="joinCompany" name="company" type="text" autocomplete="organization" placeholder="Company or organisation"></div>
                 <div class="gtn-field full"><label for="joinContact">Contact Details (Required)</label><input id="joinContact" name="contact" type="text" required autocomplete="email" placeholder="Email, mobile or WhatsApp"></div>
                 <div class="gtn-field full"><label for="joinMessage">Industry, target market or cooperation needs (optional)</label><textarea id="joinMessage" name="message" placeholder="For example: exploring German automation suppliers; planning an annual ASEAN industry programme for local companies..."></textarea></div>
-                <div class="gtn-field full"><label class="gtn-consent"><input type="checkbox" name="consent" required> I have read and agree to the <a href="../privacy-en.html" target="_blank" rel="noopener">Privacy Policy</a>.</label></div>
+                <div class="gtn-field full"><label class="gtn-consent"><input type="checkbox" name="consent" required> I have read and agree to the <a href="../privacy/en/index.html" target="_blank" rel="noopener">Privacy Policy</a>.</label></div>
               </div>
               <div class="gtn-submit-row"><button class="gtn-submit" id="gtnSubmit" type="submit">Submit Enquiry ↗</button><span class="gtn-form-note">We will follow up based on the type of enquiry selected.</span></div>
               <p class="gtn-form-status" id="hmJoinOk" role="status" aria-live="polite" hidden>Thank you. Your enquiry has been submitted.</p>

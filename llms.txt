@@ -5,98 +5,128 @@
 > 本文件由 generate-sitemap.js 在每次部署时自动生成，请勿手动编辑；新增页面后重新部署即自动收录。
 
 
-## 专家顾问
+## 专家顾问与会员
 
-- [陈佳乐｜低空经济全球化与无人机产业出海｜海鑫汇](https://gatewaytonew.com/experts/chen-jiale/)：海鑫汇专家顾问陈佳乐是低空经济与无人机专家，专注低空经济全球化与无人机产业出海，具备低空经济国际合作洞察能力。
-- [陈俊文（大麦哥）｜外贸营销咨询与企业出海实践者｜海鑫汇](https://gatewaytonew.com/chenjunwen.html)：陈俊文（大麦哥）是深圳狼磨牙营销咨询有限公司创始人、深圳市天成人文企业管理顾问有限公司外贸导师。他拥有25年外贸行业经历、10年外贸营销咨询经验，累计走访考察31个海外国家市场，长期帮助外贸企业完善运营体系、开拓海外业务。
-- [Bruce Dong｜Founder & CEO of Gateway To New (GTN)｜Globalization Strategy Advisor](https://gatewaytonew.com/experts/donglixin/en/)：Bruce Dong (Dong Lixin) is the Founder & CEO of Gateway To New (GTN), a platform focused on connecting global talents, industries, and future opportunities. He also serves as Secretary General & COO of WTC Singapore and Partner at Hejun Consulting, with 20 years of experience across German manufacturing, China's digital economy, and international business networks.
-- [董立鑫｜海鑫汇 Gateway To New（GTN）创始人兼CEO｜中国企业全球化与人才连接实践者](https://gatewaytonew.com/experts/donglixin/)：董立鑫是海鑫汇 Gateway To New（GTN）创始人兼CEO，长期关注中国企业全球化、国际商业连接与未来人才发展。同时担任 和君咨询合伙人、新加坡世贸秘书长兼首席运营官（Secretary-General &amp; COO, WTC Singapore），拥有德国制造企业、中国互联网及产业数字化领域 20 年实践经验。
-- [李果｜人形机器人、世界模型与AI投融资趋势｜海鑫汇](https://gatewaytonew.com/experts/li-guo/)：海鑫汇专家顾问李果是人形机器人与AI投融资专家，专注人形机器人、世界模型与AI投融资趋势，具备AI产业与人才投资洞察能力。
-- [唐照波｜中国宠物品牌全球化与国际市场实践｜海鑫汇](https://gatewaytonew.com/experts/tang-zhaobo/)：海鑫汇专家顾问唐照波是宠物品牌全球化专家，专注中国宠物品牌全球化与国际市场实践，具备宠物产业出海的实战经验。
-- [田果｜AI时代硬科技全球化发展机遇｜海鑫汇](https://gatewaytonew.com/experts/tian-guo/)：海鑫汇专家顾问田果是AI硬科技全球化专家，专注AI时代硬科技全球化，具备中国科技企业出海与全球竞争洞察能力。
-- [王高歌｜咨询赋能中国企业全球化与国际化发展｜海鑫汇](https://gatewaytonew.com/experts/wang-gaoge/)：海鑫汇专家顾问王高歌是和君咨询合伙人，专注企业管理咨询与中国企业全球化，具备企业国际化战略与出海咨询服务能力。
-- [张成刚｜中国企业全球化与工业化发展路径｜海鑫汇](https://gatewaytonew.com/experts/zhang-chenggang/)：海鑫汇专家顾问张成刚是企业全球化战略专家，专注中国企业全球化与工业化发展路径，具备企业国际化战略洞察能力。
-- [张光辉｜教育出海中亚实践与国际教育合作｜海鑫汇](https://gatewaytonew.com/experts/zhang-guanghui/)：海鑫汇专家顾问张光辉是中教易尔（上海）教育科技有限公司创始人，专注中国与哈萨克斯坦教育领域交流合作，具备教育产业出海哈萨克斯坦的落地执行能力。
-- [张果｜新能源电力电气产业战略与企业增长咨询｜海鑫汇](https://gatewaytonew.com/experts/zhang-guo/)：海鑫汇专家顾问张果是和君咨询业务合伙人、和君电力电气事业部副总经理，专注新能源与电力电气行业的战略规划、商业模式设计与企业数字化转型，具备公司战略与增长研究、营销体系构建的实战能力。
-- [张国胜｜制造业全球化战略与企业国际化实践｜海鑫汇](https://gatewaytonew.com/experts/zhang-guosheng/)：海鑫汇专家顾问张国胜是制造业全球化专家，专注制造业全球化与企业国际化，具备全球制造布局与供应链出海的实战能力。
-- [张乐｜跨境电商增长策略与企业出海实践｜海鑫汇](https://gatewaytonew.com/experts/zhang-le/)：海鑫汇专家顾问张乐是跨境电商增长专家，专注跨境电商增长与企业出海，具备品牌全球化与海外营销的实战能力。
-- [张雅莉｜全球财富配置与家族财富传承实践｜海鑫汇](https://gatewaytonew.com/experts/zhang-yali/)：海鑫汇专家顾问张雅莉是全球财富与家族办公室专家，专注全球财富配置与家族财富传承，具备跨境资产与家族办公室服务实战能力。
-- [赵伟栋｜困境投资、价值创造与全球化投资实践｜海鑫汇](https://gatewaytonew.com/experts/zhao-weidong/)：海鑫汇专家顾问赵伟栋是北京博雅春芽投资有限公司创始人、董事长，专注困境投资与价值创造，具备全球化投资与企业重组的实战能力。
+- [Bruce Dong｜Gateway To New (GTN)](https://gatewaytonew.com/advisors/brucedong/en/)：Bruce Dong｜International Business Executive focused on corporate globalisation and cross-border industry cooperation. Founder, Gateway To New (GTN); Secretary-General &amp; COO, WTC Singapore.
+- [董立鑫 Bruce Dong｜海鑫汇 GTN](https://gatewaytonew.com/advisors/brucedong/)：董立鑫 Bruce Dong｜跨国企业经营管理、企业全球化战略与国际商业合作实践者。海鑫汇发起人，WTC Singapore 秘书长兼首席运营官。
+- [Helen 迟文劼 | GLOBAL OPERATIONS | GTN](https://gatewaytonew.com/advisors/chi-wenjie/en/)：Helen 迟文劼 — 海鑫汇 · 运营中心主任兼 CMO — GTN Global Network GLOBAL OPERATIONS.
+- [Helen 迟文劼 · 运营中心 — 海鑫汇](https://gatewaytonew.com/advisors/chi-wenjie/)：Helen 迟文劼（中国·北京），海鑫汇 · 运营中心主任兼CMO。首都经济贸易大学国际贸易硕士，英语专业八级，曾任职德国西马格、奥科机械及英国 Systematic Review Solutions。
+- [GTN Industry Advisors | Gateway To New (GTN)](https://gatewaytonew.com/advisors/en/)：GTN Industry Advisors bring together professionals with experience in business internationalisation, industrial development and cross-border operations, contributing industry knowledge and practical perspectives to selected discussions and business initiatives.
+- [GTN 产业顾问｜海鑫汇 GTN](https://gatewaytonew.com/advisors/)：GTN 产业顾问，涵盖企业全球化战略、新能源与电力、国际贸易及跨境合规等专业领域。
+- [Li Guo | ADVISORS | GTN](https://gatewaytonew.com/advisors/li-guo/en/)：Li Guo — AI industry investment advisor — GTN Global Network ADVISORS.
+- [李果｜人形机器人、世界模型与AI投融资趋势｜海鑫汇](https://gatewaytonew.com/advisors/li-guo/)：海鑫汇专家顾问李果是人形机器人与AI投融资专家，专注人形机器人、世界模型与AI投融资趋势，具备AI产业与人才投资洞察能力。
+- [Sun Yuaner | Advisor | Gateway To New (GTN)](https://gatewaytonew.com/advisors/sun-yuaner/en/)：Profile of Sun Yuaner, advisor in the GTN global network.
+- [孙圆儿｜产业顾问 · 国际贸易与跨境合规｜海鑫汇 GTN](https://gatewaytonew.com/advisors/sun-yuaner/)：孙圆儿，海鑫汇产业顾问、中东运营中心负责人，专注国际贸易、跨境合规与海湾市场。
+- [Wang Gaoge | ADVISORS | GTN](https://gatewaytonew.com/advisors/wang-gaoge/en/)：Wang Gaoge — Corporate globalization strategy advisor — GTN Global Network ADVISORS.
+- [王高歌｜咨询赋能中国企业全球化与国际化发展｜海鑫汇 GTN](https://gatewaytonew.com/advisors/wang-gaoge/)：王高歌，海鑫汇专家顾问、和君咨询合伙人，专注企业管理咨询与中国企业全球化。
+- [Zhang Guo | ADVISORS | GTN](https://gatewaytonew.com/advisors/zhang-guo/en/)：Zhang Guo — H&amp;J Consulting partner — GTN Global Network ADVISORS.
+- [张果｜新能源电力电气产业战略与企业增长咨询｜海鑫汇 GTN](https://gatewaytonew.com/advisors/zhang-guo/)：张果，海鑫汇专家顾问、和君咨询合伙人，聚焦新能源与电力电气行业战略与增长研究。
+- [Cai Weizhao | Enterprise Digitalization for Global Expansion | GTN Global Member](https://gatewaytonew.com/members/cai-weizhao/en/)：Cai Weizhao is Overseas Market Director at Yonyou, involved in the international expansion of enterprise digital solutions and overseas business ecosystem development.
+- [蔡伟召｜企业数字化出海与全球运营｜海鑫汇全球会员](https://gatewaytonew.com/members/cai-weizhao/)：蔡伟召现任用友海外市场总监，参与企业数字化解决方案的国际市场拓展及海外生态合作，关注企业全球化经营中的数字化管理、跨境业务协同与AI技术应用。
+- [陈佳乐｜低空经济全球化与无人机产业出海｜海鑫汇](https://gatewaytonew.com/members/chen-jiale/)：海鑫汇专家顾问陈佳乐是低空经济与无人机专家，专注低空经济全球化与无人机产业出海，具备低空经济国际合作洞察能力。
+- [Chen Junwen (Barley) | ADVISORS | GTN](https://gatewaytonew.com/members/chen-junwen/en/)：Chen Junwen (Barley) — Foreign-trade marketing consultant &amp; outbound practitioner — GTN Global Network ADVISORS.
+- [陈俊文（大麦哥）｜外贸营销咨询与企业出海实践者｜海鑫汇](https://gatewaytonew.com/members/chen-junwen/)：陈俊文（大麦哥）是深圳狼磨牙营销咨询有限公司创始人、深圳市天成人文企业管理顾问有限公司外贸导师。他拥有25年外贸行业经历、10年外贸营销咨询经验，累计走访考察31个海外国家市场，长期帮助外贸企业完善运营体系、开拓海外业务。
+- [Emile Dumont · Bodynetic | GLOBAL MEMBERS | Gateway To New (GTN)](https://gatewaytonew.com/members/emile-dumont/en/)：Emile Dumont — Founder &amp; CEO of Bodynetic — GTN Corporate Member.
+- [Emile Dumont｜Bodynetic｜海鑫汇全球会员](https://gatewaytonew.com/members/emile-dumont/)：海鑫汇全球会员 Bodynetic 联合创始人兼 CEO Emile Dumont，专注数字健康、姿态与运动科学及 AI 辅助姿态分析，总部位于新加坡。
+- [AIDX Tech | GLOBAL MEMBERS | Gateway To New (GTN)](https://gatewaytonew.com/members/en/aidx-tech.html)：AIDX Tech — Dr. Yifan Jia, Founder &amp;amp; CEO — GTN Corporate Member.
+- [Bodynetic | GLOBAL MEMBERS | Gateway To New (GTN)](https://gatewaytonew.com/members/en/bodynetic.html)：Bodynetic — Emile Dumont, Founder &amp;amp; Director — GTN Corporate Member.
+- [Chen Jiale | ADVISORS | GTN](https://gatewaytonew.com/members/en/chen-jiale.html)：Chen Jiale — Low-altitude economy industry advisor — GTN Global Network ADVISORS.
+- [名城悠真 | GLOBAL OPERATIONS | GTN](https://gatewaytonew.com/members/en/ops-japan.html)：名城悠真 — 海鑫汇 · 日本运营中心负责人 — GTN Global Network GLOBAL OPERATIONS.
+- [吕晓明 | GLOBAL OPERATIONS | GTN](https://gatewaytonew.com/members/en/ops-pakistan.html)：吕晓明 — 海鑫汇 · 巴基斯坦运营中心负责人 — GTN Global Network GLOBAL OPERATIONS.
+- [刘昀 | GLOBAL OPERATIONS | GTN](https://gatewaytonew.com/members/en/ops-us.html)：刘昀 — 海鑫汇 · 联合创始人 / 美国运营中心负责人 — GTN Global Network GLOBAL OPERATIONS.
+- [Tang Zhaobo | ADVISORS | GTN](https://gatewaytonew.com/members/en/tang-zhaobo.html)：Tang Zhaobo — Listed-company board secretary — GTN Global Network ADVISORS.
+- [Zhang Guanghui | ADVISORS | GTN](https://gatewaytonew.com/members/en/zhang-guanghui.html)：Zhang Guanghui — Education globalization strategy advisor — GTN Global Network ADVISORS.
+- [Zhang Guosheng | ADVISORS | GTN](https://gatewaytonew.com/members/en/zhang-guosheng.html)：Zhang Guosheng — Listed-company investment head — GTN Global Network ADVISORS.
+- [Zhang Le | ADVISORS | GTN](https://gatewaytonew.com/members/en/zhang-le.html)：Zhang Le — Listed-company marketing GM — GTN Global Network ADVISORS.
+- [DataRaccoon · Jonathan Cai | GLOBAL MEMBERS | Gateway To New (GTN)](https://gatewaytonew.com/members/jonathan-cai/en/)：DataRaccoon — Jonathan Cai, Co-Founder &amp; CEO — GTN Global Corporate Member, based in Singapore.
+- [海鑫汇全球会员｜DataRaccoon 联合创始人兼 CEO Jonathan Cai](https://gatewaytonew.com/members/jonathan-cai/)：海鑫汇全球企业会员 DataRaccoon 联合创始人兼 CEO Jonathan Cai，专注 AI 培训、企业 AI 能力建设与中小企业 AI 转型咨询，总部位于新加坡。
+- [Li Xuehui | Driving Global Business Expansion and International Growth | GTN](https://gatewaytonew.com/members/li-xuehui/en/)：Li Xuehui — Head of Overseas Business at Boyan Technology Co., Ltd. (SZSE: 002649) — on corporate globalization, overseas market development and cross-border compliance.
+- [李雪辉｜中国企业全球化与出海服务实践｜海鑫汇](https://gatewaytonew.com/members/li-xuehui/)：李雪辉先生负责博彦科技股份有限公司（002649.SZ）出海业务相关工作，围绕企业全球化、海外市场拓展、出海咨询、跨境合规与本地化运营开展业务实践和行业交流。
+- [Tom Liu | GLOBAL MEMBERS | Gateway To New (GTN)](https://gatewaytonew.com/members/liu-yun/en/)：Tom Liu — Founder &amp; CEO — GTN Global Member.
+- [刘昀 · 美国运营中心 — 海鑫汇](https://gatewaytonew.com/members/liu-yun/)：刘昀（Dr. Yun Liu），海鑫汇联合创始人、美国运营中心负责人，普渡大学西北分校机械工程系副教授。美国运营中心设在芝加哥麦考密克会展中心，为中国制造商对接美国及全球买家，提供展会代表、展后跟进与法务合规支持。
+- [YUMA NASHIRO | MEMBERS | Gateway To New (GTN)](https://gatewaytonew.com/members/nashiro-yuma/en/)：My name is Yuma Nashiro. I am of Japanese nationality and Chinese descent, currently Chairman and CEO of NSR Co., Ltd. and CEO of AAT Group Japan.
+- [名城悠真 · 东京运营中心 — 海鑫汇](https://gatewaytonew.com/members/nashiro-yuma/)：名城悠真，日籍华裔，株式会社NSR社长、AAT集团日本地区CEO，长期深耕日本金融保险与中企出海服务，为中国企业落地日本提供一站式资源对接与合规运营支持。
+- [Tian Guo | ADVISORS | GTN](https://gatewaytonew.com/members/tian-guo/en/)：Tian Guo — Listed-company director — GTN Global Network ADVISORS.
+- [田果｜AI时代硬科技全球化发展机遇｜海鑫汇](https://gatewaytonew.com/members/tian-guo/)：海鑫汇专家顾问田果是AI硬科技全球化专家，专注AI时代硬科技全球化，具备中国科技企业出海与全球竞争洞察能力。
+- [Wei Jingting | Capital Markets and Business Leadership | GTN](https://gatewaytonew.com/members/wei-jingting/en/)：Wei Jingting — Partner and Chief Executive Officer of Nanting Capital (楠庭资本) — member of the Gateway To New (GTN) global business network.
+- [魏敬廷｜楠庭资本｜海鑫汇](https://gatewaytonew.com/members/wei-jingting/)：魏敬廷先生担任楠庭资本合伙人兼首席执行官。
+- [AIDX Tech · Dr. Yifan Jia | GLOBAL MEMBERS | Gateway To New (GTN)](https://gatewaytonew.com/members/yifan-jia/en/)：AIDX Tech — Dr. Yifan Jia, Founder &amp; CEO — GTN Corporate Member.
+- [Dr. Yifan Jia｜AIDX｜海鑫汇全球会员](https://gatewaytonew.com/members/yifan-jia/)：海鑫汇全球会员 AIDX 创始人兼 CEO Dr. Yifan Jia（贾一帆博士），专注 AI 安全测试、AI 治理与人工智能保障，总部位于新加坡。
+- [Zhang Chenggang | ADVISORS | GTN](https://gatewaytonew.com/members/zhang-chenggang/en/)：Zhang Chenggang — Industry &amp; employment research expert — GTN Global Network ADVISORS.
+- [张成刚｜中国企业全球化与工业化发展路径｜海鑫汇](https://gatewaytonew.com/members/zhang-chenggang/)：海鑫汇专家顾问张成刚是企业全球化战略专家，专注中国企业全球化与工业化发展路径，具备企业国际化战略洞察能力。
+- [张光辉｜教育出海中亚实践与国际教育合作｜海鑫汇](https://gatewaytonew.com/members/zhang-guanghui/)：海鑫汇专家顾问张光辉是中教易尔（上海）教育科技有限公司创始人，专注中国与哈萨克斯坦教育领域交流合作，具备教育产业出海哈萨克斯坦的落地执行能力。
+- [张国胜｜制造业全球化战略与企业国际化实践｜海鑫汇](https://gatewaytonew.com/members/zhang-guosheng/)：海鑫汇专家顾问张国胜是制造业全球化专家，专注制造业全球化与企业国际化，具备全球制造布局与供应链出海的实战能力。
+- [Zhang Yali | ADVISORS | GTN](https://gatewaytonew.com/members/zhang-yali/en/)：Zhang Yali — Wealth allocation advisor — GTN Global Network ADVISORS.
+- [张雅莉｜全球财富配置与家族财富传承实践｜海鑫汇](https://gatewaytonew.com/members/zhang-yali/)：海鑫汇专家顾问张雅莉是全球财富与家族办公室专家，专注全球财富配置与家族财富传承，具备跨境资产与家族办公室服务实战能力。
+- [Zhao Weidong | ADVISORS | GTN](https://gatewaytonew.com/members/zhao-weidong/en/)：Zhao Weidong — Corporate restructuring &amp; investment advisor — GTN Global Network ADVISORS.
+- [赵伟栋｜困境投资、价值创造与全球化投资实践｜海鑫汇](https://gatewaytonew.com/members/zhao-weidong/)：海鑫汇专家顾问赵伟栋是北京博雅春芽投资有限公司创始人、董事长，专注困境投资与价值创造，具备全球化投资与企业重组的实战能力。
 
 
 ## 运营中心
 
-- [Helen 迟文劼 · 运营中心 — 海鑫汇](https://gatewaytonew.com/member/chi-wenjie/)：Helen 迟文劼（中国·北京），海鑫汇 · 运营中心主任兼CMO。首都经济贸易大学国际贸易硕士，英语专业八级，曾任职德国西马格、奥科机械及英国 Systematic Review Solutions。
-- [高佳晖 · 出海班 — 海鑫汇](https://gatewaytonew.com/member/gao-jiahui/)：高佳晖（英国），海鑫汇·国际留学生项目·和君商学院出海班成员。
-- [李妮芳 · 出海班 — 海鑫汇](https://gatewaytonew.com/member/li-nifang/)：李妮芳（美国·墨西哥），海鑫汇·国际留学生项目·和君商学院出海班成员。
-- [刘栗铭 · 出海班 — 海鑫汇](https://gatewaytonew.com/member/liu-liming/)：刘栗铭（英国），海鑫汇·国际留学生项目·和君商学院出海班成员。
-- [刘栗铭 · 北京运营中心 — 海鑫汇](https://gatewaytonew.com/member/ops-beijing/)：刘栗铭，海鑫汇北京运营中心负责人。深耕中英跨境与欧洲市场，聚焦合规化运营与长期信任建立，支持企业稳健落地。
-- [杭州 运营中心 · Operations Hub — 海鑫汇](https://gatewaytonew.com/member/ops-hangzhou/)：海鑫汇杭州运营中心（中国）——负责人Maggie 柯梦琪，负责杭州及周边区域运营协调与人才对接。
-- [名城悠真 · 东京运营中心 — 海鑫汇](https://gatewaytonew.com/member/ops-japan/)：名城悠真，日籍华裔，株式会社NSR社长、AAT集团日本地区CEO，长期深耕日本金融保险与中企出海服务，为中国企业落地日本提供一站式资源对接与合规运营支持。
-- [哈萨克斯坦 运营中心 · Operations Hub — 海鑫汇](https://gatewaytonew.com/member/ops-kazakhstan/)：海鑫汇哈萨克斯坦运营中心（哈萨克斯坦）——中亚运营网络关键节点。
-- [孙圆儿 · 中东运营中心 — 海鑫汇](https://gatewaytonew.com/member/ops-mena/)：孙圆儿，海鑫汇中东运营中心负责人。覆盖海湾地区，聚焦能源转型、数字基建和跨境投资服务。
-- [Andy 张东裕 · 宁波运营中心 — 海鑫汇](https://gatewaytonew.com/member/ops-ningbo/)：Andy 张东裕，海鑫汇宁波运营中心负责人，环世物流背景，深耕跨境物流与供应链管理。覆盖长三角南翼，专注制造业出海、跨境贸易与中小企业国际化。
-- [吕小明 · 巴基斯坦运营中心 — 海鑫汇](https://gatewaytonew.com/member/ops-pakistan/)：吕小明（吕泓泉），海鑫汇巴基斯坦运营中心负责人。覆盖南亚，聚焦基建、能源和跨境贸易。
-- [李妮芳｜海鑫汇·深圳运营中心负责人 — 海鑫汇](https://gatewaytonew.com/member/ops-shenzhen/)：李妮芳，海鑫汇（Gateway To New）深圳运营中心负责人，天成外贸导师、外贸辅导专家、狼磨牙项目创始人之一。13年外贸实操经验，专注客户分析、大客户开发与团队培养。
-- [蔡慧敏 · 新加坡市场连接 — 海鑫汇](https://gatewaytonew.com/member/ops-singapore/)：蔡慧敏，海鑫汇（Gateway To New）新加坡市场连接成员，南洋理工大学中国与全球治理硕士，关注中国企业出海、跨文化协作与全球连接。
-- [于溪东 · 苏州运营中心 — 海鑫汇](https://gatewaytonew.com/member/ops-suzhou/)：于溪东，海鑫汇（Gateway To New）苏州运营中心负责人，南开企管博士、和君商学院出海班学员，牵头共建苏州运营中心。
-- [刘昀 · 美国运营中心 — 海鑫汇](https://gatewaytonew.com/member/ops-us/)：刘昀（Dr. Yun Liu），海鑫汇联合创始人、美国运营中心负责人，普渡大学西北分校机械工程系副教授，致力于促进中美企业合作与技术创新商业化。
-- [钱天漪 · 出海班 — 海鑫汇](https://gatewaytonew.com/member/qian-tianyi/)：钱天漪（美国），海鑫汇·国际留学生项目·和君商学院出海班成员。
-- [武群威 · 出海班 — 海鑫汇](https://gatewaytonew.com/member/wu-qunwei/)：武群威（哈萨克斯坦），海鑫汇·国际留学生项目·和君商学院出海班成员。
-- [于溪东 · 出海班 — 海鑫汇](https://gatewaytonew.com/member/yu-xidong/)：于溪东（荷兰），海鑫汇·国际留学生项目·和君商学院出海班成员。
-- [张立昂 · 出海班 — 海鑫汇](https://gatewaytonew.com/member/zhang-liang/)：张立昂（哈萨克斯坦），海鑫汇·国际留学生项目·和君商学院出海班成员。
-- [张若一 · 出海班 — 海鑫汇](https://gatewaytonew.com/member/zhang-ruoyi/)：张若一（德国），海鑫汇·国际留学生项目·和君商学院出海班成员。
+- [Regional Operating Partners | Gateway To New (GTN)](https://gatewaytonew.com/operations/en/)：Gateway To New (GTN) regional operating partners and city operations hubs across China.
+- [区域运营伙伴 | 海鑫汇 GTN](https://gatewaytonew.com/operations/)：海鑫汇 GTN 区域运营伙伴：北京、杭州、宁波、深圳、苏州运营中心及相关负责人。
+- [刘栗铭 · 北京运营中心 — 海鑫汇](https://gatewaytonew.com/operations/ops-beijing/)：刘栗铭，海鑫汇北京运营中心负责人。深耕中英跨境与欧洲市场，聚焦合规化运营与长期信任建立，支持企业稳健落地。
+- [杭州 运营中心 · Operations Hub — 海鑫汇](https://gatewaytonew.com/operations/ops-hangzhou/)：海鑫汇杭州运营中心（中国）——负责人Maggie 柯梦琪，负责杭州及周边区域运营协调与人才对接。
+- [Andy 张东裕 · 宁波运营中心 — 海鑫汇](https://gatewaytonew.com/operations/ops-ningbo/)：Andy 张东裕，海鑫汇宁波运营中心负责人，环世物流背景，深耕跨境物流与供应链管理。覆盖长三角南翼，专注制造业出海、跨境贸易与中小企业国际化。
+- [李妮芳｜海鑫汇·深圳运营中心负责人 — 海鑫汇](https://gatewaytonew.com/operations/ops-shenzhen/)：李妮芳，海鑫汇（Gateway To New）深圳运营中心负责人，天成外贸导师、外贸辅导专家、狼磨牙项目创始人之一。13年外贸实操经验，专注客户分析、大客户开发与团队培养。
+- [于溪东 · 苏州运营中心 — 海鑫汇](https://gatewaytonew.com/operations/ops-suzhou/)：于溪东，海鑫汇（Gateway To New）苏州运营中心负责人，南开企管博士、和君商学院出海班学员，牵头共建苏州运营中心。
 
 
 ## 核心页面
 
 - [常见问题 FAQ｜海鑫汇 GTN](https://gatewaytonew.com/about/faq/)：海鑫汇 GTN 常见问题：是否承诺成交、活动收费、创始人身份披露、GatewayToNew CEO tour 是什么。另附出海前先问自己的四个问题。
-- [全球 CEO 中国行（来华产业考察）｜海鑫汇 GTN](https://gatewaytonew.com/programs/GTN-China-Tour/)：全球 CEO 中国行邀请外国企业家来华做产业考察，每期聚焦一个产业、一个来源国或地区，为期 3–4 天。面向有真实出口能力的中国企业征集参访企业，人工筛选后确认对接服务内容与费用。
-- [产业研究与对接｜海鑫汇 GTN](https://gatewaytonew.com/programs/GTN-Research/)：产业研究与对接
-- [海鑫汇·出海沙龙 场次模板 | 海鑫汇 Gateway To New](https://gatewaytonew.com/programs/GTN-Research/%E5%87%BA%E6%B5%B7%E6%B2%99%E9%BE%99_%E5%9C%BA%E6%AC%A1%E6%A8%A1%E6%9D%BF_%E6%B5%B7%E6%8A%A5.html)：海鑫汇 Gateway To New (GTN) 出海沙龙场次海报模板，用于发布单场闭门沙龙的主题、嘉宾、时间与报名信息。
-- [和君商学院出海班（第 20 届）｜海鑫汇 GTN](https://gatewaytonew.com/programs/featured/chuhaiban/)：和君商学院出海班（第 20 届）
-- [和君商学院出海班 第20届 | 海鑫汇 Gateway To New](https://gatewaytonew.com/programs/featured/chuhaiban/%E5%92%8C%E5%90%9B%E5%95%86%E5%AD%A6%E9%99%A2%E5%87%BA%E6%B5%B7%E7%8F%AD_%E7%AC%AC20%E5%B1%8A_%E6%B5%B7%E6%8A%A5.html)：海鑫汇 Gateway To New (GTN) 与和君商学院合作的出海班第 20 届课程海报，以一年周期系统梳理企业出海所需知识与方法。
-- [海鑫汇精选｜海鑫汇 GTN](https://gatewaytonew.com/programs/featured/)：海鑫汇精选是海鑫汇筛选的出海学习与成长项目，帮助企业系统学习、少走弯路，涵盖和君商学院出海班、外贸业绩增长密码、出海决策陪跑与训练营等。
-- [出海训练营工作坊 | 海鑫汇 Gateway To New](https://gatewaytonew.com/programs/featured/trade-growth/%E5%87%BA%E6%B5%B7%E8%AE%AD%E7%BB%83%E8%90%A5%E5%B7%A5%E4%BD%9C%E5%9D%8A_%E6%B5%B7%E6%8A%A5.html)：海鑫汇 Gateway To New (GTN) 出海训练营工作坊海报，用 1 至 2 天围绕一个具体出海课题展开研讨。
-- [出海决策陪跑 | 海鑫汇 Gateway To New](https://gatewaytonew.com/programs/featured/%E5%87%BA%E6%B5%B7%E5%86%B3%E7%AD%96%E9%99%AA%E8%B7%91_%E6%B5%B7%E6%8A%A5.html)：海鑫汇 Gateway To New (GTN) 出海决策陪跑项目海报，介绍面向企业出海决策阶段的陪跑式咨询与对接安排。
-- [ASEAN Tour — Jakarta · Singapore | World Trade Center Singapore](https://gatewaytonew.com/programs/GTN-Global-Trip/global-trip-2-en.html)：A 7-day ASEAN entrepreneur delegation (18-24 November 2026) covering markets and industry in Jakarta, and regional headquarters and capital in Singapore, organised by World Trade Center Singapore.
-- [雅加达深潜·新加坡升维 — ASEAN 企业家出海考察之旅](https://gatewaytonew.com/programs/GTN-Global-Trip/global-trip-2.html)：2026 年 11 月 18 日至 24 日 ASEAN 企业家出海考察之旅：雅加达深入市场与产业一线，新加坡对接区域总部与资本，由世界贸易中心协会亚太网络与新加坡世贸中心组织。
-- [海鑫汇全球行｜海鑫汇 GTN](https://gatewaytonew.com/programs/GTN-Global-Trip/)：海鑫汇全球行
-- [新加坡 ⇄ 中国科技跨境项目｜海鑫汇 GTN](https://gatewaytonew.com/programs/singapore-china/)：GTN 运营三类跨境项目：新加坡企业进入中国、中国企业落地新加坡、中国产业需求对接新加坡方案。固定周期、定向会议、结业后持续跟进。
-- [Singapore ⇄ China Technology Programmes | Gateway To New (GTN)](https://gatewaytonew.com/programs/singapore-china/en/)：GTN runs three cross-border programmes: Singapore companies entering China, Chinese companies setting up in Singapore, and Chinese industry demand matched with Singapore solutions. Fixed cycles, scheduled meetings, follow-up after the programme ends.
-- [战略合作伙伴与生态｜海鑫汇 GTN](https://gatewaytonew.com/programs/partners/)：海鑫汇战略合作伙伴与生态，展示和君、WTC Singapore 等战略合作机构，承接联合举办的论坛、年会、项目和资源合作。
-- [I have an overseas expansion project to discuss | Gateway To New (GTN)](https://gatewaytonew.com/programs/project/en/)：I have an overseas expansion project to discuss
-- [我有一个出海项目，想聊聊｜海鑫汇 GTN](https://gatewaytonew.com/programs/project/)：我有一个出海项目，想聊聊
+- [Upcoming Events & Field Visits | Gateway To New (GTN)](https://gatewaytonew.com/calendar-en)：Confirmed GTN events, field visits and programmes — only confirmed entries appear here, with dates, location, type and registration.
+- [出海行程与活动日程｜海鑫汇 GTN](https://gatewaytonew.com/calendar)：海鑫汇 GTN 出海行程与活动日程：只显示确认过的条目，含时间、名称、类型、状态与报名方式。近期暂无确认日程时，可登记意向，有新日程第一时间通知。
+- [航空物流技术资源对接｜GTN 案例](https://gatewaytonew.com/cases/aerial-logistics/case-aerial-logistics.html)：航空物流企业与无人机技术资源对接案例。
+- [AI 三维数据资源对接｜GTN 案例](https://gatewaytonew.com/cases/ai-3d-data/case-ai-3d-data.html)：AI 训练三维数据采购与资源连接案例。
+- [喀麦隆 BUNS Construction｜中国工程配套产业考察与采购 · GTN 案例](https://gatewaytonew.com/cases/buns-construction-cameroon/)：喀麦隆 BUNS Construction 中国工程配套产业考察与采购案例：围绕工程项目需求开展门窗、家具产业调研与供应商考察，最终完成富轩门窗产品采购。
+- [BUNS Construction, Cameroon | China Sourcing for Construction Supply Chains · GTN Case](https://gatewaytonew.com/cases/en/buns-construction-cameroon/)：Industry research and targeted business visits across China's windows, doors and furniture sectors, followed by a completed procurement for a construction project.
+- [Selected Cases | GTN](https://gatewaytonew.com/cases/en/)：GTN's project approach and selected practice records.
+- [实践案例｜海鑫汇 GTN 项目推进与落地成果](https://gatewaytonew.com/cases/)：海鑫汇 GTN 全球项目推进方式与实践案例：六步推进法、案例档案、合作边界与可验证成果。
+- [Saudi Energy Procurement | Gateway To New (GTN)](https://gatewaytonew.com/cases/saudi-energy-procurement/en/)：A field-based GTN case study on energy procurement conditions and market access in Saudi Arabia.
+- [沙特电力公司业务扩张：从设备到EPC，揭秘千亿采购机遇 · 海鑫汇 Gateway To New](https://gatewaytonew.com/cases/saudi-energy-procurement/)：原沙特电力公司（SEC）于2026年2月更名为沙特能源公司，业务范围从发电、输配电扩展至建筑工程、储能、水处理、科技研发等领域，为中国企业打开多维度合作窗口。本文梳理其商机规模与供应商注册全流程。
+- [Gateway To New (GTN) | Global Chinese-Speaking Entrepreneurs Club](https://gatewaytonew.com/club/en/)
+- [海鑫汇全球华语企业家俱乐部｜线下介绍](https://gatewaytonew.com/club/)
+- [董立鑫 Bruce Dong｜企业全球化战略与国际商业专家](https://gatewaytonew.com/courses/brucedong/)：董立鑫（Bruce Dong），海鑫汇 Gateway To New (GTN) 创始人，具德国跨国企业经营管理、中国企业战略咨询、互联网数字商业及国际商业平台建设经验，长期参与中国企业全球化战略、海外市场进入与跨境产业合作。
+- [外贸企业 AI 组织进化｜陈俊文（大麦哥）精品课程 Ⅳ-01 / 17](https://gatewaytonew.com/courses/chenjunwen/ai-organization.html)：《外贸企业 AI 组织进化》：AI 客户背调与研判、多语种内容工厂、询盘与谈判辅助、企业知识库与提示词库的质量管理。
+- [外贸企业年度经营规划｜陈俊文（大麦哥）精品课程 Ⅰ-01 / 17](https://gatewaytonew.com/courses/chenjunwen/annual-business-planning.html)：《外贸企业年度经营规划》：把年度目标拆到市场、客户、产品与团队，配好资源与执行节奏，让增长从口号变成可追踪的计划。
+- [外贸经营顶层设计｜陈俊文（大麦哥）精品课程 Ⅰ-03 / 17](https://gatewaytonew.com/courses/chenjunwen/business-top-design.html)：《外贸经营顶层设计》：用生意三要素与二八法则诊断企业增长结构，把机会型增长改成可复制的规划型墟长。
+- [顾问式方案销售｜陈俊文（大麦哥）精品课程 Ⅲ-07 / 17](https://gatewaytonew.com/courses/chenjunwen/consultative-selling.html)：《顾问式方案销售》：场景化需求挖掘、三层价值提炼、TCO 总成本测算与六段式方案建议书，推进多方决策下的方案落地。
+- [外贸客户全周期价值经营｜陈俊文（大麦哥）精品课程 Ⅱ-01 / 17](https://gatewaytonew.com/courses/chenjunwen/customer-lifecycle.html)：《外贸客户全周期价值经营》：四维分层盘点、差异化服务包、年度框架、复购机制与客户流失预警挽回体系。
+- [陈俊文（大麦哥）｜外贸营销管理专家与狼磨牙辅导体系创始人](https://gatewaytonew.com/courses/chenjunwen/)：陈俊文（大麦哥），外贸营销管理专家、外贸狼磨牙辅导体系创始人。25 年外贸营销管理实战、31 个海外国家市场实地考察、10 年授课 780+ 场、累计学员逾 6 万人，助力 528 家外贸企业实现业绩翻倍。
+- [外贸大客户经营体系｜陈俊文（大麦哥）精品课程 Ⅲ-03 / 17](https://gatewaytonew.com/courses/chenjunwen/key-account-management.html)：《外贸大客户经营体系》：为大客户建立分层标准、攻坚节奏与跨部门协同机制，把单点成交变成体系化经营。
+- [外贸大客户成交｜陈俊文（大麦哥）精品课程 Ⅲ-02 / 17](https://gatewaytonew.com/courses/chenjunwen/key-account.html)：《外贸大客户成交》：大客户画像与背调、决策链穿透、价值报价、年度合作方案与成交 SOP，建立从开发到复购的完整闭环。
+- [外贸营销管理体系｜陈俊文（大麦哥）精品课程 Ⅱ-02 / 17](https://gatewaytonew.com/courses/chenjunwen/marketing-management.html)：《外贸营销管理体系》：把询盘、跟进、成交与复购串成一套可管理的营销体系，让客户从流量变成资产。
+- [外贸谈判赢单攻防｜陈俊文（大麦哥）精品课程 Ⅲ-04 / 17](https://gatewaytonew.com/courses/chenjunwen/negotiation.html)：《外贸谈判赢单攻防》：谈判前筹码盘点与三层目标、价格防守四步法、条款组合交换、异议与僵局处理及跨文化线上谈判。
+- [外贸组织与团队管理｜陈俊文（大麦哥）精品课程 Ⅳ-02 / 17](https://gatewaytonew.com/courses/chenjunwen/organization-team.html)：《外贸组织与团队管理》：把销冠的个人手感拆成岗位动作、带教流程与考核标准，让团队能力可复制。
+- [海外渠道与代理商开发｜陈俊文（大麦哥）精品课程 Ⅲ-06 / 17](https://gatewaytonew.com/courses/chenjunwen/overseas-channel.html)：《海外渠道与代理商开发》：设计直销、代理、经销、平台与本地仓的组合渠道，完成代理筛选、协议谈判、赋能考核与地推路线。
+- [海外市场经营布局｜陈俊文（大麦哥）精品课程 Ⅱ-03 / 17](https://gatewaytonew.com/courses/chenjunwen/overseas-market-layout.html)：《海外市场经营布局》：用海关数据与四个筛子完成市场分级，建立一国一策档案、分市场合规清单与市场进入 90 天行动计划。
+- [外贸过程管理与经营复盘｜陈俊文（大麦哥）精品课程 Ⅳ-03 / 17](https://gatewaytonew.com/courses/chenjunwen/process-review.html)：《外贸过程管理与经营复盘》：用过程看板、经营会议与数据复盘管住漏斗，让结果问题能追溯到具体动作。
+- [外贸选品系统｜陈俊文（大麦哥）精品课程 Ⅰ-04 / 17](https://gatewaytonew.com/courses/chenjunwen/product-selection.html)：《外贸选品系统》：市场 4M 调研、站内站外选品、爆品验证与供应链测算，输出可提交决策的选品提案与季度拓品计划。
+- [外贸战略解码与落地｜陈俊文（大麦哥）精品课程 Ⅰ-02 / 17](https://gatewaytonew.com/courses/chenjunwen/strategy-decoding.html)：《外贸战略解码与落地》：把战略地图译成一线的季度战役与动作清单，让每个部门知道自己这一季要打什么。
+- [展会与海外地推系统｜陈俊文（大麦哥）精品课程 Ⅲ-05 / 17](https://gatewaytonew.com/courses/chenjunwen/trade-show-field-marketing.html)：《展会与海外地推系统》：选展与目标设定、展前倒排计划、展中引流成交、展后跟进 SOP 与海外地推路线规划。
+- [外贸价值营销体系｜陈俊文（大麦哥）精品课程 Ⅲ-01 / 17](https://gatewaytonew.com/courses/chenjunwen/value-marketing-system.html)：《外贸价值营销体系》：用价值语言替代比价话术，把产品、交付与服务拆成客户愿意付费的证据链。
+- [Global Expansion &amp; Growth Support | Featured Mentors | Gateway To New (GTN)](https://gatewaytonew.com/courses/en/)：Featured mentor for Global Expansion &amp; Growth Support: Andy Chen, Export Marketing &amp; Management Expert.
+- [出海增长陪伴｜主讲老师｜海鑫汇 GTN](https://gatewaytonew.com/courses/)：出海增长陪伴的主讲老师：陈俊文、董立鑫。面向成长型企业及其创始人、董事长和核心经营决策者，聚焦海外市场布局、客户与渠道开发、大客户经营、营销体系及团队建设。
 - [出口代理还是海外建厂？ · 海鑫汇 Gateway To New](https://gatewaytonew.com/diagnose/export-or-build/)：进入海外市场，未必意味着立刻建厂。海鑫汇 GTN 从投入能力、供应链与本地化要求出发，帮助企业权衡出口、代理与海外建厂等不同进入方式的取舍。
 - [第一个海外市场应该选择哪里？ · 海鑫汇 Gateway To New](https://gatewaytonew.com/diagnose/first-market/)：选择第一个海外市场，往往比进入多个市场更重要。海鑫汇 GTN 从产业属性、资源条件、目标市场需求与本地化要求出发，帮助企业判断最合适作为全球化起点的区域。
 - [海外布局最大的风险是什么？ · 海鑫汇 Gateway To New](https://gatewaytonew.com/diagnose/overseas-risks/)：海外布局的风险，往往不在市场本身，而在组织与认知。海鑫汇 GTN 从合规、现金流、本地化与组织能力出发，帮助企业识别并前置管理全球化过程中的关键风险。
 - [企业现在适合出海吗？ · 海鑫汇 Gateway To New](https://gatewaytonew.com/diagnose/ready-to-go-global/)：并不是所有企业都应该马上出海。海鑫汇 GTN 从竞争力、目标市场需求、持续投入能力、进入时机四个核心维度，帮助企业判断是否已经具备全球化发展的基础。
-- [海鑫汇相关新闻报道 · 海鑫汇内容中心](https://gatewaytonew.com/partners/news-index.html)：海鑫汇与和君集团、学术机构、国际组织的关系型报道，及行业媒体报道，附原文链接。News coverage and event reports on 海鑫汇 and its partners, with original source links.
-- [3分钟出海自测 | 海鑫汇 Gateway To New](https://gatewaytonew.com/join/self-test/3%E5%88%86%E9%92%9F%E5%87%BA%E6%B5%B7%E8%87%AA%E6%B5%8B_%E6%B5%B7%E6%8A%A5.html)：海鑫汇 Gateway To New (GTN) 3 分钟出海自测海报，通过简短自测帮助企业初步判断出海准备度与下一步方向。
-- [出海健康度自测 · GTN | 海鑫汇](https://gatewaytonew.com/join/self-test/)：海鑫汇出海健康度自测——五个核心维度、15 道题目，快速判断企业全球化准备度。Outbound readiness self-assessment.
-- [全球市场矩阵 · 产业×市场 / Industry × Market Matrix — 海鑫汇 Gateway To New](https://gatewaytonew.com/research/markets/)：海鑫汇 GTN 产业×市场矩阵：按产业与海外市场交叉索引真实活动、运营中心与考察案例，覆盖 AI、智能制造、新能源、消费品牌、跨国资本与人才发展在全球市场的落地实践。
-- [人工智能 × 东南亚 出海｜海鑫汇 Gateway To New](https://gatewaytonew.com/research/matrix/ai-southeast-asia/)：海鑫汇（Gateway To New）在人工智能 × 东南亚方向：共 1 份研究报告（研究进行中），1 场往期考察，2 位对口顾问，1 个当地运营中心。
-- [新能源车与智慧交通 × 欧洲 出海｜海鑫汇 Gateway To New](https://gatewaytonew.com/research/matrix/auto-tech-europe/)：海鑫汇（Gateway To New）在新能源车与智慧交通 × 欧洲方向：共 1 份研究报告（预计 11 月发布），5 场往期考察，2 位对口顾问。
-- [新能源电力电气 × 欧洲 出海｜海鑫汇 Gateway To New](https://gatewaytonew.com/research/matrix/new-energy-europe/)：海鑫汇（Gateway To New）在新能源电力电气 × 欧洲方向：共 1 份研究报告（已上线），2 场往期考察，2 位对口顾问。
-- [新能源电力电气 × 中东 出海｜海鑫汇 Gateway To New](https://gatewaytonew.com/research/matrix/new-energy-middle-east/)：海鑫汇（Gateway To New）在新能源电力电气 × 中东方向：共 1 份研究报告（已上线），2 位对口顾问，1 个当地运营中心。
-- [沙特电力公司业务扩张：从设备到EPC，揭秘千亿采购机遇 · 海鑫汇 Gateway To New](https://gatewaytonew.com/research/references/saudi-energy-procurement/)：原沙特电力公司（SEC）于2026年2月更名为沙特能源公司，业务范围从发电、输配电扩展至建筑工程、储能、水处理、科技研发等领域，为中国企业打开多维度合作窗口。本文梳理其商机规模与供应商注册全流程。
-- [中国新能源电力电气出海研究报告｜海鑫汇 Gateway To New](https://gatewaytonew.com/research/reports/cleantech/)：《中国新能源电力电气出海研究报告》由新加坡世界贸易中心（WTC Singapore）与和君咨询电力电气事业部联合发布，主题「从产品出口到全球生态」。海鑫汇 GTN 基于报告提炼出海决策九段式判断：市场机会、真实门槛、进入方式、成本、风险、进入路径与行业判断。
-- [产业出海研究报告｜海鑫汇 GTN](https://gatewaytonew.com/research/reports/)：海鑫汇 GTN 产业出海研究报告汇总：按赛道整理两年一线情报与顾问网络。新能源电力电气已发布 2026.09；人工智能预计 2026 年 10 月发布；新能源车与智慧交通预计 2026 年 11 月发布。单份 200 元。
-- [中国新能源电力电气出海研究报告 | 海鑫汇 Gateway To New](https://gatewaytonew.com/research/reports/researchreport/%E4%BA%A7%E4%B8%9A%E5%87%BA%E6%B5%B7%E7%A0%94%E7%A9%B6%E6%8A%A5%E5%91%8A_%E7%B3%BB%E5%88%97%E6%B5%B7%E6%8A%A5_B.html)：海鑫汇 Gateway To New (GTN) 中国新能源电力电气出海研究报告系列海报，呈现该产业研究报告的主题与发布信息。
-- [海鑫汇专家顾问网络 — 海鑫汇](https://gatewaytonew.com/advisors-index)：海鑫汇（海鑫汇 GTN，英文 Gateway To New）专家顾问网络——两期累计签约30+位产业专家与投资人，均为上市公司或知名企业高管，已获授权公开展示。Directory of 30+ signed advisors backing 海鑫汇 Gateway To New's outbound consulting practice.
-- [董立鑫 Bruce Dong｜企业全球化战略与国际商业专家](https://gatewaytonew.com/brucedong)：董立鑫（Bruce Dong），海鑫汇 Gateway To New (GTN) 创始人，具德国跨国企业经营管理、中国企业战略咨询、互联网数字商业及国际商业平台建设经验，长期参与中国企业全球化战略、海外市场进入与跨境产业合作。
-- [出海行程与活动日程｜海鑫汇 GTN](https://gatewaytonew.com/calendar)：海鑫汇 GTN 出海行程与活动日程：只显示确认过的条目，含时间、名称、类型、状态与报名方式。近期暂无确认日程时，可登记意向，有新日程第一时间通知。
-- [Gateway To New (GTN) · Overseas Expansion Decision Desk](https://gatewaytonew.com/en/)：Gateway To New (GTN) connects China's companies and industry strengths with global business communities through industry insights, business connections, and cross-border collaboration.
-- [70+场活动全记录 · All 70+ Events — 海鑫汇](https://gatewaytonew.com/events/)：海鑫汇 GTN 活动记录：产业研究与对接、海鑫汇 Talk、海鑫汇全球行、全球 CEO 中国行、战略合作伙伴与生态。
+- [Gateway To New (GTN) | International Industry Programmes & Cross-Border Partnerships](https://gatewaytonew.com/en/)：Gateway To New (GTN) works with industrial parks, business associations, companies and international organisations to develop industry programmes, business missions and cross-border partnerships connecting China with global markets.
+- [Event Index | Gateway To New (GTN)](https://gatewaytonew.com/events/en/)：GTN's 70+ field visits, study tours, salons, talks and partner programmes
 - [Dialogue with the Maldives Ambassador | China–Maldives Business, Investment and Talent Exchange | Gateway To New](https://gatewaytonew.com/events/exchange-01-maldives/)：Gateway To New (GTN) founder and CEO Dong Lixin (Bruce Dong) in dialogue with the Ambassador of the Maldives — on China–Maldives business, investment and talent exchange.
 - [非洲喀麦隆 JMJ CEO Patrice Yantho 战略合作｜共促中非商业与投资 | 海鑫汇 Gateway To New](https://gatewaytonew.com/events/exchange-02-sino-africa-jmj/)：2024年9月7日中非合作论坛峰会期间，海鑫汇创始人兼CEO、和君咨询合伙人董立鑫与 JMJ CEO Patrice Yantho 在北京就推动中国与喀麦隆及非洲商业合作与投资交流达成战略合作。海鑫汇运营中心主任兼CMO Helen 迟文劼亦参与相关国际合作与资源对接。
 - [法国与芬兰市场交流｜欧洲产业合作与企业出海新机遇 | 海鑫汇 国际交流](https://gatewaytonew.com/events/exchange-03-france-finland/)：海鑫汇国际交流：与法国、芬兰前沿参赞共谋2026出海新机遇。一场只聊干货的出海闭门会，一次直达产业核心的顶层对话，为企业决策者量身打造的战略校准场与资源直通车。
 - [走进墨西哥驻华大使馆｜中国企业进入拉美（墨西哥）市场合作交流 | 海鑫汇 国际交流](https://gatewaytonew.com/events/exchange-04-mexico/)：海鑫汇国际交流：走进墨西哥驻华大使馆，推动中国企业进入拉美（墨西哥）市场。墨西哥驻华参赞 Santiago TOLEDO 与中国墨西哥商会联动，提供从政府对接、公司注册到商务落地的全链条服务。
 - [走进伊拉克驻华大使馆｜中伊（伊拉克）产业合作与战后重建市场交流 | 海鑫汇 国际交流](https://gatewaytonew.com/events/exchange-05-iraq/)：海鑫汇国际交流：走进伊拉克驻华大使馆，助力伊拉克战后重建与产业合作。伊拉克驻华大使艾哈迈德·贝尔瓦利详解中伊战略伙伴关系、基建项目与投资优惠政策。
 - [菲律宾市场交流｜菲律宾驻华参赞解读投资与商业机会 | 海鑫汇 国际交流](https://gatewaytonew.com/events/exchange-06-philippines/)：海鑫汇国际交流：菲律宾驻华使馆商务参赞 Glenn Peñaranda 解读投资与商业机会。菲律宾贸易投资中心（PTIC-Beijing）推动菲产品出口中国与中国企业赴菲投资，重点面向新能源汽车、数字经济领域。
+- [WTCA at CIFTIS | WTC Singapore Southeast Asia Market Cooperation and International Exchange | Gateway To New · Event Record](https://gatewaytonew.com/events/exchange-07-wtca-servicetrade/en/)：WTCA at CIFTIS — a Southeast Asia roundtable on compliance, capital, localization and brand.
 - [世界贸易中心协会亮相服贸会｜WTC Singapore 东南亚市场合作与国际交流 | 海鑫汇 国际交流](https://gatewaytonew.com/events/exchange-07-wtca-servicetrade/)：海鑫汇国际交流：北京服贸会世界贸易中心协会（WTCA）专场，东南亚圆桌对话。来自立杰亚洲、星展银行、群核科技、玖字诀的嘉宾，从合规、金融、科技本地化与品牌四个维度解析中国企业出海东南亚。
 - [塞尔维亚市场交流｜中国企业进入欧洲的新机遇 | 海鑫汇 国际交流](https://gatewaytonew.com/events/exchange-08-serbia/)：海鑫汇国际交流：中企出海欧洲实战指南。基于海鑫汇创始人董立鑫走访欧洲十余国、对话17家出海企业的洞察，拆解成本重构、合规升级、人才争夺三大趋势与高频雷区。
+- [From “Running Alongside” to “Leading the Race” — Reflections on the Hejun Town Outbound Forum | Gateway To New · Outbound Forum](https://gatewaytonew.com/events/forum-05-hejun-town-chenjunwen/en/)：Reflections by Chen Junwen (Damaige), Head of GTN Shenzhen Operations Center, on the second Hejun Town · Chinese Enterprises Outbound Exchange Conference held on November 29–30, 2025 in Hejun Town, Jiangxi.
 - [从“陪跑”到“领跑”——我在和君小镇出海交流会的思考 | 海鑫汇 出海论坛](https://gatewaytonew.com/events/forum-05-hejun-town-chenjunwen/)：第二届海鑫汇出海年会暨和君小镇中国企业出海交流会现场记录。天成集团企业出海国际营销陪跑导师陈俊文（大麦哥）分享对圆桌对话《重构海外用户连接》的思考，以及从“陪跑”到“领跑”的出海观察。
+- [86 项活动与合作实践全记录 · All 86 Events — 海鑫汇](https://gatewaytonew.com/events/)：海鑫汇 GTN 活动记录：会员交流会、产业出海沙龙、企业游学走访、海鑫汇全球行、出海公开课，以及海鑫汇新闻与合作交流机构。
 - [环世物流：中国物流企业如何服务中国企业出海？| 海鑫汇 出海大咖访谈](https://gatewaytonew.com/events/interview-01-global-logistics/)：海鑫汇《出海大咖访谈》第01期：对话环世物流，探讨中国物流与供应链企业如何伴随中国制造与品牌出海，构建全球履约网络与本地化能力。
 - [马来西亚：中国企业的东南亚支点怎么打？| 海鑫汇 出海大咖访谈](https://gatewaytonew.com/events/interview-02-malaysia/)：海鑫汇《出海大咖访谈》第02期：聚焦马来西亚，探讨中国企业如何以马来西亚为东南亚支点，布局制造、贸易与本地化运营。
 - [喀麦隆：中国企业的非洲支点怎么打？| 海鑫汇 出海大咖访谈](https://gatewaytonew.com/events/interview-03-africa/)：海鑫汇《出海大咖访谈》第03期：聚焦喀麦隆（非洲），嘉宾杜文明（Douglas）分享中国企业如何把握非洲的人口红利与基建需求，规避风险、构建本地化能力。
@@ -107,21 +137,45 @@
 - [企业出海泰国市场｜东南亚投资与本地化经营经验分享 | 海鑫汇 出海访谈](https://gatewaytonew.com/events/interview-08-thailand-narrowgate/)：海鑫汇出海访谈第一期：曼谷血战者箴言——孤狼必死，织网者生。拆解泰国市场的基因、机会切口、地产红线与东南亚天平，给出资金、团队、试错三条行动法则。
 - [出海企业家访谈·第二期｜全球市场七种进入策略解析 | 海鑫汇 访谈](https://gatewaytonew.com/events/interview-09-seven-strategies/)：跨境老炮赖坤鑫（阿鑫）在出海企业家访谈第二期分享七种出海路径与四大趋势密码，并提出“全球出海生态联盟”资源互通模式。
 - [出海企业家访谈·第三期｜28 个海外市场实地考察经验分享 | 海鑫汇 访谈](https://gatewaytonew.com/events/interview-10-28-markets/)：出海专家大麦哥（陈俊文）在和君商学出海班访谈第三期分享 28 个海外市场实况考察、美墨市场分析与中小企业出海注意事项。
+- [From UIBE Student to Global Strategy Advisor: Bruce Dong's Career Leap and Talent Empowerment | Gateway To New · Media Coverage](https://gatewaytonew.com/events/media-01-uibe-career/en/)：Third-party media coverage: Bruce Dong, Founder & CEO of Haixin Hui and partner at Hejun Consulting, shared his career journey under the title “From UIBE Student to Global Strategy Advisor” and moderated a roundtable offering employment and career guidance to students. Source: UIBE School of Government official website.
 - [董立鑫从贸大学子到全球战略顾问的职业跃迁与人才赋能实践 | 海鑫汇 媒体报道](https://gatewaytonew.com/events/media-01-uibe-career/)：对外经济贸易大学政府管理学院校友、海鑫汇创始人兼CEO、和君咨询合伙人董立鑫以“从贸大学子到全球战略顾问——我的职业跃迁之路”为主题分享职业发展经历，并在圆桌论坛中围绕就业选择与职业发展为在校学生提供指导。同时作为圆桌论坛主持人，邀请柬埔寨东盟银行
+- [Bruce Dong Convenes Shenzhen Cross-Border E-Commerce Industry Exchange and Releases GTN Outbound Insights | Gateway To New · Media Coverage](https://gatewaytonew.com/events/media-02-shenzhen-crossborder/en/)：Third-party media coverage: Bruce Dong, Founder & CEO of Haixin Hui, organized a cross-border e-commerce seminar in Shenzhen and, together with industry chain enterprises and institutions, released “Setting Sail in 2025: New Outbound Insights from Haixin Hui,” sharing globalization insights on furniture and building materials, new energy lithium batteries, manufacturing cross-border e-commerce and capital going global. Source: UIBE Shenzhen Research Institute official website.
 - [董立鑫聚焦中国企业全球化与跨境增长，在深组织跨境电商产业交流并发布海鑫汇出海洞察 | 海鑫汇 媒体报道](https://gatewaytonew.com/events/media-02-shenzhen-crossborder/)：海鑫汇创始人兼CEO，和君咨询合伙人董立鑫，在深圳组织跨境电商研讨会并作主题分享，与福建米多多网络科技、埃塞俄比亚 Abriham Ebabu 博士及实然咨询、智造加、海宠科技、环世物流、杭州科技六小龙·群核科技·酷家乐棚拍等企业和机构代表交流，并
+- [Bruce Dong on Home Furnishing and Building Materials Globalization: Three Core Propositions for Going Global | Gateway To New · Media Coverage](https://gatewaytonew.com/events/media-03-hejun-town-summit/en/)：Third-party media coverage: Bruce Dong, Founder & CEO of Haixin Hui, initiated and organized the first Hejun Town Outbound Summit, bringing together institutions including Korea's Coupang and Dajian Cloud Warehouse as well as representatives from Cameroon, Mexico and Thailand to explore high-quality outbound pathways for home furnishing and building materials companies. Source: Dashu Cross-border.
 - [董立鑫聚焦家居建材全球化，提出企业出海三大核心命题 | 海鑫汇 媒体报道](https://gatewaytonew.com/events/media-03-hejun-town-summit/)：海鑫汇创始人兼CEO，和君咨询合伙人董立鑫发起并承办首届和君小镇出海峰会，与和君商学董事长李鹏飞、对外经济贸易大学李海莲教授及韩国 Coupang、小数汇智、大健云仓等机构，来自非洲喀麦隆、南美墨西哥、东南亚泰国的代表共同探讨家居建材企业高质量出海
+- [Bruce Dong on Chinese Enterprises' Globalization Transformation: A Systematic Approach from “Reckless Expansion” to Professional Global Operations | Gateway To New · Media Coverage](https://gatewaytonew.com/events/media-04-pro-outbound/en/)：Third-party media coverage: Bruce Dong, Founder & CEO of Haixin Hui, initiated and organized the second Hejun Town · Chinese Enterprises Outbound Exchange Conference, joining representatives from BYD, Sunwoda, the China Association of Automobile Manufacturers and others to propose a systematic approach from “reckless expansion” to professional global operations. Source: Hejun Group official website.
 - [董立鑫聚焦中国企业全球化转型，提出从“草莽出海”迈向专业化全球经营的系统方法 | 海鑫汇 媒体报道](https://gatewaytonew.com/events/media-04-pro-outbound/)：海鑫汇创始人兼CEO，和君咨询合伙人董立鑫发起并承办第二届和君小镇·中国企业出海交流会。和君集团董事长王明夫、对外经济贸易大学深圳研究院执行院长刘琳、世界贸易中心协会亚太区商贸服务顾问委员会主席朱小兰，以及比亚迪、欣旺达、中国汽车工业协会、杭州科技
+- [Bruce Dong on Globalization Growth Trends and High-Quality Outbound Paths for Furniture and Building Materials | Gateway To New · Media Coverage](https://gatewaytonew.com/events/media-05-furniture-2024/en/)：Third-party media coverage: Bruce Dong, Founder & CEO of Haixin Hui and partner at Hejun Consulting, appeared at the “2024 Furniture and Building Materials High-Quality Outbound Summit,” interpreting globalization growth trends and high-quality outbound pathways based on practical experience in 18 countries. Source: NetEase (Kujiale Custom Home Headlines).
 - [董立鑫解读家具建材全球化增长趋势与高质量出海路径 | 海鑫汇 媒体报道](https://gatewaytonew.com/events/media-05-furniture-2024/)：海鑫汇创始人兼CEO、和君咨询合伙人董立鑫亮相和君发起的“2024 家具建材高质出海峰会”，围绕全球家具建材市场增长、企业出海目标市场定位、进入路径设计及关键资源获取等核心问题，结合 18 国海外实战经验分享家具建材企业突破内卷、拓展国际市场的全球
+- [Bruce Dong Appointed External Practice Mentor at UIBE International School, Supporting Global Talent Cultivation | Gateway To New · Media Coverage](https://gatewaytonew.com/events/media-06-uibe-mentor/en/)：Third-party media coverage: Bruce Dong, Founder & CEO of Haixin Hui, has been appointed external practice mentor at the International School of the University of International Business and Economics, contributing his corporate globalization and international consulting experience to global talent cultivation and career guidance. Source: UIBE International School official website.
 - [董立鑫受聘对外经贸大学国际学院校外实践导师，助力国际化人才培养 | 海鑫汇 媒体报道](https://gatewaytonew.com/events/media-06-uibe-mentor/)：海鑫汇创始人兼CEO、和君咨询合伙人董立鑫受聘为对外经济贸易大学国际学院校外实践导师，将依托其企业全球化与国际咨询实践经验参与国际化人才培养、实践教学与职业发展指导，推动高校人才培养与企业全球化实践深度衔接。
+- [Bruce Dong Explains AI-Enabled Enterprise Globalization to UIBE International Students | Gateway To New · Media Coverage](https://gatewaytonew.com/events/media-07-uibe-ai-lecture/en/)：Third-party media coverage: Bruce Dong, Founder & CEO of Haixin Hui, gave a lecture on “AI-Driven Enterprise Globalization Expansion” to international students at UIBE's International School, sharing practical approaches to market insight and overseas business expansion empowered by AI. Source: UIBE International School official website.
 - [董立鑫为贸大国际学院留学生解读 AI 赋能企业全球化 | 海鑫汇 媒体报道](https://gatewaytonew.com/events/media-07-uibe-ai-lecture/)：海鑫汇创始人兼CEO、和君咨询合伙人董立鑫受邀为对外经济贸易大学国际学院留学生开展“AI 驱动企业全球化拓展”专题讲座，结合企业全球化实践与人工智能发展趋势，分享 AI 赋能市场洞察、海外业务拓展及全球化经营的实践方法，帮助国际化人才理解 AI 时
+- [Bruce Dong Appointed Secretary-General &amp; COO of World Trade Center Singapore, Bridging China, ASEAN and Global Capital Innovation Ecosystem | Gateway To New · Media Coverage](https://gatewaytonew.com/events/media-08-wtc-singapore/en/)：Third-party media coverage: Bruce Dong, Founder & CEO of Haixin Hui, has been appointed Secretary-General and Chief Operating Officer of World Trade Center Singapore (WTC Singapore), connecting China, ASEAN and global capital through WTC ONE Club, the GlobalX expansion accelerator and the WTC Fund. Source: World Trade Centers Association (WTCA) official website.
 - [董立鑫出任新加坡世界贸易中心秘书长兼首席运营官，链接中国、东盟与全球资本创新生态 | 海鑫汇 媒体报道](https://gatewaytonew.com/events/media-08-wtc-singapore/)：海鑫汇创始人兼CEO董立鑫（Bruce Dong）获任新加坡世界贸易中心（WTC Singapore）秘书长兼首席运营官，与 WTCA 全球理事李明星、副总裁王迅及 WTC Singapore 理事长兼董事长张克、首席代表兼 CEO 朱小兰共同推动
 - [Yangpu District Government (English) Reports Bruce Dong at CIFTIS 2025 | Gateway To New · Media Coverage](https://gatewaytonew.com/events/media-09-yangpu-gov/en/)：The English portal of the Yangpu District Government (English Yangpu) reports on Bruce Dong — Founder & CEO of Gateway To New (GTN) and partner at Hejun Consulting — attending CIFTIS 2025 as Executive Secretary-General of the UIBE Apollo Investment Club Global Expansion Committee, on Chinese enterprises going global.
 - [杨浦区政府英文门户报道：董立鑫以UIBE阿波罗出海专委会执行秘书长身份出席CIFTIS 2025 | 海鑫汇 媒体报道](https://gatewaytonew.com/events/media-09-yangpu-gov/)：杨浦区政府英文门户（English Yangpu）报道海鑫汇创始人兼CEO、和君咨询合伙人董立鑫以对外经贸大学阿波罗投资俱乐部出海专委会执行秘书长身份，参加 CIFTIS 2025 中国国际服务贸易交易会，探讨中国企业出海。
+- [Hejun Business School's 18th “Global Expansion Programme” Sets Sail, Focusing on Chinese Enterprises' Global Operations | Gateway To New · Media Coverage](https://gatewaytonew.com/events/media-10-hejun-18/en/)：Third-party media coverage: Hejun Business School's 18th Global Expansion Programme has officially launched, providing systematic training on Chinese enterprises' globalization transformation and overseas operating capabilities. Source: Hejun Business School.
 - [和君商学院第十八届"出海班"扬帆起航，聚焦中国企业全球化经营 | 海鑫汇 媒体报道](https://gatewaytonew.com/events/media-10-hejun-18/)：和君商学院第十八届出海班正式启航，围绕中国企业全球化转型与出海经营能力展开系统学习与实战研讨。
+- [Hejun Business School's 19th “Global Expansion Programme” Sets Sail, Continuing Training for Chinese Enterprises' Global Operations | Gateway To New · Media Coverage](https://gatewaytonew.com/events/media-11-hejun-19/en/)：Third-party media coverage: Hejun Business School's 19th Global Expansion Programme has officially launched, continuing its training direction centered on Chinese enterprises' global operations. Source: Hejun Business School.
 - [和君商学院第十九届"出海班"扬帆起航，延续中国企业全球化经营培养 | 海鑫汇 媒体报道](https://gatewaytonew.com/events/media-11-hejun-19/)：和君商学院第十九届出海班正式启航，延续以中国企业全球化经营为核心的培养方向，结合最新海外市场趋势与实战案例。
+- [Outbound Expansion Closed-Door Roundtable · New Energy Session: Global New Energy Market Trends and Capital Allocation | Gateway To New · Media Coverage](https://gatewaytonew.com/events/media-12-energy-roundtable/en/)：Industry event report: The Outbound Expansion Closed-Door Roundtable · New Energy Session was held under the theme “Global New Energy Market Trends and Capital Allocation,” jointly organized by the UIBE Alumni Association and Hejun Group. Source: UIBE Alumni Association · Hejun Group.
 - [出海闭门会·新能源专场：聚焦全球新能源市场趋势与资本布局 | 海鑫汇 媒体报道](https://gatewaytonew.com/events/media-12-energy-roundtable/)：出海闭门会·新能源专场举办，主题为“全球新能源市场趋势与资本布局”，聚焦新能源行业的全球化机会、市场进入路径与跨境资本配置。
+- [World Trade Centers Association (WTCA) Pavilion Debuts at CIFTIS 2025 | Gateway To New · Media Coverage](https://gatewaytonew.com/events/media-13-wtca-ciftis2025/en/)：Third-party report: The World Trade Centers Association (WTCA) pavilion made its debut at the 2025 China International Fair for Trade in Services (CIFTIS), showcasing its global network and trade facilitation capabilities. Source: World Trade Centers Association (WTCA).
 - [世界贸易中心协会 WTCA 展馆首次亮相 2025 中国国际服务贸易交易会 | 海鑫汇 媒体报道](https://gatewaytonew.com/events/media-13-wtca-ciftis2025/)：世界贸易中心协会（WTCA）展馆首次亮相 2025 中国国际服务贸易交易会（CIFTIS），展示其全球网络与贸易促进能力。
 - [海鑫汇与芝加哥国际贸易俱乐部正式签署合作备忘录 | 海鑫汇 官方发布](https://gatewaytonew.com/events/media-14-itcc-mou/)：海鑫汇（Gateway To New，GTN）与芝加哥国际贸易俱乐部（ITCC）正式签署合作备忘录（MOU），建立机构合作框架，共同推动中国与美国中小企业之间的商业交流、资源连接与跨境合作。
+- [Taking Innovation Global: Practical Insights and Financial Solutions for Chinese Companies Expanding Overseas | Gateway To New · Media Coverage](https://gatewaytonew.com/events/media-15-kechuang-chuhai/en/)：On November 13, 2026, the “Innovation Leads the Way, Global Ambitions Set Sail” forum on overseas expansion strategies and cross-border financial services was successfully held at Beijing Zhongguancun Comprehensive Bonded Zone. Bruce Dong of Gateway To New shared insights on international market selection and expansion pathways.
+- [科创领航・出海致远｜企业出海实操经验与出海金融服务专题活动圆满举办 | 海鑫汇 媒体报道](https://gatewaytonew.com/events/media-15-kechuang-chuhai/)：2026 年 11 月 13 日，“科创领航・出海致远”企业出海实操经验与出海金融服务专题活动在中关村综合保税区举办，海鑫汇董立鑫围绕企业海外市场选择与出海路径作主题分享。
+- [Returning to Huiyuan: UIBE International School Holds Alumni Homecoming Day | Gateway To New · Media Coverage](https://gatewaytonew.com/events/media-16-uibe-alumni/en/)：At UIBE's 75th anniversary Alumni Homecoming Day, Bruce Dong shared his views on “the opportunities and challenges that artificial intelligence brings to the career development of Chinese and international alumni.” Source: UIBE International School official website.
+- [重返惠园忆韶华，融通中外启新章——国际学院举办校友返校日活动 | 海鑫汇 媒体报道](https://gatewaytonew.com/events/media-16-uibe-alumni/)：对外经济贸易大学建校75周年校友返校日活动上，董立鑫围绕“人工智能为中国及国际校友职业发展带来的机遇与挑战”进行分享。来源：对外经济贸易大学国际学院官网。
+- [Exploring Global Expansion and Strengthening Qingdao’s Service Trade Sector | Gateway To New · Industry News](https://gatewaytonew.com/events/media-17-qingdao-service-trade/en/)：On December 23, 2026, the 2026 Qingdao Service Trade Industry Development Exchange Conference and Qingdao Service Trade Association Annual Meeting was successfully held at the Renaissance Qingdao Hotel.
+- [共探出海路径 做强青岛服务｜2026青岛服务贸易产业发展交流会暨青岛市服务贸易协会年会顺利举办 | 海鑫汇 新闻](https://gatewaytonew.com/events/media-17-qingdao-service-trade/)：12月23日，2026青岛服务贸易产业发展交流会暨青岛市服务贸易协会年会在青岛金茂万丽酒店成功举办。海鑫汇全球话语企业家俱乐部发起人、和君咨询合伙人、新加坡世界贸易中心秘书长兼首席运营官董立鑫作主题分享。
+- [CIFTIS 2026 | Shougang Park: Going Global Is Only the First Step—The Real Challenge Is Taking Root Locally | Gateway To New · Industry News](https://gatewaytonew.com/events/media-18-ciftis2026-healthcare/en/)：During the 2026 China International Fair for Trade in Services (CIFTIS), the Beijing-Tianjin-Hebei International Cooperation Alliance for the Life and Health Industry took part in a roundtable discussion at the invitation of the Singapore World Trade Centre.
+- [2026 服贸会现场｜首钢园｜侨联搭桥・世贸通衢，赋能大健康产业出海既要“走出去”更要“走进去” | 海鑫汇 新闻](https://gatewaytonew.com/events/media-18-ciftis2026-healthcare/)：2026 年 9 月 11 日，2026 年中国国际服务贸易交易会（服贸会）期间，应新加坡世界贸易中心邀请，京津冀生命健康产业国际合作联盟深度参与“侨联搭桥·世贸通衢——生命健康产业的全球化路径与生态构建”圆桌对话，五位嘉宾围绕大健康产业出海的监管准入、市场信任与长期资本展开交流。
+- [Industry Salon | Southeast Asia as a Strategic Hub: How AI Is Reshaping Global Growth for Chinese Companies | Gateway To New · Industry News](https://gatewaytonew.com/events/media-19-ciftis2026-ai/en/)：During the 2026 China International Fair for Trade in Services (CIFTIS), Haixin Hui Global Dialogue Entrepreneurs Club organized an industry roundtable at the dedicated pavilion of the World Trade Centers Association (WTCA) in Shougang Park, Beijing.
+- [产业沙龙｜东南亚为枢纽，AI重塑中国企业全球化增长路径 | 海鑫汇 新闻](https://gatewaytonew.com/events/media-19-ciftis2026-ai/)：2026 年中国国际服务贸易交易会（服贸会）期间，海鑫汇全球话语企业家俱乐部在北京首钢园世界贸易中心协会（WTCA）专属展区举办人工智能产业圆桌交流，由董立鑫主持，四位嘉宾从技术、资本、产业与国际市场四个维度探讨 AI 时代中国企业全球化发展的新机遇与新路径。
+- [Bruce Dong Highlights Singapore’s Role as a Gateway for Chinese Companies Expanding Globally at Daxing Business Forum | Gateway To New · Industry News](https://gatewaytonew.com/events/media-20-daxing-singapore-hub/en/)：A business forum focused on helping Chinese companies navigate international expansion was held at the Daxing District Digital Economy Global Expansion Service Base in Beijing on September 15, 2026. Bruce Dong, Founder of Haixin Hui Global Dialogue Entrepreneurs Club and Secretary-General and Chief Operating Officer of World Trade Center Singapore, was one of the featured speakers.
+- [大兴企业出海专题交流聚焦全球市场布局，董立鑫分享新加坡国际枢纽新路径 | 海鑫汇 新闻](https://gatewaytonew.com/events/media-20-daxing-singapore-hub/)：2026 年 9 月 15 日，“激活新质生产力 赋能企业扬帆出海”专题交流活动在北京大兴区市数字经济出海创新服务基地举行。海鑫汇全球话语企业家俱乐部发起人、新加坡世界贸易中心秘书长兼首席运营官董立鑫作为主讲嘉宾，围绕“立足新加坡，辐射全球：破局企业出海新路径”作主题分享。
 - [北京·中国企业去巴基斯坦怎么落地？南亚市场的机会、门槛与合规要点 | 海鑫汇 Gateway To New](https://gatewaytonew.com/events/salon-04-pakistan/)：2025年12月，海鑫汇出海沙龙巴基斯坦专场在北京举办。多位专家围绕外资银行一站式跨境金融解决方案、巴基斯坦实战落地经验，以及从“机会驱动”到“战略驱动”的出海第二增长曲线展开分享，为中国企业进入南亚市场提供机会、门槛与合规要点参考。
 - [香港·新能源企业出海的资本路径：国际资本市场如何看中国新能源 | 海鑫汇 出海沙龙](https://gatewaytonew.com/events/salon-07-hongkong/)：海鑫汇出海沙龙香港专场，聚焦新能源企业出海的资本路径，解析国际资本市场如何看待中国新能源产业，为中国企业对接国际资本提供思路与参照。
 - [和君商学第十八届出海班·《全球市场观察与人才战略》主题论坛｜出海沙龙 | 海鑫汇](https://gatewaytonew.com/events/salon-09-hejun/)：2025年7月5日，和君商学第十八届出海班首次活动《全球市场观察与人才战略》主题论坛在北京举办，汇聚全球英才共议跨境出海创新平台建设，提出“留学生本地洞察+AI数据赋能+一带一路商业孵化”三位一体跨境创业平台。
@@ -140,6 +194,9 @@
 - [走进智谱Z.AI（02513.HK）｜清华系大模型企业GLM系列技术与出海视角｜海鑫汇 Gateway To New](https://gatewaytonew.com/events/tour-05-zhipu/)：海鑫汇GTN联合和勤易专精特新企业家俱乐部走进智谱AI北京总部，解析GLM系列大模型技术进展与中国AI企业全球化路径。
 - [走进博彦科技（002649.SZ）｜AI+数智技术赋能中国企业出海破局｜海鑫汇 Gateway To New](https://gatewaytonew.com/events/tour-07-beyondsoft/)：海鑫汇GTN联合UIBE阿波罗投资俱乐部走进博彦科技全球总部，聚焦AI数智技术赋能、企业出海破局与跨境投资赛道三大议题。
 - [海鑫汇活动总50期｜走进佩蒂股份（300673.SZ）跨境出海专题沙龙 | 海鑫汇 企业游学](https://gatewaytonew.com/events/tour-08-petty-stock/)：和君商学院出海班·海鑫汇总第50期企业游学，6月25日杭州，走进佩蒂股份探讨合规经营、产能布局与AI赋能。
+- [走进极兔速递（印尼雅加达，01519.HK）｜Erick解读东南亚物流网络｜海鑫汇 Gateway To New](https://gatewaytonew.com/events/tour-09-jt-express/)：2026年11月，海鑫汇的董立鑫走进J&T Express Indonesia，与Marketing Director Erick交流，从物流网络视角理解中国物流企业如何支撑中国企业东南亚增长。
+- [走进LinkedIn（新加坡，微软旗下）｜C. Candice解读全球专业网络｜海鑫汇 Gateway To New](https://gatewaytonew.com/events/tour-10-linkedin/)：2026年11月，海鑫汇的董立鑫走进LinkedIn新加坡办公室，由C. Candice接待交流，探讨中国企业通过全球专业网络建立国际人才连接与B2B商业关系。
+- [走进京东零售（NASDAQ: JD）｜平台资源如何赋能制造企业增长｜海鑫汇 Gateway To New](https://gatewaytonew.com/events/tour-11-jd-retail/)：2024年7月，海鑫汇的董立鑫接待广东省门窗协会15家会员企业走进京东零售，围绕平台入驻、品牌经营、线上渠道拓展及产业合作机会开展参访交流。
 - [一个德国仓库，让我看见制造业真正的竞争力 | 海鑫汇海外考察](https://gatewaytonew.com/events/visit-01-2012-roto-stuttgart-germany/)：海鑫汇海外产业考察实录：在 Roto 斯图加特总部，一个自动化仓库改变了作者对企业竞争力的理解——从看产品，到看支撑企业持续交付的体系能力。
 - [看懂德国，不能只看工厂：科隆与海德堡给我的另一种启发 | 海鑫汇海外考察](https://gatewaytonew.com/events/visit-02-2012-cologne-heidelberg-germany/)：2012 年德国之行，纽伦堡展会之外的科隆与海德堡两站，让我看见支撑德国制造的另一种东西：贸易网络、长期建设的能力，以及教育怎么变成产业。
 - [马尔代夫最厉害的生意，竟然是卖一座岛 | 海鑫汇海外考察](https://gatewaytonew.com/events/visit-03-2013-maldives/)：马尔代夫最厉害的生意，竟然是卖一座岛
@@ -179,113 +236,84 @@
 - [中国能力全球化｜TikTok 马来西亚的融合创新之路 | 海鑫汇 考察](https://gatewaytonew.com/events/visit-37-tiktok-malaysia/)：董立鑫从吉隆坡实地视角，分析 TikTok 马来西亚如何将中国短视频与电商技术同本地多元文化深度融合，聚焦家居建材家具出海。
 - [走进伊拉克大使馆｜助力伊拉克战后重建 | 海鑫汇 参访](https://gatewaytonew.com/events/visit-38-iraq-embassy/)：董立鑫拜访伊拉克驻华大使馆，伊拉克驻华大使贝尔瓦利介绍伊中战略伙伴关系、重建机遇与投资环境改革。
 - [中国能力全球化｜胡志明市深度调研报告 | 海鑫汇 调研](https://gatewaytonew.com/events/visit-39-hcmc-vietnam/)：董立鑫 2025 年 8 月于胡志明市的实地深度调研，覆盖电商、消费、跨境、制造与科技出海五大维度。
-- [AI 产业全球化 · 海鑫汇 Gateway To New](https://gatewaytonew.com/industries/ai-industry/)：AI 产业出海——从算力基建、空间智能到大模型 Token，带动中国 AI 供应链走向海外。海鑫汇 GTN 帮助企业判断全球化路径、连接海外产业与区域资源。
-- [消费品牌国际化 · 海鑫汇 Gateway To New](https://gatewaytonew.com/industries/consumer-brands/)：消费品牌出海，从把产品卖出去到让品牌留下来。海鑫汇 GTN 帮助企业判断海外市场、理解消费者、进行品牌本地化，连接跨境电商与品牌全球化专家资源。
-- [跨国资本与并购 · 海鑫汇 Gateway To New](https://gatewaytonew.com/industries/cross-border-capital/)：企业全球化进入资本与资源配置阶段，从跨境投资、并购到投后整合。海鑫汇 GTN 帮助企业判断战略目标、识别标的、连接全球产业与资本资源。
-- [新能源产业全球化 · 海鑫汇 Gateway To New](https://gatewaytonew.com/industries/new-energy/)：新能源出海最容易踩的坑是“先建厂还是先找渠道”判断错位。海鑫汇结合锂电、光伏、储能领域专家与东南亚、中东运营网络，帮企业理清进入路径与风险优先级。
-- [智能制造全球化 · 海鑫汇 Gateway To New](https://gatewaytonew.com/industries/smart-manufacturing/)：智能制造企业出海，从产品出口到建立海外市场与本地服务能力。海鑫汇 GTN 帮助企业判断全球化路径、连接海外客户与区域资源。
-- [职业教育与人才发展 · 海鑫汇 Gateway To New](https://gatewaytonew.com/industries/talent-development/)：企业出海最容易被低估的是人才和组织能力的准备。海鑫汇连接教育出海、外派合规与国际人才培养资源，帮企业在扩张前把组织短板摸清楚。
-- [隐私说明 · 海鑫汇 Gateway To New](https://gatewaytonew.com/privacy)：海鑫汇 Gateway To New (GTN) 隐私说明：列明主动留资时收集的信息范围与使用用途、表单经飞书多维表格中转的提交方式，以及查看、更正、删除个人信息的途径。
+- [Jakarta | A Closer Look at Indonesia’s Market | Gateway To New · Field Visit](https://gatewaytonew.com/events/visit-40-2026-indonesia/en/)：A business delegation to Jakarta by the Heqin Yi Entrepreneurs Club for SRDI Enterprises, exploring Indonesia’s business environment through Chinese business associations, AI localization, the WTCA Asia Pacific Conference, an industrial park and J&T Express Indonesia.
+- [雅加达｜走进印尼市场，把企业落地的关键问题问到现场 | 海鑫汇 海外考察](https://gatewaytonew.com/events/visit-40-2026-indonesia/)：2026年11月18日至22日，和勤易“专精特新”企业家俱乐部赴印尼雅加达开展商务考察，围绕商会网络、人工智能应用、WTCA全球商务平台、产业园区与物流企业，了解企业落地印尼市场的现实路径。
+- [Singapore | Rethinking the Next Stage of Global Expansion Through a Regional Hub | Gateway To New · Field Visit](https://gatewaytonew.com/events/visit-41-2026-Singapore/en/)：A Singapore business delegation by the Heqin Yi Entrepreneurs Club for SRDI Enterprises, exploring business networks, corporate internationalization, talent, cross-border finance and overseas market development.
+- [新加坡｜以区域枢纽思维，重新理解企业出海的下一步 | 海鑫汇 海外考察](https://gatewaytonew.com/events/visit-41-2026-Singapore/)：2026年11月22日至24日，和勤易“专精特新”企业家俱乐部赴新加坡开展商务考察，围绕商业网络、企业国际化、人才连接、跨境金融和海外市场落地开展系列参访与交流。
+- [3分钟出海自测 | 海鑫汇 Gateway To New](https://gatewaytonew.com/join/self-test/3%E5%88%86%E9%92%9F%E5%87%BA%E6%B5%B7%E8%87%AA%E6%B5%8B_%E6%B5%B7%E6%8A%A5.html)：海鑫汇 Gateway To New (GTN) 3 分钟出海自测海报，通过简短自测帮助企业初步判断出海准备度与下一步方向。
+- [出海健康度自测 · GTN | 海鑫汇](https://gatewaytonew.com/join/self-test/)：海鑫汇出海健康度自测——五个核心维度、15 道题目，快速判断企业全球化准备度。Outbound readiness self-assessment.
+- [GTN Entrepreneur &amp; Industry Network | Gateway To New (GTN)](https://gatewaytonew.com/members/en/)：The GTN entrepreneur and industry network includes confirmed members, industry advisors, regional partners, programme guests and institutional partners. Each profile reflects the individual's confirmed relationship with GTN.
+- [全球企业家与产业人士网络｜海鑫汇 GTN](https://gatewaytonew.com/members/)：GTN 全球企业家与产业人士网络，包括正式企业家会员、产业顾问、区域合作伙伴、活动嘉宾及机构合作人士，不同身份按实际确认资料分别展示。
+- [Privacy Notice | Gateway To New (GTN)](https://gatewaytonew.com/privacy/en/)：How Gateway To New (GTN) collects and uses the information you submit, how forms are routed, and how to access, correct or delete your details.
+- [隐私说明 · 海鑫汇 Gateway To New](https://gatewaytonew.com/privacy/)：海鑫汇 Gateway To New (GTN) 隐私说明：列明主动留资时收集的信息范围与使用用途、表单经飞书多维表格中转的提交方式，以及查看、更正、删除个人信息的途径。
+- [Global CEO China Tour | China Industry Visits & WTC Business Missions](https://gatewaytonew.com/programs/GTN-China-Tour/en/)：A tailored China business mission for overseas CEOs and WTC member communities. Explore 13 industry themes, curated company visits and GTN's published records of China industry visits and international exchanges.
+- [全球 CEO 中国行｜中国企业接待合作与产业考察｜海鑫汇 GTN](https://gatewaytonew.com/programs/GTN-China-Tour/)：海鑫汇 GTN 不定期组织海外 CEO、企业家及产业人士来华开展产业考察、企业参访与商务交流。面向中国企业征集接待意向，俱乐部会员企业优先纳入筛选。
+- [GTN Global Study Tour | Gateway To New](https://gatewaytonew.com/programs/GTN-Global-Trip/en/)：GTN Global Study Tour — overseas market visits, industry research and global business connections.
+- [海鑫汇全球行｜海鑫汇 GTN](https://gatewaytonew.com/programs/GTN-Global-Trip/)：海鑫汇全球行把企业带进真实海外市场，在现场理解产业、渠道与本地合作；2012–2026 年累计海外考察 38 场。
+- [GTN Research | Gateway To New](https://gatewaytonew.com/programs/GTN-Research/en/)：GTN Research: outbound corporate study tours and industry research.
+- [海鑫汇调研｜海鑫汇 GTN](https://gatewaytonew.com/programs/GTN-Research/)：海鑫汇 GTN 围绕具体产业与市场问题，组织企业游学、产业沙龙与闭门研讨，让经营者、产业顾问与机构围绕同一议题交流。
+- [Companies &amp; Corporate Groups | GTN | Gateway To New (GTN)](https://gatewaytonew.com/programs/corporate-cross-border-projects/en/)：Targeted supplier sourcing, technology partner introductions and international business programmes for companies.
+- [企业集团与产业链企业｜海鑫汇 GTN 全球产业合作](https://gatewaytonew.com/programs/corporate-cross-border-projects/)：面向企业集团与产业链企业，提供全球供应链与技术伙伴寻源、国际市场商业伙伴拓展及定向国际商务计划。
+- [Hejun Business School Global Expansion Programme | Gateway To New (GTN)](https://gatewaytonew.com/programs/featured/chuhaiban/en/)：A structured global expansion programme delivered with Hejun Business School for companies going abroad.
+- [高佳晖 · 出海班 — 海鑫汇](https://gatewaytonew.com/programs/featured/chuhaiban/gao-jiahui/)：高佳晖（英国），海鑫汇·国际留学生项目·和君商学院出海班成员。
+- [和君商学院出海班（第 20 届）｜海鑫汇 GTN](https://gatewaytonew.com/programs/featured/chuhaiban/)：和君商学院出海班（第 20 届）
+- [李妮芳 · 出海班 — 海鑫汇](https://gatewaytonew.com/programs/featured/chuhaiban/li-nifang/)：李妮芳（美国·墨西哥），海鑫汇·国际留学生项目·和君商学院出海班成员。
+- [刘栗铭 · 出海班 — 海鑫汇](https://gatewaytonew.com/programs/featured/chuhaiban/liu-liming/)：刘栗铭（英国），海鑫汇·国际留学生项目·和君商学院出海班成员。
+- [钱天漪 · 出海班 — 海鑫汇](https://gatewaytonew.com/programs/featured/chuhaiban/qian-tianyi/)：钱天漪（美国），海鑫汇·国际留学生项目·和君商学院出海班成员。
+- [武群威 · 出海班 — 海鑫汇](https://gatewaytonew.com/programs/featured/chuhaiban/wu-qunwei/)：武群威（哈萨克斯坦），海鑫汇·国际留学生项目·和君商学院出海班成员。
+- [于溪东 · 出海班 — 海鑫汇](https://gatewaytonew.com/programs/featured/chuhaiban/yu-xidong/)：于溪东（荷兰），海鑫汇·国际留学生项目·和君商学院出海班成员。
+- [张立昂 · 出海班 — 海鑫汇](https://gatewaytonew.com/programs/featured/chuhaiban/zhang-liang/)：张立昂（哈萨克斯坦），海鑫汇·国际留学生项目·和君商学院出海班成员。
+- [张若一 · 出海班 — 海鑫汇](https://gatewaytonew.com/programs/featured/chuhaiban/zhang-ruoyi/)：张若一（德国），海鑫汇·国际留学生项目·和君商学院出海班成员。
+- [和君商学院出海班 第20届 | 海鑫汇 Gateway To New](https://gatewaytonew.com/programs/featured/chuhaiban/%E5%92%8C%E5%90%9B%E5%95%86%E5%AD%A6%E9%99%A2%E5%87%BA%E6%B5%B7%E7%8F%AD_%E7%AC%AC20%E5%B1%8A_%E6%B5%B7%E6%8A%A5.html)：海鑫汇 Gateway To New (GTN) 与和君商学院合作的出海班第 20 届课程海报，以一年周期系统梳理企业出海所需知识与方法。
+- [Industrial Parks &amp; Economic Development | GTN | Gateway To New (GTN)](https://gatewaytonew.com/programs/industrial-park-partnerships/en/)：International industry programmes for industrial parks, development zones and local industry platforms.
+- [产业园区与地方产业平台｜海鑫汇 GTN 全球产业合作](https://gatewaytonew.com/programs/industrial-park-partnerships/)：面向产业园区、经济开发区及地方产业发展平台，围绕重点产业与全球市场，组织国际产业交流、海外企业资源连接及年度产业合作项目。
+- [Business Associations &amp; Industry Organisations | GTN | Gateway To New (GTN)](https://gatewaytonew.com/programs/industry-association-partnerships/en/)：International member engagement, business missions and industry cooperation programmes for associations and chambers.
+- [行业协会与产业组织｜海鑫汇 GTN 全球产业合作](https://gatewaytonew.com/programs/industry-association-partnerships/)：面向行业协会、商会、产业联盟及专业委员会，围绕会员企业国际业务需求，组织国际市场交流、商务代表团、企业匹配及年度会员合作计划。
+- [International Chambers &amp; Industry Partners | GTN | Gateway To New (GTN)](https://gatewaytonew.com/programs/international-partnerships/en/)：China market access, Chinese business introductions and joint industry programmes for international organisations.
+- [海外商协会与国际产业机构｜海鑫汇 GTN 全球产业合作](https://gatewaytonew.com/programs/international-partnerships/)：面向海外商协会、贸易促进机构、产业园区及国际企业组织，连接中国企业与产业网络，共同开展中国市场访问及双边产业合作项目。
+- [I have an overseas expansion project to discuss | Gateway To New (GTN)](https://gatewaytonew.com/programs/project/en/)：I have an overseas expansion project to discuss
+- [我有一个出海项目，想聊聊｜海鑫汇 GTN](https://gatewaytonew.com/programs/project/)：提交出海项目：海鑫汇 GTN 提供市场选择与本地伙伴对接方面的判断与资源连接，不承诺订单或成交。
+- [Singapore ⇄ China Technology Programmes｜Gateway To New (GTN)](https://gatewaytonew.com/programs/singapore-china/en/)：GTN Singapore ⇄ China technology programmes: the Singapore Launchpad Business Mission, the 6-week China Market Validation programme, and Chinese industry demand matched with Singapore solutions. Fixed cycles, scheduled meetings, follow-up after the programme.
+- [新加坡 ⇄ 中国科技跨境项目｜海鑫汇 GTN](https://gatewaytonew.com/programs/singapore-china/)：GTN 新加坡 ⇄ 中国科技跨境项目：新加坡枢纽商务考察团、6 周中国市场验证项目、中国产业需求 × 新加坡技术方案。固定周期、定向会议、结业后持续跟进。
+- [AI 产业全球化 · 海鑫汇 Gateway To New](https://gatewaytonew.com/research/industries/ai-industry/)：AI 产业出海——从算力基建、空间智能到大模型 Token，带动中国 AI 供应链走向海外。海鑫汇 GTN 帮助企业判断全球化路径、连接海外产业与区域资源。
+- [消费品牌国际化 · 海鑫汇 Gateway To New](https://gatewaytonew.com/research/industries/consumer-brands/)：消费品牌出海，从把产品卖出去到让品牌留下来。海鑫汇 GTN 帮助企业判断海外市场、理解消费者、进行品牌本地化，连接跨境电商与品牌全球化专家资源。
+- [跨国资本与并购 · 海鑫汇 Gateway To New](https://gatewaytonew.com/research/industries/cross-border-capital/)：企业全球化进入资本与资源配置阶段，从跨境投资、并购到投后整合。海鑫汇 GTN 帮助企业判断战略目标、识别标的、连接全球产业与资本资源。
+- [新能源产业全球化 · 海鑫汇 Gateway To New](https://gatewaytonew.com/research/industries/new-energy/)：新能源出海最容易踩的坑是“先建厂还是先找渠道”判断错位。海鑫汇结合锂电、光伏、储能领域专家与东南亚、中东运营网络，帮企业理清进入路径与风险优先级。
+- [智能制造全球化 · 海鑫汇 Gateway To New](https://gatewaytonew.com/research/industries/smart-manufacturing/)：智能制造企业出海，从产品出口到建立海外市场与本地服务能力。海鑫汇 GTN 帮助企业判断全球化路径、连接海外客户与区域资源。
+- [职业教育与人才发展 · 海鑫汇 Gateway To New](https://gatewaytonew.com/research/industries/talent-development/)：企业出海最容易被低估的是人才和组织能力的准备。海鑫汇连接教育出海、外派合规与国际人才培养资源，帮企业在扩张前把组织短板摸清楚。
+- [印度尼西亚市场进入指南 | Indonesia Market Entry Guide](https://gatewaytonew.com/research/markets/Indonesia/indonesia_market_entry_guide.html)：印度尼西亚市场进入指南：海鑫汇 GTN 从经济环境、产业结构、市场需求、贸易投资与区域供应链等维度，梳理中国企业进入印尼市场的机会、风险与落地路径。
+- [新加坡市场进入指南 | Singapore Market Entry Guide](https://gatewaytonew.com/research/markets/Singapore/singapore_market_entry_guide.html)：新加坡市场进入指南：海鑫汇 GTN 从经济环境、产业结构、市场需求、贸易投资与区域供应链等维度，梳理中国企业进入新加坡及东盟市场的机会、风险与落地路径。
+- [Global Market Intelligence | Gateway To New (GTN)](https://gatewaytonew.com/research/markets/en/)：GTN examines overseas markets relevant to the global expansion of Chinese businesses, focusing on economic conditions, policy and investment environments, industrial development, supply chains and market demand.
+- [国别市场洞察｜海鑫汇 GTN](https://gatewaytonew.com/research/markets/)：GTN 国别市场洞察，关注重点海外市场的经济环境、产业结构、政策投资、供应链与市场需求，结合当地资料和实地观察开展研究。
+- [人工智能 × 东南亚 出海｜海鑫汇 Gateway To New](https://gatewaytonew.com/research/matrix/ai-southeast-asia/)：海鑫汇（Gateway To New）在人工智能 × 东南亚方向：共 1 份研究报告（研究进行中），1 场往期考察，2 位对口顾问，1 个当地运营中心。
+- [新能源车与智慧交通 × 欧洲 出海｜海鑫汇 Gateway To New](https://gatewaytonew.com/research/matrix/auto-tech-europe/)：海鑫汇（Gateway To New）在新能源车与智慧交通 × 欧洲方向：共 1 份研究报告（预计 11 月发布），5 场往期考察，2 位对口顾问。
+- [新能源电力电气 × 欧洲 出海｜海鑫汇 Gateway To New](https://gatewaytonew.com/research/matrix/new-energy-europe/)：海鑫汇（Gateway To New）在新能源电力电气 × 欧洲方向：共 1 份研究报告（已上线），2 场往期考察，2 位对口顾问。
+- [新能源电力电气 × 中东 出海｜海鑫汇 Gateway To New](https://gatewaytonew.com/research/matrix/new-energy-middle-east/)：海鑫汇（Gateway To New）在新能源电力电气 × 中东方向：共 1 份研究报告（已上线），2 位对口顾问，1 个当地运营中心。
+- [A Singapore Perspective · China New Energy Power &amp; Electrical Global Expansion Research Report | Gateway To New (GTN)](https://gatewaytonew.com/research/reports/cleantech/en/)：The China New Energy Power &amp; Electrical Global Expansion Research Report is jointly released by WTC Singapore and the Hejun Consulting Power &amp; Electrical Division under the theme 'From Product Export to Global Ecosystem'. GTN distills a nine-stage decision framework for global expansion: market opportunity, real barriers, entry modes, cost, risk, entry path and industry judgment.
+- [新加坡视角·中国新能源电力电气出海研究报告｜海鑫汇 Gateway To New](https://gatewaytonew.com/research/reports/cleantech/)：《中国新能源电力电气出海研究报告》由新加坡世界贸易中心（WTC Singapore）与和君咨询电力电气事业部联合发布，主题「从产品出口到全球生态」。海鑫汇 GTN 基于报告提炼出海决策九段式判断：市场机会、真实门槛、进入方式、成本、风险、进入路径与行业判断。
+- [Industry Research Reports | Gateway To New (GTN)](https://gatewaytonew.com/research/reports/en/)：Gateway To New (GTN) industry research reports: industry developments, technology trends and market opportunities across three priority sectors, with regular research and market intelligence reports.
+- [产业出海研究报告｜海鑫汇 GTN](https://gatewaytonew.com/research/reports/)：海鑫汇 GTN 产业出海研究报告汇总：按赛道整理两年一线情报与顾问网络。新能源电力电气已发布 2026.09；人工智能预计 2027 年 1 月发布；新能源车与智慧交通已发布 2024。单份 200 元。
+- [2024中国新能源汽车出海十大趋势洞察](https://gatewaytonew.com/research/researchreport/EV-cover-green.html)：《2024中国新能源汽车出海十大趋势洞察——逆势出口环境下的「新四化」》由霞光智库联合和君咨询发布，从差异化、本地化、服务化及合规化四大角度，阐释中国新能源汽车及相关产业出海的十个关键趋势。
+- [2024中国新能源汽车出海十大趋势洞察 | 海鑫汇 Gateway To New](https://gatewaytonew.com/research/researchreport/EV-cover.html)：《2024中国新能源汽车出海十大趋势洞察——逆势出口环境下的「新四化」》由霞光智库联合和君咨询发布，从差异化、本地化、服务化及合规化四大角度，阐释中国新能源汽车及相关产业出海的十个关键趋势。
+- [中国新能源电力电气出海研究报告](https://gatewaytonew.com/research/researchreport/cleantech-cover-green.html)：中国新能源电力电气出海研究报告系列海报，呈现该产业研究报告的主题与发布信息。
+- [中国新能源电力电气出海研究报告 | 海鑫汇 Gateway To New](https://gatewaytonew.com/research/researchreport/cleantech-cover.html)：海鑫汇 Gateway To New (GTN) 中国新能源电力电气出海研究报告系列海报，呈现该产业研究报告的主题与发布信息。
+- [中国新能源电力电气出海研究报告 | 海鑫汇 Gateway To New](https://gatewaytonew.com/research/researchreport/cover.html)：海鑫汇 Gateway To New (GTN) 中国新能源电力电气出海研究报告系列海报，呈现该产业研究报告的主题与发布信息。
+- [Hejun Group / Hejun Consulting | STRATEGIC PARTNERS | GTN](https://gatewaytonew.com/strategic-partners/en/hejun.html)：Hejun Group / Hejun Consulting — — GTN Global Network STRATEGIC PARTNERS.
+- [STRATEGIC PARTNERS | Global Network | GTN](https://gatewaytonew.com/strategic-partners/en/)：GTN Global Network — STRATEGIC PARTNERS: searchable profiles by industry, region and capability.
+- [International Trade Club of Chicago | STRATEGIC PARTNERS | GTN](https://gatewaytonew.com/strategic-partners/en/itcc.html)：International Trade Club of Chicago — — GTN Global Network STRATEGIC PARTNERS.
+- [University of International Business and Economics | STRATEGIC PARTNERS | GTN](https://gatewaytonew.com/strategic-partners/en/uibe.html)：University of International Business and Economics — — GTN Global Network STRATEGIC PARTNERS.
+- [World Trade Center Singapore | STRATEGIC PARTNERS | GTN](https://gatewaytonew.com/strategic-partners/en/wtc-singapore.html)：World Trade Center Singapore — — GTN Global Network STRATEGIC PARTNERS.
+- [和君集团 / 和君咨询 | 战略合作伙伴 | GTN](https://gatewaytonew.com/strategic-partners/hejun.html)：和君集团 / 和君咨询 — — GTN Global Network 战略合作伙伴.
+- [STRATEGIC PARTNERS 战略合作伙伴 | 海鑫汇 GTN](https://gatewaytonew.com/strategic-partners/)：海鑫汇 GTN 全球网络 STRATEGIC PARTNERS｜按产业、区域与资源能力搜索战略合作伙伴档案。
+- [International Trade Club of Chicago | 战略合作伙伴 | GTN](https://gatewaytonew.com/strategic-partners/itcc.html)：International Trade Club of Chicago — — GTN Global Network 战略合作伙伴.
+- [海鑫汇相关新闻报道 · 海鑫汇内容中心](https://gatewaytonew.com/strategic-partners/news/)：海鑫汇与和君集团、学术机构、国际组织的关系型报道，及行业媒体报道，附原文链接。News coverage and event reports on 海鑫汇 and its partners, with original source links.
+- [对外经济贸易大学 | 战略合作伙伴 | GTN](https://gatewaytonew.com/strategic-partners/uibe.html)：对外经济贸易大学 — — GTN Global Network 战略合作伙伴.
+- [World Trade Center Singapore | 战略合作伙伴 | GTN](https://gatewaytonew.com/strategic-partners/wtc-singapore.html)：World Trade Center Singapore — — GTN Global Network 战略合作伙伴.
+- [What We Do | Technology Market Access &amp; Innovation Collaboration — GTN](https://gatewaytonew.com/what-we-do/en/)：GTN is a cross-border global entrepreneur and industry network connecting technology companies with markets, customers, investors and industry partners through market access and innovation partnership programmes, industry research and a cross-border collaboration network.
+- [我们做什么｜连接企业家、产业与全球市场 — 海鑫汇 GTN](https://gatewaytonew.com/what-we-do/)：GTN 以全球华语企业家俱乐部为核心，通过企业家交流、产业专题、企业互访、国际商务交流和机构合作，促进企业家、企业及产业机构之间的跨区域连接，并组织专项产业与跨境合作项目。
 
 
 ## 核心页面
 
-- [海鑫汇 Gateway To New](https://gatewaytonew.com/)：海鑫汇（GTN）连接中国企业与产业优势和全球商业社群，通过产业研究、资源对接与跨境交流，探索国际合作机遇。
+- [海鑫汇 GTN｜全球产业合作与跨区域项目组织](https://gatewaytonew.com/)：海鑫汇（Gateway To New，GTN）与产业园区、行业协会、企业及国际合作机构携手，围绕先进制造、AI与数字科技、新能源与电力，组织全球产业机会研判、国际产业考察、跨境技术与供应链对接及年度国际合作项目。
 
-## 陈俊文精品课程
-
-- [外贸企业 AI 组织进化｜陈俊文（大麦哥）精品课程 Ⅳ-01 / 17](https://gatewaytonew.com/courses/ai-organization.html)：《外贸企业 AI 组织进化》：AI 客户背调与研判、多语种内容工厂、询盘与谈判辅助、企业知识库与提示词库的质量管理。
-- [外贸企业年度经营规划｜陈俊文（大麦哥）精品课程 Ⅰ-01 / 17](https://gatewaytonew.com/courses/annual-business-planning.html)：《外贸企业年度经营规划》：把年度目标拆到市场、客户、产品与团队，配好资源与执行节奏，让增长从口号变成可追踪的计划。
-- [外贸经营顶层设计｜陈俊文（大麦哥）精品课程 Ⅰ-03 / 17](https://gatewaytonew.com/courses/business-top-design.html)：《外贸经营顶层设计》：用生意三要素与二八法则诊断企业增长结构，把机会型增长改成可复制的规划型墟长。
-- [顾问式方案销售｜陈俊文（大麦哥）精品课程 Ⅲ-07 / 17](https://gatewaytonew.com/courses/consultative-selling.html)：《顾问式方案销售》：场景化需求挖掘、三层价值提炼、TCO 总成本测算与六段式方案建议书，推进多方决策下的方案落地。
-- [外贸客户全周期价值经营｜陈俊文（大麦哥）精品课程 Ⅱ-01 / 17](https://gatewaytonew.com/courses/customer-lifecycle.html)：《外贸客户全周期价值经营》：四维分层盘点、差异化服务包、年度框架、复购机制与客户流失预警挽回体系。
-- [外贸大客户成交｜陈俊文（大麦哥）精品课程 Ⅲ-02 / 17](https://gatewaytonew.com/courses/key-account.html)：《外贸大客户成交》：大客户画像与背调、决策链穿透、价值报价、年度合作方案与成交 SOP，建立从开发到复购的完整闭环。
-- [外贸大客户经营体系｜陈俊文（大麦哥）精品课程 Ⅲ-03 / 17](https://gatewaytonew.com/courses/key-account-management.html)：《外贸大客户经营体系》：为大客户建立分层标准、攻坚节奏与跨部门协同机制，把单点成交变成体系化经营。
-- [外贸营销管理体系｜陈俊文（大麦哥）精品课程 Ⅱ-02 / 17](https://gatewaytonew.com/courses/marketing-management.html)：《外贸营销管理体系》：把询盘、跟进、成交与复购串成一套可管理的营销体系，让客户从流量变成资产。
-- [外贸谈判赢单攻防｜陈俊文（大麦哥）精品课程 Ⅲ-04 / 17](https://gatewaytonew.com/courses/negotiation.html)：《外贸谈判赢单攻防》：谈判前筹码盘点与三层目标、价格防守四步法、条款组合交换、异议与僵局处理及跨文化线上谈判。
-- [外贸组织与团队管理｜陈俊文（大麦哥）精品课程 Ⅳ-02 / 17](https://gatewaytonew.com/courses/organization-team.html)：《外贸组织与团队管理》：把销冠的个人手感拆成岗位动作、带教流程与考核标准，让团队能力可复制。
-- [海外渠道与代理商开发｜陈俊文（大麦哥）精品课程 Ⅲ-06 / 17](https://gatewaytonew.com/courses/overseas-channel.html)：《海外渠道与代理商开发》：设计直销、代理、经销、平台与本地仓的组合渠道，完成代理筛选、协议谈判、赋能考核与地推路线。
-- [海外市场经营布局｜陈俊文（大麦哥）精品课程 Ⅱ-03 / 17](https://gatewaytonew.com/courses/overseas-market-layout.html)：《海外市场经营布局》：用海关数据与四个筛子完成市场分级，建立一国一策档案、分市场合规清单与市场进入 90 天行动计划。
-- [外贸过程管理与经营复盘｜陈俊文（大麦哥）精品课程 Ⅳ-03 / 17](https://gatewaytonew.com/courses/process-review.html)：《外贸过程管理与经营复盘》：用过程看板、经营会议与数据复盘管住漏斗，让结果问题能追溯到具体动作。
-- [外贸选品系统｜陈俊文（大麦哥）精品课程 Ⅰ-04 / 17](https://gatewaytonew.com/courses/product-selection.html)：《外贸选品系统》：市场 4M 调研、站内站外选品、爆品验证与供应链测算，输出可提交决策的选品提案与季度拓品计划。
-- [外贸战略解码与落地｜陈俊文（大麦哥）精品课程 Ⅰ-02 / 17](https://gatewaytonew.com/courses/strategy-decoding.html)：《外贸战略解码与落地》：把战略地图译成一线的季度战役与动作清单，让每个部门知道自己这一季要打什么。
-- [展会与海外地推系统｜陈俊文（大麦哥）精品课程 Ⅲ-05 / 17](https://gatewaytonew.com/courses/trade-show-field-marketing.html)：《展会与海外地推系统》：选展与目标设定、展前倒排计划、展中引流成交、展后跟进 SOP 与海外地推路线规划。
-- [外贸价值营销体系｜陈俊文（大麦哥）精品课程 Ⅲ-01 / 17](https://gatewaytonew.com/courses/value-marketing-system.html)：《外贸价值营销体系》：用价值语言替代比价话术，把产品、交付与服务拆成客户愿意付费的证据链。
-
-- [ADVISORS 产业顾问](https://gatewaytonew.com/advisors/)：海鑫汇 GTN 全球网络 ADVISORS｜产业顾问，可按产业、国家／地区与资源能力筛选档案。
-- [ADVISORS](https://gatewaytonew.com/advisors/en/)：GTN Global Network ADVISORS: searchable profiles by industry, region and capability.
-- [GLOBAL MEMBERS 全球会员](https://gatewaytonew.com/members/)：海鑫汇 GTN 全球网络 GLOBAL MEMBERS｜全球会员，可按产业、国家／地区与资源能力筛选档案。
-- [GLOBAL MEMBERS](https://gatewaytonew.com/members/en/)：GTN Global Network GLOBAL MEMBERS: searchable profiles by industry, region and capability.
-- [全球会员总览](https://gatewaytonew.com/members/all.html)：海鑫汇 GTN 全球会员档案聚合页，浏览已确认会员的姓名、机构与职位。
-- [All Members](https://gatewaytonew.com/members/en/all.html)：GTN global members directory with confirmed profiles, organizations and roles.
-- [GLOBAL OPERATIONS 全球运营](https://gatewaytonew.com/operations/)：海鑫汇 GTN 全球网络 GLOBAL OPERATIONS｜全球运营，可按产业、国家／地区与资源能力筛选档案。
-- [GLOBAL OPERATIONS](https://gatewaytonew.com/operations/en/)：GTN Global Network GLOBAL OPERATIONS: searchable profiles by industry, region and capability.
-- [STRATEGIC PARTNERS 战略合作伙伴](https://gatewaytonew.com/strategic-partners/)：海鑫汇 GTN 全球网络 STRATEGIC PARTNERS｜战略合作伙伴，可按产业、国家／地区与资源能力筛选档案。
-- [STRATEGIC PARTNERS](https://gatewaytonew.com/strategic-partners/en/)：GTN Global Network STRATEGIC PARTNERS: searchable profiles by industry, region and capability.
-- [Wang Gaoge](https://gatewaytonew.com/advisors/wang-gaoge.html)：ADVISORS — Advisor.
-- [Wang Gaoge](https://gatewaytonew.com/advisors/en/wang-gaoge.html)：ADVISORS — Advisor.
-- [Zhao Weidong](https://gatewaytonew.com/advisors/zhao-weidong.html)：ADVISORS — Advisor.
-- [Zhao Weidong](https://gatewaytonew.com/advisors/en/zhao-weidong.html)：ADVISORS — Advisor.
-- [Zhang Guosheng](https://gatewaytonew.com/members/zhang-guosheng/)：ADVISORS — Advisor.
-- [Zhang Guosheng](https://gatewaytonew.com/members/en/zhang-guosheng.html)：ADVISORS — Advisor.
-- [Zhang Le](https://gatewaytonew.com/members/zhang-le/)：ADVISORS — Advisor.
-- [Zhang Le](https://gatewaytonew.com/members/en/zhang-le.html)：ADVISORS — Advisor.
-- [Tang Zhaobo](https://gatewaytonew.com/members/tang-zhaobo/)：ADVISORS — Advisor.
-- [Tang Zhaobo](https://gatewaytonew.com/members/en/tang-zhaobo.html)：ADVISORS — Advisor.
-- [Tian Guo](https://gatewaytonew.com/advisors/tian-guo.html)：ADVISORS — Advisor.
-- [Tian Guo](https://gatewaytonew.com/advisors/en/tian-guo.html)：ADVISORS — Advisor.
-- [Zhang Chenggang](https://gatewaytonew.com/advisors/zhang-chenggang.html)：ADVISORS — Advisor.
-- [Zhang Chenggang](https://gatewaytonew.com/advisors/en/zhang-chenggang.html)：ADVISORS — Advisor.
-- [Li Guo](https://gatewaytonew.com/advisors/li-guo.html)：ADVISORS — Advisor.
-- [Li Guo](https://gatewaytonew.com/advisors/en/li-guo.html)：ADVISORS — Advisor.
-- [Chen Jiale](https://gatewaytonew.com/advisors/chen-jiale/)：ADVISORS — Advisor.
-- [Chen Jiale](https://gatewaytonew.com/members/en/chen-jiale.html)：ADVISORS — Advisor.
-- [Zhang Yali](https://gatewaytonew.com/advisors/zhang-yali.html)：ADVISORS — Advisor.
-- [Zhang Yali](https://gatewaytonew.com/advisors/en/zhang-yali.html)：ADVISORS — Advisor.
-- [Zhang Guanghui](https://gatewaytonew.com/advisors/zhang-guanghui/)：ADVISORS — Advisor.
-- [Zhang Guanghui](https://gatewaytonew.com/members/en/zhang-guanghui.html)：ADVISORS — Advisor.
-- [Zhang Guo](https://gatewaytonew.com/advisors/zhang-guo.html)：ADVISORS — Advisor.
-- [Zhang Guo](https://gatewaytonew.com/advisors/en/zhang-guo.html)：ADVISORS — Advisor.
-- [Chen Junwen (Barley)](https://gatewaytonew.com/advisors/chen-junwen.html)：ADVISORS — Advisor.
-- [Chen Junwen (Barley)](https://gatewaytonew.com/advisors/en/chen-junwen.html)：ADVISORS — Advisor.
-- [Bruce Dong (Dong Lixin)](https://gatewaytonew.com/operations/donglixin.html)：GLOBAL OPERATIONS — Global Leadership.
-- [Bruce Dong (Dong Lixin)](https://gatewaytonew.com/operations/en/donglixin.html)：GLOBAL OPERATIONS — Global Leadership.
-- [刘栗铭](https://gatewaytonew.com/operations/ops-beijing.html)：GLOBAL OPERATIONS — Operations.
-- [刘栗铭](https://gatewaytonew.com/operations/en/ops-beijing.html)：GLOBAL OPERATIONS — Operations.
-- [杭州 运营中心](https://gatewaytonew.com/operations/ops-hangzhou.html)：GLOBAL OPERATIONS — Operations.
-- [杭州 运营中心](https://gatewaytonew.com/operations/en/ops-hangzhou.html)：GLOBAL OPERATIONS — Operations.
-- [名城悠真](https://gatewaytonew.com/members/nashiro-yuma/)：GLOBAL OPERATIONS — Operations.
-- [名城悠真](https://gatewaytonew.com/members/en/ops-japan.html)：GLOBAL OPERATIONS — Operations.
-- [孙圆儿](https://gatewaytonew.com/advisors/sun-yuaner/)：GLOBAL OPERATIONS — Operations.
-- [孙圆儿](https://gatewaytonew.com/advisors/en/ops-mena.html)：GLOBAL OPERATIONS — Operations.
-- [Andy 张东裕](https://gatewaytonew.com/operations/ops-ningbo.html)：GLOBAL OPERATIONS — Operations.
-- [Andy 张东裕](https://gatewaytonew.com/operations/en/ops-ningbo.html)：GLOBAL OPERATIONS — Operations.
-- [吕小明](https://gatewaytonew.com/members/lv-xiaoming/)：GLOBAL OPERATIONS — Operations.
-- [吕小明](https://gatewaytonew.com/members/en/ops-pakistan.html)：GLOBAL OPERATIONS — Operations.
-- [李妮芳](https://gatewaytonew.com/operations/ops-shenzhen.html)：GLOBAL OPERATIONS — Operations.
-- [李妮芳](https://gatewaytonew.com/operations/en/ops-shenzhen.html)：GLOBAL OPERATIONS — Operations.
-- [于溪东](https://gatewaytonew.com/operations/ops-suzhou.html)：GLOBAL OPERATIONS — Operations.
-- [于溪东](https://gatewaytonew.com/operations/en/ops-suzhou.html)：GLOBAL OPERATIONS — Operations.
-- [Helen 迟文劼](https://gatewaytonew.com/advisors/chi-wenjie.html)：GLOBAL OPERATIONS — Operations.
-- [Helen 迟文劼](https://gatewaytonew.com/advisors/en/chi-wenjie.html)：GLOBAL OPERATIONS — Operations.
-- [刘昀](https://gatewaytonew.com/members/liu-yun/)：GLOBAL OPERATIONS — Operations.
-- [刘昀](https://gatewaytonew.com/members/en/ops-us.html)：GLOBAL OPERATIONS — Operations.
-- [AIDX Tech](https://gatewaytonew.com/members/yifan-jia/)：GLOBAL MEMBERS — Corporate Member.
-- [AIDX Tech](https://gatewaytonew.com/members/en/aidx-tech.html)：GLOBAL MEMBERS — Corporate Member.
-- [Bodynetic](https://gatewaytonew.com/members/emile-dumont/)：GLOBAL MEMBERS — Corporate Member.
-- [Bodynetic](https://gatewaytonew.com/members/en/bodynetic.html)：GLOBAL MEMBERS — Corporate Member.
-- [DataRaccoon · Jonathan Cai](https://gatewaytonew.com/members/jonathan-cai/)：GLOBAL MEMBERS — Corporate Member. AI training, corporate AI capability building and SME AI transformation consulting.
-- [DataRaccoon · Jonathan Cai](https://gatewaytonew.com/members/jonathan-cai/en/)：GLOBAL MEMBERS — Corporate Member. AI training, corporate AI capability building and SME AI transformation consulting.
-- [International Trade Club of Chicago](https://gatewaytonew.com/strategic-partners/itcc.html)：STRATEGIC PARTNERS — Confirmed Strategic Partner.
-- [International Trade Club of Chicago](https://gatewaytonew.com/strategic-partners/en/itcc.html)：STRATEGIC PARTNERS — Confirmed Strategic Partner.
-- [和君集团 / 和君咨询](https://gatewaytonew.com/strategic-partners/hejun.html)：STRATEGIC PARTNERS — Project Partner.
-- [Hejun Group / Hejun Consulting](https://gatewaytonew.com/strategic-partners/en/hejun.html)：STRATEGIC PARTNERS — Project Partner.
-- [World Trade Center Singapore](https://gatewaytonew.com/strategic-partners/wtc-singapore.html)：STRATEGIC PARTNERS — Project Partner.
-- [World Trade Center Singapore](https://gatewaytonew.com/strategic-partners/en/wtc-singapore.html)：STRATEGIC PARTNERS — Project Partner.
-- [对外经济贸易大学](https://gatewaytonew.com/strategic-partners/uibe.html)：STRATEGIC PARTNERS — Project Partner.
-- [University of International Business and Economics](https://gatewaytonew.com/strategic-partners/en/uibe.html)：STRATEGIC PARTNERS — Project Partner.
-
-- [案例与实践 / Cases & Practice](https://gatewaytonew.com/cases/index.html)：CASE STUDIES — Verified activities, research and cooperation records.
-- [Cases & Practice (EN)](https://gatewaytonew.com/cases/en/index.html)：CASE STUDIES — Verified activities, research and cooperation records.
-- [沙特能源采购](https://gatewaytonew.com/research/references/saudi-energy-procurement/index.html)：RESEARCH REFERENCE — Saudi energy procurement and supplier onboarding.
-- [Saudi Energy Procurement (EN)](https://gatewaytonew.com/research/references/saudi-energy-procurement/en/index.html)：RESEARCH REFERENCE — Saudi energy procurement and supplier onboarding.

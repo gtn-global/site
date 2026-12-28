@@ -2,491 +2,749 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
 
-
   <url>
     <loc>https://gatewaytonew.com/about/faq/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/programs/GTN-China-Tour/</loc>
-    <lastmod>2026-10-26</lastmod>
+    <loc>https://gatewaytonew.com/advisors/brucedong/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/advisors/brucedong/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/advisors/brucedong/"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/programs/GTN-Research/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <loc>https://gatewaytonew.com/advisors/brucedong/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/advisors/brucedong/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/advisors/brucedong/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/advisors/brucedong/"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/programs/GTN-Research/%E5%87%BA%E6%B5%B7%E6%B2%99%E9%BE%99_%E5%9C%BA%E6%AC%A1%E6%A8%A1%E6%9D%BF_%E6%B5%B7%E6%8A%A5.html</loc>
-    <lastmod>2026-10-26</lastmod>
+    <loc>https://gatewaytonew.com/advisors/chi-wenjie/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/advisors/chi-wenjie/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/advisors/chi-wenjie/"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/programs/featured/chuhaiban/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <loc>https://gatewaytonew.com/advisors/chi-wenjie/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/advisors/chi-wenjie/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/advisors/chi-wenjie/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/advisors/chi-wenjie/"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/programs/featured/chuhaiban/%E5%92%8C%E5%90%9B%E5%95%86%E5%AD%A6%E9%99%A2%E5%87%BA%E6%B5%B7%E7%8F%AD_%E7%AC%AC20%E5%B1%8A_%E6%B5%B7%E6%8A%A5.html</loc>
-    <lastmod>2026-10-26</lastmod>
+    <loc>https://gatewaytonew.com/advisors/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/advisors/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/advisors/"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/programs/featured/</loc>
-    <lastmod>2026-10-26</lastmod>
+    <loc>https://gatewaytonew.com/advisors/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/advisors/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/advisors/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/advisors/"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/courses/chenjunwen/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <loc>https://gatewaytonew.com/advisors/li-guo/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/advisors/li-guo/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/advisors/li-guo/"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/programs/featured/trade-growth/%E5%87%BA%E6%B5%B7%E8%AE%AD%E7%BB%83%E8%90%A5%E5%B7%A5%E4%BD%9C%E5%9D%8A_%E6%B5%B7%E6%8A%A5.html</loc>
-    <lastmod>2026-10-26</lastmod>
+    <loc>https://gatewaytonew.com/advisors/li-guo/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/advisors/li-guo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/advisors/li-guo/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/advisors/li-guo/"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/programs/featured/%E5%87%BA%E6%B5%B7%E5%86%B3%E7%AD%96%E9%99%AA%E8%B7%91_%E6%B5%B7%E6%8A%A5.html</loc>
-    <lastmod>2026-10-26</lastmod>
+    <loc>https://gatewaytonew.com/advisors/sun-yuaner/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/advisors/sun-yuaner/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/advisors/sun-yuaner/"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/programs/GTN-Global-Trip/global-trip-2-en.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <loc>https://gatewaytonew.com/advisors/sun-yuaner/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/advisors/sun-yuaner/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/advisors/sun-yuaner/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/advisors/sun-yuaner/"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/programs/GTN-Global-Trip/global-trip-2.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <loc>https://gatewaytonew.com/advisors/wang-gaoge/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/advisors/wang-gaoge/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/advisors/wang-gaoge/"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/programs/GTN-Global-Trip/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <loc>https://gatewaytonew.com/advisors/wang-gaoge/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/advisors/wang-gaoge/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/advisors/wang-gaoge/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/advisors/wang-gaoge/"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/programs/singapore-china/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/programs/singapore-china/en/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/programs/partners/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <loc>https://gatewaytonew.com/advisors/zhang-guo/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/advisors/zhang-guo/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/advisors/zhang-guo/"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/programs/project/en/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/programs/project/en/"/>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/programs/project/"/>
-    <lastmod>2026-11-01</lastmod>
+    <loc>https://gatewaytonew.com/advisors/zhang-guo/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/advisors/zhang-guo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/advisors/zhang-guo/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/advisors/zhang-guo/"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/programs/project/</loc>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/programs/project/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/programs/project/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/programs/project/"/>
-    <lastmod>2026-11-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/diagnose/export-or-build/</loc>
-    <lastmod>2026-11-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/diagnose/first-market/</loc>
-    <lastmod>2026-11-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/diagnose/overseas-risks/</loc>
-    <lastmod>2026-11-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/diagnose/ready-to-go-global/</loc>
-    <lastmod>2026-11-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/partners/news-index.html</loc>
-    <lastmod>2026-11-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/join/self-test/3%E5%88%86%E9%92%9F%E5%87%BA%E6%B5%B7%E8%87%AA%E6%B5%8B_%E6%B5%B7%E6%8A%A5.html</loc>
-    <lastmod>2026-11-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/join/self-test/</loc>
-    <lastmod>2026-11-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/research/markets/</loc>
-    <lastmod>2026-11-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/research/matrix/ai-southeast-asia/</loc>
-    <lastmod>2026-11-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/research/matrix/auto-tech-europe/</loc>
-    <lastmod>2026-11-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/research/matrix/new-energy-europe/</loc>
-    <lastmod>2026-11-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/research/matrix/new-energy-middle-east/</loc>
-    <lastmod>2026-11-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/cases/saudi-energy-procurement/</loc>
-    <lastmod>2026-11-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/cases/ai-3d-data/case-ai-3d-data.html</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/cases/aerial-logistics/case-aerial-logistics.html</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/cases/buns-construction-cameroon/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/cases/en/buns-construction-cameroon/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/research/reports/cleantech/</loc>
-    <lastmod>2026-11-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/research/reports/</loc>
-    <lastmod>2026-11-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/research/reports/researchreport/%E4%BA%A7%E4%B8%9A%E5%87%BA%E6%B5%B7%E7%A0%94%E7%A9%B6%E6%8A%A5%E5%91%8A_%E7%B3%BB%E5%88%97%E6%B5%B7%E6%8A%A5_B.html</loc>
-    <lastmod>2026-11-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/advisors-index</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/courses/brucedong/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <loc>https://gatewaytonew.com/calendar-en</loc>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/calendar</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/events/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <loc>https://gatewaytonew.com/cases/aerial-logistics/case-aerial-logistics.html</loc>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/cases/ai-3d-data/case-ai-3d-data.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/cases/buns-construction-cameroon/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/cases/en/buns-construction-cameroon/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/cases/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/cases/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/cases/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/cases/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/cases/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/cases/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/cases/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/cases/saudi-energy-procurement/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/cases/saudi-energy-procurement/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/cases/saudi-energy-procurement/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/cases/saudi-energy-procurement/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/cases/saudi-energy-procurement/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/cases/saudi-energy-procurement/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/cases/saudi-energy-procurement/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/club/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/club/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/club/"/>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/club/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/club/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/club/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/club/"/>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/courses/brucedong/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/courses/chenjunwen/ai-organization.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/courses/chenjunwen/annual-business-planning.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/courses/chenjunwen/business-top-design.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/courses/chenjunwen/consultative-selling.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/courses/chenjunwen/customer-lifecycle.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/courses/chenjunwen/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/courses/chenjunwen/key-account-management.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/courses/chenjunwen/key-account.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/courses/chenjunwen/marketing-management.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/courses/chenjunwen/negotiation.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/courses/chenjunwen/organization-team.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/courses/chenjunwen/overseas-channel.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/courses/chenjunwen/overseas-market-layout.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/courses/chenjunwen/process-review.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/courses/chenjunwen/product-selection.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/courses/chenjunwen/strategy-decoding.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/courses/chenjunwen/trade-show-field-marketing.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/courses/chenjunwen/value-marketing-system.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/courses/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/courses/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/courses/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/courses/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/courses/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/courses/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/courses/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/diagnose/export-or-build/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/diagnose/first-market/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/diagnose/overseas-risks/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/diagnose/ready-to-go-global/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/exchange-01-maldives/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/exchange-02-sino-africa-jmj/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/exchange-03-france-finland/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/exchange-04-mexico/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/exchange-05-iraq/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/exchange-06-philippines/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/events/exchange-07-wtca-servicetrade/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/events/exchange-07-wtca-servicetrade/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/events/exchange-07-wtca-servicetrade/"/>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/exchange-07-wtca-servicetrade/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/events/exchange-07-wtca-servicetrade/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/events/exchange-07-wtca-servicetrade/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/events/exchange-07-wtca-servicetrade/"/>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/exchange-08-serbia/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/events/forum-05-hejun-town-chenjunwen/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/events/forum-05-hejun-town-chenjunwen/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/events/forum-05-hejun-town-chenjunwen/"/>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/forum-05-hejun-town-chenjunwen/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/events/forum-05-hejun-town-chenjunwen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/events/forum-05-hejun-town-chenjunwen/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/events/forum-05-hejun-town-chenjunwen/"/>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/events/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/events/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/events/"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/events/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/events/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/events/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/events/"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/interview-01-global-logistics/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/interview-02-malaysia/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/interview-03-africa/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/interview-04-angola/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/interview-05-overseas-chenjunwen/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/interview-06-global-7plays/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/interview-07-pakistan/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/interview-08-thailand-narrowgate/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/interview-09-seven-strategies/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/interview-10-28-markets/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/events/media-01-uibe-career/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/events/media-01-uibe-career/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/events/media-01-uibe-career/"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/media-01-uibe-career/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/events/media-01-uibe-career/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/events/media-01-uibe-career/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/events/media-01-uibe-career/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/events/media-02-shenzhen-crossborder/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/events/media-02-shenzhen-crossborder/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/events/media-02-shenzhen-crossborder/"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/media-02-shenzhen-crossborder/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/events/media-02-shenzhen-crossborder/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/events/media-02-shenzhen-crossborder/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/events/media-02-shenzhen-crossborder/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/events/media-03-hejun-town-summit/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/events/media-03-hejun-town-summit/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/events/media-03-hejun-town-summit/"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/media-03-hejun-town-summit/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/events/media-03-hejun-town-summit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/events/media-03-hejun-town-summit/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/events/media-03-hejun-town-summit/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/events/media-04-pro-outbound/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/events/media-04-pro-outbound/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/events/media-04-pro-outbound/"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/media-04-pro-outbound/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/events/media-04-pro-outbound/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/events/media-04-pro-outbound/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/events/media-04-pro-outbound/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/events/media-05-furniture-2024/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/events/media-05-furniture-2024/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/events/media-05-furniture-2024/"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/media-05-furniture-2024/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/events/media-05-furniture-2024/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/events/media-05-furniture-2024/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/events/media-05-furniture-2024/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/events/media-06-uibe-mentor/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/events/media-06-uibe-mentor/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/events/media-06-uibe-mentor/"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/media-06-uibe-mentor/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/events/media-06-uibe-mentor/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/events/media-06-uibe-mentor/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/events/media-06-uibe-mentor/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/events/media-07-uibe-ai-lecture/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/events/media-07-uibe-ai-lecture/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/events/media-07-uibe-ai-lecture/"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/media-07-uibe-ai-lecture/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/events/media-07-uibe-ai-lecture/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/events/media-07-uibe-ai-lecture/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/events/media-07-uibe-ai-lecture/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/events/media-08-wtc-singapore/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/events/media-08-wtc-singapore/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/events/media-08-wtc-singapore/"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/media-08-wtc-singapore/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/events/media-08-wtc-singapore/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/events/media-08-wtc-singapore/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/events/media-08-wtc-singapore/"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -495,7 +753,7 @@
     <loc>https://gatewaytonew.com/events/media-09-yangpu-gov/en/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/events/media-09-yangpu-gov/en/"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/events/media-09-yangpu-gov/"/>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -505,483 +763,662 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/events/media-09-yangpu-gov/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/events/media-09-yangpu-gov/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/events/media-09-yangpu-gov/"/>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/events/media-10-hejun-18/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/events/media-10-hejun-18/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/events/media-10-hejun-18/"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/media-10-hejun-18/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/events/media-10-hejun-18/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/events/media-10-hejun-18/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/events/media-10-hejun-18/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/events/media-11-hejun-19/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/events/media-11-hejun-19/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/events/media-11-hejun-19/"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/media-11-hejun-19/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/events/media-11-hejun-19/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/events/media-11-hejun-19/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/events/media-11-hejun-19/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/events/media-12-energy-roundtable/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/events/media-12-energy-roundtable/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/events/media-12-energy-roundtable/"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/media-12-energy-roundtable/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/events/media-12-energy-roundtable/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/events/media-12-energy-roundtable/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/events/media-12-energy-roundtable/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/events/media-13-wtca-ciftis2025/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/events/media-13-wtca-ciftis2025/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/events/media-13-wtca-ciftis2025/"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/media-13-wtca-ciftis2025/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/events/media-13-wtca-ciftis2025/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/events/media-13-wtca-ciftis2025/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/events/media-13-wtca-ciftis2025/"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/media-14-itcc-mou/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/events/media-15-kechuang-chuhai/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/events/media-15-kechuang-chuhai/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/events/media-15-kechuang-chuhai/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/events/media-15-kechuang-chuhai/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/events/media-15-kechuang-chuhai/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/events/media-15-kechuang-chuhai/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/events/media-15-kechuang-chuhai/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/events/media-16-uibe-alumni/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/events/media-16-uibe-alumni/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/events/media-16-uibe-alumni/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/events/media-16-uibe-alumni/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/events/media-16-uibe-alumni/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/events/media-16-uibe-alumni/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/events/media-16-uibe-alumni/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/events/media-17-qingdao-service-trade/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/events/media-17-qingdao-service-trade/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/events/media-17-qingdao-service-trade/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/events/media-17-qingdao-service-trade/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/events/media-17-qingdao-service-trade/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/events/media-17-qingdao-service-trade/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/events/media-17-qingdao-service-trade/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/events/media-18-ciftis2026-healthcare/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/events/media-18-ciftis2026-healthcare/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/events/media-18-ciftis2026-healthcare/"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/events/media-18-ciftis2026-healthcare/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/events/media-18-ciftis2026-healthcare/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/events/media-18-ciftis2026-healthcare/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/events/media-18-ciftis2026-healthcare/"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/events/media-19-ciftis2026-ai/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/events/media-19-ciftis2026-ai/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/events/media-19-ciftis2026-ai/"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/events/media-19-ciftis2026-ai/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/events/media-19-ciftis2026-ai/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/events/media-19-ciftis2026-ai/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/events/media-19-ciftis2026-ai/"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/events/media-20-daxing-singapore-hub/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/events/media-20-daxing-singapore-hub/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/events/media-20-daxing-singapore-hub/"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/events/media-20-daxing-singapore-hub/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/events/media-20-daxing-singapore-hub/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/events/media-20-daxing-singapore-hub/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/events/media-20-daxing-singapore-hub/"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/salon-04-pakistan/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/salon-07-hongkong/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/salon-09-hejun/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/salon-13-ningbo/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/salon-14-hangzhou/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/salon-15-ganzhou/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/salon-16-fuzhou/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/salon-17-huixing-ai-outbound/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/salon-18-hk-compliance/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/salon-19-vuca-leadership/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/salon-20-france-finland-2026/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/salon-21-dachuhai-book/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/tour-01-peidi/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/tour-03-manycore/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/tour-04-neway/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/tour-05-zhipu/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/tour-07-beyondsoft/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/tour-08-petty-stock/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/events/tour-09-jt-express/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/events/tour-10-linkedin/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/events/tour-11-jd-retail/</loc>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/visit-01-2012-roto-stuttgart-germany/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/visit-02-2012-cologne-heidelberg-germany/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/visit-03-2013-maldives/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/visit-04-2014-kuala-lumpur-malaysia/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/visit-05-2014-fensterbau-germany/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/visit-06-2014-stuttgart-germany/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/visit-07-2015-brussels-belgium/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/visit-08-2015-amsterdam-netherlands/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/visit-09-2015-paris-france/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/visit-10-2015-luxembourg/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/visit-11-2015-okinawa-japan/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/visit-12-2016-nuremberg-germany/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/visit-13-2016-munich-germany/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/visit-14-2016-bosch-stuttgart-germany/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/visit-15-2016-mercedes-museum-stuttgart-germany/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/visit-16-2016-roto-stuttgart-germany/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/visit-17-2016-frankfurt-germany/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/visit-18-2017-vienna-austria/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/visit-19-2017-karlovy-vary-czech/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/visit-20-2017-prague-czech/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/visit-21-2017-ck-czech/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/visit-22-2017-budweiser-czech/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/visit-23-2017-bratislava-slovakia/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/visit-24-2017-budapest-hungary/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/visit-25-2017-budapest-old-palace-hungary/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/visit-26-2018-nuremberg-germany/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/visit-27-2018-munich-germany/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/visit-28-2018-stuttgart-germany/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/visit-29-2019-jeju-korea/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/visit-30-2025-hochiminh-vietnam/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/visit-31-2025-tiktok-kuala-lumpur-malaysia/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/visit-32-2025-johor-malaysia/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/visit-33-2025-beyondsoft-singapore/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/visit-34-2025-coohom-bangkok-thailand/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/visit-35-2026-kazakhstan/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/visit-36-2026-budapest-hungary/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/visit-37-tiktok-malaysia/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/visit-38-iraq-embassy/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/visit-39-hcmc-vietnam/</loc>
-    <lastmod>2026-11-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/events/visit-40-2026-indonesia/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/visit-40-2026-indonesia/en/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/events/visit-40-2026-indonesia/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/events/visit-40-2026-indonesia/"/>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/events/visit-41-2026-Singapore/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <loc>https://gatewaytonew.com/events/visit-40-2026-indonesia/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/events/visit-40-2026-indonesia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/events/visit-40-2026-indonesia/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/events/visit-40-2026-indonesia/"/>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/events/visit-41-2026-Singapore/en/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/events/visit-41-2026-Singapore/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/events/visit-41-2026-Singapore/"/>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/experts/tang-zhaobo/</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/experts/zhang-le/</loc>
-    <lastmod>2026-10-26</lastmod>
+    <loc>https://gatewaytonew.com/events/visit-41-2026-Singapore/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/events/visit-41-2026-Singapore/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/events/visit-41-2026-Singapore/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/events/visit-41-2026-Singapore/"/>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -990,7 +1427,7 @@
     <loc>https://gatewaytonew.com/en/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/en/"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/"/>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1000,875 +1437,983 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/"/>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/industries/ai-industry/</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/industries/consumer-brands/</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/industries/cross-border-capital/</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/industries/new-energy/</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/industries/smart-manufacturing/</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/industries/talent-development/</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/member/chi-wenjie/</loc>
-    <lastmod>2026-11-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/member/gao-jiahui/</loc>
-    <lastmod>2026-09-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/member/li-nifang/</loc>
-    <lastmod>2026-09-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/member/liu-liming/</loc>
-    <lastmod>2026-09-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/member/ops-beijing/</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/member/ops-hangzhou/</loc>
-    <lastmod>2026-11-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/member/ops-japan/</loc>
-    <lastmod>2026-11-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/member/ops-kazakhstan/</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/member/ops-mena/</loc>
-    <lastmod>2026-11-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/member/ops-ningbo/</loc>
-    <lastmod>2026-11-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/member/ops-pakistan/</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/member/ops-shenzhen/</loc>
-    <lastmod>2026-11-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/member/ops-singapore/</loc>
-    <lastmod>2026-11-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/member/ops-suzhou/</loc>
-    <lastmod>2026-11-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/member/ops-us/</loc>
-    <lastmod>2026-11-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/member/qian-tianyi/</loc>
-    <lastmod>2026-09-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/member/wu-qunwei/</loc>
-    <lastmod>2026-09-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/member/yu-xidong/</loc>
-    <lastmod>2026-09-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/member/zhang-liang/</loc>
-    <lastmod>2026-09-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/member/zhang-ruoyi/</loc>
-    <lastmod>2026-09-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/privacy</loc>
-    <lastmod>2026-10-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/courses/chenjunwen/ai-organization.html</loc>
-    <lastmod>2026-11-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/courses/chenjunwen/annual-business-planning.html</loc>
-    <lastmod>2026-11-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/courses/chenjunwen/business-top-design.html</loc>
-    <lastmod>2026-11-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/courses/chenjunwen/consultative-selling.html</loc>
-    <lastmod>2026-11-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/courses/chenjunwen/customer-lifecycle.html</loc>
-    <lastmod>2026-11-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/courses/chenjunwen/key-account-management.html</loc>
-    <lastmod>2026-11-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/courses/chenjunwen/key-account.html</loc>
-    <lastmod>2026-11-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/courses/chenjunwen/marketing-management.html</loc>
-    <lastmod>2026-11-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/courses/chenjunwen/negotiation.html</loc>
-    <lastmod>2026-11-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/courses/chenjunwen/organization-team.html</loc>
-    <lastmod>2026-11-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/courses/chenjunwen/overseas-channel.html</loc>
-    <lastmod>2026-11-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/courses/chenjunwen/overseas-market-layout.html</loc>
-    <lastmod>2026-11-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/courses/chenjunwen/process-review.html</loc>
-    <lastmod>2026-11-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/courses/chenjunwen/product-selection.html</loc>
-    <lastmod>2026-11-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/courses/chenjunwen/strategy-decoding.html</loc>
-    <lastmod>2026-11-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/courses/chenjunwen/trade-show-field-marketing.html</loc>
-    <lastmod>2026-11-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/courses/chenjunwen/value-marketing-system.html</loc>
-    <lastmod>2026-11-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/advisors/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/advisors/en/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/cases/index.html</loc>
+    <loc>https://gatewaytonew.com/join/self-test/3%E5%88%86%E9%92%9F%E5%87%BA%E6%B5%B7%E8%87%AA%E6%B5%8B_%E6%B5%B7%E6%8A%A5.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/cases/en/index.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <loc>https://gatewaytonew.com/join/self-test/</loc>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/members/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://gatewaytonew.com/members/cai-weizhao/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/members/cai-weizhao/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/members/cai-weizhao/"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/members/en/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://gatewaytonew.com/members/cai-weizhao/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/members/cai-weizhao/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/members/cai-weizhao/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/members/cai-weizhao/"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/members/all.html</loc>
-    <lastmod>2026-11-29</lastmod>
+    <loc>https://gatewaytonew.com/members/chen-jiale/</loc>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/members/en/all.html</loc>
-    <lastmod>2026-11-29</lastmod>
+    <loc>https://gatewaytonew.com/members/chen-junwen/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/members/chen-junwen/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/members/chen-junwen/"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/operations/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://gatewaytonew.com/members/chen-junwen/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/members/chen-junwen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/members/chen-junwen/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/members/chen-junwen/"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/operations/en/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/strategic-partners/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/strategic-partners/en/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/advisors/wang-gaoge.html</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/advisors/en/wang-gaoge.html</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/advisors/zhao-weidong.html</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/advisors/en/zhao-weidong.html</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/members/zhang-guosheng/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/members/en/zhang-guosheng.html</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/members/zhang-le/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/members/en/zhang-le.html</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/members/tang-zhaobo/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/members/en/tang-zhaobo.html</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/advisors/tian-guo.html</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/advisors/en/tian-guo.html</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/advisors/zhang-chenggang.html</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/advisors/en/zhang-chenggang.html</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/advisors/li-guo.html</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/advisors/en/li-guo.html</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/advisors/chen-jiale/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/members/en/chen-jiale.html</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/advisors/zhang-yali.html</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/advisors/en/zhang-yali.html</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/advisors/zhang-guanghui/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/members/en/zhang-guanghui.html</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/advisors/zhang-guo.html</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/advisors/en/zhang-guo.html</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/advisors/chen-junwen.html</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/advisors/en/chen-junwen.html</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/operations/en/ops-beijing.html</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/operations/en/ops-hangzhou.html</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/members/nashiro-yuma/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/members/en/ops-japan.html</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/advisors/sun-yuaner/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/advisors/en/ops-mena.html</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/operations/en/ops-ningbo.html</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/members/lv-xiaoming/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/members/en/ops-pakistan.html</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/operations/en/ops-shenzhen.html</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/operations/en/ops-suzhou.html</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/advisors/chi-wenjie.html</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/advisors/en/chi-wenjie.html</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/members/liu-yun/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/members/en/ops-us.html</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/members/yifan-jia/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://gatewaytonew.com/members/en/aidx-tech.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://gatewaytonew.com/members/emile-dumont/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/members/emile-dumont/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/members/emile-dumont/"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/members/emile-dumont/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/members/emile-dumont/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/members/emile-dumont/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/members/emile-dumont/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/members/en/aidx-tech.html</loc>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/members/en/bodynetic.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/members/jonathan-cai/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <loc>https://gatewaytonew.com/members/en/chen-jiale.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/members/en/ops-japan.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/members/en/ops-pakistan.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/members/en/ops-us.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/members/en/tang-zhaobo.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/members/en/zhang-guanghui.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/members/en/zhang-guosheng.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/members/en/zhang-le.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/members/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/members/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/members/"/>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/members/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/members/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/members/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/members/"/>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/members/jonathan-cai/en/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/members/jonathan-cai/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/members/jonathan-cai/"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/strategic-partners/itcc.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://gatewaytonew.com/members/jonathan-cai/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/members/jonathan-cai/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/members/jonathan-cai/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/members/jonathan-cai/"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/strategic-partners/en/itcc.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://gatewaytonew.com/members/li-xuehui/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/members/li-xuehui/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/members/li-xuehui/"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/strategic-partners/hejun.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://gatewaytonew.com/members/li-xuehui/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/members/li-xuehui/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/members/li-xuehui/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/members/li-xuehui/"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/strategic-partners/en/hejun.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://gatewaytonew.com/members/liu-yun/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/members/liu-yun/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/members/liu-yun/"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/strategic-partners/wtc-singapore.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://gatewaytonew.com/members/liu-yun/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/members/liu-yun/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/members/liu-yun/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/members/liu-yun/"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/strategic-partners/en/wtc-singapore.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://gatewaytonew.com/members/nashiro-yuma/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/members/nashiro-yuma/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/members/nashiro-yuma/"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/strategic-partners/uibe.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://gatewaytonew.com/members/nashiro-yuma/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/members/nashiro-yuma/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/members/nashiro-yuma/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/members/nashiro-yuma/"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/strategic-partners/en/uibe.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://gatewaytonew.com/members/tian-guo/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/members/tian-guo/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/members/tian-guo/"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/advisors/chen-junwen/</loc>
+    <loc>https://gatewaytonew.com/members/tian-guo/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/members/tian-guo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/members/tian-guo/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/members/tian-guo/"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/operations/donglixin/en/</loc>
+    <loc>https://gatewaytonew.com/members/wei-jingting/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/members/wei-jingting/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/members/wei-jingting/"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/operations/donglixin/</loc>
+    <loc>https://gatewaytonew.com/members/wei-jingting/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/members/wei-jingting/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/members/wei-jingting/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/members/wei-jingting/"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/advisors/li-guo/</loc>
+    <loc>https://gatewaytonew.com/members/yifan-jia/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/members/yifan-jia/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/members/yifan-jia/"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/advisors/tian-guo/</loc>
+    <loc>https://gatewaytonew.com/members/yifan-jia/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/members/yifan-jia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/members/yifan-jia/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/members/yifan-jia/"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/advisors/wang-gaoge/</loc>
+    <loc>https://gatewaytonew.com/members/zhang-chenggang/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/members/zhang-chenggang/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/members/zhang-chenggang/"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/advisors/zhang-chenggang/</loc>
+    <loc>https://gatewaytonew.com/members/zhang-chenggang/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/members/zhang-chenggang/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/members/zhang-chenggang/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/members/zhang-chenggang/"/>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/advisors/zhang-guo/</loc>
+    <loc>https://gatewaytonew.com/members/zhang-guanghui/</loc>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/advisors/zhang-yali/</loc>
+    <loc>https://gatewaytonew.com/members/zhang-guosheng/</loc>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://gatewaytonew.com/advisors/zhao-weidong/</loc>
+    <loc>https://gatewaytonew.com/members/zhang-yali/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/members/zhang-yali/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/members/zhang-yali/"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/members/zhang-yali/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/members/zhang-yali/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/members/zhang-yali/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/members/zhang-yali/"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/members/zhao-weidong/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/members/zhao-weidong/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/members/zhao-weidong/"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/members/zhao-weidong/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/members/zhao-weidong/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/members/zhao-weidong/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/members/zhao-weidong/"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/operations/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/operations/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/operations/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/operations/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/operations/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/operations/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/operations/"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/operations/ops-beijing/</loc>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/operations/ops-hangzhou/</loc>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/operations/ops-ningbo/</loc>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/operations/ops-shenzhen/</loc>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://gatewaytonew.com/operations/ops-suzhou/</loc>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/privacy/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/privacy/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/privacy/"/>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/privacy/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/privacy/"/>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/programs/GTN-China-Tour/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/programs/GTN-China-Tour/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/programs/GTN-China-Tour/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/programs/GTN-China-Tour/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/programs/GTN-China-Tour/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/programs/GTN-China-Tour/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/programs/GTN-China-Tour/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/programs/GTN-Global-Trip/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/programs/GTN-Global-Trip/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/programs/GTN-Global-Trip/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/programs/GTN-Global-Trip/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/programs/GTN-Global-Trip/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/programs/GTN-Global-Trip/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/programs/GTN-Global-Trip/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/programs/GTN-Research/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/programs/GTN-Research/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/programs/GTN-Research/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/programs/GTN-Research/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/programs/GTN-Research/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/programs/GTN-Research/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/programs/GTN-Research/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/programs/corporate-cross-border-projects/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/programs/corporate-cross-border-projects/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/programs/corporate-cross-border-projects/"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/programs/corporate-cross-border-projects/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/programs/corporate-cross-border-projects/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/programs/corporate-cross-border-projects/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/programs/corporate-cross-border-projects/"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/programs/featured/chuhaiban/gao-jiahui/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/programs/featured/chuhaiban/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/programs/featured/chuhaiban/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/programs/featured/chuhaiban/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/programs/featured/chuhaiban/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/programs/featured/chuhaiban/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/programs/featured/chuhaiban/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/programs/featured/chuhaiban/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/programs/featured/chuhaiban/li-nifang/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/programs/featured/chuhaiban/liu-liming/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/programs/featured/chuhaiban/qian-tianyi/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/programs/featured/chuhaiban/wu-qunwei/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/programs/featured/chuhaiban/yu-xidong/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/programs/featured/chuhaiban/zhang-liang/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/programs/featured/chuhaiban/zhang-ruoyi/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/programs/featured/chuhaiban/%E5%92%8C%E5%90%9B%E5%95%86%E5%AD%A6%E9%99%A2%E5%87%BA%E6%B5%B7%E7%8F%AD_%E7%AC%AC20%E5%B1%8A_%E6%B5%B7%E6%8A%A5.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/programs/industrial-park-partnerships/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/programs/industrial-park-partnerships/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/programs/industrial-park-partnerships/"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/programs/industrial-park-partnerships/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/programs/industrial-park-partnerships/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/programs/industrial-park-partnerships/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/programs/industrial-park-partnerships/"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/programs/industry-association-partnerships/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/programs/industry-association-partnerships/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/programs/industry-association-partnerships/"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/programs/industry-association-partnerships/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/programs/industry-association-partnerships/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/programs/industry-association-partnerships/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/programs/industry-association-partnerships/"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/programs/international-partnerships/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/programs/international-partnerships/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/programs/international-partnerships/"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/programs/international-partnerships/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/programs/international-partnerships/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/programs/international-partnerships/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/programs/international-partnerships/"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/programs/project/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/programs/project/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/programs/project/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/programs/project/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/programs/project/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/programs/project/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/programs/project/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/programs/singapore-china/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/programs/singapore-china/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/programs/singapore-china/"/>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/programs/singapore-china/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/programs/singapore-china/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/programs/singapore-china/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/programs/singapore-china/"/>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/research/industries/ai-industry/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/research/industries/consumer-brands/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/research/industries/cross-border-capital/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/research/industries/new-energy/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/research/industries/smart-manufacturing/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/research/industries/talent-development/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/research/markets/Indonesia/indonesia_market_entry_guide.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/research/markets/Singapore/singapore_market_entry_guide.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/research/markets/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/research/markets/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/research/markets/"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/research/markets/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/research/markets/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/research/markets/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/research/markets/"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/research/matrix/ai-southeast-asia/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/research/matrix/auto-tech-europe/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/research/matrix/new-energy-europe/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/research/matrix/new-energy-middle-east/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/research/reports/cleantech/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/research/reports/cleantech/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/research/reports/cleantech/"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/research/reports/cleantech/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/research/reports/cleantech/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/research/reports/cleantech/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/research/reports/cleantech/"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/research/reports/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/research/reports/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/research/reports/"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/research/reports/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/research/reports/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/research/reports/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/research/reports/"/>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/research/researchreport/EV-cover-green.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/research/researchreport/EV-cover.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/research/researchreport/cleantech-cover-green.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/research/researchreport/cleantech-cover.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/research/researchreport/cover.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/strategic-partners/en/hejun.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/strategic-partners/en/itcc.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/strategic-partners/en/uibe.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/strategic-partners/en/wtc-singapore.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/strategic-partners/hejun.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/strategic-partners/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/strategic-partners/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/strategic-partners/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/strategic-partners/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/strategic-partners/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/strategic-partners/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/strategic-partners/"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/strategic-partners/itcc.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/strategic-partners/news/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/strategic-partners/uibe.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/strategic-partners/wtc-singapore.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/what-we-do/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/what-we-do/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/what-we-do/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gatewaytonew.com/what-we-do/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/what-we-do/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gatewaytonew.com/what-we-do/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/what-we-do/"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
 </urlset>
