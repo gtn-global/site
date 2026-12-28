@@ -485,7 +485,7 @@ a.gtn-back:hover{color:#c3a16b;opacity:1}
   var injectBack = function () {
     if (isHome) return;
     var href = prefix + 'index.html';
-    var link = '<a class="gtn-back" href="' + href + '">&larr; ' + (isEn ? 'Back to previous page' : '返回上一页') + '</a>';
+    var link = '<a class="gtn-back" href="' + href + '">&larr; ' + (isEn ? 'Back' : '返回上一页') + '</a>';
     var nav = document.querySelector('#primary-nav, #gtnNav, #gtn-nav, .gtn-nav, .nav-links, .main-nav, .bd-nav, header nav');
     if (nav && !nav.querySelector('.gtn-back')) {
       nav.insertAdjacentHTML('afterbegin', link);
