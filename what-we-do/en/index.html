@@ -24,8 +24,8 @@
   --muted:#6d7a73;
   --line:rgba(19,43,41,.14);
   --line-light:rgba(255,255,255,.16);
-  --serif:Georgia,"Times New Roman",serif;
-  --sans:Inter,"Helvetica Neue",Arial,sans-serif;
+  --serif:Georgia,"Times New Roman","Noto Serif SC","Songti SC",serif;
+  --sans:Inter,"Helvetica Neue",Arial,"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
   --shadow:0 26px 80px rgba(11,31,29,.14);
   --ease:cubic-bezier(.2,.7,.2,1);
   --section-pad:40px;
@@ -78,7 +78,7 @@ button{font:inherit}
 .hero-content{display:grid;grid-template-columns:1.03fr .97fr;gap:30px;align-items:center;min-height:480px;position:relative}
 .hero-copy{padding:16px 0 60px;position:relative;z-index:2}
 .hero-kicker{margin-bottom:28px;color:#d5c29c}
-.hero h1{font-size:clamp(58px,7.4vw,100px);line-height:.98;max-width:760px;margin:0 0 26px}
+.hero h1{font-size:clamp(46px,5.8vw,78px);line-height:.98;max-width:760px;margin:0 0 26px;white-space:nowrap}
 .hero h1 span{display:block;color:#d5c29c;font-style:italic;padding-left:clamp(14px,4vw,60px)}
 .hero-lead{max-width:570px;color:rgba(245,245,235,.76);font-size:16px;line-height:1.9;margin:0 0 30px}
 .hero-actions{display:flex;flex-wrap:wrap;gap:12px}
@@ -111,6 +111,7 @@ button{font:inherit}
 .metric strong{display:block;font:400 clamp(33px,3vw,44px)/1 var(--serif);letter-spacing:-.04em;color:var(--gold-light)}
 .metric span{display:block;font-size:10px;letter-spacing:.04em;color:rgba(255,255,255,.78);margin-top:9px}
 .metric small{display:block;font-size:8px;letter-spacing:.13em;text-transform:uppercase;color:rgba(255,255,255,.38);margin-top:3px}
+.metric-note{margin-top:12px;font-size:9px;letter-spacing:.06em;line-height:1.6;color:rgba(255,255,255,.34)}
 /* Signal strip */
 .signal{background:var(--gold-light);color:var(--deep);overflow:hidden;white-space:nowrap}
 .signal-track{display:flex;align-items:center;gap:32px;width:max-content;padding:13px 0;animation:marquee 38s linear infinite}
@@ -127,6 +128,8 @@ button{font:inherit}
 .section-title{font-size:clamp(39px,5vw,67px);line-height:1.03;margin:0;max-width:700px}
 .section-title em{font-style:italic;color:var(--jade)}
 .section-dark .section-title em{color:var(--gold-light)}
+#network .section-head{grid-template-columns:1fr 1fr}
+#network .section-title{font-size:clamp(34px,4.4vw,58px);white-space:nowrap}
 .section-intro{max-width:600px;color:var(--muted);font-size:14px;line-height:1.95;margin:0 0 4px}
 .section-dark .section-intro{color:rgba(255,255,255,.62)}
 .section-rule{display:flex;align-items:center;gap:13px;margin-top:25px;color:var(--gold);font-size:9px;font-weight:800;letter-spacing:.19em;text-transform:uppercase}
@@ -205,6 +208,7 @@ button{font:inherit}
 .delivery-step+.delivery-step .delivery-dot{left:17px}
 .delivery-num{display:block;font:italic 18px var(--serif);color:var(--gold);margin-bottom:39px}
 .delivery-step h3{font:400 19px/1.2 var(--serif);margin:0 0 12px}
+.delivery-step h3+.step-en{display:block;margin:-7px 0 12px;font-size:8px;font-weight:700;letter-spacing:.04em;color:var(--gold);line-height:1.5}
 .delivery-step p{font-size:10px;line-height:1.8;color:var(--muted);margin:0}
 .delivery-output{display:block;color:var(--jade);font-size:9px;line-height:1.65;margin-top:14px;font-weight:700}
 .delivery-foot{margin-top:30px;padding:16px 20px;background:#e9e6dc;color:#66736d;font-size:10px;line-height:1.7}
@@ -226,6 +230,7 @@ button{font:inherit}
 .capability .cap-no{color:var(--gold);font:italic 16px var(--serif)}
 .capability h4{font:400 22px/1.2 var(--serif);margin:27px 0 10px}
 .capability p{font-size:10px;line-height:1.85;color:var(--muted);margin:0}
+.capability h4+.cap-en{display:block;margin:-6px 0 9px;font-size:9px;font-weight:700;letter-spacing:.04em;color:var(--gold);line-height:1.5}
 /* Track record */
 .record-layout{display:grid;grid-template-columns:.78fr 1.22fr;gap:70px;align-items:start}
 .record-aside h2{font:400 clamp(40px,4.6vw,62px)/1.03 var(--serif);letter-spacing:-.05em;margin:18px 0 20px}
@@ -283,9 +288,9 @@ button{font:inherit}
  .container{width:min(100% - 54px,900px)}.main-nav{gap:13px}.main-nav a{font-size:10px}.brand{min-width:190px}.header-cta{display:none}.hero{min-height:0;padding-top:130px}.hero-content{grid-template-columns:1fr .88fr;gap:5px;min-height:440px}.hero-art{height:420px}.map-card.one{left:-15px}.map-card.two{right:-5px}.section{padding:92px 0}.industry-grid{grid-template-columns:repeat(2,1fr)}.industry-card:nth-child(3){border-left:0;padding-left:0;border-top:1px solid var(--line-light)}.industry-card:nth-child(4){border-top:1px solid var(--line-light)}.delivery-rail{grid-template-columns:repeat(3,1fr);row-gap:25px}.delivery-step:nth-child(4){border-left:0;padding-left:0}.delivery-step:nth-child(4) .delivery-dot{left:0}.resource-grid{grid-template-columns:repeat(2,1fr)}
 }
 @media(max-width:760px){
- html{scroll-padding-top:75px}.container{width:calc(100% - 36px)}.site-header{height:70px}.brand{min-width:0}.brand-mark{width:34px;height:34px}.brand-word{font-size:10px}.main-nav{display:none;position:absolute;top:70px;left:0;right:0;padding:16px 20px 22px;background:var(--deep);border-bottom:1px solid rgba(255,255,255,.14);flex-direction:column;align-items:stretch;gap:4px}.main-nav.open{display:flex}.main-nav a{padding:10px 0;font-size:12px}.menu-toggle{display:grid;place-items:center}.language{font-size:9px;padding:8px 10px;white-space:nowrap}.hero{padding-top:120px}.hero-content{grid-template-columns:1fr;gap:0}.hero-copy{padding:5px 0 0}.hero h1{font-size:clamp(57px,13vw,86px);max-width:630px}.hero-lead{font-size:14px}.hero-art{height:360px;margin:6px -5px 0}.map-card{width:150px;padding:12px}.map-card.one{left:0;bottom:39px}.map-card.two{right:0;top:20px}.map-card strong{font-size:19px}.map-label{font-size:7px}.hero-bottom{grid-template-columns:repeat(2,1fr);margin-top:17px}.metric{padding:17px 12px 17px 0;margin-right:12px;border-bottom:1px solid rgba(255,255,255,.13)}.metric:nth-child(2){border-right:0;margin-right:0}.metric:nth-child(3),.metric:nth-child(4){border-bottom:0}.metric strong{font-size:34px}.section{padding:76px 0}.section-head{grid-template-columns:1fr;gap:19px;margin-bottom:34px}.section-title{font-size:clamp(37px,10vw,54px)}.manifesto{grid-template-columns:1fr;gap:25px}.manifesto-aside{position:static}.manifesto-number{width:54px;height:54px;font-size:18px;margin-bottom:14px}.manifesto-points{grid-template-columns:1fr}.manifesto-point{padding:16px 0}.manifesto-point+.manifesto-point{padding:16px 0;border-left:0;border-top:1px solid var(--line)}.path-grid{grid-template-columns:1fr}.path-card{min-height:355px;padding:27px}.path-content h3{font-size:38px}.stage-wrap{grid-template-columns:1fr;gap:28px}.stage-aside{position:static}.stage-aside h2{font-size:47px}.stage-item{grid-template-columns:42px 1fr;gap:13px;padding:22px 0}.stage-body h3{font-size:23px}.industry-head{display:block}.industry-note{margin-top:23px}.industry-grid{grid-template-columns:1fr 1fr}.industry-card{min-height:250px;padding:22px 14px 20px 0}.industry-card+.industry-card{padding-left:14px}.industry-card:nth-child(3){padding-left:0}.industry-icon{margin:22px 0 17px}.industry-card h3{font-size:20px}.delivery-intro{display:block}.delivery-intro p{margin-top:22px}.delivery-rail{grid-template-columns:1fr 1fr;row-gap:24px}.delivery-step{min-height:270px;padding-right:12px}.delivery-step+.delivery-step{padding-left:13px}.delivery-step:nth-child(3),.delivery-step:nth-child(5){border-left:0;padding-left:0}.delivery-step:nth-child(3) .delivery-dot,.delivery-step:nth-child(5) .delivery-dot{left:0}.delivery-step:nth-child(4) .delivery-dot,.delivery-step:nth-child(6) .delivery-dot{left:13px}.network-layout{grid-template-columns:1fr}.network-feature{min-height:430px;padding:30px}.network-routes{left:30px;right:30px;bottom:28px}.network-capabilities{grid-template-columns:1fr 1fr}.capability{min-height:205px;padding:20px 17px}.capability h4{font-size:19px;margin-top:22px}.record-layout{grid-template-columns:1fr;gap:26px}.record-item{grid-template-columns:80px 1fr;gap:14px}.resources-heading{display:block}.resources-heading p{margin-top:20px}.resource-grid{grid-template-columns:1fr 1fr}.resource-card{min-height:180px;padding:17px}.resource-card strong{font-size:18px}.collaboration{padding:76px 0}.collab-inner{grid-template-columns:1fr;gap:34px}.collab-inner h2{font-size:51px}.collab-side{padding:22px 0 0;border-left:0;border-top:1px solid rgba(255,255,255,.2)}.footer-main,.footer-bottom{align-items:flex-start;flex-direction:column}.footer-nav{gap:14px}.signal-track{animation-duration:45s}
+ html{scroll-padding-top:75px}.container{width:calc(100% - 36px)}.site-header{height:70px}.brand{min-width:0}.brand-mark{width:34px;height:34px}.brand-word{font-size:10px}.main-nav{display:none;position:absolute;top:70px;left:0;right:0;padding:16px 20px 22px;background:var(--deep);border-bottom:1px solid rgba(255,255,255,.14);flex-direction:column;align-items:stretch;gap:4px}.main-nav.open{display:flex}.main-nav a{padding:10px 0;font-size:12px}.menu-toggle{display:grid;place-items:center}.language{font-size:9px;padding:8px 10px;white-space:nowrap}.hero{padding-top:120px}.hero-content{grid-template-columns:1fr;gap:0}.hero-copy{padding:5px 0 0}.hero h1{font-size:clamp(44px,10vw,66px);max-width:630px}.hero-lead{font-size:14px}.hero-art{height:360px;margin:6px -5px 0}.map-card{width:150px;padding:12px}.map-card.one{left:0;bottom:39px}.map-card.two{right:0;top:20px}.map-card strong{font-size:19px}.map-label{font-size:7px}.hero-bottom{grid-template-columns:repeat(2,1fr);margin-top:17px}.metric{padding:17px 12px 17px 0;margin-right:12px;border-bottom:1px solid rgba(255,255,255,.13)}.metric:nth-child(2){border-right:0;margin-right:0}.metric:nth-child(3),.metric:nth-child(4){border-bottom:0}.metric strong{font-size:34px}.section{padding:76px 0}.section-head{grid-template-columns:1fr;gap:19px;margin-bottom:34px}.section-title{font-size:clamp(37px,10vw,54px)}.manifesto{grid-template-columns:1fr;gap:25px}.manifesto-aside{position:static}.manifesto-number{width:54px;height:54px;font-size:18px;margin-bottom:14px}.manifesto-points{grid-template-columns:1fr}.manifesto-point{padding:16px 0}.manifesto-point+.manifesto-point{padding:16px 0;border-left:0;border-top:1px solid var(--line)}.path-grid{grid-template-columns:1fr}.path-card{min-height:355px;padding:27px}.path-content h3{font-size:38px}.stage-wrap{grid-template-columns:1fr;gap:28px}.stage-aside{position:static}.stage-aside h2{font-size:47px}.stage-item{grid-template-columns:42px 1fr;gap:13px;padding:22px 0}.stage-body h3{font-size:23px}.industry-head{display:block}.industry-note{margin-top:23px}.industry-grid{grid-template-columns:1fr 1fr}.industry-card{min-height:250px;padding:22px 14px 20px 0}.industry-card+.industry-card{padding-left:14px}.industry-card:nth-child(3){padding-left:0}.industry-icon{margin:22px 0 17px}.industry-card h3{font-size:20px}.delivery-intro{display:block}.delivery-intro p{margin-top:22px}.delivery-rail{grid-template-columns:1fr 1fr;row-gap:24px}.delivery-step{min-height:270px;padding-right:12px}.delivery-step+.delivery-step{padding-left:13px}.delivery-step:nth-child(3),.delivery-step:nth-child(5){border-left:0;padding-left:0}.delivery-step:nth-child(3) .delivery-dot,.delivery-step:nth-child(5) .delivery-dot{left:0}.delivery-step:nth-child(4) .delivery-dot,.delivery-step:nth-child(6) .delivery-dot{left:13px}.network-layout{grid-template-columns:1fr}.network-feature{min-height:430px;padding:30px}.network-routes{left:30px;right:30px;bottom:28px}.network-capabilities{grid-template-columns:1fr 1fr}.capability{min-height:205px;padding:20px 17px}.capability h4{font-size:19px;margin-top:22px}.record-layout{grid-template-columns:1fr;gap:26px}.record-item{grid-template-columns:80px 1fr;gap:14px}.resources-heading{display:block}.resources-heading p{margin-top:20px}.resource-grid{grid-template-columns:1fr 1fr}.resource-card{min-height:180px;padding:17px}.resource-card strong{font-size:18px}.collaboration{padding:76px 0}.collab-inner{grid-template-columns:1fr;gap:34px}.collab-inner h2{font-size:51px}.collab-side{padding:22px 0 0;border-left:0;border-top:1px solid rgba(255,255,255,.2)}.footer-main,.footer-bottom{align-items:flex-start;flex-direction:column}.footer-nav{gap:14px}.signal-track{animation-duration:45s}#network .section-title{font-size:clamp(30px,8vw,44px);white-space:normal}
 }
-@media(max-width:420px){.hero h1{font-size:55px}.hero-art{height:315px}.map-card{width:132px}.map-card small{font-size:8px}.map-label.sg{left:43%;top:63%}.map-label.cn{left:65%}.map-label.asean{left:68%}.industry-grid{grid-template-columns:1fr}.industry-card,.industry-card+.industry-card,.industry-card:nth-child(3){border-left:0;padding:20px 0;min-height:210px}.industry-card+.industry-card{border-top:1px solid var(--line-light)}.industry-icon{margin:15px 0}.delivery-rail{grid-template-columns:1fr}.delivery-step,.delivery-step+.delivery-step,.delivery-step:nth-child(3),.delivery-step:nth-child(4),.delivery-step:nth-child(5),.delivery-step:nth-child(6){min-height:0;padding:10px 0 25px 29px;border-left:1px solid var(--line)}.delivery-dot,.delivery-step+.delivery-step .delivery-dot,.delivery-step:nth-child(3) .delivery-dot,.delivery-step:nth-child(4) .delivery-dot,.delivery-step:nth-child(5) .delivery-dot,.delivery-step:nth-child(6) .delivery-dot{left:-6px;top:13px}.delivery-num{margin-bottom:12px}.resource-grid{grid-template-columns:1fr}.network-routes{grid-template-columns:repeat(2,1fr);row-gap:17px}.network-feature{min-height:480px}.network-capabilities{grid-template-columns:1fr}.capability,.capability:nth-child(odd),.capability:nth-last-child(-n+2){border-right:0;border-bottom:1px solid var(--line);min-height:165px}.capability:last-child{border-bottom:0}.record-item{grid-template-columns:1fr;gap:8px}.collab-inner h2{font-size:43px}}
+@media(max-width:420px){.hero h1{font-size:44px}.hero-art{height:315px}.map-card{width:132px}.map-card small{font-size:8px}.map-label.sg{left:43%;top:63%}.map-label.cn{left:65%}.map-label.asean{left:68%}.industry-grid{grid-template-columns:1fr}.industry-card,.industry-card+.industry-card,.industry-card:nth-child(3){border-left:0;padding:20px 0;min-height:210px}.industry-card+.industry-card{border-top:1px solid var(--line-light)}.industry-icon{margin:15px 0}.delivery-rail{grid-template-columns:1fr}.delivery-step,.delivery-step+.delivery-step,.delivery-step:nth-child(3),.delivery-step:nth-child(4),.delivery-step:nth-child(5),.delivery-step:nth-child(6){min-height:0;padding:10px 0 25px 29px;border-left:1px solid var(--line)}.delivery-dot,.delivery-step+.delivery-step .delivery-dot,.delivery-step:nth-child(3) .delivery-dot,.delivery-step:nth-child(4) .delivery-dot,.delivery-step:nth-child(5) .delivery-dot,.delivery-step:nth-child(6) .delivery-dot{left:-6px;top:13px}.delivery-num{margin-bottom:12px}.resource-grid{grid-template-columns:1fr}.network-routes{grid-template-columns:repeat(2,1fr);row-gap:17px}.network-feature{min-height:480px}.network-capabilities{grid-template-columns:1fr}.capability,.capability:nth-child(odd),.capability:nth-last-child(-n+2){border-right:0;border-bottom:1px solid var(--line);min-height:165px}.capability:last-child{border-bottom:0}.record-item{grid-template-columns:1fr;gap:8px}.collab-inner h2{font-size:43px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
 /* === Unified section spacing === */
 .section,
@@ -309,7 +314,7 @@ button{font:inherit}
 .project-card h3{font:400 27px/1.18 var(--serif);letter-spacing:-.035em;margin:12px 0 4px}
 .project-card .project-en{font-size:9px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--jade);margin-bottom:4px}
 .project-rows{display:grid;gap:0;margin-top:18px;border-top:1px solid var(--line)}
-.project-row{display:grid;grid-template-columns:78px 1fr;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-size:11px;line-height:1.75}
+.project-row{display:grid;grid-template-columns:62px 1fr;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-size:11px;line-height:1.75}
 .project-row dt{color:var(--gold);font-size:9px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding-top:1px}
 .project-row dd{margin:0;color:var(--muted)}
 .project-foot{margin-top:auto;padding-top:18px;display:flex;align-items:center;justify-content:space-between;gap:10px}
@@ -373,9 +378,7 @@ button{font:inherit}
  .capability--wide{grid-template-columns:1fr}
  .membership-block{grid-template-columns:1fr;gap:18px}
 }
-</style>
-<style>
-/* 统一返回按钮样式（与全站一致） */
+/* Unified back button styles */
 a.gtn-back{display:inline-flex;align-items:center;gap:6px;font:600 12px 'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;letter-spacing:.06em;line-height:1.4;color:inherit;text-decoration:none;opacity:.88;transition:color .2s,opacity .2s;cursor:pointer}
 a.gtn-back:hover{color:#c3a16b;opacity:1}
 @media(max-width:560px){a.gtn-back{font-size:11.5px}}
@@ -406,6 +409,7 @@ a.gtn-back:hover{color:#c3a16b;opacity:1}
     </div>
   </div>
 </header>
+<!-- NAV-SYNC -->
 
 <main>
 <section class="hero" aria-labelledby="hero-title">
@@ -413,17 +417,17 @@ a.gtn-back:hover{color:#c3a16b;opacity:1}
   <div class="container">
     <div class="hero-content">
       <div class="hero-copy reveal visible">
-        <div class="eyebrow light hero-kicker">Technology Acceleration · Market Access · Innovation Collaboration</div>
-        <h1 class="display" id="hero-title">Turning market ambition <span>into access.</span></h1>
-        <p class="hero-lead">GTN connects technology companies with the market insight, industry relationships and practical engagement needed to explore new markets, identify customers, investors and industry partners and move opportunities forward.</p>
+        <div class="eyebrow light hero-kicker">Connecting entrepreneurs, industries and global markets</div>
+        <h1 class="display" id="hero-title">Connecting entrepreneurs and industries <span>with global markets.</span></h1>
+        <p class="hero-lead">Centred on the Global Chinese-Speaking Entrepreneurs Club, GTN fosters cross-regional connections among entrepreneurs, companies and industry institutions through member gatherings, industry sessions, company visits, international business exchanges and institutional cooperation. For companies and institutions with defined needs, GTN also organises focused market exchanges, technology sourcing and industry collaboration projects.</p>
         <div class="hero-actions">
-          <a class="button button-primary" href="#programmes">Explore the three programmes <span class="arrow">↘</span></a>
-          <a class="button button-ghost" href="https://gatewaytonew.com/events/">Explore our track record <span class="arrow">↗</span></a>
+          <a class="button button-primary" href="#projects">Explore Special Projects <span class="arrow">↘</span></a>
+          <a class="button button-ghost" href="../../events/">View Practice Records <span class="arrow">↗</span></a>
         </div>
       </div>
-      <div class="hero-art reveal delay-2" aria-label="GTN's cross-border network connecting Singapore, China, ASEAN and international markets">
+      <div class="hero-art reveal delay-2" aria-label="GTN cross-regional network connecting Singapore, China, ASEAN and global markets">
         <div class="map-art">
-          <svg viewBox="0 0 620 480" role="img" aria-label="Abstract network routes connecting Singapore with China, ASEAN and global markets">
+          <svg viewBox="0 0 620 480" role="img" aria-label="Abstract network paths connecting Singapore, China, ASEAN and global markets">
             <defs>
               <linearGradient id="routeGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e2c99a" stop-opacity=".95"/><stop offset="1" stop-color="#75a998" stop-opacity=".55"/></linearGradient>
               <radialGradient id="nodeGlow"><stop offset="0" stop-color="#e2c99a" stop-opacity=".5"/><stop offset="1" stop-color="#e2c99a" stop-opacity="0"/></radialGradient>
@@ -441,78 +445,68 @@ a.gtn-back:hover{color:#c3a16b;opacity:1}
             <g fill="url(#nodeGlow)"><circle cx="285" cy="258" r="42"/><circle cx="395" cy="100" r="38"/><circle cx="512" cy="314" r="34"/><circle cx="92" cy="143" r="30"/><circle cx="150" cy="391" r="30"/></g>
             <g fill="#e2c99a" stroke="#132b29" stroke-width="4"><circle cx="285" cy="258" r="9"/><circle cx="395" cy="100" r="6"/><circle cx="512" cy="314" r="6"/><circle cx="92" cy="143" r="5"/><circle cx="150" cy="391" r="5"/></g>
             <g fill="none" stroke="rgba(226,201,154,.45)" stroke-width="1"><circle cx="285" cy="258" r="18"/><circle cx="395" cy="100" r="14"/><circle cx="512" cy="314" r="14"/></g>
-            <g fill="rgba(255,255,255,.28)" font-family="Arial,sans-serif" font-size="8" letter-spacing="2"><text x="260" y="293">REGIONAL CONNECTOR</text><text x="386" y="75">MARKET</text><text x="494" y="288">INDUSTRY</text></g>
+            <g fill="rgba(255,255,255,.28)" font-family="Arial,sans-serif" font-size="8" letter-spacing="2"><text x="260" y="293">Regional Hub</text><text x="386" y="75">Market</text><text x="494" y="288">Industry</text></g>
           </svg>
-          <span class="map-label global">Global markets</span><span class="map-label cn">China</span><span class="map-label asean">ASEAN</span>
-          <div class="map-caption">A connected platform for cross-border business</div>
+          <span class="map-label global">Global</span><span class="map-label cn">China</span><span class="map-label asean">ASEAN</span>
+          <div class="map-caption">A platform connecting markets, companies and industry resources</div>
         </div>
       </div>
     </div>
     <div class="entry-grid reveal delay-3" aria-label="Choose your entry point">
-      <a class="entry-card" href="#programmes"><small>Technology companies</small><h3>Entering China, Singapore or ASEAN</h3><p>From market assessment and customer profiling to a practical next step.</p><b>Market Entry Programme →</b></a>
-      <a class="entry-card" href="#programmes"><small>Companies / Parks</small><h3>Looking for external technology</h3><p>Define technology needs, find solutions and move toward a POC.</p><b>Technology Sourcing &amp; Innovation Collaboration →</b></a>
-      <a class="entry-card" href="../../members/en/index.html"><small>Entrepreneurs</small><h3>Building long-term cross-border connections</h3><p>Join the member network and stay connected across regions.</p><b>GTN Membership →</b></a>
+      <a class="entry-card" href="#projects"><small>Technology Company</small><h3>Entering China, Singapore or ASEAN</h3><p>From market assessment and customer profiling to actionable next steps.</p><b>Market Entry Programme →</b></a>
+      <a class="entry-card" href="#projects"><small>Company / Industrial Park</small><h3>Looking for External Technology</h3><p>Scope technology needs, identify solutions and advance POC.</p><b>Technology Sourcing &amp; Innovation →</b></a>
+      <a class="entry-card" href="../../members/index.html"><small>Entrepreneur</small><h3>Building Long-Term Cross-Regional Connections</h3><p>Join the member network and take part in ongoing industry exchange.</p><b>GTN Membership →</b></a>
     </div>
   </div>
 </section>
 
 <div class="signal" aria-hidden="true"><div class="signal-track">
-  <span class="signal-item">Market intelligence</span><span class="signal-item">Market access</span><span class="signal-item">Industry connections</span><span class="signal-item">Programme delivery</span><span class="signal-item">Commercial development</span><span class="signal-item">Market intelligence</span><span class="signal-item">Market access</span><span class="signal-item">Industry connections</span><span class="signal-item">Programme delivery</span><span class="signal-item">Commercial development</span>
+  <span class="signal-item">Market Insight</span><span class="signal-item">Market Entry</span><span class="signal-item">Industry Connection</span><span class="signal-item">Project Delivery</span><span class="signal-item">Business Development</span><span class="signal-item">Market Insight</span><span class="signal-item">Market Entry</span><span class="signal-item">Industry Connection</span><span class="signal-item">Project Delivery</span><span class="signal-item">Business Development</span>
 </div></div>
 
-<section class="section section-paper" id="positioning">
-  <div class="container manifesto">
-    <aside class="manifesto-aside reveal">
-      <div class="manifesto-number">01</div>
-      <div class="eyebrow dark">The GTN approach</div>
-      <p>A cross-border platform for bringing companies, industry knowledge and cross-border relationships into practical market engagement.</p>
-    </aside>
-    <div class="manifesto-copy reveal delay-1">
-      <h2 class="display">We connect market context with <em>the people who move it forward.</em></h2>
-      <p>Markets are understood through more than reports. Progress comes from combining research with relevant conversations, industry access and consistent follow-through. GTN brings these elements together around the objectives of each company and programme.</p>
-      <p>Connecting China, Singapore & ASEAN, GTN works across two complementary directions: supporting Singapore-based and international businesses exploring China, and helping Chinese companies assess and enter Singapore, ASEAN and other overseas markets. Market scope and delivery are defined against company needs, partner availability and confirmed in-market resources.</p>
-      <div class="manifesto-points">
-        <div class="manifesto-point"><strong>Understand</strong><span>Build a grounded view of the market, sector and customer landscape.</span></div>
-        <div class="manifesto-point"><strong>Connect</strong><span>Identify relevant companies, investors and industry partners in Singapore, ASEAN and international markets.</span></div>
-        <div class="manifesto-point"><strong>Progress</strong><span>Turn engagement into documented next steps and follow-up.</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section section-white" id="pathways">
+<section class="section section-white" id="projects">
   <div class="container">
     <div class="section-head reveal">
-      <div><span class="section-index">02 / Market directions</span><h2 class="section-title display">Two directions.<br><em>One connected network.</em></h2></div>
-      <div><p class="section-intro">GTN’s cross-border work is organised around the market a company wants to understand and the relationships it needs to build. Each engagement is scoped to a defined industry, company profile and market objective.</p><div class="section-rule">Two-way market access</div></div>
+      <div><span class="section-index">01 / Special Industry &amp; Cross-Border Projects</span><h2 class="section-title display">Special industry and cross-border projects,<br><em>organised around defined needs.</em></h2></div>
+      <div><p class="section-intro">GTN organises market exchanges, industry resource connections, technology sourcing and cross-border collaboration exploration around the specific needs of companies and institutions. Scope, timeline and deliverables are defined in a separate project proposal and agreed in writing by both parties.</p><div class="section-rule">Market exchange · Industry resource connection · Technology sourcing</div></div>
     </div>
-    <div class="path-grid">
-      <article class="path-card reveal">
-        <div class="path-top"><span class="path-no">01</span><span class="path-chip">Singapore &amp; international companies</span></div>
-        <div class="path-content"><h3>Access the<br>China market.</h3><p>For technology companies seeking a more structured understanding of China’s industry landscape, customer needs and commercial environment. GTN helps identify potential customers, industry partners and practical entry points, then organises focused business engagement.</p><div class="path-tags"><span>Market landscape</span><span>Customer discovery</span><span>Industry matching</span><span>Business exchange</span></div></div>
-        <div class="path-footer"><small>Explore China · Market discovery</small><span class="path-arrow">↗</span></div>
+    <div class="project-grid">
+      <article class="project-card reveal">
+        <span class="project-no">01</span>
+        <h3>Market Entry Assessment</h3>
+        <span class="project-en">Market Entry Assessment</span>
+        <dl class="project-rows">
+          <div class="project-row"><dt>Who it is for</dt><dd>Technology companies looking to enter China, Singapore or ASEAN.</dd></div>
+          <div class="project-row"><dt>What we do</dt><dd>Assess market opportunities, customer needs and entry conditions.</dd></div>
+          <div class="project-row"><dt>Timeline</dt><dd>Defined in the project proposal.</dd></div>
+          <div class="project-row"><dt>Deliverables</dt><dd>Readiness assessment, target customer profile, prospective counterpart list and action plan, subject to the project proposal.</dd></div>
+        </dl>
+        <div class="project-foot"><span class="project-price">Quoted by project scope</span><a class="project-link" href="mailto:gatewaytonew@gmail.com?subject=%E7%94%B3%E8%AF%B7%E5%B8%82%E5%9C%BA%E8%BF%9B%E5%85%A5%E8%AF%84%E4%BC%B0">Request an assessment →</a></div>
       </article>
-      <article class="path-card dark reveal delay-1">
-        <div class="path-top"><span class="path-no">02</span><span class="path-chip">Chinese technology &amp; growth companies</span></div>
-        <div class="path-content"><h3>Expand<br>internationally.</h3><p>For businesses evaluating overseas opportunities. GTN draws on industry research, market exploration, corporate visits and regional relationships to help companies assess target markets, meet relevant stakeholders and define practical next steps.</p><div class="path-tags"><span>Market assessment</span><span>Corporate visits</span><span>Partner mapping</span><span>Opportunity follow-up</span></div></div>
-        <div class="path-footer"><small>Go Global · Market development</small><span class="path-arrow">↗</span></div>
+      <article class="project-card reveal delay-1">
+        <span class="project-no">02</span>
+        <h3>Market Entry Sprint</h3>
+        <span class="project-en">Market Entry Sprint</span>
+        <dl class="project-rows">
+          <div class="project-row"><dt>Who it is for</dt><dd>Technology companies with initial product and market validation seeking to advance customers and partnerships.</dd></div>
+          <div class="project-row"><dt>What we do</dt><dd>Customer identification, mentor guidance, targeted business meetings and follow-up.</dd></div>
+          <div class="project-row"><dt>Timeline</dt><dd>Defined in the project proposal.</dd></div>
+          <div class="project-row"><dt>Deliverables</dt><dd>Customer identification, targeted business meetings, meeting notes and follow-up, subject to the project proposal.</dd></div>
+        </dl>
+        <div class="project-foot"><span class="project-price">Quoted by project scope</span><a class="project-link" href="../../programs/singapore-china/index.html">View the full first-cohort design →</a></div>
       </article>
-    </div>
-  </div>
-</section>
-
-<section class="section section-paper" id="stages">
-  <div class="container stage-wrap">
-    <aside class="stage-aside reveal">
-      <span class="section-index">03 / Programme architecture</span>
-      <h2 class="display">Designed around the company’s <em>stage and ambition.</em></h2>
-      <p>Different companies need different forms of market access. GTN’s programme pathways distinguish early market discovery from deeper commercial development, so that research, expert input and company engagement are matched to a clear objective.</p>
-      <div class="section-rule">From validation to commercialisation</div>
-    </aside>
-    <div class="stage-list reveal delay-1">
-      <article class="stage-item"><span class="stage-number">01</span><div class="stage-body"><h3>Launch — Discover &amp; Validate</h3><p>For companies assessing a new market, testing customer needs or evaluating product-market fit. The focus is to build market understanding, define priority segments and determine whether further market investment is justified.</p><div class="stage-labels"><span>Market insights</span><span>Market sprints</span><span>Customer discovery</span><span>Partner mapping</span></div></div></article>
-      <article class="stage-item"><span class="stage-number">02</span><div class="stage-body"><h3>Grow — Expand &amp; Commercialise</h3><p>For companies with an established product, initial customers or early market validation that are ready to deepen partnerships and commercial opportunities. The focus is to progress industry connections, evaluation and pilot discussions, supported by structured follow-up.</p><div class="stage-labels"><span>Business matching</span><span>Industry partnerships</span><span>Pilot &amp; POC</span><span>Commercial development</span></div></div></article>
-      <article class="stage-item"><span class="stage-number">03</span><div class="stage-body"><h3>Programme Development Priorities</h3><p>For future structured programmes, GTN aims to formalise company intake and readiness assessment, mentor and expert engagement, customer and partner discovery, milestone reviews and post-programme tracking. Programme scope and eligibility are agreed for each initiative.</p><div class="stage-labels"><span>Company cohorts</span><span>Expert engagement</span><span>Milestone reviews</span><span>Outcome tracking</span></div></div></article>
+      <article class="project-card reveal delay-2">
+        <span class="project-no">03</span>
+        <h3>Technology Sourcing &amp; Innovation Collaboration</h3>
+        <span class="project-en">Technology Sourcing &amp; Innovation Collaboration</span>
+        <dl class="project-rows">
+          <div class="project-row"><dt>Who it is for</dt><dd>Companies and industrial parks seeking external technology.</dd></div>
+          <div class="project-row"><dt>What we do</dt><dd>Scope technology requirements, identify and screen solutions, and organise technical exchanges.</dd></div>
+          <div class="project-row"><dt>Timeline</dt><dd>Defined in the project proposal.</dd></div>
+          <div class="project-row"><dt>Deliverables</dt><dd>Technology requirements list, shortlist of candidate solutions and technical exchange notes, subject to the project proposal.</dd></div>
+        </dl>
+        <div class="project-foot"><span class="project-price">Quoted by project scope</span><a class="project-link" href="mailto:gatewaytonew@gmail.com?subject=%E6%8F%90%E4%BA%A4%E6%8A%80%E6%9C%AF%E9%9C%80%E6%B1%82">Submit a technology need →</a></div>
+      </article>
     </div>
   </div>
 </section>
@@ -520,90 +514,121 @@ a.gtn-back:hover{color:#c3a16b;opacity:1}
 <section class="section section-dark" id="industries">
   <div class="container">
     <div class="industry-head reveal">
-      <div><span class="section-index">04 / Industry focus</span><h2 class="section-title display">Industry-led.<br><em>Built around real demand.</em></h2></div>
-      <p class="industry-note">Current areas of focus are informed by GTN’s entrepreneur network, advisor relationships, research and field experience. Sector participation is selected according to each programme’s objectives.</p>
+      <div><span class="section-index">02 / Industry Focus</span><h2 class="section-title display">Built around real industry demand.<br><em>Industry-led, Not One-size-fits-all.</em></h2></div>
+      <p class="industry-note">GTN focuses on advanced manufacturing, AI and digital technology, and new energy and power. We organise industry exchanges and focused collaboration across sub-sectors including semiconductors, robotics, high-end equipment, AI products and applications, spatial intelligence, energy storage, power equipment and smart grids.</p>
     </div>
-    <div class="industry-grid">
-      <article class="industry-card reveal"><span class="ind-no">01</span><div class="industry-icon"><svg viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4m10 0h4M5.6 5.6l2.8 2.8m7.2 7.2 2.8 2.8m0-12.8-2.8 2.8m-7.2 7.2-2.8 2.8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="8"/></svg></div><h3>AI &amp; Digital Technology</h3><p>AI applications, computing infrastructure, enterprise solutions and digital transformation.</p></article>
-      <article class="industry-card reveal delay-1"><span class="ind-no">02</span><div class="industry-icon"><svg viewBox="0 0 24 24"><path d="M4 20V9l8-5 8 5v11M8 20v-6h8v6M9 9h.01M15 9h.01M12 9v2"/><path d="M2 20h20"/></svg></div><h3>Advanced Manufacturing</h3><p>Smart manufacturing, industrial technology, robotics, semiconductors and supply-chain collaboration.</p></article>
-      <article class="industry-card reveal delay-2"><span class="ind-no">03</span><div class="industry-icon"><svg viewBox="0 0 24 24"><path d="M3 12h18M5 12l2-7h10l2 7M7 12v7m10-7v7M4 19h16M12 5V2m-2 2h4"/><path d="M9 15h6"/></svg></div><h3>New Energy &amp; Power</h3><p>Renewables, energy storage, power equipment, energy infrastructure and industrial applications.</p></article>
-      <article class="industry-card reveal delay-3"><span class="ind-no">04</span><div class="industry-icon"><svg viewBox="0 0 24 24"><path d="M3 16l2-5h11l3 5v3H3zM7 11l2-5h5l2 5M6 19a2 2 0 1 0 0 .01M17 19a2 2 0 1 0 0 .01"/><path d="M2 8h3m-2 3h2"/></svg></div><h3>Smart Mobility &amp; Emerging Industries</h3><p>New energy vehicles, low-altitude economy, smart hardware, new materials and related ecosystems.</p></article>
+    <div class="industry-main-grid">
+      <article class="industry-main-card reveal"><span class="ind-no">01</span><div class="industry-icon"><svg viewBox="0 0 24 24"><path d="M4 20V9l8-5 8 5v11M8 20v-6h8v6M9 9h.01M15 9h.01M12 9v2"/><path d="M2 20h20"/></svg></div><h3>Advanced Manufacturing</h3><span class="ind-en">Advanced Manufacturing</span><p>Semiconductors, robotics, high-end equipment, industrial automation and supply chain collaboration.</p></article>
+      <article class="industry-main-card reveal delay-1"><span class="ind-no">02</span><div class="industry-icon"><svg viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4m10 0h4M5.6 5.6l2.8 2.8m7.2 7.2 2.8 2.8m0-12.8-2.8 2.8m-7.2 7.2-2.8 2.8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="8"/></svg></div><h3>AI &amp; Digital Technology</h3><span class="ind-en">AI &amp; Digital Technology</span><p>AI products and applications, foundation models and spatial intelligence, enterprise AI adoption and smart hardware.</p></article>
     </div>
-    <div class="industry-foot"><span>Sector focus evolves with market demand</span><span>Research · Relationships · Access</span></div>
+    <div class="industry-secondary"><strong>One of our industry focuses · Related research and connections</strong><a href="../../research/reports/cleantech/index.html">New Energy &amp; Power (Storage · Power Equipment · Smart Grids) ↗</a><a href="../../research/reports/2024NEV/index.html">Smart Mobility &amp; Emerging Industries ↗</a></div>
+    <div class="industry-foot"><span>Focus areas: Advanced Manufacturing · AI &amp; Digital Technology · New Energy &amp; Power</span><span>Research · Relationships · Connections</span></div>
   </div>
 </section>
 
 <section class="section section-white" id="delivery">
   <div class="container">
-    <div class="delivery-intro reveal"><div><span class="section-index">05 / Programme delivery</span><h2 class="section-title display">From company needs to <em>actionable next steps.</em></h2></div><p>Market access is more than a one-off event. GTN structures research, resources and company engagement into a sequence of defined work stages, with clear outputs and follow-up.</p></div>
+    <div class="delivery-intro reveal"><div><span class="section-index">03 / Cross-Regional Exchange &amp; Collaboration</span><h2 class="section-title display">From industry topics to<br><em>exploring follow-on collaboration.</em></h2></div><p>GTN brings together relevant companies, industry advisers and professional institutions to define industry topics, identify participants and organise focused discussions or company visits, laying the basis for follow-up dialogue and collaboration. Each project is defined by actual circumstances and is not a fixed service for all members.</p></div>
     <div class="delivery-rail">
-      <article class="delivery-step reveal"><span class="delivery-dot"></span><span class="delivery-num">01</span><h3>Company Assessment</h3><p>Understand the technology, product maturity, business model, target market and readiness for international expansion.</p><span class="delivery-output">OUTPUT · Readiness profile &amp; programme objectives</span></article>
-      <article class="delivery-step reveal delay-1"><span class="delivery-dot"></span><span class="delivery-num">02</span><h3>Market Intelligence</h3><p>Assess industry structure, customer needs, competitive landscape, channels, policy context and market-entry considerations.</p><span class="delivery-output">OUTPUT · Market brief &amp; opportunity hypotheses</span></article>
-      <article class="delivery-step reveal delay-2"><span class="delivery-dot"></span><span class="delivery-num">03</span><h3>Partner &amp; Customer Mapping</h3><p>Identify potential customers, distributors, industry partners, technology partners, investors and other relevant organisations.</p><span class="delivery-output">OUTPUT · Prioritised stakeholder map</span></article>
-      <article class="delivery-step reveal"><span class="delivery-dot"></span><span class="delivery-num">04</span><h3>Business Matching</h3><p>Arrange company visits, one-to-one meetings, technical exchanges and industry discussions around clear agendas.</p><span class="delivery-output">OUTPUT · Meetings, briefs &amp; action records</span></article>
-      <article class="delivery-step reveal delay-1"><span class="delivery-dot"></span><span class="delivery-num">05</span><h3>Opportunity Development</h3><p>Track requirement validation, technical or commercial evaluation, sample testing, pilots and POC validation, and partnership negotiations.</p><span class="delivery-output">OUTPUT · Opportunity status &amp; next actions</span></article>
-      <article class="delivery-step reveal delay-2"><span class="delivery-dot"></span><span class="delivery-num">06</span><h3>Post-programme Follow-up</h3><p>Review progress, document open issues and coordinate relevant resources for the next stage after programme completion.</p><span class="delivery-output">OUTPUT · Follow-up review &amp; progress summary</span></article>
+      <article class="delivery-step reveal"><span class="delivery-dot"></span><span class="delivery-num">01</span><span class="step-tag">Assess</span><h3>Company Diagnosis</h3><p>Review technology, product maturity, business model, target markets and international readiness to clarify project objectives and key questions.</p><span class="delivery-output">May produce: direction summary, market readiness brief and project objectives.</span></article>
+      <article class="delivery-step reveal delay-1"><span class="delivery-dot"></span><span class="delivery-num">02</span><span class="step-tag">Assess</span><h3>Market Assessment</h3><p>Study the target market's industry structure, customer needs, competitive landscape, channels, policy environment and entry barriers.</p><span class="delivery-output">May produce: market brief, industry map, customer profile and entry recommendations.</span></article>
+      <article class="delivery-step reveal delay-2"><span class="delivery-dot"></span><span class="delivery-num">03</span><span class="step-tag">Assess</span><h3>Customer &amp; Partner Identification</h3><p>Screen potential customers, distributors, industry partners, technology collaborators, investors and other relevant institutions against company needs.</p><span class="delivery-output">May produce: target list, rationale for fit and engagement priorities.</span></article>
+      <article class="delivery-step reveal"><span class="delivery-dot"></span><span class="delivery-num">04</span><span class="step-tag">Sprint / Source</span><h3>Business Matching</h3><small class="step-en">Business Matching &amp; Market Discovery</small><p>Organise company visits, one-to-one meetings, technical exchanges, channel discussions and industry dialogue around defined topics.</p><span class="delivery-output">May produce: meeting schedule, notes, mutual needs and action records.</span></article>
+      <article class="delivery-step reveal delay-1"><span class="delivery-dot"></span><span class="delivery-num">05</span><span class="step-tag">Sprint / Source</span><h3>Opportunity Advancement</h3><p>Track needs confirmation, technical or commercial evaluation, sample testing, pilots and POC validation, and negotiation progress.</p><span class="delivery-output">May produce: opportunity tracker, stage report and next-step plan.</span></article>
+      <article class="delivery-step reveal delay-2"><span class="delivery-dot"></span><span class="delivery-num">06</span><span class="step-tag">Sprint / Source</span><h3>Follow-Up</h3><p>Continue check-ins after the project, recording completed items, open issues and resources requiring coordination.</p><span class="delivery-output">May produce: follow-up communication and progress records.</span></article>
     </div>
-    <div class="delivery-foot">The delivery framework is designed to be configured to each programme. Specific services, milestones, responsible parties and deliverables are confirmed before commencement; commercial outcomes are not guaranteed.</div>
+    <div class="delivery-foot">The above is a common pathway for GTN-organised cross-regional exchange and collaboration, not a fixed service for all members. Actual content, participants and follow-up arrangements are determined by the specific project and formally confirmed cooperation.</div>
   </div>
 </section>
 
 <section class="section section-paper" id="network">
   <div class="container">
-    <div class="section-head reveal"><div><span class="section-index">06 / Operating network</span><h2 class="section-title display">Relationships that can be <em>mobilised for delivery.</em></h2></div><div><p class="section-intro">GTN’s entrepreneur network provides a foundation for engagement. Industry advisors, market partners and participating institutions are brought together according to each programme’s requirements, with roles and availability confirmed against the agreed scope.</p><div class="section-rule">Local knowledge · Industry access · Coordination</div></div></div>
+    <div class="section-head reveal"><div><span class="section-index">04 / Operating Network</span><h2 class="section-title display">Connecting the network, organising projects.<br><em>Bringing professional resources into execution.</em></h2></div><div><p class="section-intro">GTN builds on its entrepreneur network together with industry advisers, market partners and participating institutions to assemble the professional resources required for each project. Participation and availability are subject to confirmation and project arrangements.</p><div class="section-rule">Local knowledge · Industry connections · Project coordination</div></div></div>
     <div class="network-layout">
-      <div class="network-feature reveal"><div class="eyebrow light">A cross-border connector</div><h3>Local context.<br>Cross-border reach.</h3><p>GTN connects China, ASEAN and selected international markets through entrepreneur relationships, industry expertise and regional market engagement. The operating model is built around the resources required for each programme, not a one-size-fits-all country list.</p><div class="network-routes"><div class="network-node"><strong>Singapore</strong><span>Regional base</span></div><div class="network-node"><strong>China</strong><span>Industry access</span></div><div class="network-node"><strong>ASEAN</strong><span>Market links</span></div><div class="network-node"><strong>Global</strong><span>Partner network</span></div></div></div>
+      <div class="network-feature reveal"><div class="eyebrow light">Connecting China, Singapore and ASEAN</div><h3>Local insight.<br>Cross-regional reach.</h3><p>GTN connects China, Singapore, ASEAN and other priority international markets, delivering projects through entrepreneur relationships, industry expertise and regional market practice. Our operating model organises resources around each project rather than a fixed country list.</p><div class="network-routes"><div class="network-node"><strong>Singapore</strong><span>Regional hub</span></div><div class="network-node"><strong>China</strong><span>Industry &amp; market</span></div><div class="network-node"><strong>ASEAN</strong><span>Regional market</span></div><div class="network-node"><strong>Global</strong><span>Partner network</span></div></div></div>
       <div class="network-capabilities reveal delay-1">
-        <article class="capability"><span class="cap-no">01 / People</span><h4>Entrepreneur Network</h4><p>Business owners and C-suite members who contribute market perspectives, industry relationships and cross-border engagement.</p></article>
-        <article class="capability"><span class="cap-no">02 / Expertise</span><h4>Industry Advisors</h4><p>Sector knowledge and professional experience across technology, manufacturing, investment and international business.</p></article>
-        <article class="capability"><span class="cap-no">03 / Markets</span><h4>Regional Relationships</h4><p>Local contacts and market partners who may support research, introductions and on-the-ground coordination when confirmed.</p></article>
-        <article class="capability"><span class="cap-no">04 / Institutions</span><h4>Industry &amp; Ecosystem Partners</h4><p>Engagement with companies, associations, institutions and innovation ecosystem participants around shared objectives.</p></article>
+        <article class="capability"><span class="cap-no">01 / Network</span><h4>Entrepreneur &amp; Corporate Network</h4><small class="cap-en">Entrepreneur &amp; Corporate Network</small><p>Company needs, industry experience and access to cross-regional exchange.</p></article>
+        <article class="capability"><span class="cap-no">02 / Expertise</span><h4>Industry Adviser &amp; Expert Network</h4><small class="cap-en">Industry Advisor Network</small><p>Industry judgment, professional guidance and project participation.</p></article>
+        <article class="capability"><span class="cap-no">03 / Market</span><h4>Regional Partner Network</h4><small class="cap-en">Regional Partner Network</small><p>Market intelligence, local companies and industry connections.</p></article>
+        <article class="capability"><span class="cap-no">04 / Execution</span><h4>Programme &amp; Event Coordination</h4><small class="cap-en">Programme &amp; Event Coordination</small><p>Participant coordination, agenda design, delivery and follow-up.</p></article>
+        <article class="capability"><span class="cap-no">05 / Research</span><h4>Research &amp; Market Intelligence</h4><small class="cap-en">Research &amp; Market Intelligence</small><p>Industry information, country research and company cases.</p></article>
+        <article class="capability"><span class="cap-no">06 / Ecosystem</span><h4>Institutional &amp; Industry Partner Network</h4><small class="cap-en">Institutional &amp; Industry Partner Network</small><p>Industry bodies, professional institutions and cooperation platforms.</p></article>
+        <article class="capability capability--wide"><div><span class="cap-no">07 / Demand</span><h4>Corporate Technology Demand</h4><small class="cap-en">Corporate Technology Demand</small><p>We continuously collect technology and application requirements from manufacturers and industrial parks, matching solutions and organising exchanges and POC design.</p></div><a class="cap-btn" href="mailto:gatewaytonew@gmail.com?subject=%E6%8F%90%E4%BA%A4%E6%8A%80%E6%9C%AF%E9%9C%80%E6%B1%82">Submit a technology need →</a></article>
       </div>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:26px;margin-top:22px">
+      <a class="record-link" href="../../advisors/index.html">View Industry Advisors ↗</a>
+      <a class="record-link" href="../../programs/GTN-Research/index.html">Industry Research &amp; Matching ↗</a>
     </div>
   </div>
 </section>
 
 <section class="section section-white" id="experience">
   <div class="container record-layout">
-    <aside class="record-aside reveal"><span class="section-index">07 / Track record</span><h2 class="display">Experience built <em>in the field.</em></h2><p>GTN’s market connections are grounded in corporate visits, industry research, cross-border exchanges and business collaboration. International practice dates back to 2012; the GTN brand was established in 2024. These milestones are presented separately.</p><div class="section-rule">From fieldwork to relationships</div></aside>
+    <aside class="record-aside reveal"><span class="section-index">05 / Track Record &amp; Practice</span><h2 class="display">Built through<br><em>long-term practice.</em></h2><p>GTN's market-connection capability is built on long-term company visits, industry research, cross-border exchanges and corporate cooperation. International practice began in 2012 and the GTN brand was established in 2024; the two are presented separately and are not treated as the same founding date.</p><div class="section-rule">From fieldwork to relationship networks</div></aside>
     <div class="record-timeline reveal delay-1">
-      <article class="record-item"><span class="record-year">2012—2026</span><div class="record-copy"><span class="record-kicker">Overseas market exploration</span><h3>38 overseas study tours recorded.</h3><p>Field visits and market exploration across multiple regions, including Central Asia, Europe and Southeast Asia. The work has included company visits, industry research and first-hand market observation.</p><a class="record-link" href="https://gatewaytonew.com/programs/GTN-Global-Trip/">Explore GTN Global Study Tours ↗</a></div></article>
-      <article class="record-item"><span class="record-year">2026</span><div class="record-copy"><span class="record-kicker">Cross-border industry exchange</span><h3>Connecting international members with Chinese specialised SMEs.</h3><p>During exchanges around the WTCA Asia-Pacific meeting, GTN facilitated in-person engagement between international GTN members AIDX and Bodynetic and Chinese specialised and innovative enterprises.</p><a class="record-link" href="https://gatewaytonew.com/events/">Browse practice records ↗</a></div></article>
-      <article class="record-item"><span class="record-year">2024</span><div class="record-copy"><span class="record-kicker">Industry convening</span><h3>GTN’s first Going Global Summit.</h3><p>The summit brought together manufacturing entrepreneurs, technology innovators, cross-border platforms and guests from multiple countries and regions to exchange perspectives on industry, technology, trade and international markets.</p><a class="record-link" href="https://gatewaytonew.com/events/">Explore the event archive ↗</a></div></article>
+      <article class="record-item"><span class="record-year">2012—2026</span><div class="record-copy"><span class="record-kicker">FIELDWORK</span><h3>From market research and company visits to cross-regional business exchange.</h3><p>Past practice covers industry research and matching, executive study tours, GTN Trade Missions, the Global CEO China Tour, forums and focused exchanges. More than 70 recorded activities and cooperation initiatives form GTN's public track record.</p><a class="record-link" href="../../events/">Explore 70+ Practice Records ↗</a></div></article>
+      <article class="record-item"><span class="record-year">2026</span><div class="record-copy"><span class="record-kicker">CROSS-BORDER EXCHANGE</span><h3>International companies meet Chinese specialist enterprises.</h3><p>Participated in exchanges around the WTCA Asia Pacific Conference and facilitated face-to-face meetings between GTN international corporate members AIDX and Bodynetic and Chinese specialist entrepreneurs.</p><a class="record-link" href="../../index.html">Explore GTN ↗</a></div></article>
+      <article class="record-item"><span class="record-year">2024</span><div class="record-copy"><span class="record-kicker">INDUSTRY EXCHANGE</span><h3>Inaugural Going-Global Business Summit.</h3><p>Brought together manufacturing entrepreneurs, technology innovators, cross-border platforms and guests from multiple countries and regions to share practice in manufacturing, innovation, cross-border trade and international markets.</p><a class="record-link" href="../../events/">Browse Practice Records ↗</a></div></article>
+    </div>
+  </div>
+  <div class="container">
+    <div class="record-metrics reveal">
+      <div class="record-metric"><strong>70+</strong><span>Activity &amp; collaboration records</span><small>Activity &amp; Collaboration Records</small></div>
+      <div class="record-metric"><strong>20+</strong><span>Countries &amp; regions engaged</span><small>Countries &amp; Territories Involved</small></div>
+      <div class="record-metric"><strong>1,000+</strong><span>Cumulative participant attendances</span><small>Participant Attendances</small></div>
+      <div class="record-metric"><strong>100+</strong><span>Entrepreneur members</span><small>Entrepreneur Members</small></div>
+    </div>
+    <p class="record-note">Cumulative participant attendances, not unique individuals.</p>
+  </div>
+  <div class="container" style="margin-top:34px">
+    <div class="resource-grid">
+      <div class="resource-card reveal"><small>PRACTICE AREA</small><div><strong>Research &amp; Industry Insight</strong><span>Industry research, market intelligence and decision reference.</span></div></div>
+      <div class="resource-card reveal delay-1"><small>PRACTICE AREA</small><div><strong>Market Exploration &amp; Visits</strong><span>Overseas company visits, fieldwork and market information gathering.</span></div></div>
+      <div class="resource-card reveal delay-2"><small>PRACTICE AREA</small><div><strong>International Corporate Exchange</strong><span>Connecting GTN international members, industry advisers and target companies.</span></div></div>
+      <div class="resource-card reveal delay-3"><small>PRACTICE AREA</small><div><strong>Growth-Stage Support</strong><span>Learning and capability-building resources for companies at internationalisation stages.</span></div></div>
     </div>
   </div>
 </section>
 
 <section class="section resources-section" id="resources">
   <div class="container">
-    <div class="resources-heading reveal"><div><span class="section-index">08 / Research &amp; programmes</span><h2 class="section-title display">A growing base of <em>market knowledge and practice.</em></h2></div><p>Explore GTN’s existing research, market exploration activities, industry relationships and growth resources.</p></div>
+    <div class="resources-heading reveal"><div><span class="section-index">PRACTICE SNAPSHOTS</span><h2 class="section-title display">A growing base of<br><em>research and practice.</em></h2></div><p>Explore GTN's research, market exploration activities, industry relationships and growth resources.</p></div>
     <div class="resource-grid">
-      <a class="resource-card reveal" href="https://gatewaytonew.com/programs/GTN-Research/"><small>Research / Industry</small><div><strong>Research &amp; Industry Matching</strong><span>Industry research, market intelligence and focused business connections.</span></div><b>↗</b></a>
-      <a class="resource-card reveal delay-1" href="https://gatewaytonew.com/programs/GTN-Global-Trip/"><small>Market Exploration</small><div><strong>GTN Global Study Tours</strong><span>Overseas company visits, field research and market exploration.</span></div><b>↗</b></a>
-      <a class="resource-card reveal delay-2" href="https://gatewaytonew.com/programs/GTN-China-Tour/"><small>China Market Visits</small><div><strong>Global CEO China Tour</strong><span>Explore China’s innovation, manufacturing and industry ecosystems.</span></div><b>↗</b></a>
-      <a class="resource-card reveal delay-3" href="https://gatewaytonew.com/courses/"><small>Grow with GTN</small><div><strong>Global Expansion Support</strong><span>Growth learning and development resources for business leaders.</span></div><b>↗</b></a>
-      <a class="resource-card reveal" href="https://gatewaytonew.com/advisors/"><small>Industry Network</small><div><strong>Industry Advisors</strong><span>Explore professional expertise and industry experience across the network.</span></div><b>↗</b></a>
-      <a class="resource-card reveal delay-1" href="https://gatewaytonew.com/research/matrix/ai-southeast-asia/"><small>Industry × Region</small><div><strong>AI × Southeast Asia</strong><span>Industry and regional perspectives for market exploration.</span></div><b>↗</b></a>
-      <a class="resource-card reveal delay-2" href="https://gatewaytonew.com/research/matrix/new-energy-middle-east/"><small>Market Intelligence</small><div><strong>New Energy &amp; Power × Middle East</strong><span>Sector-specific insight into regional market contexts.</span></div><b>↗</b></a>
-      <a class="resource-card reveal delay-3" href="https://gatewaytonew.com/research/matrix/new-energy-europe/"><small>Market Intelligence</small><div><strong>New Energy &amp; Power × Europe</strong><span>Sector-specific insight into regional market contexts.</span></div><b>↗</b></a>
-      <a class="resource-card reveal" href="https://gatewaytonew.com/research/matrix/auto-tech-europe/"><small>Market Intelligence</small><div><strong>Smart Mobility × Europe</strong><span>Explore automotive technology and mobility market themes.</span></div><b>↗</b></a>
+      <a class="resource-card reveal" href="../../programs/GTN-Research/index.html"><small>RESEARCH / INDUSTRY</small><div><strong>Industry Research &amp; Matching</strong><span>Industry research, market intelligence and targeted business connections.</span></div><b>↗</b></a>
+      <a class="resource-card reveal delay-1" href="../../programs/GTN-Global-Trip/index.html"><small>MARKET EXPLORATION</small><div><strong>GTN Trade Missions</strong><span>Company visits, fieldwork and market exploration. 38 overseas missions recorded.</span></div><b>↗</b></a>
+      <a class="resource-card reveal delay-2" href="../../programs/GTN-China-Tour/index.html"><small>CHINA MARKET VISITS</small><div><strong>Global CEO China Tour</strong><span>Explore China's innovation, manufacturing and industry ecosystem.</span></div><b>↗</b></a>
+      <a class="resource-card reveal delay-3" href="../../courses/index.html"><small>GROW WITH GTN</small><div><strong>Going-Global Growth Programme</strong><span>Practical learning and growth resources for business decision-makers.</span></div><b>↗</b></a>
+      <a class="resource-card reveal" href="../../advisors/index.html"><small>INDUSTRY NETWORK</small><div><strong>Industry Adviser Network</strong><span>Advisers connecting industry experience and professional judgment.</span></div><b>↗</b></a>
+      <a class="resource-card reveal delay-1" href="../../research/matrix/ai-southeast-asia/index.html"><small>INDUSTRY × REGION</small><div><strong>Industry × Region Briefings</strong><span>AI and Southeast Asia market perspectives.</span></div><b>↗</b></a>
+      <a class="resource-card reveal delay-2" href="../../research/matrix/new-energy-middle-east/index.html"><small>MARKET INTELLIGENCE</small><div><strong>New Energy &amp; Power × Middle East</strong><span>Regional market information for priority industries.</span></div><b>↗</b></a>
+      <a class="resource-card reveal delay-3" href="../../research/matrix/new-energy-europe/index.html"><small>MARKET INTELLIGENCE</small><div><strong>New Energy &amp; Power × Europe</strong><span>Regional market information for priority industries.</span></div><b>↗</b></a>
+      <a class="resource-card reveal" href="../../research/matrix/auto-tech-europe/index.html"><small>MARKET INTELLIGENCE</small><div><strong>NEV &amp; Smart Mobility × Europe</strong><span>Automotive technology and smart mobility market topics.</span></div><b>↗</b></a>
+    </div>
+  </div>
+</section>
+
+<section class="section section-paper" id="membership">
+  <div class="container">
+    <div class="membership-block reveal">
+      <div><span class="section-index">06 / GTN Membership</span><h3>Long-term connection, separate from project services.</h3><p>GTN Membership is a long-term network for entrepreneurs, priced separately from project services such as market entry and technology sourcing. Members can take part in ongoing cross-regional industry exchange, member gatherings and network connections.</p></div>
+      <a class="button button-primary" href="../../members/index.html">Explore GTN Membership <span class="arrow">→</span></a>
     </div>
   </div>
 </section>
 
 <section class="collaboration" id="collaborate">
   <div class="container collab-inner">
-    <div class="reveal"><div class="eyebrow light">Institutional &amp; programme collaboration</div><h2 class="display">Start with a shared objective. <em>Design executable innovation and market programmes.</em></h2><p>GTN welcomes conversations with government agencies, innovation parks, universities, industry associations, industry organisations and companies seeking to develop practical innovation and market access initiatives. Objectives, target company profiles, market activities, expert involvement and delivery indicators can be agreed before execution and tracked throughout the programme.</p></div>
-    <div class="collab-side reveal delay-1"><small>Let’s explore a collaboration</small><strong>Start with a shared objective.<br>Design executable innovation and market programmes.</strong><a href="mailto:gatewaytonew@gmail.com?subject=GTN%20Market%20Access%20Programme%20Discussion">Discuss a programme <span>↗</span></a></div>
+    <div class="reveal"><div class="eyebrow light">Institutional &amp; Programme Collaboration</div><h2 class="display">Starting from shared objectives,<em>we design executable innovation and market projects.</em></h2><p>When working with government agencies, innovation parks, universities, chambers of commerce, industry organisations and companies, GTN can jointly define project objectives, participant profiles, market activities, expert involvement and delivery indicators around a defined market, sector and company group. Scope, roles and outcome definitions are confirmed before launch and tracked throughout delivery.</p></div>
+    <div class="collab-side reveal delay-1"><small>Choose your next step</small><strong>Request an assessment, submit a need,<br>or explore the member network.</strong><div class="collab-actions"><a href="mailto:gatewaytonew@gmail.com?subject=Market%20Entry%20Assessment">Request a Market Entry Assessment <span>↗</span></a><a href="mailto:gatewaytonew@gmail.com?subject=Technology%20Sourcing%20Request">Submit a Technology Need <span>↗</span></a><a class="ghost" href="mailto:gatewaytonew@gmail.com?subject=GTN%20Membership">Explore Membership <span>↗</span></a></div></div>
   </div>
 </section>
-</main>
 
 <footer class="site-footer">
   <div class="container">
     <div class="footer-main">
       <a class="footer-brand" href="https://gatewaytonew.com/en/"><span class="footer-brand-mark">G</span><span><strong>GATEWAY TO NEW</strong><small>GLOBAL CHINESE-SPEAKING ENTREPRENEURS CLUB</small></span></a>
-      <nav class="footer-nav" aria-label="Footer navigation"><a href="https://gatewaytonew.com/en/">Home</a><a href="https://gatewaytonew.com/advisors/">Advisors</a><a href="https://gatewaytonew.com/events/">Track Record</a><a href="https://gatewaytonew.com/programs/GTN-Global-Trip/">Global Study Tours</a><a href="mailto:gatewaytonew@gmail.com">Contact</a><a href="https://gatewaytonew.com/what-we-do/">中文版本</a></nav>
+      <nav class="footer-nav" aria-label="Footer navigation"><a href="https://gatewaytonew.com/en/">Home</a><a href="https://gatewaytonew.com/advisors/">Advisors</a><a href="https://gatewaytonew.com/events/">Track Record</a><a href="https://gatewaytonew.com/programs/GTN-Global-Trip/">Global Study Tours</a><a href="mailto:gatewaytonew@gmail.com">Contact</a><a href="https://gatewaytonew.com/what-we-do/">Chinese Version</a></nav>
     </div>
     <div class="footer-bottom"><span>© Gateway To New (GTN) · Global Chinese-Speaking Entrepreneurs Club</span><span class="disclaimer">This page describes GTN’s independently developed capabilities and programme approach. Programme scope, company eligibility, partner participation and any applicable support are subject to the relevant initiative’s requirements and formal confirmation. Market access activities and business introductions do not guarantee orders, investment, financing or regulatory approvals.</span></div>
   </div>
@@ -641,7 +666,7 @@ a.gtn-back:hover{color:#c3a16b;opacity:1}
 })();
 </script>
 <script>
-/* 统一返回按钮：回到来源页并恢复原滚动位置，并在顶部导航与底部自动加返回按钮 */
+/* Unified back button */
 (function () {
   var KEY = 'gtn:scroll:';
   var pathKey = function () { return location.pathname + location.search; };
@@ -649,10 +674,10 @@ a.gtn-back:hover{color:#c3a16b;opacity:1}
   var prefix = (function () {
     var ss = document.getElementsByTagName('script');
     for (var i = 0; i < ss.length; i++) {
-      var src = ss[i].src || '';
+      var src = ss[i].getAttribute('src') || '';
       if (/script\.js(\?|#|$)/.test(src)) {
         try {
-          var rootPath = decodeURIComponent(new URL(src).pathname).replace(/script\.js$/, '');
+          var rootPath = decodeURIComponent(new URL(src, location.href).pathname).replace(/script\.js$/, '');
           var pageDir = decodeURIComponent(location.pathname).replace(/[^/]*$/, '');
           if (pageDir.indexOf(rootPath) === 0) {
             var rel = pageDir.slice(rootPath.length);
@@ -661,18 +686,13 @@ a.gtn-back:hover{color:#c3a16b;opacity:1}
         } catch (e) {}
       }
     }
-    return '../../';
+    return '../';
   })();
   var isHome = false;
   try {
     var pn = decodeURIComponent(location.pathname);
     if (prefix === '' && /(^|\/)index\.html$/i.test(pn)) isHome = true;
     if (prefix === '../' && /\/en\/index\.html$/i.test(pn)) isHome = true;
-  } catch (e) {}
-  var isEn = false;
-  try {
-    var lg = (document.documentElement.getAttribute('lang') || '').toLowerCase();
-    isEn = lg.indexOf('en') === 0 || /\/en\//i.test(decodeURIComponent(location.pathname));
   } catch (e) {}
   var save = function () {
     try { sessionStorage.setItem(KEY + pathKey(), String(window.scrollY || window.pageYOffset || 0)); } catch (e) {}
@@ -703,8 +723,8 @@ a.gtn-back:hover{color:#c3a16b;opacity:1}
   var injectBack = function () {
     if (isHome) return;
     var href = prefix + 'index.html';
-    var link = '<a class="gtn-back" href="' + href + '">&larr; ' + (isEn ? 'Back' : '返回上一页') + '</a>';
-    var nav = document.querySelector('#primary-nav, #gtnNav, #gtn-nav, .gtn-nav, .nav-links, .main-nav, .bd-nav, header nav');
+    var link = '<a class="gtn-back" href="' + href + '">&larr; Back</a>';
+    var nav = document.querySelector('#primary-nav, #gtnNav, #gtn-nav, .gtn-nav, .nav-links, .main-nav');
     if (nav && !nav.querySelector('.gtn-back')) {
       nav.insertAdjacentHTML('afterbegin', link);
     } else if (!nav) {
@@ -719,7 +739,7 @@ a.gtn-back:hover{color:#c3a16b;opacity:1}
     }
     var footer = document.querySelector('footer');
     if (footer && !footer.querySelector('.gtn-back')) {
-      var holder = footer.querySelector('.ft-nav-col:last-child, .ft-nav, .site-footer-inner, .footer-inner, .footer-bottom, .footer-nav, .bottom-bar') || footer;
+      var holder = footer.querySelector('.ft-nav-col:last-child') || footer.querySelector('.ft-nav') || footer.querySelector('.site-footer-inner') || footer.querySelector('.footer-bottom') || footer.querySelector('.footer-nav') || footer.querySelector('.wrap') || footer;
       holder.insertAdjacentHTML('beforeend', link);
     }
   };

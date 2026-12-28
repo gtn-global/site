@@ -163,6 +163,15 @@ body.case-page{
 }
 .case-card-visual[data-tone="saudi"]{background:linear-gradient(135deg,#b08a4d 0%,#5b5b3c 55%,#153a30 100%)}
 .case-card-detail a{color:#8b6a3a;font-weight:700;text-decoration:none}
+.case-card-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:8px 0 10px}
+.case-card-metrics .metric{padding:8px 9px;border:1px solid rgba(30,49,41,.12);border-radius:8px;background:#f7f4ec}
+.case-card-metrics strong{display:block;color:var(--gtn-forest);font-size:15px;line-height:1.2}
+.case-card-metrics span{display:block;margin-top:3px;color:#7a827b;font-size:10px;line-height:1.4}
+.case-filter-count{margin:10px 0 0;color:#6c746d;font-size:12px}
+.case-empty{margin:18px 0;padding:18px;border:1px dashed rgba(30,49,41,.25);border-radius:10px;color:#6c746d;font-size:13px;text-align:center}
+@media(max-width:600px){.case-card-metrics{grid-template-columns:1fr}}
+.case-contact-wrap{padding:clamp(36px,4.5vw,56px) 0 clamp(72px,8vw,108px)}
+.case-contact-wrap .case-boundary{margin-top:0}
 </style>
 <style id="cases-horizontal-cards">
 .case-card-grid{display:grid;grid-template-columns:1fr;gap:14px}
@@ -191,54 +200,14 @@ body.case-page{
   .case-card-body{padding:14px}
 }
 </style>
+
 </head>
 <body class="case-page">
   <header class="topbar topbar--dark">
   <div class="topbar-inner">
-    <a href="../../en/index.html" class="wordmark"><img src="../../assets/img/logo-g.svg" alt="海鑫汇" class="logo-wordmark" fetchpriority="high"><span class="wm-text"><span class="sub">GATEWAY TO NEW</span><span class="slogan">海鑫汇</span></span></a>
+    <a href="../../index.html" class="wordmark"><img src="../../assets/img/logo-g.svg" alt="Gateway To New" class="logo-wordmark" fetchpriority="high"><span class="wm-text"><span class="sub">GATEWAY TO NEW</span></span></a>
     <div class="lang-switch inline" aria-label="Language"><a class="lang-link" href="../index.html" hreflang="zh-CN" lang="zh-CN">CN</a><span class="lang-sep">|</span><b class="lang-current" aria-current="true">EN</b></div>
-    <button type="button" class="nav-toggle" aria-label="打开导航菜单" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span></button>
-    <!-- NAV-SYNC:START -->
-<style>
-/* Shared GTN navigation — generated into every nav-bearing page by tools/sync-nav.mjs */
-.nav-links{display:flex!important;align-items:center;gap:clamp(12px,1.45vw,23px);margin-left:16px!important;color:currentColor!important;font-size:12px!important}
-.nav-item{position:relative}
-.nav-row{display:flex;align-items:center;gap:4px}
-.nav-top,.nav-links>a:not(.nav-cta){color:currentColor!important;opacity:.78;font-size:11px!important;white-space:nowrap;text-decoration:none!important;transition:color .25s,opacity .25s}
-.nav-top:hover,.nav-links>a:not(.nav-cta):hover{color:currentColor!important;opacity:1}
-.nav-caret{border:0!important;background:transparent!important;color:currentColor!important;opacity:.55;padding:5px!important;cursor:pointer;transition:opacity .25s}
-.nav-caret:hover{opacity:1}
-.nav-drop{position:absolute;top:calc(100% + 12px);left:-18px;min-width:220px;max-height:min(72vh,620px);overflow:auto;padding:13px;background:#132f2b!important;border:1px solid rgba(226,201,154,.22)!important;box-shadow:0 22px 50px rgba(0,0,0,.22);border-radius:0!important;display:none;z-index:120}
-@media(min-width:901px){.nav-item::after{content:"";position:absolute;left:0;right:0;top:100%;height:12px;display:none;z-index:119}.nav-item:hover::after,.nav-item:focus-within::after{display:block}}
-.nav-item:hover .nav-drop,.nav-item:focus-within .nav-drop,.nav-drop.open{display:block}
-.nav-drop a,.nav-drop .drop-group{display:block;padding:9px 10px;color:rgba(255,254,249,.76)!important;font-size:11px!important;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.08)}
-.nav-drop .drop-group{color:#e2c99a!important;font-weight:700;letter-spacing:.08em}
-.nav-drop a:hover{color:#e2c99a!important;background:rgba(255,255,255,.04)}
-.nav-cta{padding:11px 14px!important;background:#e2c99a!important;color:#0c1f1e!important;font-size:10px!important;font-weight:800!important;letter-spacing:.08em;text-transform:uppercase;text-decoration:none!important;transition:transform .25s,background .25s}
-.nav-cta:hover{background:#f0d9ac!important;transform:translateY(-2px)}
-@media(max-width:900px){
-  .nav-toggle{display:block!important}
-  .nav-links{display:none!important;position:absolute;top:76px;left:0;right:0;margin:0!important;padding:15px 27px 24px!important;background:#0c1f1e!important;color:rgba(255,255,255,.77)!important;border-bottom:1px solid rgba(226,201,154,.22);box-shadow:0 18px 38px rgba(0,0,0,.2);flex-direction:column!important;align-items:stretch!important;gap:3px!important}
-  .nav-links.open{display:flex!important}
-  .nav-row{justify-content:space-between;min-height:38px}
-  .nav-top,.nav-links>a{font-size:12px!important;padding:10px 0!important}
-  .nav-item{border-bottom:1px solid rgba(255,255,255,.08)}
-  .nav-drop{position:static;display:none;max-height:none;min-width:0;margin:0 0 12px 10px;padding:6px 10px;background:#132f2b!important;box-shadow:none;border:0!important;border-left:1px solid rgba(226,201,154,.32)!important}
-  .nav-item:focus-within .nav-drop,.nav-item:hover .nav-drop{display:none}
-  .nav-item .nav-drop.open{display:block}
-  .nav-cta{align-self:flex-start;margin-top:12px;padding:12px 18px!important}
-}
-</style>
-<nav class="nav-links" id="primary-nav">
-<div class="nav-item"><span class="nav-row"><a class="nav-top" href="../../en/index.html#about">About GTN</a><button aria-expanded="false" aria-label="Expand「About GTN」子菜单" class="nav-caret" type="button">▾</button></span>
-<div class="nav-drop">
-<span class="drop-group">About GTN</span>
-<a href="../../en/index.html#about">Who We Are</a>
-<a href="../../en/index.html#connected">Track Record</a>
-<a href="../../en/index.html#gallery">Our Journey</a>
-</div>
-</div>
-<div class="nav-item"><span class="nav-row"><a class="nav-top" href="../../en/index.html#network">Global Network</a><button aria-expanded="false" aria-label="Expand「Global Network」子菜单" class="nav-caret" type="button">▾</button></span>
+<div class="nav-item"><span class="nav-row"><a class="nav-top" href="../../en/index.html#network">Global Network</a><button aria-expanded="false" aria-label="Expand Global Network menu" class="nav-caret" type="button">▾</button></span>
 <div class="nav-drop">
 <span class="drop-group">Global Network</span>
 <a href="../../en/index.html#network">Network Overview</a>
@@ -248,7 +217,7 @@ body.case-page{
 </div>
 </div>
 <div class="nav-item"><span class="nav-row"><a class="nav-top" href="../../members/en/index.html">International Members</a></span></div>
-<div class="nav-item"><span class="nav-row"><a class="nav-top" href="../../en/index.html#feature">What We Do</a><button aria-expanded="false" aria-label="Expand「What We Do」子菜单" class="nav-caret" type="button">▾</button></span>
+<div class="nav-item"><span class="nav-row"><a class="nav-top" href="../../en/index.html#feature">What We Do</a><button aria-expanded="false" aria-label="Expand What We Do menu" class="nav-caret" type="button">▾</button></span>
 <div class="nav-drop">
 <span class="drop-group">What We Do</span>
 <a href="../../programs/GTN-Global-Trip/en/index.html">GTN Global Connect</a>
@@ -261,7 +230,7 @@ body.case-page{
 <a href="../../programs/featured/chuhaiban/en/index.html">Hejun Business School Global Expansion Programme</a>
 </div>
 </div>
-<div class="nav-item nav-more"><span class="nav-row"><span class="nav-top">Research &amp; Market Intelligence</span><button aria-expanded="false" aria-label="Expand「Research &amp; Market Intelligence」子菜单" class="nav-caret" type="button">▾</button></span>
+<div class="nav-item nav-more"><span class="nav-row"><span class="nav-top">Research &amp; Market Intelligence</span><button aria-expanded="false" aria-label="Expand Research &amp; Market Intelligence menu" class="nav-caret" type="button">▾</button></span>
 <div class="nav-drop">
 <span class="drop-group">Research &amp; Market Intelligence</span>
 <a href="../../research/reports/en/index.html">All Research Reports</a>
@@ -277,12 +246,12 @@ body.case-page{
   <main>
     <section class="case-hero"><div class="case-shell case-hero-grid">
         <div>
-          <p class="case-eyebrow">GTN / PRACTICE ARCHIVE</p>
-          <h1>From business needs<br><em>to real engagement.</em></h1>
-          <p class="case-hero-lead">From business needs assessment and target market evaluation to partner identification, business engagement and progress tracking, GTN organises projects in defined stages and maintains traceable records of the process.</p>
-          <div class="case-hero-meta"><span>70+ activities &amp; collaborations</span><span>20+ countries &amp; regions</span><span>1,000+ participant engagements</span><span>100+ C-level entrepreneur members</span></div>
+          <p class="case-eyebrow">GTN · PRACTICE CASES</p>
+          <h1>Turning cross-border initiatives into <em>verifiable outcomes</em></h1>
+          <p class="case-hero-lead">GTN connects strategy, resources and local execution through a six-step approach. Each case is filed by challenge, action, result and method so visitors can quickly assess what may be transferable.</p>
+          <div class="case-hero-meta"><span>Six-step approach</span><span>Case archive</span><span>Scope of commitment</span><span>Verifiable outcomes</span></div>
         </div>
-        <aside class="case-hero-aside"><span class="aside-number">01—06</span><p>From needs identification to follow-up review, the six stages correspond to defined work and process records. Project progress is based on information confirmed by both parties.</p></aside>
+        <aside class="case-hero-aside"><span class="aside-number">01—06</span><p>Six steps, not six reports: every step has defined actions, deliverables and review criteria.</p></aside>
       </div></section>
 
     <section class="case-section case-process" id="how-we-work">
@@ -290,131 +259,182 @@ body.case-page{
         <div class="case-section-head">
           <div>
             <p class="case-section-kicker">HOW WE WORK / PROJECT APPROACH</p>
-            <h2>How We Work</h2>
+            <h2>Six-step approach: every step has a deliverable</h2>
           </div>
-          <p class="case-section-intro">We start with the company's actual business needs and work through market assessment, partner identification, business engagement and follow-up. Each stage is documented so that progress can be reviewed by the parties involved.</p>
+          <p class="case-section-intro">From research to review, we cut unnecessary activity and deliver verifiable results at each stage.</p>
         </div>
         <div class="case-process-grid">
           <article class="case-step">
             <div class="case-step-top"><span class="case-step-no">01</span><span class="case-step-mark" aria-hidden="true"></span></div>
-            <h3>Understand Business Needs</h3>
-            <p>Discuss the company's business objectives, products and operating constraints.</p>
-            <div class="case-deliverable"><span>Deliverable</span><strong>Business Needs Brief</strong></div>
+            <h3>Needs Diagnosis</h3>
+            <p>Clarify objectives, available resources and boundaries.</p>
+            <div class="case-deliverable"><span>Deliverable</span><strong>Diagnosis Brief</strong></div>
           </article>
           <article class="case-step">
             <div class="case-step-top"><span class="case-step-no">02</span><span class="case-step-mark" aria-hidden="true"></span></div>
-            <h3>Assess Target Markets</h3>
-            <p>Review target markets, prospective customers and the competitive landscape.</p>
-            <div class="case-deliverable"><span>Deliverable</span><strong>Preliminary Market Assessment</strong></div>
+            <h3>Pathway Design</h3>
+            <p>Break down stages, priority workstreams and metrics.</p>
+            <div class="case-deliverable"><span>Deliverable</span><strong>Project Roadmap</strong></div>
           </article>
           <article class="case-step">
             <div class="case-step-top"><span class="case-step-no">03</span><span class="case-step-mark" aria-hidden="true"></span></div>
-            <h3>Identify Relevant Companies & Partners</h3>
-            <p>Shortlist potential organisations based on the requirements and a clear rationale for fit.</p>
-            <div class="case-deliverable"><span>Deliverable</span><strong>List of Potential Partners</strong></div>
+            <h3>Resource Matching</h3>
+            <p>Identify relevant regional partners, advisers and institutions.</p>
+            <div class="case-deliverable"><span>Deliverable</span><strong>Resource Shortlist</strong></div>
           </article>
           <article class="case-step">
             <div class="case-step-top"><span class="case-step-no">04</span><span class="case-step-mark" aria-hidden="true"></span></div>
-            <h3>Facilitate Business Engagements</h3>
-            <p>Arrange meetings, visits or roundtables to enable direct discussion between the parties.</p>
-            <div class="case-deliverable"><span>Deliverable</span><strong>Meeting Arrangements & Notes</strong></div>
+            <h3>Local Execution</h3>
+            <p>Deliver activities, channels and content on the ground.</p>
+            <div class="case-deliverable"><span>Deliverable</span><strong>Execution Plan</strong></div>
           </article>
           <article class="case-step">
             <div class="case-step-top"><span class="case-step-no">05</span><span class="case-step-mark" aria-hidden="true"></span></div>
-            <h3>Track Opportunity Progress</h3>
-            <p>Record the next steps agreed by both parties and the person responsible for each action.</p>
-            <div class="case-deliverable"><span>Deliverable</span><strong>Progress Record</strong></div>
+            <h3>Review &amp; Course Correction</h3>
+            <p>Track metrics, adjust course and verify outcomes.</p>
+            <div class="case-deliverable"><span>Deliverable</span><strong>Review Report</strong></div>
           </article>
           <article class="case-step">
             <div class="case-step-top"><span class="case-step-no">06</span><span class="case-step-mark" aria-hidden="true"></span></div>
-            <h3>Review & Follow Up</h3>
-            <p>Review the project and clarify the follow-up arrangements.</p>
-            <div class="case-deliverable"><span>Deliverable</span><strong>Project Review</strong></div>
+            <h3>Replication &amp; Expansion</h3>
+            <p>Codify the SOP and extend it to new markets.</p>
+            <div class="case-deliverable"><span>Deliverable</span><strong>Replication Playbook</strong></div>
           </article>
         </div>
         <div class="case-boundary">
           <strong>Scope of Commitment</strong>
-          <p>GTN does not guarantee orders, partnerships, financing or successful market entry. Project progress is assessed against objectives agreed by the parties and verifiable records of work undertaken.</p>
+          <p>GTN does not guarantee orders, partnerships, financing or market-entry outcomes. Project progress is assessed against objectives agreed by both parties, actual progress and verifiable records.</p>
         </div>
       </div>
     </section>
 
     <section class="case-section case-archive" id="case-archive"><div class="case-shell">
       <div class="case-section-head case-archive-head">
-        <div><p class="case-section-kicker">PRACTICE ARCHIVE / CASES</p><h2>Cases &amp; Practice</h2><p class="case-section-intro">Verified records of engagement, research and cooperation across regions.</p></div>
-        <div class="case-filters"><button class="case-filter" type="button" data-filter="all" aria-pressed="true">All</button><button class="case-filter" type="button" data-filter="mena" aria-pressed="false">Middle East</button><button class="case-filter" type="button" data-filter="singapore" aria-pressed="false">Singapore</button><button class="case-filter" type="button" data-filter="africa" aria-pressed="false">Africa</button><button class="case-filter" type="button" data-filter="asean" aria-pressed="false">Southeast Asia</button></div>
+        <div><p class="case-section-kicker">PRACTICE ARCHIVE / CASES</p><h2>Case archive: filter by country or type</h2><p class="case-section-intro">Review the result indicators first, then expand the challenge, action and method.</p></div>
+        <div class="case-filters"><button class="case-filter" type="button" data-filter="all" aria-pressed="true">All</button><button class="case-filter" type="button" data-filter="saudi" aria-pressed="false">Middle East</button><button class="case-filter" type="button" data-filter="singapore" aria-pressed="false">Singapore</button><button class="case-filter" type="button" data-filter="cameroon" aria-pressed="false">Africa</button><button class="case-filter" type="button" data-filter="indonesia" aria-pressed="false">Southeast Asia</button></div>
       </div>
+      <p class="case-filter-count" id="case-count" aria-live="polite"></p>
       <div class="case-card-grid">
-          <article class="case-card" data-region="mena">
-            <div class="case-card-visual has-image" data-tone="saudi"><img class="case-card-img" src="../saudi-energy-procurement/saudi-energy-procurement.webp" alt="Saudi Arabia" loading="lazy">
+          <article class="case-card" id="case-saudi" data-country="saudi" data-type="research">
+            <div class="case-card-visual has-image" data-tone="saudi"><img class="case-card-img" src="../saudi-energy-procurement/saudi-energy-procurement.webp" alt="Saudi Arabia" loading="lazy" decoding="async">
               <div><span class="case-card-country">Saudi Arabia</span><span class="case-card-type">Energy Procurement Study</span></div>
             </div>
             <div class="case-card-body">
               <div class="case-card-meta"><span>Middle East</span><span>Industry Information Research</span></div>
-              <h3>Saudi Energy Procurement</h3>
-              <p class="case-card-desc">A study of procurement conditions and supplier entry requirements compiled from third-party public sources; not a GTN-executed project or procurement outcome.</p>
-              <div class="case-card-detail"><p><strong>Practice type:</strong> Third-party public-source compilation / industry information research</p><p><strong>Location:</strong> Middle East · Saudi Arabia</p><p>Compiled from third-party public information; not a GTN-executed project, procurement outcome or commercial cooperation case. <a href="../saudi-energy-procurement/en/index.html">Read the study →</a></p></div>
+              <h3>Saudi Energy Procurement: Where Are the Barriers?</h3>
+              <div class="case-card-metrics">
+                <div class="metric"><strong>Middle East · Saudi Arabia</strong><span>Region</span></div>
+                <div class="metric"><strong>Third-party public sources</strong><span>Source</span></div>
+                <div class="metric"><strong>Industry information research</strong><span>Practice type</span></div>
+              </div>
+              <p class="case-card-desc">Challenge: Procurement structures and supplier entry requirements in Saudi Arabia's energy market needed assessment. Action: Research compiled from third-party public sources.</p>
+              <details>
+                <summary>Challenge · Action · Result</summary>
+                <div class="case-card-detail"><p><strong>Challenge:</strong> Procurement structures and supplier entry requirements in Saudi Arabia's energy market needed assessment.</p><p><strong>Action:</strong> Compiled a study of Saudi energy procurement structures and supplier entry requirements from third-party public sources.</p><p><strong>Result:</strong> Third-party public-source compilation / industry information research. Content is drawn from third-party public sources and is not a GTN-executed project, procurement outcome or commercial partnership case.</p><p><strong>Method:</strong> Third-party public-source compilation / industry information research (Region: Middle East · Saudi Arabia). <a href="../saudi-energy-procurement/en/index.html">View research →</a></p></div>
+              </details>
             </div>
           </article>
 
-          <article class="case-card" data-region="singapore">
-            <div class="case-card-visual has-image"><img class="case-card-img" src="../ai-3d-data/ai-3d-data.svg" alt="3D spatial data concept" loading="lazy">
+          <article class="case-card" id="case-singapore" data-country="singapore" data-type="technology">
+            <div class="case-card-visual has-image">
+              <img class="case-card-img" src="../ai-3d-data/ai-3d-data.svg" alt="3D spatial data concept" loading="lazy" decoding="async">
               <div><span class="case-card-country">Singapore × China</span><span class="case-card-type">AI 3D Data</span></div>
             </div>
             <div class="case-card-body">
               <div class="case-card-meta"><span>Singapore</span><span>Resource Matching</span></div>
-              <h3>AI 3D Data Resource Matching</h3>
-              <p class="case-card-desc">Connecting AI data procurement needs with 3D capture and reconstruction resources, from sample review to delivery options.</p>
-              <div class="case-card-detail"><p><strong>Practice type:</strong> Technology resource matching</p><p><strong>Location:</strong> Singapore × China</p><p>Procurement scale, data rights and commercial terms are not disclosed. <a href="../ai-3d-data/case-ai-3d-data.html">Read the case →</a></p></div>
+              <h3>3D Data Resource Matching for AI Training</h3>
+              <div class="case-card-metrics">
+                <div class="metric"><strong>Singapore × China</strong><span>Region</span></div>
+                <div class="metric"><strong>Technology resource matching</strong><span>Practice type</span></div>
+                <div class="metric"><strong>Not disclosed</strong><span>Procurement scale &amp; terms</span></div>
+              </div>
+              <p class="case-card-desc">Challenge: AI data procurement needs had to be connected with 3D capture and reconstruction resources. Action: Connected both sides to advance sample review, delivery comparison and cooperation framework discussions.</p>
+              <details>
+                <summary>Challenge · Action · Result</summary>
+                <div class="case-card-detail"><p><strong>Challenge:</strong> AI data procurement needs had to be connected with 3D capture and reconstruction resources.</p><p><strong>Action:</strong> Connected AI data requirements with 3D capture and reconstruction resources, advancing sample review, delivery comparison and cooperation framework discussions.</p><p><strong>Result:</strong> Sample evaluation, delivery comparison and framework discussions were advanced; procurement scale, data rights and commercial terms are not disclosed.</p><p><strong>Method:</strong> Technology resource matching (Region: Singapore × China). <a href="../ai-3d-data/case-ai-3d-data.html">View case →</a></p></div>
+              </details>
             </div>
           </article>
 
-          <article class="case-card" data-region="asean">
-            <div class="case-card-visual has-image"><img class="case-card-img" src="../aerial-logistics/aerial-logistics.svg" alt="Aerial logistics drone concept" loading="lazy">
+          <article class="case-card" id="case-indonesia" data-country="indonesia" data-type="technology">
+            <div class="case-card-visual has-image">
+              <img class="case-card-img" src="../aerial-logistics/aerial-logistics.svg" alt="Aerial logistics drone concept" loading="lazy" decoding="async">
               <div><span class="case-card-country">Singapore × China</span><span class="case-card-type">Aerial Logistics</span></div>
             </div>
             <div class="case-card-body">
               <div class="case-card-meta"><span>Southeast Asia</span><span>Technology Resource Matching</span></div>
               <h3>Drone Technology for Aerial Logistics</h3>
-              <p class="case-card-desc">Connecting aerial logistics needs with drone technology resources, from aircraft options to configuration and quotation review.</p>
-              <div class="case-card-detail"><p><strong>Practice type:</strong> Technology resource matching</p><p><strong>Location:</strong> Singapore × China</p><p>Client and supplier identities, technical parameters and commercial terms are not disclosed. <a href="../aerial-logistics/case-aerial-logistics.html">Read the case →</a></p></div>
+              <div class="case-card-metrics">
+                <div class="metric"><strong>Singapore × China</strong><span>Region</span></div>
+                <div class="metric"><strong>Technology resource matching</strong><span>Practice type</span></div>
+                <div class="metric"><strong>Not disclosed</strong><span>Client &amp; commercial terms</span></div>
+              </div>
+              <p class="case-card-desc">Challenge: Aerial logistics needs had to be connected with drone technology suppliers. Action: Connected both sides and moved the project into aircraft and configuration quotation review.</p>
+              <details>
+                <summary>Challenge · Action · Result</summary>
+                <div class="case-card-detail"><p><strong>Challenge:</strong> Aerial logistics needs had to be connected with drone technology supply resources.</p><p><strong>Action:</strong> Connected aerial logistics requirements with drone technology suppliers and moved the project into aircraft and configuration quotation review.</p><p><strong>Result:</strong> The project entered aircraft and configuration quotation review; client and supplier identities, technical parameters and commercial terms are not disclosed.</p><p><strong>Method:</strong> Technology resource matching (Region: Singapore × China). <a href="../aerial-logistics/case-aerial-logistics.html">View case →</a></p></div>
+              </details>
             </div>
           </article>
 
-          <article class="case-card" data-region="africa">
+          <article class="case-card" id="case-cameroon" data-country="cameroon" data-type="sourcing">
             <div class="case-card-visual has-image">
-              <img class="case-card-img" src="../../programs/GTN-China-Tour/images/%E8%B5%B0%E8%BF%9B%E5%AF%8C%E8%BD%A9%E9%9B%86%E5%9B%A2.webp" alt="BUNS delegation visiting Fuxuan Doors &amp; Windows" loading="lazy">
+              <img class="case-card-img" src="../../programs/GTN-China-Tour/images/%E8%B5%B0%E8%BF%9B%E5%AF%8C%E8%BD%A9%E9%9B%86%E5%9B%A2.webp" alt="BUNS delegation visiting Fuxuan Doors &amp; Windows" loading="lazy" decoding="async">
               <div><span class="case-card-country">Cameroon × China</span><span class="case-card-type">Construction Supply Chains</span></div>
             </div>
             <div class="case-card-body">
               <div class="case-card-meta"><span>Africa</span><span>Supply Chain Sourcing</span></div>
               <h3>BUNS Construction, Cameroon | China Sourcing for Construction Supply Chains</h3>
-              <p class="case-card-desc">Industry research and targeted business visits across China's windows, doors and furniture sectors, followed by a completed procurement for a construction project.</p>
-              <div class="case-card-detail"><p><strong>Practice type:</strong> Sourcing &amp; procurement</p><p><strong>Location:</strong> Cameroon × China · Guangdong</p><p>Order quantity, contract value, project name and subsequent delivery or installation details have not been publicly disclosed. <a href="buns-construction-cameroon/index.html">Read the case →</a></p></div>
+              <div class="case-card-metrics">
+                <div class="metric"><strong>Cameroon · Guangdong</strong><span>Region</span></div>
+                <div class="metric"><strong>Supply chain sourcing &amp; procurement</strong><span>Practice type</span></div>
+                <div class="metric"><strong>Not disclosed</strong><span>Order quantity &amp; contract value</span></div>
+              </div>
+              <p class="case-card-desc">Challenge: A construction project required matching with Chinese door, window and furniture suppliers. Action: Industry research and supplier visits were organised, leading to a purchase of Fuxuan windows and doors.</p>
+              <details>
+                <summary>Challenge · Action · Result</summary>
+                <div class="case-card-detail"><p><strong>Challenge:</strong> A construction project required matching with Chinese door, window and furniture supply resources.</p><p><strong>Action:</strong> Conducted industry research and supplier visits in China's door, window and furniture sectors around the project requirements.</p><p><strong>Result:</strong> Completed a purchase of Fuxuan windows and doors; order quantity, contract value, project name and subsequent delivery or installation details are not disclosed.</p><p><strong>Method:</strong> Supply chain sourcing &amp; procurement (Region: Cameroon × China · Guangdong). <a href="buns-construction-cameroon/index.html">View case →</a></p></div>
+              </details>
             </div>
           </article>
 
       </div>
-      <div class="case-archive-note"><span><strong>Case record principle:</strong>We present information supported by activity or project records and do not infer partnership outcomes.</span><span>Case background, participating parties, GTN's role, process and actual progress may be added from verified project records.</span></div>
+      <p class="case-empty" id="case-empty" hidden>No cases match this filter. Please select another.</p>
+      <div class="case-archive-note"><span><strong>Case record principle:</strong> We present only information supported by activity or project records and do not infer partnership outcomes.</span><span>Case background, participating parties, GTN's role, process and actual progress may be added as project records are updated.</span></div>
     </div></section>
+
+    <section class="case-section case-contact-wrap">
+      <div class="case-shell">
+        <div class="case-boundary"><strong>Scope of Commitment</strong><p>We take on projects with defined objectives, matchable resources and reviewable outcomes; we do not take on requests without clear boundaries, budget or a decision-maker.</p></div>
+        <div class="case-contact-band">
+          <div>
+            <p>NEXT STEP</p>
+            <h2>Start with a 45-minute project diagnosis before deciding whether to proceed.</h2>
+          </div>
+          <a class="case-contact-link" href="../../index.html#join">Book a Project Diagnosis →</a>
+        </div>
+      </div>
+    </section>
 
     
   </main>
 
-  <footer class="footer" data-depth="1"></footer>
+  <footer class="footer" data-depth="0"></footer>
 
   <script>
-    (() => {
-      const buttons = document.querySelectorAll('.case-filter');
-      const cards = document.querySelectorAll('.case-card');
-      buttons.forEach((button) => {
-        button.addEventListener('click', () => {
-          const filter = button.dataset.filter;
-          buttons.forEach((item) => item.setAttribute('aria-pressed', String(item === button)));
-          cards.forEach((card) => { card.hidden = filter !== 'all' && card.dataset.region !== filter; });
-        });
-      });
-    })();
+    const filters = document.querySelectorAll('.case-filter');
+    const cards = document.querySelectorAll('.case-card');
+    const count = document.getElementById('case-count');
+    const empty = document.getElementById('case-empty');
+    function applyFilter(v) {
+      let n = 0;
+      cards.forEach(c => { const ok = v === 'all' || c.dataset.country === v; c.hidden = !ok; if (ok) n++; });
+      filters.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.filter === v)));
+      count.textContent = `Showing ${n} cases`;
+      empty.hidden = n !== 0;
+    }
+    filters.forEach(b => b.addEventListener('click', () => applyFilter(b.dataset.filter)));
+    applyFilter('all');
   </script>
 <script src="../../script.js" defer></script>
 <script>
@@ -427,4 +447,3 @@ Array.prototype.forEach.call(document.querySelectorAll('.nav-links a'),function(
 </script>
 </body>
 </html>
-
