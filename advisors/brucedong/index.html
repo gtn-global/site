@@ -228,6 +228,10 @@
     .bd-gallery--dark .bd-photo figcaption span{color:var(--gold-2);}
     .bd-embassy-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:clamp(6px,1vh,12px) clamp(10px,1.5vw,18px);}
     .bd-embassy-grid .bd-photo img{object-position:center 32%; height:clamp(92px,18.5vh,220px);}
+    #p6 .bd-embassy-grid .bd-photo{position:relative;}
+    #p6 .bd-embassy-grid .bd-photo img{height:clamp(100px,23vh,280px);}
+    #p6 .bd-embassy-grid .bd-photo:first-child img{object-position:center 0%;}
+    #p6 .bd-embassy-grid .bd-photo figcaption{position:absolute; left:1px; right:1px; bottom:1px; z-index:2; margin:0; min-height:0; padding:30px 12px 9px; background:linear-gradient(to top, rgba(6,18,15,.92) 0%, rgba(6,18,15,.58) 55%, transparent 100%); color:rgba(255,255,255,.94); text-shadow:0 1px 2px rgba(0,0,0,.35); pointer-events:none;}
 
     /* ---------- 07 profile ---------- */
     .bd-profile{background:var(--paper);}
