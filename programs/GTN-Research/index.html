@@ -285,7 +285,6 @@
 <script src="../../data/filters.js"></script>
 <script src="../../data/index.js"></script>
 <script src="../../data/map.js"></script>
-<script src="../../data/matrix.js"></script>
 <script>
 /* ---------- 子目录路径修正：data 里相对根路径统一加 ../../（仅本页生效） ---------- */
 (function(){
@@ -298,7 +297,6 @@
     });
   }
   ['event','report','advisor','ops_center','calendar'].forEach(function(k){ ((G.index&&G.index[k])||[]).forEach(fix); });
-  ((G.matrix&&G.matrix.pages)||[]).forEach(fix);
 })();
 
 /* ---------- 选择器：产业 / 区域 + 其他产业（登记想看） ---------- */
@@ -356,7 +354,6 @@
 (function(){
   var IDX = (window.GTN && window.GTN.index) || {};
   var CFG = (window.GTN && window.GTN.filters) || {};
-  var MATRIX = (window.GTN && window.GTN.matrix) || { pages: [] };
   var reduce = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
   var desk=document.getElementById('decisionDesk'), left=document.getElementById('deskLeft'), right=document.getElementById('deskRight'), foot=document.getElementById('deskFoot');
   var titleEl=document.getElementById('deskTitle'), sumEl=document.getElementById('deskSummary'), closeBtn=document.getElementById('deskClose');
@@ -405,10 +402,6 @@
   function mod(no,label,inner){
     if(inner===undefined) inner='<p class="desk-empty">这一块正在筹备。</p>';
     return '<div class="desk-mod"><div class="desk-mod-title"><span class="desk-mod-no">'+no+'</span> — '+esc(label)+'</div>'+inner+'</div>';
-  }
-  function matrixLink(){
-    var hit=(MATRIX.pages||[]).filter(function(p){return p.industry===cur.industry&&p.region===cur.region;})[0];
-    return hit?'<a href="'+esc(hit.url)+'">本格独立页 &rarr;</a>':'';
   }
   function render(){
     var w0=desk.querySelector('.desk-whole'); if(w0) w0.remove();
@@ -478,9 +471,7 @@
     b1.addEventListener('click',function(){ window.location.href='../project/index.html'; });
     var b2=document.createElement('button'); b2.type='button'; b2.className='btn-outline'; b2.id='deskGrid'; b2.textContent='登记想看的内容';
     b2.addEventListener('click',function(){ (window.openIntent||function(){})((cur.indName||'不限')+' × '+(cur.countryName||cur.region||'不限'),'grid-interest','空格子登记'); });
-    var link=matrixLink();
     foot.appendChild(b1); foot.appendChild(b2);
-    if(link){ var sp=document.createElement('span'); sp.className='desk-cell-link'; sp.innerHTML=link; foot.appendChild(sp); }
     // 绑定报告登记按钮
     desk.querySelectorAll('.desk-btn').forEach(function(b){ b.addEventListener('click',function(){ (window.openIntent||function(){})(b.getAttribute('data-product'),b.getAttribute('data-source')||'product-interest',b.textContent.trim()); }); });
   }

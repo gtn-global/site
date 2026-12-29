@@ -186,7 +186,6 @@ https://www.gatewaytonew.com/*  https://gatewaytonew.com/:splat  301
 /questions/first-market/index.html  /diagnose/first-market/index.html  301
 /questions/overseas-risks/index.html  /diagnose/overseas-risks/index.html  301
 /questions/ready-to-go-global/index.html  /diagnose/ready-to-go-global/index.html  301
-/matrix/*  /research/matrix/:splat  301
 /markets/*  /research/markets/:splat  301
 /advisors-index.html  /advisors/  301
 /en/advisors-index.html  /advisors/en/  301

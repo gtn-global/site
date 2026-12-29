@@ -25,7 +25,7 @@ function checkDataFresh(ROOT) {
     const jsFile = name + '.js';
     const jsonPath = path.join(dataDir, f);
     const jsPath = path.join(dataDir, jsFile);
-    if (!fs.existsSync(jsPath)) continue; // 无对应 .js 则跳过（如 matrix.json 本身不是编译目标）
+    if (!fs.existsSync(jsPath)) continue; // 无对应 .js 则跳过
     // mtime 检查：.js 早于 .json → 大概率没重跑 build-data.mjs
     if (fs.statSync(jsPath).mtimeMs < fs.statSync(jsonPath).mtimeMs) {
       issues.push(`data/${f}: 对应 data/${jsFile} 修改时间早于 ${f}（可能未重新编译）→ 先跑 node tools/build-data.mjs`);

@@ -13,24 +13,11 @@ industries 变空、报告状态不更新）。
 
     node tools/build-data.mjs
 
-生成：data/index.js / filters.js / calendar.js / matrix.js 等（覆盖写）。
+生成：data/index.js / filters.js / calendar.js 等（覆盖写）。
 
 ------------------------------------------------------------
-2) 改了「产业 × 区域」矩阵格，重新生成 4 个矩阵页
 ------------------------------------------------------------
-    node tools/build-matrix-pages.mjs
-
-生成（覆盖写）：
-    matrix/auto-tech-europe/index.html
-    matrix/new-energy-europe/index.html
-    matrix/ai-southeast-asia/index.html
-    matrix/new-energy-middle-east/index.html
-
-页面内容是「静态 HTML」（直接写入，不靠前端 JS 注入）。新增/调整格子时，
-改脚本顶部的 CELLS 数组后重跑即可。
-
-------------------------------------------------------------
-3) 重新生成 sitemap 与 llms.txt，并做部署前机械校验
+2) 重新生成 sitemap 与 llms.txt，并做部署前机械校验
 ------------------------------------------------------------
     node generate-sitemap.js
 
@@ -39,7 +26,7 @@ industries 变空、报告状态不更新）。
 非零码退出——此时不要 push。
 
 ------------------------------------------------------------
-4) 交互级预检（push 前本地跑，不碰线上）
+3) 交互级预检（push 前本地跑，不碰线上）
 ------------------------------------------------------------
     node preflight.js
 
@@ -49,7 +36,7 @@ industries 变空、报告状态不更新）。
 ------------------------------------------------------------
 防呆底线
 ------------------------------------------------------------
-- 永远「先 build-data.mjs → 再 build-matrix-pages.mjs → 再 generate-sitemap.js → 再 preflight.js」。
+- 永远「先 build-data.mjs → 再 generate-sitemap.js → 再 preflight.js」。
 - generate-sitemap.js / preflight.js 现在都会检查 data/*.js 是否比 data/*.json 旧或内容不一致，
   不一致会直接报错退出（见 tools/check-data-fresh.js）。
 - 想故意验证这条检查：把某个 data/*.js 的修改时间改回旧（如 touch -d "yesterday" data/index.js），
