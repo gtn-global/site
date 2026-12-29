@@ -567,14 +567,14 @@ a.gtn-back:hover{color:#c3a16b;opacity:1}
   <div class="container record-layout">
     <aside class="record-aside reveal"><span class="section-index">05 / Track Record &amp; Practice</span><h2 class="display">Built through<br><em>long-term practice.</em></h2><p>GTN's market-connection capability is built on long-term company visits, industry research, cross-border exchanges and corporate cooperation. International practice began in 2012 and the GTN brand was established in 2024; the two are presented separately and are not treated as the same founding date.</p><div class="section-rule">From fieldwork to relationship networks</div></aside>
     <div class="record-timeline reveal delay-1">
-      <article class="record-item"><span class="record-year">2012—2026</span><div class="record-copy"><span class="record-kicker">FIELDWORK</span><h3>From market research and company visits to cross-regional business exchange.</h3><p>Past practice covers industry research and matching, executive study tours, GTN Trade Missions, the Global CEO China Tour, forums and focused exchanges. More than 70 recorded activities and cooperation initiatives form GTN's public track record.</p><a class="record-link" href="../../events/">Explore 70+ Practice Records ↗</a></div></article>
+      <article class="record-item"><span class="record-year">2012—2026</span><div class="record-copy"><span class="record-kicker">FIELDWORK</span><h3>From market research and company visits to cross-regional business exchange.</h3><p>Past practice covers industry research and matching, executive study tours, GTN Trade Missions, the Global CEO China Tour, forums and focused exchanges. <span data-gtn-event-total>86</span> recorded activities and cooperation initiatives form GTN's public track record.</p><a class="record-link" href="../../events/">Explore <span data-gtn-event-total>86</span> Practice Records ↗</a></div></article>
       <article class="record-item"><span class="record-year">2026</span><div class="record-copy"><span class="record-kicker">CROSS-BORDER EXCHANGE</span><h3>International companies meet Chinese specialist enterprises.</h3><p>Participated in exchanges around the WTCA Asia Pacific Conference and facilitated face-to-face meetings between GTN international corporate members AIDX and Bodynetic and Chinese specialist entrepreneurs.</p><a class="record-link" href="../../index.html">Explore GTN ↗</a></div></article>
       <article class="record-item"><span class="record-year">2024</span><div class="record-copy"><span class="record-kicker">INDUSTRY EXCHANGE</span><h3>Inaugural Going-Global Business Summit.</h3><p>Brought together manufacturing entrepreneurs, technology innovators, cross-border platforms and guests from multiple countries and regions to share practice in manufacturing, innovation, cross-border trade and international markets.</p><a class="record-link" href="../../events/">Browse Practice Records ↗</a></div></article>
     </div>
   </div>
   <div class="container">
     <div class="record-metrics reveal">
-      <div class="record-metric"><strong>70+</strong><span>Activity &amp; collaboration records</span><small>Activity &amp; Collaboration Records</small></div>
+      <div class="record-metric"><strong data-gtn-event-total>86</strong><span>Activity &amp; collaboration records</span><small>Activity &amp; Collaboration Records</small></div>
       <div class="record-metric"><strong>20+</strong><span>Countries &amp; regions engaged</span><small>Countries &amp; Territories Involved</small></div>
       <div class="record-metric"><strong>1,000+</strong><span>Cumulative participant attendances</span><small>Participant Attendances</small></div>
       <div class="record-metric"><strong>100+</strong><span>Entrepreneur members</span><small>Entrepreneur Members</small></div>
@@ -758,6 +758,13 @@ a.gtn-back:hover{color:#c3a16b;opacity:1}
   restore();
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', injectBack);
   else injectBack();
+})();
+</script>
+<script>
+(function(){var n=86;try{n=localStorage.getItem('gtn:event-total')||n}catch(e){}
+function apply(v){document.querySelectorAll('[data-gtn-event-total]').forEach(function(el){el.textContent=v})}
+apply(n);if(!/^https?:$/.test(location.protocol))return;
+fetch('../../events/index.html',{cache:'no-cache'}).then(function(r){return r.ok?r.text():''}).then(function(h){var m=h.match(/data-gtn-event-total="(\d+)"/);if(m){apply(m[1]);try{localStorage.setItem('gtn:event-total',m[1])}catch(e){}}}).catch(function(){});
 })();
 </script>
 </body>

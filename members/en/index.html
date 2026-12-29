@@ -39,10 +39,11 @@ body{background:var(--en-paper);color:var(--en-ink)}
 .m-overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,31,30,0) 38%,rgba(12,31,30,.55) 68%,rgba(12,31,30,.94) 100%);transition:background .4s}
 .m-card:hover .m-photo img{transform:scale(1.045);filter:saturate(1)}
 .m-card:hover .m-overlay{background:linear-gradient(180deg,rgba(12,31,30,.05) 30%,rgba(12,31,30,.62) 65%,rgba(12,31,30,.98) 100%)}
-.m-text{position:absolute;left:0;right:0;bottom:0;padding:20px 18px 20px;z-index:2}
-.m-name{margin:0 0 5px;color:var(--en-white);font:700 16px/1.2 var(--en-sans);letter-spacing:.01em;text-transform:uppercase}
-.m-company{margin:0 0 3px;color:var(--en-gold-light);font-size:12px;font-weight:700;line-height:1.4}
-.m-role{margin:0;color:rgba(255,255,255,.72);font-size:11px;line-height:1.5}
+.m-text{position:absolute;left:0;right:0;bottom:0;padding:18px 14px 18px;z-index:2}
+.m-name{margin:0 0 4px;color:var(--en-white);font:700 15px/1.2 var(--en-sans);letter-spacing:.01em;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.m-company{margin:0 0 2px;color:var(--en-gold-light);font-size:11px;font-weight:700;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.m-role{margin:0;color:rgba(255,255,255,.72);font-size:10px;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.m-tags{margin:4px 0 0;color:rgba(255,255,255,.72);font-size:9px;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .m-cta{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:44px;padding-top:26px;border-top:1px solid var(--en-line);color:var(--en-muted);font:10px var(--en-mono);letter-spacing:.16em;text-transform:uppercase}
 .m-cta a{padding:11px 18px;background:var(--en-gold-light);color:var(--en-deep);font-weight:800;transition:transform .25s}
 .m-cta a:hover{transform:translateY(-3px)}
@@ -190,17 +191,23 @@ var enMap={
   'zhao-weidong':'../../members/zhao-weidong/en/index.html',
   'tian-guo':'../../members/tian-guo/en/index.html',
   'zhang-yali':'../../members/zhang-yali/en/index.html',
-  'li-xuehui':'../li-xuehui/en/index.html'
+  'li-xuehui':'../li-xuehui/en/index.html',
+  'li-guo':'../../advisors/li-guo/en/index.html'
 };
 box.innerHTML=items.map(function(p){
   var src=p.photo?(p.photo.indexOf('members/')===0?'../'+p.photo.slice(8):(p.photo.indexOf('advisors/')===0?'../../'+p.photo:p.photo)):'';
   var img=src?'<img src="'+e(src)+'" alt="'+e(p.nameEn||p.name)+'" loading="lazy">':'';
   var href=enMap[p.id]||(p.detail||'#').replace(/^\/members\//,'../');
   return '<a class="m-card" href="'+e(href)+'"><div class="m-photo'+(src?'':' noimg')+'">'+img+'</div><div class="m-overlay"></div>'
-    +'<div class="m-text"><h3 class="m-name">'+e(p.nameEn||p.name)+'</h3>'
-    +(p.companyEn||p.company?'<p class="m-company">'+e(p.companyEn||p.company)+'</p>':'')
-    +(p.roleEn||p.role?'<p class="m-role">'+e(p.roleEn||p.role)+'</p>':'')+'</div></a>';
+    +'<div class="m-text"><h3 class="m-name" title="'+e(p.nameEn||p.name)+'">'+e(p.nameEn||p.name)+'</h3>'
+    +(p.companyEn||p.company?'<p class="m-company" title="'+e(p.companyEn||p.company)+'">'+e(p.companyEn||p.company)+'</p>':'')
+    +(p.roleEn||p.role?'<p class="m-role" title="'+e(p.roleEn||p.role)+'">'+e(p.roleEn||p.role)+'</p>':'')
+    +(p.tagsEn?'<p class="m-tags" title="'+e(p.tagsEn)+'">'+e(p.tagsEn)+'</p>':'')+'</div></a>';
 }).join('');
+Array.prototype.forEach.call(box.querySelectorAll('.m-name,.m-company,.m-role,.m-tags'),function(el){
+  var size=parseFloat(getComputedStyle(el).fontSize);
+  while(el.scrollWidth>el.clientWidth&&size>7){size-=0.5;el.style.fontSize=size+'px';}
+});
 var nav=document.getElementById('primary-nav'),toggle=document.querySelector('.nav-toggle');
 if(toggle&&nav){toggle.addEventListener('click',function(){var open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',open?'true':'false');});}
 Array.prototype.forEach.call(document.querySelectorAll('.nav-links a'),function(a){a.addEventListener('click',function(){if(nav)nav.classList.remove('open');if(toggle)toggle.setAttribute('aria-expanded','false');});});

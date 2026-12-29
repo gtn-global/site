@@ -566,14 +566,14 @@ a.gtn-back:hover{color:#c3a16b;opacity:1}
   <div class="container record-layout">
     <aside class="record-aside reveal"><span class="section-index">05 / 实践积累 Track Record &amp; Practice</span><h2 class="display">从长期实践中<br><em>积累。</em></h2><p>GTN 的市场连接能力建立在长期企业走访、产业研究、跨境交流和企业合作实践之上。国际实践始于 2012 年，GTN 品牌创立于 2024 年；两者分别呈现，不混为同一组织成立时间。</p><div class="section-rule">从实地实践到关系网络</div></aside>
     <div class="record-timeline reveal delay-1">
-      <article class="record-item"><span class="record-year">2012—2026</span><div class="record-copy"><span class="record-kicker">实地实践 FIELDWORK</span><h3>从市场调研、企业参访到跨区域商务交流。</h3><p>既有实践涵盖产业研究与对接、企业游学、海鑫汇全球行、全球 CEO 中国行、论坛及专题交流。70+ 活动与合作实践记录构成 GTN 持续积累的公开实践基础。</p><a class="record-link" href="../events/">查看 70+ 实践记录 Explore 70+ Practice Records ↗</a></div></article>
+      <article class="record-item"><span class="record-year">2012—2026</span><div class="record-copy"><span class="record-kicker">实地实践 FIELDWORK</span><h3>从市场调研、企业参访到跨区域商务交流。</h3><p>既有实践涵盖产业研究与对接、企业游学、海鑫汇全球行、全球 CEO 中国行、论坛及专题交流。<span data-gtn-event-total>86</span> 项活动与合作实践记录构成 GTN 持续积累的公开实践基础。</p><a class="record-link" href="../events/">查看 <span data-gtn-event-total>86</span> 实践记录 Explore <span data-gtn-event-total>86</span> Practice Records ↗</a></div></article>
       <article class="record-item"><span class="record-year">2026</span><div class="record-copy"><span class="record-kicker">国际企业交流 CROSS-BORDER EXCHANGE</span><h3>国际企业与中国专精特新企业交流。</h3><p>参与世界贸易中心协会亚太年会相关交流，并促成 AIDX、Bodynetic 两家 GTN 国际企业会员与中国专精特新企业家的面对面交流。</p><a class="record-link" href="../index.html">了解 GTN 国际网络 Explore GTN ↗</a></div></article>
       <article class="record-item"><span class="record-year">2024</span><div class="record-copy"><span class="record-kicker">产业交流 INDUSTRY EXCHANGE</span><h3>首届企业出海峰会。</h3><p>汇聚制造业企业家、科技创新企业、跨境平台及来自多个国家和地区的嘉宾，围绕产业制造、科技创新、跨境贸易与国际市场交流实践。</p><a class="record-link" href="../events/">查看相关实践 Browse Practice Records ↗</a></div></article>
     </div>
   </div>
   <div class="container">
     <div class="record-metrics reveal">
-      <div class="record-metric"><strong>70+</strong><span>项活动与合作实践记录</span><small>Activity &amp; Collaboration Records</small></div>
+      <div class="record-metric"><strong data-gtn-event-total>86</strong><span>项活动与合作实践记录</span><small>Activity &amp; Collaboration Records</small></div>
       <div class="record-metric"><strong>20+</strong><span>个参与国家及地区</span><small>Countries &amp; Territories Involved</small></div>
       <div class="record-metric"><strong>1,000+</strong><span>累计活动参与人次</span><small>Participant Attendances</small></div>
       <div class="record-metric"><strong>100+</strong><span>企业家会员</span><small>Entrepreneur Members</small></div>
@@ -757,6 +757,13 @@ a.gtn-back:hover{color:#c3a16b;opacity:1}
   restore();
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', injectBack);
   else injectBack();
+})();
+</script>
+<script>
+(function(){var n=86;try{n=localStorage.getItem('gtn:event-total')||n}catch(e){}
+function apply(v){document.querySelectorAll('[data-gtn-event-total]').forEach(function(el){el.textContent=v})}
+apply(n);if(!/^https?:$/.test(location.protocol))return;
+fetch('../events/index.html',{cache:'no-cache'}).then(function(r){return r.ok?r.text():''}).then(function(h){var m=h.match(/data-gtn-event-total="(\d+)"/);if(m){apply(m[1]);try{localStorage.setItem('gtn:event-total',m[1])}catch(e){}}}).catch(function(){});
 })();
 </script>
 </body>

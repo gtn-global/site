@@ -471,3 +471,78 @@ renderClocks();
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', injectBack);
   else injectBack();
 })();
+
+/* 活动总场次统一：以 events/index.html 的 data-gtn-event-total 为唯一数字来源 */
+(function () {
+  var FALLBACK = '86';
+  var prefix = (function () {
+    var ss = document.getElementsByTagName('script');
+    for (var i = 0; i < ss.length; i++) {
+      var src = ss[i].src || '';
+      if (/script\.js(\?|#|$)/.test(src)) {
+        try {
+          var rootPath = decodeURIComponent(new URL(src).pathname).replace(/script\.js$/, '');
+          var pageDir = decodeURIComponent(location.pathname).replace(/[^/]*$/, '');
+          if (pageDir.indexOf(rootPath) === 0) {
+            var rel = pageDir.slice(rootPath.length);
+            return new Array(rel.split('/').filter(Boolean).length + 1).join('../');
+          }
+        } catch (e) {}
+      }
+    }
+    return '';
+  })();
+  function setLeading(el, val) {
+    if (el.firstChild && el.firstChild.nodeType === 3 && /\d/.test(el.firstChild.nodeValue)) {
+      el.firstChild.nodeValue = el.firstChild.nodeValue.replace(/\d+/, String(val));
+    } else {
+      el.textContent = String(val);
+    }
+  }
+  function apply(total, cats, isSource) {
+    total = String(total || FALLBACK);
+    document.querySelectorAll('body [data-gtn-event-total]').forEach(function (el) { el.textContent = total; });
+    if (cats) {
+      document.querySelectorAll('body [data-gtn-event-cat]').forEach(function (el) {
+        var idx = parseInt(el.getAttribute('data-gtn-event-cat'), 10) - 1;
+        if (cats[idx] != null) setLeading(el, cats[idx]);
+      });
+    }
+    if (isSource) {
+      var fix = function (txt) {
+        return txt.replace(/(\d+)( 项活动与合作实践)/g, total + '$2')
+                  .replace(/(All )(\d+)( Events)/g, '$1' + total + '$3');
+      };
+      document.title = fix(document.title);
+      document.querySelectorAll('meta[name="description"],meta[property="og:title"],meta[property="og:description"]').forEach(function (m) {
+        m.setAttribute('content', fix(m.getAttribute('content') || ''));
+      });
+      document.querySelectorAll('script[type="application/ld+json"]').forEach(function (sc) {
+        try { sc.textContent = fix(sc.textContent); } catch (e) {}
+      });
+    }
+    try { localStorage.setItem('gtn:event-total', total); } catch (e) {}
+  }
+  var parseCats = function (raw) {
+    if (!raw) return null;
+    var a = raw.split(',').map(function (x) { return parseInt(x, 10); });
+    return a.length === 5 && a.every(function (n) { return !isNaN(n); }) ? a : null;
+  };
+  var isSource = /\/events\/index\.html$/i.test(location.pathname) && !!document.body.getAttribute('data-gtn-event-total');
+  if (isSource) {
+    apply(document.body.getAttribute('data-gtn-event-total'), parseCats(document.body.getAttribute('data-gtn-event-cats')), true);
+  } else {
+    var cached = null;
+    try { cached = localStorage.getItem('gtn:event-total'); } catch (e) {}
+    apply(cached || FALLBACK, null, false);
+    if (/^https?:$/.test(location.protocol)) {
+      fetch(prefix + 'events/index.html', { cache: 'no-cache' })
+        .then(function (r) { return r.ok ? r.text() : ''; })
+        .then(function (html) {
+          var m = html.match(/data-gtn-event-total="(\d+)"/);
+          var c = html.match(/data-gtn-event-cats="([^"]+)"/);
+          if (m) apply(m[1], parseCats(c ? c[1] : ''), false);
+        }).catch(function () {});
+    }
+  }
+})();
