@@ -195,7 +195,7 @@ body a{-webkit-tap-highlight-color:transparent}
 .gtn-slide[id]{scroll-margin-top:0}
 /* Cover: full-bleed photo + left-to-right deep-green gradient (same as homepage) */
 .gtn-slide.hero-cover{background:var(--gtn-deep);color:var(--gtn-white);isolation:isolate;overflow:hidden}
-.gtn-slide.hero-cover::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(5,27,24,.97) 0%,rgba(7,35,30,.9) 46%,rgba(7,35,30,.55) 68%,rgba(7,35,30,.22) 100%),url('../../../brand/GTN-Company-Visits/群核科技.webp') center 40%/cover no-repeat}
+.gtn-slide.hero-cover::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(5,27,24,.97) 0%,rgba(7,35,30,.9) 46%,rgba(7,35,30,.55) 68%,rgba(7,35,30,.22) 100%),url('../../../brand/partners/商务访问_群核科技-访问合影.webp') center 40%/cover no-repeat}
 .gtn-slide.hero-cover .gtn-hero-layout{grid-template-columns:1fr;gap:0}
 .gtn-slide.hero-cover .gtn-hero-kicker{color:var(--gtn-gold)}
 .gtn-slide.hero-cover .gtn-hero-title{color:var(--gtn-white);font-size:clamp(34px,4.6vw,58px);max-width:760px;white-space:normal;letter-spacing:-.04em}
@@ -344,125 +344,285 @@ body a{-webkit-tap-highlight-color:transparent}
  #assoc-product-04 .p4-copy>p{font-size:13.5px}
  #assoc-product-04 .p4-copy .gtn-output li{font-size:12px}
 }
-/* EN fit adjustments (English copy runs longer than Chinese) */
-@media(min-width:981px) and (max-height:999px){
-  #assoc-product-04 .p4-copy .pitch{font-size:18.5px}
-  #assoc-product-04 .p4-copy>p{font-size:14px;line-height:1.85}
-  #assoc-product-04 .p4-copy .gtn-output{padding:13px 18px}
-  #assoc-product-04 .p4-copy .gtn-output+.gtn-output{margin-top:12px}
-  #assoc-product-04 .p4-copy .gtn-output h3{font-size:15.5px;margin-bottom:7px}
-  #assoc-product-04 .p4-copy .gtn-output li{font-size:13px;line-height:1.8}
-  #contact .gtn-slide-head{margin-bottom:12px}
-  #contact .gtn-title{font-size:clamp(24px,2.6vw,32px)}
-  #contact .gtn-lead{margin-top:8px;line-height:1.75}
-  #contact .gtn-contact-copy{padding:20px 24px}
-  #contact .gtn-contact-copy h2{font-size:clamp(21px,2.4vw,28px)}
-  #contact .gtn-contact-copy>p{margin-top:8px;line-height:1.7}
-  #contact .gtn-contact-list{margin-top:9px}
-  #contact .gtn-contact-list li{font-size:10px;padding:5px 0}
-  #contact .gtn-contact-form-wrap{padding:18px 22px}
-  #contact .gtn-contact-form-wrap h3{font-size:16px;margin-bottom:8px}
-  #contact .gtn-form-grid{gap:6px 11px}
-  #contact .gtn-field{gap:2px}
-  #contact .gtn-field input,#contact .gtn-field textarea,#contact .gtn-field select{padding:6px 9px}
-  #contact .gtn-field textarea{min-height:44px}
-  #contact .gtn-submit-row{margin-top:7px}
-  #contact .gtn-consent{margin-top:5px}
+
+/* ============================================================
+   GTN Association Partnerships — 3.0
+   Scoped layout system. Shared site stylesheet and original cover retained.
+   ============================================================ */
+:root{
+  --v3-ink:#17312d;--v3-muted:#66766f;--v3-line:rgba(23,49,45,.13);
+  --v3-paper:#f4f2eb;--v3-white:#fffefa;--v3-green:#477d70;
+  --v3-dark:#0c201e;--v3-dark2:#17332e;--v3-gold:#d5b67e;
 }
-@media(min-width:981px) and (max-height:820px){
-  #assoc-product-04 .gtn-slide-head{margin-bottom:10px}
-  #assoc-product-04 .p4-copy .pitch{font-size:15.5px;line-height:1.5;margin-bottom:6px}
-  #assoc-product-04 .p4-copy>p{font-size:12.5px;line-height:1.65;margin-bottom:8px}
-  #assoc-product-04 .p4-copy .gtn-output{padding:10px 14px}
-  #assoc-product-04 .p4-copy .gtn-output+.gtn-output{margin-top:8px}
-  #assoc-product-04 .p4-copy .gtn-output h3{font-size:14.5px;margin-bottom:5px}
-  #assoc-product-04 .p4-copy .gtn-output li{font-size:11.8px;line-height:1.68}
-  .gtn-visits .gtn-case-card{min-height:108px}
-  .gtn-visits .gtn-case-card img{min-height:108px}
-  .gtn-visits .gtn-case-content{padding:7px 10px 8px}
-  .gtn-visits .gtn-case-content h3{font-size:12px;margin:2px 0 3px}
-  .gtn-visits .gtn-case-content p{font-size:8.8px;line-height:1.42}
-  .gtn-visits .gtn-case-content a{font-size:8.8px;padding-top:2px}
-  .gtn-visits .gtn-output{margin-top:6px!important;padding:8px 12px}
-  .gtn-visits .gtn-note{margin-top:5px;font-size:9px}
-  .gtn-visits .gtn-lead{font-size:12px;line-height:1.6;margin-top:6px}
-  .gtn-visits .gtn-title{font-size:clamp(23px,2.4vw,29px)}
-  .gtn-visits .gtn-slide-head{margin-bottom:8px}
-  #contact .gtn-contact-copy{padding:12px 16px}
-  #contact .gtn-contact-copy h2{font-size:18px;line-height:1.3}
-  #contact .gtn-contact-copy>p{font-size:10.5px;line-height:1.55;margin-top:5px}
-  #contact .gtn-contact-list{margin-top:5px}
-  #contact .gtn-contact-list li{font-size:9px;padding:2px 0}
-  #contact .gtn-contact-form-wrap{padding:10px 14px}
-  #contact .gtn-contact-form-wrap h3{font-size:14px;margin-bottom:5px}
-  #contact .gtn-form-grid{gap:4px 9px}
-  #contact .gtn-field input,#contact .gtn-field textarea,#contact .gtn-field select{padding:5px 8px}
-  #contact .gtn-field textarea{min-height:30px}
-  #contact .gtn-submit-row{margin-top:4px}
-  #contact .gtn-consent{margin-top:3px;font-size:8px}
-  #contact .gtn-submit{min-height:30px}
+html{scroll-padding-top:var(--gtn-header-height);scroll-snap-type:y mandatory}
+body{background:var(--v3-paper)}
+.gtn-program-page{margin:0;padding:0}
+.v3-slide{
+  box-sizing:border-box;position:relative;display:flex;align-items:center;
+  min-height:calc(100svh - var(--gtn-header-height));min-height:calc(100vh - var(--gtn-header-height));
+  padding:clamp(18px,2.35vh,30px) 0;scroll-snap-align:start;scroll-snap-stop:always;
+  background:var(--v3-paper);overflow:hidden;
 }
-@media(min-width:981px) and (max-width:1120px){
-  #assoc-product-04 .p4-copy .pitch{font-size:16px;margin-bottom:7px}
-  #assoc-product-04 .p4-copy>p{font-size:12.5px;line-height:1.7;margin-bottom:9px}
-  #assoc-product-04 .p4-copy .gtn-output{padding:9px 13px}
-  #assoc-product-04 .p4-copy .gtn-output+.gtn-output{margin-top:9px}
-  #assoc-product-04 .p4-copy .gtn-output h3{font-size:14px;margin-bottom:5px}
-  #assoc-product-04 .p4-copy .gtn-output li{font-size:11.5px;line-height:1.7}
-  .gtn-slide:not(.gtn-visits):has(> .gtn-slide-inner > .gtn-grid-3) .gtn-slide-head{margin-bottom:10px}
-  .gtn-slide:not(.gtn-visits):has(> .gtn-slide-inner > .gtn-grid-3) .gtn-grid-2{gap:10px}
-  .gtn-slide:not(.gtn-visits):has(> .gtn-slide-inner > .gtn-grid-3) .gtn-dark-panel{padding:14px 16px}
-  .gtn-slide:not(.gtn-visits):has(> .gtn-slide-inner > .gtn-grid-3) .gtn-dark-panel h3{font-size:15px;margin-bottom:6px}
-  .gtn-slide:not(.gtn-visits):has(> .gtn-slide-inner > .gtn-grid-3) .gtn-dark-panel p,
-  .gtn-slide:not(.gtn-visits):has(> .gtn-slide-inner > .gtn-grid-3) .gtn-dark-panel li{font-size:10.5px;line-height:1.55}
-  .gtn-slide:not(.gtn-visits):has(> .gtn-slide-inner > .gtn-grid-3) .gtn-grid-3{gap:10px;margin-top:10px!important}
-  .gtn-slide:not(.gtn-visits):has(> .gtn-slide-inner > .gtn-grid-3) .gtn-card{padding:12px 14px}
-  .gtn-slide:not(.gtn-visits):has(> .gtn-slide-inner > .gtn-grid-3) .gtn-card .num{font-size:9px;margin-bottom:6px}
-  .gtn-slide:not(.gtn-visits):has(> .gtn-slide-inner > .gtn-grid-3) .gtn-card h3{font-size:14.5px;margin-bottom:5px}
-  .gtn-slide:not(.gtn-visits):has(> .gtn-slide-inner > .gtn-grid-3) .gtn-card p{font-size:10.5px;line-height:1.6}
-  .gtn-slide:not(.gtn-visits):has(> .gtn-slide-inner > .gtn-grid-3) .gtn-output{padding:10px 13px;margin-top:9px!important}
-  .gtn-slide:not(.gtn-visits):has(> .gtn-slide-inner > .gtn-grid-3) .gtn-output h3{font-size:13px;margin-bottom:4px}
-  .gtn-slide:not(.gtn-visits):has(> .gtn-slide-inner > .gtn-grid-3) .gtn-output p{font-size:10.5px;line-height:1.6}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-grid-2):has(> .gtn-slide-inner > .gtn-dark-panel) .gtn-slide-head{margin-bottom:10px}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-grid-2):has(> .gtn-slide-inner > .gtn-dark-panel) .gtn-grid-2{gap:10px}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-grid-2):has(> .gtn-slide-inner > .gtn-dark-panel) .gtn-card{padding:12px 14px}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-grid-2):has(> .gtn-slide-inner > .gtn-dark-panel) .gtn-card .num{font-size:9px;margin-bottom:6px}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-grid-2):has(> .gtn-slide-inner > .gtn-dark-panel) .gtn-card h3{font-size:14.5px;margin-bottom:5px}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-grid-2):has(> .gtn-slide-inner > .gtn-dark-panel) .gtn-card p{font-size:10.5px;line-height:1.6}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-grid-2):has(> .gtn-slide-inner > .gtn-dark-panel) .gtn-dark-panel{padding:13px 16px;margin-top:10px!important}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-grid-2):has(> .gtn-slide-inner > .gtn-dark-panel) .gtn-dark-panel h3{font-size:15px;margin-bottom:5px}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-grid-2):has(> .gtn-slide-inner > .gtn-dark-panel) .gtn-dark-panel p{font-size:10.5px;line-height:1.55}
-  .gtn-visits .gtn-grid-3{gap:10px}
-  .gtn-visits .gtn-case-card{grid-template-columns:.33fr .67fr;min-height:108px}
-  .gtn-visits .gtn-case-card img{min-height:108px}
-  .gtn-visits .gtn-case-content{padding:7px 9px 8px}
-  .gtn-visits .gtn-case-content .case-meta{font-size:6.5px;letter-spacing:.3px}
-  .gtn-visits .gtn-case-content h3{font-size:10.5px;line-height:1.28;margin:2px 0 3px}
-  .gtn-visits .gtn-case-content p{font-size:8.5px;line-height:1.42}
-  .gtn-visits .gtn-case-content a{font-size:8.5px;padding-top:2px}
-  .gtn-visits .gtn-title{font-size:22px;line-height:1.25}
-  .gtn-visits .gtn-lead{font-size:11px;line-height:1.6;margin-top:5px}
-  .gtn-visits .gtn-slide-head{margin-bottom:8px}
-  .gtn-visits .gtn-output{padding:8px 11px;margin-top:6px!important}
-  .gtn-visits .gtn-output h3{font-size:11px}
-  .gtn-visits .gtn-output p{font-size:8.5px;line-height:1.45}
-  .gtn-visits .gtn-note{font-size:8.5px;line-height:1.45;margin-top:5px}
-  #contact .gtn-contact-copy{padding:12px 14px}
-  #contact .gtn-contact-copy h2{font-size:18px;line-height:1.25}
-  #contact .gtn-contact-copy>p{font-size:10px;line-height:1.55;margin-top:5px}
-  #contact .gtn-contact-list li{font-size:8.5px;padding:2px 0}
-  #contact .gtn-contact-form-wrap{padding:11px 13px}
-  #contact .gtn-contact-form-wrap h3{font-size:13px;margin-bottom:5px}
-  #contact .gtn-form-grid{gap:4px 8px}
-  #contact .gtn-field input,#contact .gtn-field textarea,#contact .gtn-field select{padding:5px 7px}
-  #contact .gtn-field textarea{min-height:28px}
-  #contact .gtn-submit-row{margin-top:5px}
-  #contact .gtn-consent{margin-top:4px;font-size:8px}
-  #contact .gtn-submit{min-height:30px}
+.v3-slide.v3-dark{background:var(--v3-dark);color:#fffefa}
+.v3-shell{width:min(1320px,calc(100% - 104px));margin:0 auto;min-width:0}
+.v3-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:clamp(15px,2vh,23px)}
+.v3-head-main{max-width:970px}
+.v3-kicker{font:600 10px/1.5 'IBM Plex Mono',monospace;letter-spacing:2px;text-transform:uppercase;color:var(--v3-green);margin:0 0 9px}
+.v3-dark .v3-kicker{color:var(--v3-gold)}
+.v3-h2{font:700 clamp(27px,2.55vw,38px)/1.27 'Noto Serif SC','Songti SC',serif;letter-spacing:-.035em;color:var(--v3-ink);margin:0;max-width:980px}
+.v3-dark .v3-h2{color:#fffefa}
+.v3-deck{font-size:13.5px;line-height:1.8;color:var(--v3-muted);max-width:870px;margin:9px 0 0}
+.v3-dark .v3-deck{color:rgba(255,254,250,.68)}
+.v3-page-label{flex:0 0 auto;align-self:flex-start;color:var(--v3-muted);font:600 10px 'IBM Plex Mono',monospace;letter-spacing:1.5px;border-bottom:1px solid var(--v3-line);padding:0 0 7px;min-width:64px;text-align:right}
+.v3-dark .v3-page-label{color:rgba(255,255,255,.58);border-color:rgba(255,255,255,.18)}
+.v3-body{min-width:0}
+.v3-two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(22px,3.5vw,48px);align-items:center}
+.v3-three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.v3-four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.v3-card{min-width:0;background:var(--v3-white);border:1px solid var(--v3-line);padding:17px 18px;box-shadow:0 7px 22px rgba(12,32,30,.035)}
+.v3-card.dark-card{background:var(--v3-dark2);border-color:rgba(255,255,255,.12);color:#fffefa}
+.v3-card .v3-no{font:600 10px 'IBM Plex Mono',monospace;letter-spacing:1.5px;color:var(--v3-green);display:block;margin-bottom:9px}
+.v3-dark .v3-card .v3-no{color:var(--v3-gold)}
+.v3-card h3{font:700 17px/1.42 'Noto Serif SC',serif;color:var(--v3-ink);margin:0 0 7px}
+.v3-card p{font-size:11.5px;line-height:1.8;color:var(--v3-muted);margin:0}
+.v3-card.dark-card h3{color:#fffefa}.v3-card.dark-card p{color:rgba(255,254,250,.68)}
+.v3-callout{background:#e9e8df;border-left:3px solid var(--v3-green);padding:13px 16px;color:var(--v3-ink);font-size:12px;line-height:1.8}
+.v3-dark .v3-callout{background:rgba(255,255,255,.07);border-left-color:var(--v3-gold);color:rgba(255,255,255,.82)}
+.v3-tagrow{display:flex;gap:7px;flex-wrap:wrap;margin-top:13px}
+.v3-tag{display:inline-flex;align-items:center;padding:5px 9px;border:1px solid var(--v3-line);font-size:10px;color:var(--v3-muted);background:rgba(255,255,255,.45)}
+.v3-dark .v3-tag{border-color:rgba(255,255,255,.22);color:rgba(255,255,255,.74);background:rgba(255,255,255,.04)}
+.v3-media{position:relative;min-width:0;overflow:hidden;background:#e5e4dc;border:1px solid var(--v3-line)}
+.v3-media img{display:block;width:100%;height:100%;object-fit:cover;min-height:0}
+.v3-media.wide{aspect-ratio:16/10}
+.v3-media.square{aspect-ratio:1/1}
+.v3-media.portrait{aspect-ratio:3/4;background:#ebe8dc}
+.v3-media.portrait img{object-fit:contain}
+.v3-media figcaption{padding:8px 11px;background:rgba(12,32,30,.92);color:rgba(255,254,250,.88);font-size:10px;line-height:1.55}
+.v3-media-note{font-size:9px;color:var(--v3-muted);line-height:1.6;margin:7px 0 0}
+.v3-big-number{font:700 clamp(46px,5vw,72px)/1 'IBM Plex Mono',monospace;color:var(--v3-green);letter-spacing:-.06em}
+.v3-proof-meta{font:600 9px/1.6 'IBM Plex Mono',monospace;letter-spacing:1.3px;color:var(--v3-green);text-transform:uppercase}
+.v3-proof-title{font:700 clamp(22px,2.2vw,31px)/1.35 'Noto Serif SC',serif;color:var(--v3-ink);margin:7px 0 10px}
+.v3-list{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.v3-list li{font-size:11.5px;line-height:1.72;color:var(--v3-muted);padding-left:18px;position:relative}
+.v3-list li:before{content:'—';position:absolute;left:0;color:var(--v3-green)}
+.v3-dark .v3-list li{color:rgba(255,255,255,.72)}
+.v3-dark .v3-proof-title{color:white}.v3-dark .v3-proof-meta{color:var(--v3-gold)}
+.v3-link{display:inline-flex;align-items:center;gap:7px;color:var(--v3-green);font-size:11px;font-weight:700;text-decoration:none;border-bottom:1px solid rgba(71,125,112,.3);padding-bottom:3px;margin-top:12px}
+.v3-dark .v3-link{color:var(--v3-gold);border-color:rgba(213,182,126,.4)}
+.v3-link:hover{border-color:currentColor}
+.v3-role-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.v3-role{border-top:2px solid var(--v3-green);padding:11px 12px;background:rgba(255,255,255,.65)}
+.v3-role strong{display:block;font:700 14px 'Noto Serif SC',serif;color:var(--v3-ink);margin-bottom:4px}
+.v3-role span{font-size:10.5px;line-height:1.65;color:var(--v3-muted);display:block}
+.v3-timeline{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;position:relative}
+.v3-timeline:before{content:'';position:absolute;left:7%;right:7%;top:16px;height:1px;background:rgba(71,125,112,.28)}
+.v3-timeline-card{position:relative;padding-top:34px;min-width:0}
+.v3-timeline-card:before{content:'';position:absolute;top:10px;left:18px;width:11px;height:11px;border-radius:50%;background:var(--v3-gold);border:3px solid var(--v3-paper);box-shadow:0 0 0 1px var(--v3-green)}
+.v3-timeline-card .v3-card{height:100%;padding:0;overflow:hidden}
+.v3-timeline-card .v3-media{border:0;border-bottom:1px solid var(--v3-line)}
+.v3-timeline-card .v3-media img{aspect-ratio:16/8;object-fit:cover}
+.v3-timeline-card .v3-card-content{padding:13px 15px 15px}
+.v3-timeline-card .v3-card-content h3{margin:5px 0 6px;font-size:16px}
+.v3-timeline-card .v3-card-content p{font-size:10.5px}
+.v3-media-proof{display:grid;grid-template-columns:76px 1fr;align-items:center;gap:12px;margin-top:12px;padding:10px 13px;background:#ebe9e0;border:1px solid var(--v3-line)}
+.v3-media-proof img{width:76px;height:96px;object-fit:contain;background:#f7f4eb}
+.v3-media-proof strong{font-size:11px;color:var(--v3-ink);display:block;margin-bottom:4px}
+.v3-media-proof p{font-size:10px;color:var(--v3-muted);line-height:1.6;margin:0}
+.v3-forum-layout{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(16px,2vw,24px);align-items:stretch}
+.v3-forum-photo{margin:0;background:var(--v3-white);border:1px solid var(--v3-line);overflow:hidden;display:block;min-width:0}
+.v3-forum-photo img{width:100%;height:100%;min-height:100%;object-fit:cover;display:block}
+.v3-forum-list{display:flex;flex-direction:column;gap:10px;min-width:0}
+.v3-forum-row{flex:1;background:var(--v3-white);border:1px solid var(--v3-line);padding:12px 16px;display:flex;flex-direction:column;justify-content:center;min-width:0}
+.v3-forum-row .meta{font:600 9px 'IBM Plex Mono',monospace;color:var(--v3-green);letter-spacing:1px}
+.v3-forum-row h3{font:700 16px/1.4 'Noto Serif SC',serif;margin:4px 0 5px;color:var(--v3-ink)}
+.v3-forum-row p{font-size:10.5px;line-height:1.7;color:var(--v3-muted);margin:0}
+.v3-product-card{position:relative;background:var(--v3-white);border:1px solid var(--v3-line);padding:20px 19px 18px;min-height:214px;display:flex;flex-direction:column}
+.v3-product-card .index{font:600 10px 'IBM Plex Mono',monospace;color:var(--v3-green);letter-spacing:1.5px;margin-bottom:18px}
+.v3-product-card h3{font:700 19px 'Noto Serif SC',serif;margin:0 0 8px;color:var(--v3-ink)}
+.v3-product-card p{font-size:11.5px;line-height:1.75;color:var(--v3-muted);margin:0}
+.v3-product-card .tail{margin-top:auto;padding-top:15px;font-size:10px;color:var(--v3-green);font-weight:700}
+.v3-product-card.featured{background:var(--v3-dark);border-color:var(--v3-dark);color:white}
+.v3-product-card.featured h3{color:white}.v3-product-card.featured p{color:rgba(255,255,255,.7)}.v3-product-card.featured .index,.v3-product-card.featured .tail{color:var(--v3-gold)}
+.v3-product-detail{display:grid;grid-template-columns:minmax(0,1.03fr) minmax(320px,.97fr);gap:clamp(24px,4vw,54px);align-items:center}
+.v3-detail-copy .leadline{font:700 clamp(17px,1.55vw,22px)/1.55 'Noto Serif SC',serif;color:var(--v3-green);margin:0 0 11px}
+.v3-detail-copy>p{font-size:12px;line-height:1.85;color:var(--v3-muted);margin:0 0 13px}
+.v3-panel{background:var(--v3-white);border:1px solid var(--v3-line);padding:15px 17px}
+.v3-panel h3{font:700 14px 'Noto Serif SC',serif;color:var(--v3-ink);margin:0 0 8px}
+.v3-panel ul{margin:0;padding-left:17px;display:grid;gap:5px}
+.v3-panel li{font-size:10.5px;line-height:1.65;color:var(--v3-muted)}
+.v3-output-stack{display:grid;gap:10px}
+.v3-output-highlight{background:var(--v3-dark);color:white;padding:15px 17px}
+.v3-output-highlight h3{font:700 14px 'Noto Serif SC',serif;margin:0 0 6px;color:white}
+.v3-output-highlight p{font-size:10.5px;line-height:1.7;color:rgba(255,255,255,.72);margin:0}
+.v3-status{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.v3-status span{font-size:9px;padding:4px 7px;border:1px solid var(--v3-line);color:var(--v3-muted)}
+.v3-status span:first-child{background:#e2eee6;color:#386e58;border-color:#c9dfd0}
+.v3-region-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.v3-region{background:var(--v3-white);border:1px solid var(--v3-line);min-width:0;display:flex;flex-direction:column}
+.v3-region .v3-media{border:0;border-bottom:1px solid var(--v3-line)}
+.v3-region .v3-media img{aspect-ratio:16/7;object-fit:cover}
+.v3-region .region-content{padding:14px 16px 15px;display:flex;flex-direction:column;flex:1}
+.v3-region .region-no{font:600 9px 'IBM Plex Mono',monospace;color:var(--v3-green);letter-spacing:1.1px}
+.v3-region h3{font:700 18px 'Noto Serif SC',serif;color:var(--v3-ink);margin:4px 0 7px}
+.v3-region p{font-size:10.5px;line-height:1.68;color:var(--v3-muted);margin:0 0 8px}
+.v3-region .region-state{margin-top:auto;padding-top:8px;border-top:1px solid var(--v3-line);font-size:9px;color:var(--v3-green);line-height:1.6}
+.v3-visit-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
+.v3-visit{background:var(--v3-white);border:1px solid var(--v3-line);padding:12px 13px;min-width:0;display:flex;flex-direction:column;min-height:130px}
+.v3-visit .when{font:600 9px 'IBM Plex Mono',monospace;color:var(--v3-green);letter-spacing:.8px}
+.v3-visit h3{font:700 14px/1.35 'Noto Serif SC',serif;color:var(--v3-ink);margin:5px 0}
+.v3-visit p{font-size:9.5px;line-height:1.55;color:var(--v3-muted);margin:0}
+.v3-visit a{font-size:9.5px;color:var(--v3-green);font-weight:700;text-decoration:none;margin-top:auto;padding-top:8px}
+.v3-relation{font-size:8px;color:#8a7350;letter-spacing:.2px;margin-top:5px}
+.v3-process{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;counter-reset:step}
+.v3-process-item{position:relative;padding:13px 15px 14px;background:rgba(255,255,255,.75);border-top:2px solid var(--v3-green);min-width:0}
+.v3-process-item .step{font:600 9px 'IBM Plex Mono',monospace;color:var(--v3-green);letter-spacing:1px}
+.v3-process-item h3{font:700 14px 'Noto Serif SC',serif;color:var(--v3-ink);margin:5px 0}
+.v3-process-item p{font-size:10px;line-height:1.65;color:var(--v3-muted);margin:0}
+.v3-responsibility{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:13px}
+.v3-resp{padding:14px 17px;background:var(--v3-dark2);color:white}
+.v3-resp h3{font:700 14px 'Noto Serif SC',serif;color:white;margin:0 0 7px}
+.v3-resp ul{margin:0;padding-left:17px;display:grid;grid-template-columns:1fr 1fr;gap:4px 16px}
+.v3-resp li{font-size:10px;line-height:1.55;color:rgba(255,255,255,.72)}
+.v3-model-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px}
+.v3-model{padding:15px 16px;background:var(--v3-white);border:1px solid var(--v3-line)}
+.v3-model .n{font:600 10px 'IBM Plex Mono',monospace;color:var(--v3-green)}
+.v3-model h3{font:700 15px 'Noto Serif SC',serif;color:var(--v3-ink);margin:6px 0}
+.v3-model p{font-size:10px;line-height:1.7;color:var(--v3-muted);margin:0}
+.v3-faq{display:grid;grid-template-columns:1fr 1fr;gap:8px 16px;margin-top:13px}
+.v3-faq details{background:rgba(255,255,255,.7);border:1px solid var(--v3-line);padding:10px 13px}
+.v3-faq summary{cursor:pointer;font-size:10.5px;line-height:1.55;font-weight:700;color:var(--v3-ink)}
+.v3-faq p{margin:7px 0 0;font-size:9.5px;line-height:1.65;color:var(--v3-muted)}
+.v3-contact{display:grid;grid-template-columns:minmax(280px,.78fr) minmax(0,1.22fr);background:var(--v3-dark);box-shadow:0 18px 50px rgba(12,32,30,.15)}
+.v3-contact-copy{padding:clamp(22px,3vw,38px);color:white;display:flex;flex-direction:column;justify-content:center}
+.v3-contact-copy h2{font:700 clamp(25px,2.4vw,36px)/1.35 'Noto Serif SC',serif;color:white;margin:0}
+.v3-contact-copy p{font-size:11.5px;line-height:1.8;color:rgba(255,255,255,.68);margin:10px 0 0}
+.v3-contact-points{display:grid;gap:7px;margin-top:18px}
+.v3-contact-points span{font-size:10px;color:rgba(255,255,255,.83);border-top:1px solid rgba(255,255,255,.14);padding-top:7px}
+.v3-contact-form{padding:clamp(17px,2.2vw,28px);background:var(--v3-white)}
+.v3-contact-form h3{font:700 17px 'Noto Serif SC',serif;margin:0 0 12px;color:var(--v3-ink)}
+.v3-form-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 11px}
+.v3-field{display:flex;flex-direction:column;gap:4px;min-width:0}
+.v3-field.full{grid-column:1/-1}
+.v3-field label{font-size:9px;font-weight:700;color:var(--v3-muted)}
+.v3-field input,.v3-field select,.v3-field textarea{box-sizing:border-box;width:100%;min-width:0;padding:8px 9px;background:#fbfaf6;border:1px solid #d8ddd6;color:var(--v3-ink);font:10.5px 'Noto Sans SC',sans-serif;border-radius:0;outline:none}
+.v3-field input:focus,.v3-field select:focus,.v3-field textarea:focus{border-color:var(--v3-green);box-shadow:0 0 0 2px rgba(71,125,112,.1)}
+.v3-field textarea{min-height:56px;resize:vertical;line-height:1.6}
+.v3-consent{display:flex;gap:7px;align-items:flex-start;font-size:9px;line-height:1.6;color:var(--v3-muted);margin-top:8px}
+.v3-consent input{margin-top:2px;accent-color:var(--v3-green)}.v3-consent a{color:var(--v3-green)}
+.v3-submit-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:10px}
+.v3-submit{min-height:38px;padding:0 18px;border:0;background:var(--v3-green);color:white;font:700 10.5px 'Noto Sans SC',sans-serif;cursor:pointer}
+.v3-submit:disabled{opacity:.65;cursor:wait}
+.v3-form-note,.v3-form-status{font-size:9px;line-height:1.55;color:var(--v3-muted)}.v3-form-status[hidden]{display:none}
+.v3-page-dock{position:fixed;z-index:1200;right:12px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;padding:9px 6px;background:rgba(12,32,30,.9);border:1px solid rgba(255,255,255,.12);backdrop-filter:blur(8px)}
+.v3-page-dock button{width:27px;height:27px;display:grid;place-items:center;border:1px solid rgba(255,255,255,.28);background:transparent;color:#fffefa;font-size:15px;cursor:pointer}
+.v3-page-dock button:hover{background:var(--v3-gold);color:var(--v3-dark)}
+.v3-page-dock .counter{writing-mode:vertical-rl;font:600 8px 'IBM Plex Mono',monospace;letter-spacing:1px;color:rgba(255,255,255,.7);padding:4px 0}
+.v3-page-dock .counter strong{color:var(--v3-gold)}
+@media(max-height:820px) and (min-width:981px){
+ .v3-slide{padding:14px 0}.v3-head{margin-bottom:13px}.v3-h2{font-size:clamp(25px,2.25vw,33px)}
+ .v3-deck{font-size:12px;margin-top:7px}.v3-card{padding:13px 15px}.v3-card h3{font-size:15px}.v3-card p{font-size:10.5px}
+ .v3-product-card{min-height:190px;padding:15px}.v3-region .region-content{padding:11px 13px}.v3-region p{font-size:9.5px}
+ .v3-visit{min-height:118px;padding:10px 11px}.v3-process-item{padding:10px 12px}.v3-resp{padding:11px 14px}
+ .v3-contact-copy{padding:20px 23px}.v3-contact-form{padding:15px 20px}.v3-field input,.v3-field select,.v3-field textarea{padding:6px 8px}.v3-field textarea{min-height:42px}
 }
+@media(max-width:1180px) and (min-width:981px){.v3-shell{width:calc(100% - 88px)}.v3-h2{font-size:29px}.v3-card{padding:14px}.v3-product-card{padding:15px}.v3-visit h3{font-size:12.5px}}
+@media(max-width:980px){
+ html{scroll-snap-type:y proximity}
+ .v3-slide{display:block;min-height:0;height:auto;padding:46px 0;overflow:visible}
+ .v3-shell{width:calc(100% - 42px)}.v3-head{align-items:flex-start;margin-bottom:18px}.v3-page-label{display:none}
+ .v3-two,.v3-product-detail{grid-template-columns:1fr;gap:18px}.v3-four{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .v3-product-card{min-height:185px}.v3-region-grid{grid-template-columns:1fr 1fr}.v3-visit-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .v3-forum-layout{grid-template-columns:1fr;gap:14px}.v3-forum-photo img{aspect-ratio:16/8;height:auto}
+ .v3-timeline{grid-template-columns:1fr;gap:12px}.v3-timeline:before{display:none}.v3-timeline-card{padding:0 0 0 22px}.v3-timeline-card:before{top:15px;left:0}.v3-timeline-card .v3-media img{aspect-ratio:16/7}
+ .v3-responsibility{grid-template-columns:1fr}.v3-process{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .v3-contact{grid-template-columns:1fr}.v3-contact-copy{padding:25px}.v3-contact-form{padding:22px}
+ .v3-page-dock{display:none}
+}
+@media(max-width:620px){
+ .v3-slide{padding:40px 0}.v3-shell{width:calc(100% - 32px)}
+ .v3-h2{font-size:27px}.v3-deck{font-size:12px}.v3-three,.v3-four,.v3-region-grid,.v3-model-grid{grid-template-columns:1fr}
+ .v3-role-grid,.v3-faq{grid-template-columns:1fr}.v3-product-card{min-height:0}.v3-product-card .tail{padding-top:12px}
+ .v3-visit-grid{grid-template-columns:1fr}.v3-visit{min-height:0}.v3-visit a{padding-top:10px}
+ .v3-forum-row{padding:12px 14px}
+ .v3-process{grid-template-columns:1fr}.v3-resp ul{grid-template-columns:1fr}.v3-form-grid{grid-template-columns:1fr}.v3-field.full{grid-column:auto}
+ .v3-media-proof{grid-template-columns:66px 1fr}.v3-media-proof img{width:66px;height:86px}
+}
+/* PROGRAMME 01: text top-aligned with larger type, two panels side by side on the left, single photo on the right */
+#programme-01 .v3-product-detail{grid-template-columns:minmax(0,1.15fr) minmax(320px,.85fr);gap:clamp(24px,3.6vw,50px);align-items:start}
+#programme-01 .v3-detail-copy .leadline{font-size:clamp(19px,1.7vw,25px);margin:0 0 12px}
+#programme-01 .v3-detail-copy>p{font-size:14px;line-height:1.9;margin:0 0 15px}
+#programme-01 .v3-panel-pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#programme-01 .v3-panel{padding:15px 17px}
+#programme-01 .v3-panel h3{font-size:16px;margin-bottom:9px}
+#programme-01 .v3-panel li{font-size:12px;line-height:1.78}
+#programme-01 .v3-media-note{font-size:10px;margin-top:11px}
+@media(max-width:980px){#programme-01 .v3-product-detail{grid-template-columns:1fr;align-items:start}}
+@media(max-width:620px){#programme-01 .v3-panel-pair{grid-template-columns:1fr}}
+#programme-02 .v3-product-detail{grid-template-columns:minmax(0,1.15fr) minmax(320px,.85fr);gap:clamp(24px,3.6vw,50px);align-items:start}
+#programme-02 .v3-detail-copy .leadline{font-size:clamp(19px,1.7vw,25px);margin:0 0 12px}
+#programme-02 .v3-detail-copy>p{font-size:14px;line-height:1.9;margin:0 0 15px}
+#programme-02 .v3-panel-pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#programme-02 .v3-panel{padding:15px 17px}
+#programme-02 .v3-panel h3{font-size:16px;margin-bottom:9px}
+#programme-02 .v3-panel li{font-size:12px;line-height:1.78}
+@media(max-width:980px){#programme-02 .v3-product-detail{grid-template-columns:1fr;align-items:start}}
+@media(max-width:620px){#programme-02 .v3-panel-pair{grid-template-columns:1fr}}
+/* PROGRAMME 03: both columns top-aligned, larger left type, compact right stack so it fits without clipping */
+#programme-03 .v3-product-detail{grid-template-columns:minmax(0,1.15fr) minmax(320px,.85fr);gap:clamp(24px,3.6vw,50px);align-items:start}
+#programme-03 .v3-detail-copy .leadline{font-size:clamp(19px,1.7vw,25px);margin:0 0 12px}
+#programme-03 .v3-detail-copy>p{font-size:14px;line-height:1.9;margin:0 0 15px}
+#programme-03 .v3-card{padding:14px 16px}
+#programme-03 .v3-card .v3-no{font-size:10px;margin-bottom:7px}
+#programme-03 .v3-card h3{font-size:16px;margin-bottom:5px}
+#programme-03 .v3-card p{font-size:12px;line-height:1.75}
+#programme-03 .v3-output-stack{gap:10px}
+#programme-03 .v3-media.wide{aspect-ratio:16/9}
+#programme-03 .v3-output-highlight{padding:14px 16px}
+#programme-03 .v3-output-highlight h3{font-size:15px}
+#programme-03 .v3-output-highlight p{font-size:11.5px;line-height:1.75}
+#programme-03 .v3-media-note{font-size:10px;margin-top:2px}
+@media(max-width:980px){#programme-03 .v3-product-detail{grid-template-columns:1fr;align-items:start}}
+/* PROGRAMME 04: same pattern — larger left copy, deliverables panel on the left, image on the right, 4-phase row below */
+#programme-04 .v3-product-detail{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;align-items:stretch}
+#programme-04 .v3-detail-copy{display:flex;flex-direction:column}
+#programme-04 .v3-detail-copy .v3-proof-title{font-size:clamp(22px,1.9vw,29px);margin:9px 0 15px}
+#programme-04 .v3-detail-copy>p:not(.v3-proof-meta){font-size:14px;line-height:1.95;color:var(--v3-muted);margin:0 0 15px}
+#programme-04 .v3-panel{margin-top:auto;padding:16px 18px}
+#programme-04 .v3-panel h3{font-size:16px;margin-bottom:9px}
+#programme-04 .v3-panel ul{grid-template-columns:1fr 1fr;gap:5px 18px}
+#programme-04 .v3-panel li{font-size:12px;line-height:1.78}
+#programme-04 .v3-media.wide{aspect-ratio:16/9}
+#programme-04 .v3-process{margin-top:14px}
+#programme-04 .v3-process-item{min-height:0;padding:12px 14px;background:var(--v3-white)}
+#programme-04 .v3-process-item h3{font-size:15px;margin:5px 0 4px}
+#programme-04 .v3-process-item p{font-size:11.5px;line-height:1.7}
+@media(max-width:980px){#programme-04 .v3-product-detail{grid-template-columns:1fr;align-items:start}}
+@media(max-width:620px){#programme-04 .v3-panel ul{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.v3-slide{scroll-behavior:auto}}
+
+
+/* 3.0 refinements after viewport review */
+.v3-region .region-content p{font-size:11.2px;line-height:1.68;margin-bottom:9px}
+.v3-region .region-state{font-size:10px;line-height:1.6}
+.region-visual-europe{box-sizing:border-box;min-height:145px;height:145px;padding:16px 20px;display:flex;flex-direction:column;justify-content:center;gap:12px;overflow:hidden;background:radial-gradient(circle at 78% 20%,rgba(213,182,126,.24),transparent 28%),linear-gradient(135deg,#17332e,#31564c);color:#fffefa;border-bottom:1px solid var(--v3-line);position:relative}
+.region-visual-europe:after{content:'';position:absolute;width:210px;height:210px;border:1px solid rgba(255,255,255,.13);border-radius:50%;right:-62px;top:-120px;box-shadow:0 0 0 22px rgba(255,255,255,.025),0 0 0 48px rgba(255,255,255,.02)}
+.region-visual-europe>b{position:relative;z-index:1;order:0;display:block;font:600 22px/1.2 'IBM Plex Mono',monospace;letter-spacing:3px;color:#fffefa}
+.region-visual-europe .europe-route{position:relative;z-index:1;display:flex;align-items:center;gap:7px;flex-wrap:nowrap;font:600 8px 'IBM Plex Mono',monospace;letter-spacing:.7px;color:rgba(255,255,255,.76);white-space:nowrap}
+.region-visual-europe .europe-route i{display:block;flex:1;min-width:10px;height:1px;background:rgba(213,182,126,.82)}
+.region-visual-europe .muted-route{color:rgba(255,255,255,.55)}
+.region-visual-europe .muted-route i{background:rgba(255,255,255,.3)}
+.v3-visit{min-height:136px;padding:12px 13px}
+.v3-visit h3{font-size:15px;line-height:1.38}
+.v3-visit p{font-size:10.5px;line-height:1.62}
+.v3-visit .v3-relation{font-size:8.5px;line-height:1.45}
+.v3-process-item{min-height:102px}
+.v3-resp{padding:17px 18px}
+.v3-resp li{font-size:10.5px;line-height:1.65}
+@media(min-width:1600px){.v3-shell{width:min(1560px,calc(100% - 140px))}.v3-h2{font-size:clamp(34px,2.35vw,43px)}.v3-deck{font-size:15px}.v3-card p,.v3-region .region-content p{font-size:12px}.v3-visit p{font-size:11px}}
+@media(max-width:980px){.region-visual-europe{height:auto;min-height:145px}.v3-region .region-content p{font-size:11px}}
 
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Gateway To New (GTN)","url":"https://gatewaytonew.com/","logo":"https://gatewaytonew.com/assets/img/logo-primary.svg"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"海鑫汇 GTN / Gateway To New","url":"https://gatewaytonew.com/","logo":"https://gatewaytonew.com/assets/img/logo-primary.svg"}</script>
 </head>
 <body data-prev-page="industrial-park-partnerships" data-next-page="corporate-cross-border-projects">
 
@@ -490,22 +650,272 @@ body a{-webkit-tap-highlight-color:transparent}
 </header>
 
 <main class="gtn-program-page" id="top">
-<section class="gtn-slide hero-cover" ><div class="gtn-slide-inner"><div class="gtn-hero-layout"><div><p class="gtn-hero-kicker">BUSINESS ASSOCIATIONS & INDUSTRY ORGANISATIONS</p><h1 class="gtn-hero-title">Take industry exchange global,<br><em>and connect member companies with more industry partners.</em></h1><p class="gtn-hero-sub">Organise meaningful market exchange and business cooperation around members' international business needs.</p><p class="gtn-hero-copy">GTN works with industry associations, chambers and industry organisations to organise global market briefings, international business missions, business partner introductions and annual international engagement activities based on members' international business needs. By connecting overseas associations, industry bodies and companies, GTN creates more opportunities for member companies to understand international markets, reach overseas industry resources and develop business cooperation.</p><div class="gtn-actions"><a class="gtn-btn gtn-btn-primary" href="#contact">Co-create a member programme ↗</a><a class="gtn-btn gtn-btn-secondary" href="#products">Explore the programmes ↓</a></div><div class="gtn-tags"><span class="gtn-tag">MEMBER ENGAGEMENT</span><span class="gtn-tag">INDUSTRY EXCHANGE</span><span class="gtn-tag">GLOBAL BUSINESS COOPERATION</span></div></div><div class="gtn-hero-image"><img src="../../../brand/GTN-Company-Visits/群核科技.webp" alt="Industry association roundtable meeting" loading="lazy"><div class="gtn-hero-caption"><small>INDUSTRY EXCHANGE · COMPANY VISITS</small><strong>Extend your members' industry connections worldwide</strong></div></div></div></div></section><section class="gtn-slide" ><div class="gtn-slide-inner"><div class="gtn-slide-head"><div class="gtn-slide-head-copy"><p class="gtn-eyebrow">MEMBER VALUE & INTERNATIONAL ENGAGEMENT</p><h2 class="gtn-title">Create more valuable international engagement for members</h2><p class="gtn-lead">Through industry briefings, overseas business missions and targeted business introductions, help your association turn member needs into continuing international business services.</p></div></div><div class="gtn-grid-2"><article class="gtn-card"><span class="num">MEMBER VALUE</span><h3>Strengthen the member service offering</h3><p>Beyond industry news, policy services and regular events, give member companies access to global market insight, international industry exchange and overseas business connections.</p></article><article class="gtn-card"><span class="num">MARKET ACCESS</span><h3>Broaden members' international perspective</h3><p>Help members understand industry development, market conditions, business practices and supply-chain changes in different countries and regions.</p></article><article class="gtn-card"><span class="num">BUSINESS EXCHANGE</span><h3>Run focused international business activities</h3><p>Respond to shared member needs through overseas company visits, industry seminars and one-to-one business meetings.</p></article><article class="gtn-card"><span class="num">INSTITUTIONAL LINKS</span><h3>Build international industry links</h3><p>Connect the association with peer organisations, chambers, industrial parks and companies overseas for two-way exchange and joint activities.</p></article></div></div></section><section class="gtn-slide" id="products" ><div class="gtn-slide-inner"><div class="gtn-slide-head"><div class="gtn-slide-head-copy"><p class="gtn-eyebrow">PROGRAMME 01 · INTERNATIONAL MARKET BRIEFINGS & EXECUTIVE ROUNDTABLES</p><h2 class="gtn-title">International Market Briefings</h2></div></div>
-    <div class="gtn-product-layout">
-      <div class="gtn-product-copy"><p class="pitch">Organise focused briefings on the market and industry issues that matter to members.</p><p>Bring together industry experts, overseas companies, industry bodies and business professionals to discuss the overseas markets, industry trends and business opportunities that members care about. Sessions can be organised as a single event or a series, tailored to the association's industry.</p><div class="gtn-pill-list"><span class="gtn-pill">Global markets</span><span class="gtn-pill">Industry trends</span><span class="gtn-pill">Business practice</span><span class="gtn-pill">Overseas cooperation</span></div><div class="gtn-output" style="margin-top:14px"><h3>Key activities</h3><ul><li>Collect the countries, markets and industry topics of interest to member companies.</li><li>Define the briefing theme, discussion questions and target participants.</li><li>Invite relevant overseas institutions, company representatives, industry experts and professionals.</li><li>Organise closed-door discussions, company case sharing and industry exchange.</li><li>Compile member questions and follow-up business needs.</li></ul></div></div>
-      <div class="gtn-product-side"><div class="gtn-product-media"><img src="../../../brand/GTN-Industry-Roundtables/大健康出海/图片9现场.webp" alt="Industry workshop discussion" loading="lazy"></div><div class="gtn-output"><h3>Deliverables</h3><ul><li>Briefing plan and agenda</li><li>Speaker, institution and participating company profiles</li><li>Briefing materials and meeting notes</li><li>Summary of member questions and needs</li><li>Follow-up business exchange priorities</li></ul></div></div>
-    </div></div></section><section class="gtn-slide" id="assoc-product-02" ><div class="gtn-slide-inner"><div class="gtn-slide-head"><div class="gtn-slide-head-copy"><p class="gtn-eyebrow">PROGRAMME 02 · ASSOCIATION INTERNATIONAL BUSINESS MISSION</p><h2 class="gtn-title">International Business Missions for Members</h2></div></div>
-    <div class="gtn-product-layout">
-      <div class="gtn-product-copy"><p class="pitch">Take member companies into target markets for face-to-face exchange with local industry and business organisations.</p><p>Organise international business delegations with a clear industry theme, based on the association's industry focus and member needs, for overseas company visits, institutional exchange, industry seminars and business meetings.</p><div class="gtn-pill-list"><span class="gtn-pill">Singapore &amp; ASEAN</span><span class="gtn-pill">Germany &amp; Europe</span><span class="gtn-pill">Belt and Road emerging markets</span></div><div class="gtn-output" style="margin-top:14px"><h3>Key activities</h3><ul><li>Define the delegation's industry theme, target market and business objectives.</li><li>Collect member requirements and confirm participating companies.</li><li>Identify target overseas associations, parks, companies and related organisations.</li><li>Contact and invite local hosts and confirm discussion topics.</li><li>Arrange company visits, thematic meetings and one-to-one business discussions.</li><li>Coordinate the delegation's business agenda and local activities.</li><li>Compile meeting records, cooperation needs and follow-up actions.</li></ul></div></div>
-      <div class="gtn-product-side"><div class="gtn-product-media"><img src="../../../brand/GTN-Member-Meetups/越南4.2.webp" alt="International industry forum" loading="lazy"></div><div class="gtn-output"><h3>Deliverables</h3><ul><li>Delegation plan and execution proposal</li><li>Participant needs and list of host organisations</li><li>Confirmed institutions, companies and business agenda</li><li>Meeting records and potential cooperation opportunities</li><li>Follow-up contacts and action plan</li></ul></div></div>
-    </div></div></section><section class="gtn-slide" id="assoc-product-03" ><div class="gtn-slide-inner"><div class="gtn-slide-head"><div class="gtn-slide-head-copy"><p class="gtn-eyebrow">PROGRAMME 03 · MEMBER BUSINESS MATCHMAKING</p><h2 class="gtn-title">Member Business Matchmaking</h2></div></div>
-    <div class="gtn-product-layout">
-      <div class="gtn-product-copy"><p class="pitch">Connect specific member needs with potential overseas partners.</p><p>For members with clear international business needs, organise targeted company sourcing and business introductions across procurement, technology, supply chain, market expansion and channel cooperation.</p><div class="gtn-output" style="margin-top:14px"><h3>Key activities</h3><ul><li>Collect and categorise specific cooperation needs from member companies.</li><li>Define the target market, industry scope and partner screening criteria.</li><li>Work with local partners to source candidate companies.</li><li>Prepare profiles of potential partner companies and related information.</li><li>Arrange company introductions and business referrals with the consent of both sides.</li><li>Organise targeted meetings and record the discussions.</li><li>Set out next-step communication and cooperation follow-up items.</li></ul></div></div>
-      <div class="gtn-product-side"><div class="gtn-product-media"><img src="../../../brand/GTN-Industry-Roundtables/images/现场讨论.webp" alt="Business meeting" loading="lazy"></div><div class="gtn-output"><h3>Deliverables</h3><ul><li>Member needs summary and categorisation</li><li>Candidate partner profiles and screening rationale</li><li>Consent-based business introduction records</li><li>Targeted meeting and discussion notes</li><li>Follow-up action list</li></ul></div><p class="gtn-note">Matching is organised around genuine member needs; GTN does not send bulk, unfiltered overseas company directories to members. Whether companies pursue further cooperation is decided by both parties.</p></div>
-    </div></div></section><section class="gtn-slide" id="assoc-product-04" ><div class="gtn-slide-inner"><div class="gtn-slide-head"><div class="gtn-slide-head-copy"><p class="gtn-eyebrow">PROGRAMME 04 · ANNUAL INTERNATIONAL MEMBER ENGAGEMENT</p><h2 class="gtn-title">Annual International Member Engagement Programme</h2><p class="gtn-lead">Build an annual framework for continuous international exchange and member service.</p></div></div><div class="p4-layout"><div class="p4-copy"><p class="pitch">Turn one-off exchanges into a year-round international member service.</p><p>Based on the association's annual priorities and member needs, jointly develop an international engagement plan covering market briefings, overseas business missions, member business introductions and overseas institutional cooperation.</p><div class="gtn-output"><h3>Annual plan contents</h3><ul><li>Member international business needs survey and annual industry themes.</li><li>International market and industry briefings.</li><li>Member business delegations to overseas markets.</li><li>Two-way visits with overseas companies and institutions.</li><li>Targeted business introductions for member companies.</li><li>Bilateral association exchange and priority cooperation projects.</li></ul></div><div class="gtn-output"><h3>Annual outcomes</h3><ul><li>Annual engagement plan confirmed by both parties.</li><li>Agreed thematic events and business projects.</li><li>Member participation records and needs information.</li><li>Records of exchange with overseas institutions and companies.</li><li>Cooperation needs and periodic delivery summaries.</li><li>Recommendations for the following year's cooperation.</li></ul></div></div><div class="p4-side"><div class="gtn-product-media"><img src="../../../brand/GTN-Industry-Roundtables/images/第一届出海4.webp" alt="International business networking event" loading="lazy"></div><p class="gtn-note">The number of activities, member coverage, target markets, delivery responsibilities and budget are executed according to the annual plan confirmed by both parties.</p></div></div></div></section><section class="gtn-slide" ><div class="gtn-slide-inner"><div class="gtn-slide-head"><div class="gtn-slide-head-copy"><p class="gtn-eyebrow">JOINT DELIVERY MODEL</p><h2 class="gtn-title">Association and GTN: co-organising international member engagement</h2><p class="gtn-lead">Based on industry characteristics and programme objectives, both parties clarify their respective responsibilities and jointly confirm participants, delivery arrangements and programme budget.</p></div></div><div class="gtn-grid-2"><div class="gtn-dark-panel"><h3>Association: industry insight and member mobilisation</h3><ul><li>Provide industry background and priority topics.</li><li>Organise and invite member companies to participate.</li><li>Collect members' international business needs.</li><li>Confirm participating companies and activity objectives.</li><li>Support member communication and event organisation.</li></ul></div><div class="gtn-dark-panel"><h3>GTN: overseas connections and programme delivery</h3><ul><li>Design the international engagement plan and business agenda.</li><li>Contact overseas associations, institutions and companies.</li><li>Invite local companies and professionals.</li><li>Organise business visits, meetings and company exchange.</li><li>Coordinate follow-up business communication between the parties.</li></ul></div></div><div class="gtn-grid-3" style="margin-top:14px"><article class="gtn-card"><span class="num">ASSOCIATION COMMISSION</span><h3>Commissioned by the association</h3><p>Based on its member service plan and annual work programme, the association commissions GTN to design and deliver thematic briefings or international business programmes.</p></article><article class="gtn-card"><span class="num">JOINT INITIATIVE</span><h3>Co-designed activities</h3><p>The association and GTN jointly define themes, speakers, participating companies, local partners and event arrangements.</p></article><article class="gtn-card"><span class="num">MEMBER PARTICIPATION</span><h3>Voluntary member participation</h3><p>The association invites members to register, and companies voluntarily pay participation fees according to the programme content and actual cost.</p></article></div><div class="gtn-output" style="margin-top:12px"><h3>Funding and participation arrangements</h3><p>Programmes may be funded by the association's budget, company participation fees, co-organiser budgets or sponsorship. Before launch, the paying party, registration and cancellation rules, minimum participants, use of company information and conditions for programme changes are confirmed.</p></div></div></section><section class="gtn-slide gtn-visits" ><div class="gtn-slide-inner"><div class="gtn-slide-head"><div class="gtn-slide-head-copy"><p class="gtn-eyebrow">INDUSTRY EXCHANGE & COMPANY VISITS</p><h2 class="gtn-title">Step inside companies and innovation sites around industry topics</h2><p class="gtn-lead">Records of company exchanges organised or co-organised with GTN across artificial intelligence, spatial intelligence, advanced manufacturing, enterprise digitalisation and supply chain.</p></div></div><div class="gtn-grid-3"><article class="gtn-case-card"><img src="../../../brand/GTN-Company-Visits/智谱.webp" alt="Z.AI company visit group photo" loading="lazy"><div class="gtn-case-content"><span class="case-meta">AI & FOUNDATION MODELS · BEIJING</span><h3>Z.AI｜Artificial Intelligence</h3><p>Company visit and exchange in Beijing in April 2026, focused on AI technology and enterprise development. The activity was co-organised by GTN and the Heqinyi “Specialised and Sophisticated” Entrepreneurs Club.</p><a href="../../../events/tour-05-zhipu/index.html">View project record ↗</a></div></article><article class="gtn-case-card"><img src="../../../brand/GTN-Company-Visits/群核科技2.webp" alt="Manycore company visit group photo" loading="lazy"><div class="gtn-case-content"><span class="case-meta">SPATIAL INTELLIGENCE · HANGZHOU</span><h3>Manycore｜Spatial Intelligence</h3><p>Company exchange in Hangzhou in May 2026, visiting to explore spatial intelligence and digital applications. The activity was jointly organised with the Hejun Business School Class 19 / New Quality Globalisation class, GTN and Yujun Globalisation.</p><a href="../../../events/tour-03-manycore/index.html">View project record ↗</a></div></article><article class="gtn-case-card"><img src="../../../brand/GTN-Company-Visits/和君集团1.webp" alt="Company visit group photo" loading="lazy"><div class="gtn-case-content"><span class="case-meta">ADVANCED MANUFACTURING · SUZHOU</span><h3>Neway Valve｜Advanced Equipment</h3><p>Company visit in Suzhou in May 2026 to learn about industrial valve manufacturing and company operations. The activity was organised by relevant groups of Hejun Business School and its Suzhou alumni association.</p><a href="../../../events/tour-04-neway/index.html">View project record ↗</a></div></article><article class="gtn-case-card"><img src="../../../brand/GTN-Company-Visits/博彦科技.webp" alt="Beyondsoft reception group photo" loading="lazy"><div class="gtn-case-content"><span class="case-meta">AI & DIGITAL TRANSFORMATION</span><h3>Beyondsoft｜Enterprise Digitalisation</h3><p>Company visit and thematic exchange in October 2025, co-organised by GTN and the relevant committee of the Apollo Investment Club at the University of International Business and Economics.</p><a href="../../../events/tour-07-beyondsoft/index.html">View project record ↗</a></div></article><article class="gtn-case-card"><img src="../../../brand/GTN-Company-Visits/京东.webp" alt="Guangdong Door &amp; Window Association visiting JD Retail" loading="lazy"><div class="gtn-case-content"><span class="case-meta">RETAIL & SUPPLY CHAIN</span><h3>JD Retail｜Retail and Supply Chain</h3><p>A company exchange with the Guangdong Door &amp; Window Association and 15 member companies, demonstrating how industry organisations take members into large enterprises.</p><a href="../../../events/tour-11-jd-retail/index.html">View project record ↗</a></div></article><article class="gtn-case-card"><img src="../../../brand/GTN-Company-Visits/印尼极兔_.webp" alt="Visit to J&amp;T Express Jakarta" loading="lazy"><div class="gtn-case-content"><span class="case-meta">LOGISTICS & SUPPLY CHAIN · JAKARTA</span><h3>J&amp;T Express｜Logistics and Supply Chain</h3><p>Company visit in Jakarta, Indonesia in November 2026, meeting Erick, Marketing Director of J&amp;T Express Indonesia, to learn about its Southeast Asia logistics network and how it supports Chinese companies going global.</p><a href="../../../events/tour-09-jt-express/index.html">View project record ↗</a></div></article></div><div class="gtn-output" style="margin-top:12px"><h3>More company visits and industry exchange records</h3><p>The industry exchange archive currently features 15 selected company visits and industry activities across artificial intelligence, spatial intelligence, advanced manufacturing, enterprise digitalisation, retail and supply chain.</p><a class="gtn-inline-link" href="../../../events/en/index.html">View all events and practice records ↗</a></div><p class="gtn-note">The above are public company visit and industry exchange records. Hosting, co-organising and participating organisations vary by activity, as recorded in the respective archives; these records do not imply that all were association-commissioned annual member programmes.</p></div></section><section class="gtn-slide" ><div class="gtn-slide-inner"><div class="gtn-slide-head"><div class="gtn-slide-head-copy"><p class="gtn-eyebrow">COOPERATION OPTIONS</p><h2 class="gtn-title">Choose the cooperation model that fits your member service goals</h2><p class="gtn-lead">From a single briefing to an annual international member engagement plan, scope and budget can be set according to actual needs.</p></div></div><div class="gtn-grid-2"><article class="gtn-card"><span class="num">01</span><h3>Association-commissioned programme</h3><p>Based on its member service plan and event budget, the association commissions briefings, business delegations or targeted business matching programmes.</p></article><article class="gtn-card"><span class="num">02</span><h3>Joint programme funding</h3><p>The association and GTN contribute resources together, sharing programme design, overseas liaison, company organisation and event delivery costs according to their respective roles.</p></article><article class="gtn-card"><span class="num">03</span><h3>Member participation fees</h3><p>For delegations, business matching or specific business activities, participating members pay fees according to the programme scope.</p></article><article class="gtn-card"><span class="num">04</span><h3>Corporate and institutional sponsorship</h3><p>Depending on the industry theme and participants, suitable companies or institutions are brought in to support briefings and international business activities.</p></article></div><div class="gtn-dark-panel" style="margin-top:14px"><h3>Scope and boundaries</h3><p>GTN is responsible for the agreed scope of international exchange design, overseas institutional liaison, company invitations, business event organisation and follow-up coordination. The association is responsible for industry requirements, member mobilisation and communication with participating companies. For each programme, fees, minimum participants, registration and cancellation rules, use of member information and conditions for changes are confirmed before launch. Business exchange does not guarantee orders, investment or transaction outcomes.</p></div></div></section><section class="gtn-slide" id="contact" ><div class="gtn-slide-inner"><div class="gtn-slide-head"><div class="gtn-slide-head-copy"><p class="gtn-eyebrow">PLAN AN INTERNATIONAL MEMBER PROGRAMME</p><h2 class="gtn-title">Turn members' international cooperation needs into a new association service.</h2><p class="gtn-lead">Tell us about your association's industry focus, membership profile and target international markets. GTN can discuss briefings, business delegations or an annual member engagement plan according to your needs.</p></div></div><div class="gtn-contact-panel"><div class="gtn-contact-copy"><p class="gtn-eyebrow">WORK WITH GTN</p><h2>Co-create a member programme with GTN</h2><p>Design international business exchange programmes with GTN that fit your association's industry characteristics and member needs.</p><ul class="gtn-contact-list"><li>International Market Briefings</li><li>International Business Missions for Members</li><li>Targeted member business matchmaking</li><li>Annual international member engagement programme</li></ul></div><div class="gtn-contact-form-wrap"><h3>Submit an association partnership enquiry</h3><form class="gtn-lead-form" data-source="industry-association-partnerships" data-intent="Association member international engagement"><div class="gtn-form-grid"><div class="gtn-field"><label for="field-contactName">Contact name</label><input id="field-contactName" type="text" name="contactName" placeholder="Your name" required></div><div class="gtn-field"><label for="field-company">Organisation / company name</label><input id="field-company" type="text" name="company" placeholder="Enter the full name" required></div><div class="gtn-field"><label for="field-jobTitle">Job title</label><input id="field-jobTitle" type="text" name="jobTitle" placeholder="Your job title"></div><div class="gtn-field"><label for="field-email">Email</label><input id="field-email" type="email" name="email" placeholder="name@example.com" required></div><div class="gtn-field"><label for="field-phone">Phone / WhatsApp</label><input id="field-phone" type="tel" name="phone" placeholder="Country code + phone number"></div><div class="gtn-field"><label for="field-associationType">Association type</label><select id="field-associationType" name="associationType" required><option value="">Select one</option><option value="Industry association">Industry association</option><option value="Chamber of commerce">Chamber of commerce</option><option value="Industry alliance">Industry alliance</option><option value="Professional committee">Professional committee</option><option value="Entrepreneurs' organisation">Entrepreneurs' organisation</option><option value="Other">Other</option></select></div><div class="gtn-field"><label for="field-industry">Key industries</label><input id="field-industry" type="text" name="industry" placeholder="e.g. advanced manufacturing, AI, new energy" required></div><div class="gtn-field"><label for="field-market">Target markets</label><select id="field-market" name="market"><option value="">Select one</option><option value="Singapore &amp; ASEAN">Singapore &amp; ASEAN</option><option value="Germany &amp; Europe">Germany &amp; Europe</option><option value="Belt and Road emerging markets">Belt and Road emerging markets</option><option value="Other">Other</option></select></div><div class="gtn-field"><label for="field-programme">Cooperation focus</label><select id="field-programme" name="programme" required><option value="">Select one</option><option value="International Market Briefings">International Market Briefings</option><option value="International Business Missions for Members">International Business Missions for Members</option><option value="Member business matchmaking">Member business matchmaking</option><option value="Annual International Member Engagement Programme">Annual International Member Engagement Programme</option><option value="Other">Other</option></select></div><div class="gtn-field full"><label for="field-message">Member needs and programme brief</label><textarea id="field-message" name="message" placeholder="Please describe your membership, key industries, international business needs and the activities you would like to organise." required></textarea></div></div>
-      <label class="gtn-consent"><input type="checkbox" name="consent" required> I agree that GTN may use this information to respond to my enquiry. I have read the <a href="../../../privacy/en/index.html" target="_blank" rel="noopener">Privacy Policy</a>.</label>
-      <div class="gtn-submit-row"><button class="gtn-submit" type="submit">Submit enquiry ↗</button><span class="gtn-form-note">Submitting an enquiry does not confirm a programme. GTN will contact you based on your needs and available resources.</span></div>
-      <p class="gtn-form-status" role="status" aria-live="polite" hidden></p></form></div></div></div></section>
+
+<section class="gtn-slide hero-cover"><div class="gtn-slide-inner"><div class="gtn-hero-layout"><div><p class="gtn-hero-kicker">BUSINESS ASSOCIATIONS &amp; INDUSTRY ORGANISATIONS</p><h1 class="gtn-hero-title">Give your members<br><em>a practical route to international business.</em></h1><p class="gtn-hero-sub">Work with GTN to turn your members' international business needs into focused market briefings, overseas business missions and potential partner introductions.</p><p class="gtn-hero-copy">GTN works with industry associations, chambers of commerce and business organisations to develop international engagement programmes for their member companies. From industry briefings and company visits to overseas institutional exchange and targeted business introductions, we help associations extend their member services beyond their home market.</p><div class="gtn-actions"><a class="gtn-btn gtn-btn-primary" href="#contact">Co-create a Member Programme ↗</a><a class="gtn-btn gtn-btn-secondary" href="#service-map">Explore Our Experience ↓</a></div><div class="gtn-tags"><span class="gtn-tag">International Member Services</span><span class="gtn-tag">Business Missions</span><span class="gtn-tag">Industry Exchange</span><span class="gtn-tag">Partner Introductions</span></div></div><div class="gtn-hero-image"><img src="../../../brand/partners/商务访问_群核科技-访问合影.webp" alt="GTN industry exchange and company visits" loading="lazy"><div class="gtn-hero-caption"><small>INDUSTRY EXCHANGE · COMPANY VISITS</small><strong>Extending your members' industry connections globally</strong></div></div></div></div></section>
+
+<section class="gtn-slide v3-slide" id="audience">
+ <div class="v3-shell">
+  <div class="v3-head"><div class="v3-head-main"><p class="v3-kicker">WHY ASSOCIATIONS WORK WITH GTN</p><h2 class="v3-h2">Your members have international ambitions. Your association can help them take the next step.</h2><p class="v3-deck">Member companies have different reasons for exploring overseas markets. Some want to understand a new market. Others are looking for customers, distributors, suppliers, technology partners or opportunities to meet companies in their industry.</p></div><span class="v3-page-label">02 / 15</span></div>
+  <div class="v3-two">
+   <div>
+    <p class="v3-deck" style="margin-top:0">Associations understand their members and the industries they represent. But building overseas contacts, arranging visits and coordinating business meetings often requires additional resources and specialist execution.</p>
+    <p class="v3-deck" style="margin-top:11px">GTN works alongside the association to organise that international engagement.</p>
+    <div class="v3-callout" style="margin-top:14px"><strong>Your association brings the industry and its members together.</strong> GTN helps organise the international connections.</div>
+   </div>
+   <div>
+    <div class="v3-three" style="grid-template-columns:1fr 1fr;gap:9px">
+     <article class="v3-card"><span class="v3-no">01 / PRACTICAL VALUE</span><h3>Add practical value to your member services</h3><p>Extend your existing industry events, policy updates and member activities with international market briefings, company visits and business exchange.</p></article>
+     <article class="v3-card"><span class="v3-no">02 / MARKET ACCESS</span><h3>Give members access to relevant overseas markets</h3><p>Help member companies learn about local business conditions, industry developments and market practices through direct engagement with overseas organisations and companies.</p></article>
+     <article class="v3-card"><span class="v3-no">03 / SHARED NEEDS</span><h3>Organise business activities around shared needs</h3><p>Bring together members with similar interests for focused briefings, business missions and company discussions.</p></article>
+     <article class="v3-card"><span class="v3-no">04 / CONTINUITY</span><h3>Build relationships beyond a single event</h3><p>Record member requirements, meeting outcomes and potential follow-up opportunities so that useful conversations can continue after an activity.</p></article>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="gtn-slide v3-slide" id="association-case-jd">
+ <div class="v3-shell">
+  <div class="v3-head"><div class="v3-head-main"><p class="v3-kicker">CASE STUDY 01 · ASSOCIATION-ORGANISED MEMBER VISIT</p><h2 class="v3-h2">Guangdong Door &amp; Window Association × JD Retail.</h2><p class="v3-deck">Taking member companies inside a major retail platform to explore new business channels.</p></div><span class="v3-page-label">03 / 15</span></div>
+  <div class="v3-two">
+   <div>
+    <p class="v3-proof-meta">JULY 2024 · CHINA · 15 MEMBER COMPANIES</p>
+    <div class="v3-big-number">15<span style="font-size:.28em;letter-spacing:0;color:var(--v3-muted);margin-left:8px">member companies</span></div>
+    <h3 class="v3-proof-title" style="font-size:clamp(20px,1.75vw,27px)">Taking member companies inside a major retail platform to explore new business channels.</h3>
+    <p class="v3-deck" style="max-width:620px">In July 2024, the Guangdong Door &amp; Window Association organised a visit to JD Retail for 15 member companies. GTN founder Dong Lixin hosted the delegation and took part in discussions on how manufacturing companies can work with a major retail platform, strengthen their online presence and explore new routes to market.</p>
+    <div class="v3-role-grid" style="margin-top:13px">
+     <div class="v3-role"><strong>Association role</strong><span>Organised the 15-company member delegation.</span></div>
+     <div class="v3-role"><strong>GTN role</strong><span>Hosted the delegation and participated in the exchange.</span></div>
+    </div>
+    <div class="v3-three" style="grid-template-columns:1fr 1fr;gap:9px;margin-top:12px">
+     <article class="v3-card"><span class="v3-no">01 / BRAND &amp; PLATFORM ACCESS</span><h3>Brand and platform access</h3><p>Understanding the requirements and routes for manufacturers seeking to work with a major retail platform.</p></article>
+     <article class="v3-card"><span class="v3-no">02 / ONLINE CHANNELS</span><h3>Online channel development</h3><p>Exploring how traditional manufacturing businesses can use digital channels to reach customers and extend their market coverage.</p></article>
+     <article class="v3-card"><span class="v3-no">03 / BRAND &amp; PRODUCT OPERATIONS</span><h3>Brand and product operations</h3><p>Learning about product presentation, brand promotion, marketing tools and platform operations.</p></article>
+     <article class="v3-card"><span class="v3-no">04 / BUSINESS OPPORTUNITIES</span><h3>Business opportunities for manufacturers</h3><p>Discussing where manufacturing capabilities, product portfolios and platform resources may create opportunities for cooperation.</p></article>
+    </div>
+    <a class="v3-link" href="https://gatewaytonew.com/events/tour-11-jd-retail/" target="_blank" rel="noopener">View the JD Retail Visit Record ↗</a>
+   </div>
+   <div>
+    <figure class="v3-media wide"><img src="../../../brand/partners/商务访问_京东-广东省门窗协会莅临交流合影.webp" alt="Guangdong Door and Window Association delegation visiting JD Retail" loading="lazy"><figcaption>Guangdong Door &amp; Window Association member companies at JD Retail | July 2024</figcaption></figure>
+    <div class="v3-callout" style="margin-top:12px"><strong>Project roles:</strong> The Guangdong Door &amp; Window Association organised the member delegation. GTN founder Dong Lixin hosted the group and participated in the exchange. This was an association-led member visit, not a programme independently organised by GTN.</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="gtn-slide v3-slide v3-dark" id="heqinyi-cooperation">
+ <div class="v3-shell">
+  <div class="v3-head"><div class="v3-head-main"><p class="v3-kicker">CASE STUDY 02 · RECURRING JOINT PROGRAMMES · HEQINYI</p><h2 class="v3-h2">Working with Heqinyi: From a Technology Company Visit to ASEAN Business Missions.</h2><p class="v3-deck">A series of business exchanges connecting entrepreneurs with companies and institutions in China, Indonesia and Singapore.</p></div><span class="v3-page-label">04 / 15</span></div>
+  <div class="v3-timeline">
+   <div class="v3-timeline-card"><article class="v3-card dark-card"><figure class="v3-media"><img src="../../../brand/GTN-Trade-Missions/images/和勤易智谱1.webp" alt="GTN and Heqinyi entrepreneurs visiting Z.AI" loading="lazy"></figure><div class="v3-card-content"><span class="v3-proof-meta">23 APR 2026 · BEIJING</span><h3>Z.AI — Artificial Intelligence and Enterprise Globalisation</h3><p>GTN and Heqinyi jointly organised a company visit and exchange at Z.AI. Participants visited the exhibition area, learned about GLM model development and industry applications, and heard discussions on the role of AI in business and international expansion. Dong Lixin shared perspectives on how Chinese companies can connect AI capabilities with international business opportunities.</p></div></article></div>
+   <div class="v3-timeline-card"><article class="v3-card dark-card"><figure class="v3-media"><img src="../../../brand/GTN-Trade-Missions/images/和勤易印尼.webp" alt="Heqinyi entrepreneur delegation on the Indonesia business mission" loading="lazy"></figure><div class="v3-card-content"><span class="v3-proof-meta">18–22 NOV 2026 · JAKARTA</span><h3>Connecting with Indonesia's Business and Industry Community</h3><p>The Heqinyi Entrepreneurs Club organised a business delegation to Indonesia in cooperation with WTC Singapore. Dong Lixin served as delegation leader and agenda coordinator. The delegation visited the China Chamber of Commerce in Indonesia, Shanghai Chamber of Commerce in Indonesia, iFlytek's Jakarta test base, WIPC industrial park, J&amp;T Express Indonesia and the WTCA Asia-Pacific meeting.</p></div></article></div>
+   <div class="v3-timeline-card"><article class="v3-card dark-card"><figure class="v3-media"><img src="../../../brand/GTN-Trade-Missions/images/和勤易新加坡.webp" alt="Heqinyi entrepreneur delegation on the Singapore business mission" loading="lazy"></figure><div class="v3-card-content"><span class="v3-proof-meta">22–24 NOV 2026 · SINGAPORE</span><h3>Connecting with Business, Government and Professional Networks</h3><p>The business mission continued to Singapore, initiated and organised by Heqinyi in cooperation with WTC Singapore. Heqinyi's founder Yao Hui led the delegation, while Dong Lixin served as overall itinerary leader and agenda coordinator. The programme included the Singapore Chinese Chamber of Commerce &amp; Industry, Enterprise Singapore, LinkedIn Singapore, DBS Bank and OCBC-related business exchange.</p></div></article></div>
+  </div>
+  <div class="v3-two" style="grid-template-columns:1.22fr .78fr;gap:16px;margin-top:14px">
+   <div class="v3-callout"><strong style="color:var(--v3-gold)">Delegation visits &amp; WTCA Asia-Pacific exchange</strong><br>China Chamber of Commerce in Indonesia; Shanghai Chamber of Commerce in Indonesia; iFlytek's Jakarta test base; WIPC industrial park; J&amp;T Express Indonesia; and the WTCA Asia-Pacific meeting and member exchanges with WTC representatives from Manila, Kuala Lumpur, Binh Duong New City, Mumbai, Tokyo, Jakarta and Singapore. Participation in the meeting should not be interpreted as a formal partnership agreement with every WTC represented.</div>
+   <figure class="v3-media-proof" style="margin:0;background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.15)"><img src="../../../brand/GTN-Trade-Missions/images/印尼上海总商会 (2).webp" alt="International Daily report on the delegation visiting the Shanghai Chamber of Commerce in Indonesia" loading="lazy"><div><strong style="color:#fffefa">Media feature · International Daily</strong><p style="color:rgba(255,255,255,.68)">“Building Two-Way Value in Southeast Asia: Innovation-Led Entrepreneurs Visit the Shanghai Chamber of Commerce in Indonesia.” The report covered the 19 November 2026 economic and business discussion on industrial investment, resource sharing, project cooperation and market-channel development. References to preliminary consensus do not imply that commercial agreements or investment projects had been concluded.</p></div></figure>
+  </div>
+  <div style="display:flex;gap:16px;flex-wrap:wrap;margin-top:10px"><a class="v3-link" href="https://gatewaytonew.com/events/visit-40-2026-indonesia/" target="_blank" rel="noopener">View the Jakarta visit record ↗</a><a class="v3-link" href="https://gatewaytonew.com/events/visit-41-2026-Singapore/" target="_blank" rel="noopener">View the Singapore visit record ↗</a><a class="v3-link" href="https://gatewaytonew.com/events/tour-05-zhipu/" target="_blank" rel="noopener">View the Z.AI visit record ↗</a></div>
+ </div>
+</section>
+
+<section class="gtn-slide v3-slide" id="industry-speaking">
+ <div class="v3-shell">
+  <div class="v3-head"><div class="v3-head-main"><p class="v3-kicker">INDUSTRY FORUMS &amp; SPEAKING ENGAGEMENTS</p><h2 class="v3-h2">Bringing international market experience into association and industry discussions.</h2><p class="v3-deck">In addition to organising company visits and overseas business missions, GTN founder Dong Lixin has contributed to industry forums and business events organised by associations and industry organisations.</p></div><span class="v3-page-label">05 / 15</span></div>
+  <div class="v3-forum-layout">
+   <figure class="v3-forum-photo"><img src="../../../brand/partners/行业论坛_出海闭门会-青岛市服务贸易协会1-主题分享.webp" alt="Dong Lixin delivering a keynote at the Qingdao Service Trade Association annual exchange" loading="lazy"></figure>
+   <div class="v3-forum-list">
+    <article class="v3-forum-row"><span class="meta">15 SEP 2026 · BEIJING</span><h3>Daxing District Overseas Chinese Federation</h3><p>At a business exchange event organised with the Daxing District Overseas Chinese Federation and other local organisations, Dong Lixin shared a presentation titled “Singapore as a Global Business Hub: New Routes for Chinese Companies Expanding Overseas.” The discussion explored Singapore's role in international business, market connections and the practical issues companies should consider when developing overseas operations.</p></article>
+    <article class="v3-forum-row"><span class="meta">23 DEC 2026 · QINGDAO</span><h3>Qingdao Service Trade Association</h3><p>Dong Lixin delivered a keynote presentation titled “From Going Global to Building Local: Markets, Models and the Pace of Localisation for Chinese Companies in 2027.” The presentation addressed local market understanding, business models and the need to build a sustainable local presence overseas.</p></article>
+    <article class="v3-forum-row"><span class="meta">INDUSTRY SPEAKING</span><h3>Zhongguancun Bonded Zone</h3><p>GTN founder Dong Lixin also delivered a presentation at an industry event associated with Zhongguancun Bonded Zone. The event's date, formal title and organising body should be added only when confirmed.</p></article>
+   </div>
+  </div>
+  <div class="v3-callout" style="margin-top:13px">These engagements can serve as a starting point for more focused market briefings or business missions. <strong>How GTN can support your association:</strong> develop an international business topic suited to your industry; identify relevant overseas market perspectives and speakers; organise a business briefing or closed-door roundtable; facilitate discussion of member companies' international needs; identify topics that may lead to further visits or business engagement.</div>
+ </div>
+</section>
+
+<section class="gtn-slide v3-slide" id="service-map">
+ <div class="v3-shell">
+  <div class="v3-head"><div class="v3-head-main"><p class="v3-kicker">FOUR INTERNATIONAL MEMBER PROGRAMMES</p><h2 class="v3-h2">Four ways to support your members' international business needs.</h2><p class="v3-deck">Associations can select one programme or combine several, depending on the interests of their members and their annual service priorities.</p></div><span class="v3-page-label">06 / 15</span></div>
+  <div class="v3-four">
+   <article class="v3-product-card"><span class="index">01 / BRIEFINGS</span><h3>International Market Briefings</h3><p>Help members understand overseas markets, industry developments and business practices before committing resources.</p><div class="tail">Typical format: market briefings, expert presentations, industry roundtables and company case discussions.</div></article>
+   <article class="v3-product-card"><span class="index">02 / MISSIONS</span><h3>International Business Missions</h3><p>Take member companies into selected markets for visits to chambers, industry bodies, companies, industrial parks and relevant institutions.</p><div class="tail">Typical format: business delegations, company visits, institutional meetings and one-to-one discussions.</div></article>
+   <article class="v3-product-card featured"><span class="index">03 / SOURCING &amp; INTRODUCTIONS</span><h3>Partner Sourcing &amp; Introductions for Members</h3><p>Help members with specific requirements identify potential overseas customers, suppliers, technology providers and business partners.</p><div class="tail">Typical format: requirement scoping, targeted company sourcing, candidate profiles and business introductions.</div></article>
+   <article class="v3-product-card"><span class="index">04 / ANNUAL</span><h3>Annual International Member Engagement</h3><p>Build a year-round programme around the association's international priorities and member-company needs.</p><div class="tail">Typical format: a planned combination of market briefings, overseas visits, company introductions and periodic reviews.</div></article>
+  </div>
+  <div class="v3-callout" style="margin-top:14px"><strong>Start with one member requirement.</strong> Expand only when there is a clear reason to do so.</div>
+ </div>
+</section>
+
+<section class="gtn-slide v3-slide" id="programme-01">
+ <div class="v3-shell">
+  <div class="v3-head"><div class="v3-head-main"><p class="v3-kicker">PROGRAMME 01 · INTERNATIONAL MARKET BRIEFINGS &amp; EXECUTIVE ROUNDTABLES</p><h2 class="v3-h2">International Market Briefings &amp; Executive Roundtables</h2><p class="v3-deck">Discuss the markets and industry issues that matter to your members.</p></div><span class="v3-page-label">07 / 15</span></div>
+  <div class="v3-product-detail">
+   <div class="v3-detail-copy"><p class="leadline">When members are interested in an overseas market or industry trend but are not yet ready for a business mission, a focused briefing can be a useful first step.</p><p>GTN works with the association to define the topic, identify relevant speakers and organisations, and organise a discussion tailored to the association's industry.</p>
+    <div class="v3-panel-pair">
+     <div class="v3-panel"><h3>Possible topics</h3><ul><li>Doing business in Singapore and Southeast Asia</li><li>German manufacturing and industrial technology</li><li>Overseas distribution and market-channel development</li><li>AI, robotics and digital applications</li><li>New energy, power equipment and storage</li><li>International supply chains and procurement</li><li>Practical issues in establishing overseas operations</li></ul></div>
+     <div class="v3-panel"><h3>Deliverables</h3><ul><li>Briefing proposal and agenda</li><li>Speaker and participating-organisation profiles</li><li>Presentation materials, where available</li><li>Meeting notes and summary of key discussions</li><li>Member-interest and follow-up requirement summary</li></ul></div>
+    </div>
+    <div class="v3-panel" style="margin-top:12px"><h3>Key activities</h3><ul style="grid-template-columns:1fr 1fr;gap:5px 18px"><li>Collect topics and questions from member companies.</li><li>Define the session's objectives and participant profile.</li><li>Invite relevant overseas organisations, business leaders and specialists.</li><li>Organise presentations, company case discussions and roundtables.</li><li>Record key questions and member-company requirements.</li><li>Identify subjects that may warrant further engagement.</li></ul></div>
+    <p class="v3-media-note">Scope note: A market briefing is not a substitute for a formal market research report, legal opinion or investment assessment. Such work should be undertaken by qualified specialists.</p>
+   </div>
+   <div class="v3-output-stack"><figure class="v3-media wide"><img src="../../../brand/partners/行业论坛_出海闭门会-大兴侨联2-会场交流.webp" alt="Business briefing and roundtable session" loading="lazy"><figcaption>Presentations, closed-door roundtables and company case discussions</figcaption></figure></div>
+  </div>
+ </div>
+</section>
+
+<section class="gtn-slide v3-slide" id="programme-02">
+ <div class="v3-shell">
+  <div class="v3-head"><div class="v3-head-main"><p class="v3-kicker">PROGRAMME 02 · INTERNATIONAL BUSINESS MISSIONS</p><h2 class="v3-h2">International Business Missions for Members</h2><p class="v3-deck">Take members into target markets for focused, face-to-face business engagement.</p></div><span class="v3-page-label">08 / 15</span></div>
+  <div class="v3-product-detail">
+   <div class="v3-detail-copy"><p class="leadline">A business mission built around a defined industry theme, target market and set of member-company requirements.</p><p>The programme may include visits to overseas chambers, industry associations, economic development agencies, industrial parks, company headquarters and factories.</p>
+    <div class="v3-panel-pair">
+     <div class="v3-panel"><h3>Possible visit formats</h3><ul><li><strong>Chambers and industry organisations</strong> — Meet local business organisations and industry bodies to understand the market and identify relevant business contacts.</li><li><strong>Industrial parks and development agencies</strong> — Learn about industrial clusters, investment conditions, local infrastructure and company-support services.</li><li><strong>Company headquarters and factories</strong> — Visit operating companies and manufacturing facilities to understand their products, technology, supply chains and business practices.</li><li><strong>Business meetings and one-to-one discussions</strong> — Arrange focused discussions based on the interests of participating member companies.</li></ul></div>
+     <div class="v3-panel"><h3>Deliverables</h3><ul><li>Delegation proposal and itinerary</li><li>Participating-company profiles and requirements</li><li>Target host list and contact status</li><li>Confirmed visits and meeting agenda</li><li>Visit records and discussion notes</li><li>Follow-up contacts and action list</li></ul></div>
+    </div>
+    <div class="v3-panel" style="margin-top:12px"><h3>Key activities</h3><ul style="grid-template-columns:1fr 1fr;gap:5px 18px"><li>Define the delegation theme, target market and business objectives.</li><li>Collect member requirements and confirm participants.</li><li>Identify relevant overseas organisations and companies.</li><li>Contact potential hosts and confirm visit arrangements.</li><li>Develop the business agenda and meeting topics.</li><li>Coordinate the agreed visits and discussions.</li><li>Compile meeting records and follow-up actions.</li></ul></div>
+    <p class="v3-media-note">Visit status: Proposed hosts, meetings under discussion and confirmed visits are shown separately. A visit is treated as confirmed only after the host has agreed to receive the delegation.</p>
+   </div>
+   <div class="v3-output-stack"><figure class="v3-media wide"><img src="../../../brand/GTN-Trade-Missions/images/机构合作_印尼中国商会总会.webp" alt="Delegation visiting the China Chamber of Commerce in Indonesia" loading="lazy"><figcaption>Delegations visiting chambers and companies | Jakarta business mission</figcaption></figure></div>
+  </div>
+ </div>
+</section>
+
+<section class="gtn-slide v3-slide" id="programme-03">
+ <div class="v3-shell">
+  <div class="v3-head"><div class="v3-head-main"><p class="v3-kicker">PROGRAMME 03 · PARTNER SOURCING &amp; BUSINESS INTRODUCTIONS</p><h2 class="v3-h2">Partner Sourcing &amp; Business Introductions for Members</h2><p class="v3-deck">Connect specific member-company requirements with potential overseas partners.</p></div><span class="v3-page-label">09 / 15</span></div>
+  <div class="v3-product-detail">
+   <div class="v3-detail-copy"><p class="leadline">A member company looking for an overseas customer, distributor, equipment supplier or technology partner often needs a more targeted approach than a general industry event.</p><p>GTN works with the association and the interested company to define the requirement, identify relevant potential partners and coordinate initial business introductions where both sides are willing to engage.</p>
+    <div class="v3-three" style="grid-template-columns:1fr 1fr;gap:9px"><article class="v3-card"><span class="v3-no">01 / CUSTOMERS &amp; CHANNELS</span><h3>Customers and market channels</h3><p>Potential buyers, importers, distributors, agents and commercial partners.</p></article><article class="v3-card"><span class="v3-no">02 / TECHNOLOGY &amp; SUPPLY CHAIN</span><h3>Technology and supply-chain partners</h3><p>Equipment manufacturers, technology providers, component suppliers and upstream or downstream companies.</p></article><article class="v3-card" style="grid-column:1/-1"><span class="v3-no">03 / INSTITUTIONS</span><h3>Industry and institutional relationships</h3><p>Overseas associations, industrial platforms and organisations that may support wider industry cooperation.</p></article></div>
+    <div class="v3-panel" style="margin-top:12px"><h3>Key activities</h3><ul style="grid-template-columns:1fr 1fr;gap:5px 18px"><li>Collect and clarify the member company's requirement.</li><li>Define the target market and partner-selection criteria.</li><li>Identify potential companies through relevant local organisations and contacts.</li><li>Prepare profiles and explain the potential fit.</li><li>Arrange introductions with the consent of both parties.</li><li>Coordinate initial discussions and record the outcome.</li><li>Set out possible next steps.</li></ul></div>
+   </div>
+   <div class="v3-output-stack"><figure class="v3-media wide"><img src="../../../brand/partners/商务访问_现场讨论-研究院座谈交流.webp" alt="Business discussion on specific company requirements" loading="lazy"><figcaption>Targeted discussions after requirements are defined</figcaption></figure><div class="v3-output-highlight"><h3>Partner Sourcing Report</h3><p>Depending on the agreed scope, the report may include: member-company requirement and target market; candidate company or organisation; location and principal business activities; potential fit with the member's requirement; publicly available or authorised contact details; contact status and discussion history; matters requiring independent verification; suggested next steps.</p></div><p class="v3-media-note">Important: GTN organises sourcing and business introductions; it does not provide a guarantee of a candidate company's creditworthiness, technical capability, regulatory compliance or ability to perform. Further verification and due diligence remain the responsibility of the interested companies or their appointed professionals. No order or transaction outcome is guaranteed.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="gtn-slide v3-slide" id="programme-04">
+ <div class="v3-shell">
+  <div class="v3-head"><div class="v3-head-main"><p class="v3-kicker">PROGRAMME 04 · ANNUAL INTERNATIONAL MEMBER ENGAGEMENT</p><h2 class="v3-h2">Annual International Member Engagement Programme</h2><p class="v3-deck">Build international exchange into your association's annual member-service plan.</p></div><span class="v3-page-label">10 / 15</span></div>
+  <div class="v3-product-detail">
+   <div class="v3-detail-copy"><p class="v3-proof-meta">A YEAR-ROUND PROGRAMME</p><h3 class="v3-proof-title">Build international exchange into your association's annual member-service plan.</h3><p>For associations with ongoing international priorities, GTN can help develop an annual engagement programme that reflects the association's industry focus, member profile and available resources.</p><p>Rather than organising disconnected events, the association and GTN agree on a set of priorities and activities for the year. The programme can begin on a modest scale and develop as member needs become clearer.</p><p>The number of activities, member coverage, markets, delivery responsibilities, timeline and budget are confirmed in the annual plan and contract.</p>
+    <div class="v3-panel"><h3>Possible annual deliverables</h3><ul><li>Annual international engagement plan</li><li>Priority markets and industry themes</li><li>Agreed briefing and business-mission calendar</li><li>Member participation and requirement records</li><li>Overseas institutional and company engagement records</li><li>Targeted partner-introduction records</li><li>Periodic progress review and annual summary</li><li>Recommendations for the following year</li></ul></div>
+   </div>
+   <div class="v3-output-stack"><figure class="v3-media wide"><img src="../../../brand/partners/行业论坛_第一届出海4-2024家具建材出海峰会主会场.webp" alt="Annual member engagement events and industry exchanges" loading="lazy"><figcaption>A year-round programme can combine briefings, missions and targeted projects</figcaption></figure></div>
+  </div>
+  <div class="v3-process" style="grid-template-columns:repeat(4,1fr);margin-top:14px">
+   <div class="v3-process-item"><span class="step">PHASE 01</span><h3>Review member requirements</h3><p>Identify the markets, industries and business issues that matter most to members.</p></div>
+   <div class="v3-process-item"><span class="step">PHASE 02</span><h3>Organise market and industry briefings</h3><p>Arrange focused discussions with overseas organisations, business leaders and relevant specialists.</p></div>
+   <div class="v3-process-item"><span class="step">PHASE 03</span><h3>Coordinate business missions and introductions</h3><p>Organise selected overseas visits and targeted company introductions based on member requirements.</p></div>
+   <div class="v3-process-item"><span class="step">PHASE 04</span><h3>Review progress and next steps</h3><p>Record participation, discussions, member requirements and follow-up activity. Agree on next year's priorities.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="gtn-slide v3-slide" id="regions">
+ <div class="v3-shell">
+  <div class="v3-head"><div class="v3-head-main"><p class="v3-kicker">PRIORITY MARKETS</p><h2 class="v3-h2">Connect your members with markets through relevant industry engagement.</h2><p class="v3-deck">GTN's overseas experience and activity records cover several regions. The market and visit programme for each association should be selected according to its industry focus and member requirements.</p></div><span class="v3-page-label">11 / 15</span></div>
+  <div class="v3-region-grid">
+   <article class="v3-region"><figure class="v3-media"><img src="../../../brand/GTN-Trade-Missions/images/和勤易印尼.webp" alt="GTN and Heqinyi entrepreneur delegation on a business visit in Indonesia" loading="lazy"></figure><div class="region-content"><span class="region-no">REGION 01</span><h3>Singapore &amp; ASEAN</h3><p><strong>Markets:</strong> Singapore · Indonesia · Vietnam · Malaysia · Thailand</p><p><strong>Activity records:</strong> GTN's activity records include business engagement in Singapore and Jakarta, as well as study tours and market visits in Vietnam, Malaysia and Thailand.</p><p><strong>Relevant themes:</strong> Manufacturing, AI and digital technology, logistics, regional business networks, cross-border finance, market entry and company localisation.</p><p><strong>Examples of recorded engagement:</strong> Singapore Chinese Chamber of Commerce &amp; Industry, Enterprise Singapore, LinkedIn Singapore, China Chamber of Commerce in Indonesia, Shanghai Chamber of Commerce in Indonesia, iFlytek's Jakarta test base, WIPC and J&amp;T Express Indonesia.</p><div class="region-state">Recent missions: Jakarta (Nov 2026) | Singapore (Nov 2026)</div></div></article>
+   <article class="v3-region"><figure class="v3-media"><img src="../../../brand/partners/商务访问_德国斯图加特4-罗托公司合影.webp" alt="Business visit group photo at Roto in Stuttgart, Germany" loading="lazy"></figure><div class="region-content"><span class="region-no">REGION 02</span><h3>Germany &amp; Europe</h3><p><strong>Markets:</strong> Germany · France · Belgium · the Netherlands · Austria · Czech Republic · Slovakia · Hungary and other European destinations</p><p><strong>Activity records:</strong> GTN's historical study-tour records include German industrial cities such as Stuttgart, Munich, Frankfurt, Hanover and Nuremberg, as well as other European destinations.</p><p><strong>Relevant themes:</strong> Advanced manufacturing, automotive, industrial automation, engineering, high-end equipment, industrial technology and European business practices.</p><div class="region-state">Public study-tour records include multiple historical visits to Germany and Europe.</div></div></article>
+   <article class="v3-region"><figure class="v3-media"><img src="../../../brand/GTN-Trade-Missions/images/和勤易中亚.webp" alt="Central Asia market visit photo; organising relationship per specific activity records" loading="lazy"></figure><div class="region-content"><span class="region-no">REGION 03</span><h3>Central Asia &amp; Other Emerging Markets</h3><p><strong>Markets:</strong> Kazakhstan · Central Asia · Middle East · South Asia · selected African markets</p><p><strong>Activity records:</strong> GTN has a recorded business visit to Almaty, Kazakhstan. Other emerging markets may be explored according to the association's industry priorities and the availability of relevant local partners.</p><p><strong>Relevant themes:</strong> Industrial development, energy, infrastructure, manufacturing, supply chains and cross-border trade.</p><div class="region-state">Other emerging markets are assessed case by case and do not imply a standing visit programme.</div></div></article>
+  </div>
+  <div class="v3-callout" style="margin-top:12px"><strong>Market note:</strong> The regions above reflect GTN's historical activity records and areas for potential programme development. They do not imply that GTN has permanent offices or an established partner in every country. Past visits, current contacts and proposed routes are distinguished, and specific meetings are subject to confirmation.</div>
+  <a class="v3-link" href="https://gatewaytonew.com/programs/GTN-Global-Trip/" target="_blank" rel="noopener">Explore GTN's Overseas Study Tours ↗</a>
+ </div>
+</section>
+
+<section class="gtn-slide v3-slide" id="company-visits">
+ <div class="v3-shell">
+  <div class="v3-head"><div class="v3-head-main"><p class="v3-kicker">SELECTED COMPANY VISITS &amp; INDUSTRY EXCHANGES</p><h2 class="v3-h2">Learn from companies across technology, manufacturing and supply chains.</h2><p class="v3-deck">GTN's public activity records include company visits and industry exchanges across several sectors. These activities demonstrate different forms of business engagement and programme organisation. They are not all association-commissioned projects.</p></div><span class="v3-page-label">12 / 15</span></div>
+  <div class="v3-visit-grid">
+   <article class="v3-visit"><span class="when">2026.11 · JAKARTA</span><h3>J&amp;T Express Indonesia | Logistics &amp; Supply Chain</h3><p>A company visit during the Indonesia business mission, with an exchange on J&amp;T Express's Southeast Asian logistics network and its role in supporting cross-border business.</p><span class="v3-relation">Visit during Indonesia business mission</span><a href="https://gatewaytonew.com/events/tour-09-jt-express/" target="_blank" rel="noopener">View the visit ↗</a></article>
+   <article class="v3-visit"><span class="when">2026.11 · SINGAPORE</span><h3>LinkedIn Singapore | Global Professional Network</h3><p>A visit to LinkedIn's Singapore office to learn about global professional networks, talent connections and business relationships across markets.</p><span class="v3-relation">Visit during Singapore business mission</span><a href="https://gatewaytonew.com/events/tour-10-linkedin/" target="_blank" rel="noopener">View the visit ↗</a></article>
+   <article class="v3-visit"><span class="when">2026.06 · CHINA</span><h3>Petty Co., Ltd. | Pet Products &amp; International Business</h3><p>A company study visit exploring the global development of a Chinese pet-food company and its approach to international business.</p><span class="v3-relation">Hejun Business School · GTN thematic study visit</span><a href="https://gatewaytonew.com/events/tour-01-peidi/" target="_blank" rel="noopener">View the visit ↗</a></article>
+   <article class="v3-visit"><span class="when">2026.05 · SUZHOU</span><h3>Neway Valve | Advanced Manufacturing</h3><p>A visit to Neway Valve's headquarters to learn about industrial valve manufacturing, market development and the company's international business practices.</p><span class="v3-relation">Hejun Business School and Suzhou alumni joint activity</span><a href="https://gatewaytonew.com/events/tour-04-neway/" target="_blank" rel="noopener">View the visit ↗</a></article>
+   <article class="v3-visit"><span class="when">2026.05 · HANGZHOU</span><h3>Manycore Tech | Spatial Intelligence &amp; Digital Applications</h3><p>A company exchange focused on spatial intelligence and digital applications, involving Hejun Business School's relevant programme, GTN and Yujun Globalisation.</p><span class="v3-relation">Co-organised by Hejun, GTN and Yujun Globalisation</span><a href="https://gatewaytonew.com/events/tour-03-manycore/" target="_blank" rel="noopener">View the visit ↗</a></article>
+   <article class="v3-visit"><span class="when">2026.04 · BEIJING</span><h3>Z.AI | Artificial Intelligence &amp; Foundation Models</h3><p>A company visit and exchange jointly organised by GTN and the Heqinyi “Specialised and Sophisticated” Entrepreneurs Club, with discussions on large language models, industry applications and business globalisation.</p><span class="v3-relation">Jointly organised by GTN and Heqinyi</span><a href="https://gatewaytonew.com/events/tour-05-zhipu/" target="_blank" rel="noopener">View the visit ↗</a></article>
+   <article class="v3-visit"><span class="when">2025.10 · CHINA</span><h3>Beyondsoft | AI &amp; Enterprise Digital Transformation</h3><p>A company visit and thematic exchange co-organised by GTN and the relevant committee of the Apollo Investment Club at the University of International Business and Economics.</p><span class="v3-relation">Co-organised by GTN and UIBE Apollo Investment Club</span><a href="https://gatewaytonew.com/events/tour-07-beyondsoft/" target="_blank" rel="noopener">View the visit ↗</a></article>
+   <article class="v3-visit"><span class="when">2024.07 · CHINA</span><h3>JD Retail | Retail &amp; Supply Chain</h3><p>A visit organised by the Guangdong Door &amp; Window Association for 15 member companies. GTN founder Dong Lixin hosted the delegation and participated in the exchange.</p><span class="v3-relation">Association-organised member visit</span><a href="https://gatewaytonew.com/events/tour-11-jd-retail/" target="_blank" rel="noopener">View the visit ↗</a></article>
+  </div>
+  <div class="v3-callout" style="margin-top:12px"><strong>Record note:</strong> The activities above involve different hosts, co-organisers and participating organisations. The role of each party is described according to the individual activity record. They should not all be presented as association-commissioned programmes.</div>
+  <a class="v3-link" href="../../../events/en/index.html" target="_blank" rel="noopener">View All Events &amp; Practice Records ↗</a>
+ </div>
+</section>
+
+<section class="gtn-slide v3-slide v3-dark" id="delivery-model">
+ <div class="v3-shell">
+  <div class="v3-head"><div class="v3-head-main"><p class="v3-kicker">HOW A PROJECT WORKS</p><h2 class="v3-h2">Clear responsibilities. Practical delivery. Agreed terms.</h2><p class="v3-deck">An effective member programme starts with a clear objective and an agreed division of work.</p></div><span class="v3-page-label">13 / 15</span></div>
+  <div class="v3-process" style="grid-template-columns:repeat(5,minmax(0,1fr))">
+   <div class="v3-process-item"><span class="step">STEP 01</span><h3>Understand member needs</h3><p>Review the association's industry focus, member profile and international business interests.</p></div>
+   <div class="v3-process-item"><span class="step">STEP 02</span><h3>Define the programme</h3><p>Decide whether a briefing, business mission, partner search or annual programme is the most appropriate format.</p></div>
+   <div class="v3-process-item"><span class="step">STEP 03</span><h3>Confirm scope and budget</h3><p>Agree on participants, target markets, responsibilities, timeline, deliverables and costs.</p></div>
+   <div class="v3-process-item"><span class="step">STEP 04</span><h3>Coordinate the engagement</h3><p>GTN contacts relevant overseas organisations and companies and coordinates the agreed business activities.</p></div>
+   <div class="v3-process-item"><span class="step">STEP 05</span><h3>Record and follow up</h3><p>Compile meeting notes, member requirements and potential next steps.</p></div>
+  </div>
+  <div class="v3-responsibility">
+   <div class="v3-resp"><h3>The association</h3><ul><li>Provides industry insight and priority topics</li><li>Mobilises member companies and collects their requirements</li><li>Confirms participants and internal objectives</li><li>Coordinates communication with members</li><li>Reviews the proposed programme and makes key decisions</li></ul></div>
+   <div class="v3-resp"><h3>GTN</h3><ul><li>Designs the agreed programme and business agenda</li><li>Identifies and contacts relevant overseas organisations</li><li>Coordinates company visits, meetings and introductions</li><li>Supports communication with overseas counterparts</li><li>Compiles activity records and follow-up requirements</li></ul></div>
+  </div>
+  <div class="v3-callout" style="margin-top:12px">Registration, payment collection, travel arrangements, local logistics and other operational responsibilities are agreed separately for each programme.</div>
+ </div>
+</section>
+
+<section class="gtn-slide v3-slide" id="commercial-model">
+ <div class="v3-shell">
+  <div class="v3-head"><div class="v3-head-main"><p class="v3-kicker">COOPERATION OPTIONS &amp; COMMERCIAL TERMS</p><h2 class="v3-h2">Cooperation models, funding and programme terms.</h2><p class="v3-deck">A programme may be funded through the association's budget, member participation fees, joint-organiser contributions or sponsorship.</p></div><span class="v3-page-label">14 / 15</span></div>
+  <div class="v3-model-grid">
+   <article class="v3-model"><span class="n">01 / COMMISSIONED</span><h3>Association-commissioned programme</h3><p>The association commissions GTN to organise a specific briefing, business mission or partner-sourcing project under an agreed scope and budget.</p></article>
+   <article class="v3-model"><span class="n">02 / JOINT PROGRAMME</span><h3>Joint programme</h3><p>The association and GTN co-design the activity and contribute resources according to their respective roles.</p></article>
+   <article class="v3-model"><span class="n">03 / MEMBER PARTICIPATION</span><h3>Member participation</h3><p>The association invites member companies to register. Participating companies pay the agreed fee based on the programme content and actual costs.</p></article>
+   <article class="v3-model"><span class="n">04 / SPONSORSHIP</span><h3>Corporate or institutional sponsorship</h3><p>Suitable companies or institutions may support a briefing, business mission or industry exchange, subject to agreed sponsorship arrangements.</p></article>
+  </div>
+  <div class="v3-two" style="grid-template-columns:1fr 1fr;gap:14px;margin-top:13px;align-items:start">
+   <div class="v3-panel"><h3>Funding and programme terms</h3><p style="font-size:11px;line-height:1.7;color:var(--v3-muted);margin:0 0 8px">Before launch, the parties confirm:</p><ul><li>The scope of work and programme deliverables</li><li>The budget and allocation of costs</li><li>Minimum participant requirements, where applicable</li><li>Registration, cancellation and refund conditions</li><li>Responsibilities for travel and local arrangements</li><li>The use and protection of member-company information</li><li>Conditions for changes to the programme</li></ul></div>
+   <div class="v3-panel"><h3>Service boundaries</h3><ul><li>GTN is responsible for the agreed scope of programme design, overseas liaison, company invitations, business-event coordination and follow-up.</li><li>Specialist services such as technical verification, legal and tax advice, compliance review and investment due diligence should be undertaken by qualified professionals.</li><li>Business exchange and introductions do not guarantee orders, investment or completed transactions.</li></ul></div>
+  </div>
+  <div class="v3-faq">
+   <details><summary>Can we start if the association has not selected a target market?</summary><p>Yes. The association can begin by collecting member requirements or organising a market briefing. The target market can be selected once the members' interests and business needs are clearer.</p></details>
+   <details><summary>What if member companies have different requirements?</summary><p>Shared interests can be addressed through group briefings or business missions. Companies with specific requirements can be considered for separate partner-sourcing or introduction work.</p></details>
+   <details><summary>Does GTN guarantee access to a particular overseas organisation or company?</summary><p>No. GTN can identify and approach relevant organisations, but a meeting is confirmed only when the other party has agreed to receive the delegation or participate.</p></details>
+   <details><summary>Can GTN guarantee that members will find customers or secure orders?</summary><p>No. GTN supports market engagement, partner sourcing and business introductions. Commercial decisions and transaction outcomes depend on the companies involved and market conditions.</p></details>
+   <details><summary>Does an association need to bring a large group?</summary><p>Not necessarily. The appropriate group size depends on the programme format, target hosts and budget. The minimum number, if any, is agreed before launch.</p></details>
+   <details><summary>Who pays for the programme?</summary><p>Funding may come from the association, participating member companies, joint organisers or sponsors. The paying party and cost allocation are agreed in advance.</p></details>
+   <details><summary>Can we begin with a single activity before considering an annual programme?</summary><p>Yes. A single briefing, company visit or targeted introduction can be a practical starting point. Further activities can be considered based on member feedback and actual requirements.</p></details>
+  </div>
+ </div>
+</section>
+
+<section class="gtn-slide v3-slide" id="contact">
+ <div class="v3-shell">
+  <div class="v3-head"><div class="v3-head-main"><p class="v3-kicker">PLAN AN INTERNATIONAL MEMBER PROGRAMME</p><h2 class="v3-h2">Make international business engagement part of your member offering.</h2></div><span class="v3-page-label">15 / 15</span></div>
+  <div class="v3-contact">
+   <div class="v3-contact-copy"><p class="v3-kicker">WORK WITH GTN</p><h2>Tell us about your association and your members' international goals.</h2><p>Tell us about your association, the companies you represent and the international opportunities your members are looking for. Whether you are considering a market briefing, an overseas business mission, targeted partner introductions or a year-round member programme, GTN can discuss a format suited to your industry and objectives.</p><div class="v3-contact-points"><span>International Market Briefings</span><span>International Business Missions for Members</span><span>Partner Sourcing &amp; Introductions for Members</span><span>Annual International Member Engagement Programme</span></div></div>
+   <div class="v3-contact-form"><h3>Submit an Association Partnership Enquiry</h3>
+    <form class="gtn-lead-form" data-source="industry-association-partnerships-en" data-intent="Association member international business services">
+     <div class="v3-form-grid">
+      <div class="v3-field"><label for="v3-name">Contact name *</label><input id="v3-name" name="contactName" type="text" placeholder="Your name" required></div>
+      <div class="v3-field"><label for="v3-company">Association / organisation name *</label><input id="v3-company" name="company" type="text" placeholder="Please enter the full name" required></div>
+      <div class="v3-field"><label for="v3-title">Job title</label><input id="v3-title" name="jobTitle" type="text" placeholder="President, Secretary-General, Head of Department, etc."></div>
+      <div class="v3-field"><label for="v3-email">Business email *</label><input id="v3-email" name="email" type="email" placeholder="name@organisation.org" required></div>
+      <div class="v3-field"><label for="v3-phone">Phone / WhatsApp *</label><input id="v3-phone" name="phone" type="tel" placeholder="Country code + phone number" required></div>
+      <div class="v3-field"><label for="v3-type">Organisation type *</label><select id="v3-type" name="associationType" required><option value="">Please select</option><option>National Industry Association</option><option>Provincial or Regional Association</option><option>Local Association</option><option>Chamber of Commerce</option><option>Industry Alliance</option><option>Professional Committee</option><option>Other</option></select></div>
+      <div class="v3-field"><label for="v3-industry">Main industry *</label><select id="v3-industry" name="industry" required><option value="">Please select</option><option>Advanced Manufacturing</option><option>Automotive &amp; Components</option><option>Electronics &amp; Semiconductors</option><option>AI &amp; Digital Technology</option><option>Robotics &amp; Automation</option><option>New Energy &amp; Power</option><option>Construction &amp; Building Materials</option><option>Consumer Products</option><option>Engineering</option><option>Logistics &amp; Supply Chain</option><option>Other</option></select></div>
+      <div class="v3-field"><label for="v3-count">Number of member companies</label><select id="v3-count" name="memberScale"><option value="">Please select</option><option>Under 100</option><option>100–500</option><option>500–1,000</option><option>1,000–5,000</option><option>More than 5,000</option><option>Not sure</option></select></div>
+      <div class="v3-field"><label for="v3-market">Target markets</label><select id="v3-market" name="market"><option value="">Please select</option><option>Singapore</option><option>Indonesia</option><option>Vietnam</option><option>Malaysia</option><option>Thailand</option><option>Germany</option><option>Wider Europe</option><option>Central Asia</option><option>Middle East</option><option>Africa</option><option>Japan &amp; Korea</option><option>Not yet decided</option><option>Other</option></select></div>
+      <div class="v3-field"><label for="v3-programme">Programme interest *</label><select id="v3-programme" name="programme" required><option value="">Please select</option><option>International Market Briefing</option><option>Member Business Mission</option><option>Partner Sourcing &amp; Introductions</option><option>Overseas Association Exchange</option><option>Annual Member Programme</option><option>Other</option></select></div>
+      <div class="v3-field"><label for="v3-stage">Current stage</label><select id="v3-stage" name="currentStage"><option value="">Please select</option><option>Exploring international opportunities</option><option>Collecting member requirements</option><option>Have selected a target market</option><option>Members have specific business needs</option><option>Planning a business mission</option><option>Considering an annual programme</option><option>Have potential overseas contacts</option></select></div>
+      <div class="v3-field full"><label for="v3-message">Tell us more *</label><textarea id="v3-message" name="message" placeholder="Please describe your association's industry focus, membership profile, the international business needs of your members and the type of support you are looking for." required></textarea></div>
+     </div>
+     <label class="v3-consent"><input type="checkbox" name="consent" required> I agree that GTN may use the information provided to respond to this enquiry. I have read the <a href="../../../privacy/en/index.html" target="_blank" rel="noopener">Privacy Policy</a>.</label>
+     <div class="v3-submit-row"><button class="v3-submit" type="submit">Submit Association Enquiry ↗</button><span class="v3-form-note">Submitting an enquiry does not confirm a programme. GTN will review the information and contact you to discuss possible scope, responsibilities and next steps.</span></div>
+     <p class="v3-form-status" role="status" aria-live="polite" hidden></p>
+    </form>
+   </div>
+  </div>
+ </div>
+</section>
+
 </main>
 <footer class="footer" data-depth="3"></footer>
 <script src="../../../data/marquee.js"></script>
@@ -518,20 +928,36 @@ body a{-webkit-tap-highlight-color:transparent}
 <script src="../../../script.js"></script>
 <script>
 (function(){
+  const header=document.querySelector('.gtn-header');
   const nav=document.getElementById('gtnNav');
   const toggle=document.getElementById('gtnMenuToggle');
+  const slides=[...document.querySelectorAll('main .gtn-slide')];
+  const currentEl=document.getElementById('v3-current');
+  const totalEl=document.getElementById('v3-total');
+  let active=0;
+  const reduceMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function headerHeight(){return header?header.getBoundingClientRect().height:76;}
+  function syncHeaderHeight(){document.documentElement.style.setProperty('--gtn-header-height',headerHeight()+'px');}
+  syncHeaderHeight();window.addEventListener('resize',syncHeaderHeight,{passive:true});
+  if(totalEl)totalEl.textContent=String(slides.length).padStart(2,'0');
   if(toggle&&nav){toggle.addEventListener('click',function(){const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',open?'true':'false');});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');}));}
-  const reveals=[...document.querySelectorAll('.gtn-reveal')];
-  if('IntersectionObserver' in window){const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.08});reveals.forEach(el=>io.observe(el));}else{reveals.forEach(el=>el.classList.add('in'));}
-  const slides=[...document.querySelectorAll('.gtn-slide')];
-  function moveSlide(delta){if(!slides.length)return;if(delta<0&&window.scrollY+window.innerHeight>=document.documentElement.scrollHeight-4){slides[slides.length-1].scrollIntoView({behavior:'smooth',block:'start'});return;}const hh=parseInt(getComputedStyle(document.documentElement).getPropertyValue('--gtn-header-height'))||76;let idx=0,dist=Infinity;slides.forEach((s,i)=>{const d=Math.abs(s.getBoundingClientRect().top-hh);if(d<dist){dist=d;idx=i;}});const i=idx+delta;if(i<0){window.scrollTo({top:0,behavior:'smooth'});return;}if(i>=slides.length){window.scrollTo({top:document.documentElement.scrollHeight,behavior:'smooth'});return;}slides[i].scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});}
-  const prev=document.body.dataset.prevPage;const next=document.body.dataset.nextPage;
+  function setActive(i){active=Math.max(0,Math.min(slides.length-1,i));if(currentEl)currentEl.textContent=String(active+1).padStart(2,'0');}
+  function nearestSlide(){let best=0,dist=Infinity,hh=headerHeight();slides.forEach((s,i)=>{const d=Math.abs(s.getBoundingClientRect().top-hh);if(d<dist){dist=d;best=i;}});return best;}
+  function goTo(i){i=Math.max(0,Math.min(slides.length-1,i));setActive(i);const s=slides[i];const y=window.scrollY+s.getBoundingClientRect().top-headerHeight();window.scrollTo({top:Math.max(0,y),behavior:reduceMotion?'auto':'smooth'});}
+  function updateFromScroll(){setActive(nearestSlide());}
+  let ticking=false;window.addEventListener('scroll',()=>{if(!ticking){window.requestAnimationFrame(()=>{updateFromScroll();ticking=false;});ticking=true;}},{passive:true});
+  document.querySelector('[data-slide-prev]')?.addEventListener('click',()=>goTo(nearestSlide()-1));
+  document.querySelector('[data-slide-next]')?.addEventListener('click',()=>goTo(nearestSlide()+1));
   document.addEventListener('keydown',function(e){
     if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)return;
-    const t=e.target;const tag=(t&&t.tagName||'').toLowerCase();if(['input','textarea','select','button'].includes(tag)||t.isContentEditable)return;
-    if(['ArrowDown','ArrowRight','PageDown'].includes(e.key)){e.preventDefault();moveSlide(1);}
-    else if(['ArrowUp','ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();moveSlide(-1);}
+    const t=e.target,tag=(t&&t.tagName||'').toLowerCase();
+    if(['input','textarea','select','button'].includes(tag)||(t&&t.isContentEditable))return;
+    if(['ArrowDown','ArrowRight','PageDown'].includes(e.key)){e.preventDefault();goTo(nearestSlide()+1);}
+    else if(['ArrowUp','ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();goTo(nearestSlide()-1);}
   });
+  // Keep in-page navigation flush with the sticky header.
+  document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',function(e){const id=this.getAttribute('href').slice(1);const target=document.getElementById(id);if(target&&target.classList.contains('gtn-slide')){e.preventDefault();const index=slides.indexOf(target);if(index>=0)goTo(index);}}));
+  // Form endpoint and payload follow the existing GTN /feishu-proxy integration.
   document.querySelectorAll('.gtn-lead-form').forEach(form=>{
     form.addEventListener('submit',function(ev){
       ev.preventDefault();if(form.dataset.busy==='1')return;
@@ -539,16 +965,17 @@ body a{-webkit-tap-highlight-color:transparent}
       const contact=[get('email'),get('phone'),get('whatsapp')].filter(Boolean).join(' / ');
       const omit=new Set(['contactName','company','email','phone','whatsapp','consent']);
       const details=[];for(const [k,v] of data.entries()){if(!omit.has(k)&&String(v).trim())details.push(k+': '+String(v).trim());}
-      const payload={name:get('contactName'),company:get('company'),contact:contact,brief:details.join('\n'),source:form.dataset.source||location.pathname,intents:form.dataset.intent||'Programme Partnership'};
-      const status=form.querySelector('.gtn-form-status');const submit=form.querySelector('[type="submit"]');
-      form.dataset.busy='1';if(submit){submit.disabled=true;submit.dataset.old=submit.textContent;submit.textContent='SUBMITTING…';}
+      const payload={name:get('contactName'),company:get('company'),contact:contact,brief:details.join('\n'),source:form.dataset.source||location.pathname,intents:form.dataset.intent||'Association member international business services'};
+      const status=form.querySelector('.v3-form-status')||form.querySelector('.gtn-form-status');const submit=form.querySelector('[type="submit"]');
+      form.dataset.busy='1';if(submit){submit.disabled=true;submit.dataset.old=submit.textContent;submit.textContent='Submitting…';}
       fetch('/feishu-proxy',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)})
         .then(r=>{if(!r.ok)throw new Error('network');return r.json();})
-        .then(result=>{if(!result||!result.ok)throw new Error('submit');if(status){status.hidden=false;status.textContent='Thank you. Your enquiry has been submitted.';status.classList.remove('error');}form.reset();})
-        .catch(()=>{if(status){status.hidden=false;status.textContent='We could not submit your enquiry. Please try again later or contact GTN using the details at the bottom of this page.';status.classList.add('error');}})
-        .finally(()=>{form.dataset.busy='';if(submit){submit.disabled=false;submit.textContent=submit.dataset.old||'Submit enquiry';}});
+        .then(result=>{if(!result||!result.ok)throw new Error('submit');if(status){status.hidden=false;status.textContent='Your enquiry has been submitted. We will contact you shortly.';status.classList.remove('error');}form.reset();})
+        .catch(()=>{if(status){status.hidden=false;status.textContent='Unable to submit right now. Please try again later, or contact us using the details at the bottom of the page.';status.classList.add('error');}})
+        .finally(()=>{form.dataset.busy='';if(submit){submit.disabled=false;submit.textContent=submit.dataset.old||'Submit Enquiry';}});
     });
   });
+  updateFromScroll();
 })();
 </script>
 </body></html>

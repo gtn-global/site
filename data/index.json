@@ -1172,7 +1172,7 @@
       "name": "董立鑫",
       "role": "中国企业出海决策顾问",
       "url": "experts/donglixin/index.html",
-      "photo": "experts/donglixin/donglixin.webp",
+      "photo": "advisors/brucedong/avatar.webp",
       "one": "海鑫汇 Gateway To New 创始人兼CEO，和君咨询合伙人，新加坡世贸秘书长兼首席运营，专注中国企业出海决策咨",
       "industries": [],
       "countries": [
@@ -1188,7 +1188,7 @@
       "name": "王高歌",
       "role": "企业全球化战略顾问",
       "url": "experts/wang-gaoge/index.html",
-      "photo": "experts/wang-gaoge/adv-02.webp",
+      "photo": "advisors/wang-gaoge/adv-02.webp",
       "one": "专注企业管理咨询与中国企业全球化，具备企业国际化战略与出海咨询服务能力。",
       "industries": [
         "汽车智能科技"
@@ -1202,7 +1202,7 @@
       "name": "赵伟栋",
       "role": "企业重组投资顾问",
       "url": "experts/zhao-weidong/index.html",
-      "photo": "experts/zhao-weidong/adv-03.webp",
+      "photo": "members/zhao-weidong/adv-03.webp",
       "one": "专注困境投资与价值创造，具备全球化投资与企业重组的实战能力。",
       "industries": [
         "跨国资本"
@@ -1216,7 +1216,7 @@
       "name": "张国胜",
       "role": "上市公司投资负责人",
       "url": "experts/zhang-guosheng/index.html",
-      "photo": "experts/zhang-guosheng/adv-04.webp",
+      "photo": "members/zhang-guosheng/adv-04.webp",
       "one": "专注制造业全球化与企业国际化，具备全球制造布局与供应链出海的实战能力。",
       "industries": [
         "新能源"
@@ -1230,7 +1230,7 @@
       "name": "张乐",
       "role": "上市公司营销总经理",
       "url": "experts/zhang-le/index.html",
-      "photo": "experts/zhang-le/adv-05.webp",
+      "photo": "members/zhang-le/adv-05.webp",
       "one": "专注跨境电商增长与企业出海，具备品牌全球化与海外营销的实战能力。",
       "industries": [
         "AI产业"
@@ -1244,7 +1244,7 @@
       "name": "唐照波",
       "role": "上市公司董事会秘书",
       "url": "experts/tang-zhaobo/index.html",
-      "photo": "experts/tang-zhaobo/adv-06.webp",
+      "photo": "members/tang-zhaobo/adv-06.webp",
       "one": "专注中国宠物品牌全球化与国际市场实践，具备宠物产业出海的实战经验。",
       "industries": [
         "消费品牌"
@@ -1258,7 +1258,7 @@
       "name": "田果",
       "role": "上市公司董事",
       "url": "experts/tian-guo/index.html",
-      "photo": "experts/tian-guo/adv-07.webp",
+      "photo": "members/tian-guo/adv-07.webp",
       "one": "专注AI时代硬科技全球化，具备中国科技企业出海与全球竞争洞察能力。",
       "industries": [],
       "countries": [],
@@ -1270,7 +1270,7 @@
       "name": "张成刚",
       "role": "产业与就业研究专家",
       "url": "experts/zhang-chenggang/index.html",
-      "photo": "experts/zhang-chenggang/adv-08.webp",
+      "photo": "members/zhang-chenggang/adv-08.webp",
       "one": "专注中国企业全球化与工业化发展路径，具备企业国际化战略洞察能力。",
       "industries": [
         "国际人才"
@@ -1284,7 +1284,7 @@
       "name": "李果",
       "role": "AI产业投资顾问",
       "url": "experts/li-guo/index.html",
-      "photo": "experts/li-guo/adv-09.webp",
+      "photo": "advisors/li-guo/adv-09.webp",
       "one": "专注人形机器人、世界模型与AI投融资趋势，具备AI产业与人才投资洞察能力。",
       "industries": [
         "AI产业"
@@ -1298,7 +1298,7 @@
       "name": "陈佳乐",
       "role": "低空经济产业顾问",
       "url": "experts/chen-jiale/index.html",
-      "photo": "experts/chen-jiale/adv-10.webp",
+      "photo": "members/chen-jiale/adv-10.webp",
       "one": "专注低空经济全球化与无人机产业出海，具备低空经济国际合作洞察能力。",
       "industries": [
         "汽车智能科技"
@@ -1312,7 +1312,7 @@
       "name": "张雅莉",
       "role": "财富配置顾问",
       "url": "experts/zhang-yali/index.html",
-      "photo": "experts/zhang-yali/adv-11.webp",
+      "photo": "members/zhang-yali/adv-11.webp",
       "one": "专注全球财富配置与家族财富传承，具备跨境资产与家族办公室服务实战能力。",
       "industries": [
         "跨国资本"
@@ -1326,7 +1326,7 @@
       "name": "张光辉",
       "role": "教育出海战略顾问",
       "url": "experts/zhang-guanghui/index.html",
-      "photo": "experts/zhang-guanghui/adv-01.webp",
+      "photo": "members/zhang-guanghui/cutout.webp",
       "one": "中教易尔（上海）教育科技有限公司创始人，专注教育出海中亚实践与国际教育合作，任和君商学院出海班导师，推动国际教育合作与招",
       "industries": [
         "国际人才"
@@ -1344,7 +1344,7 @@
       "name": "张果",
       "role": "和君咨询合伙人",
       "url": "experts/zhang-guo/index.html",
-      "photo": "experts/zhang-guo/zhangguo.jpg",
+      "photo": "advisors/zhang-guo/zhangguo.jpg",
       "one": "和君咨询合伙人、和君电力电气事业部副总经理，专注新能源与电力电气行业的战略规划、商业模式设计与企业数字化转型。",
       "industries": [
         "新能源"
@@ -1358,7 +1358,7 @@
       "name": "陈俊文（大麦哥）",
       "role": "外贸营销咨询与企业出海实践者",
       "url": "experts/chen-junwen/index.html",
-      "photo": "experts/chen-junwen/chen-junwen.webp",
+      "photo": "members/chen-junwen/chen-junwen.webp",
       "one": "深圳狼磨牙营销咨询有限公司创始人，拥有25年外贸行业经历、10年外贸营销咨询经验，累计走访考察31个海外国家市场，长期帮",
       "industries": [
         "国际人才"
@@ -1373,7 +1373,7 @@
       "id": "ops-beijing",
       "name": "刘栗铭",
       "url": "member/ops-beijing/index.html",
-      "photo": "member/ops-beijing/beijing.webp",
+      "photo": "operations/ops-beijing/beijing.webp",
       "country": "中国",
       "region": "",
       "city": "beijing"
@@ -1382,7 +1382,7 @@
       "id": "ops-hangzhou",
       "name": "杭州 运营中心",
       "url": "member/ops-hangzhou/index.html",
-      "photo": "member/ops-hangzhou/hangzhou.webp",
+      "photo": "operations/ops-hangzhou/hangzhou.webp",
       "country": "中国",
       "region": "",
       "city": "hangzhou"
@@ -1391,7 +1391,7 @@
       "id": "ops-japan",
       "name": "名城悠真",
       "url": "member/ops-japan/index.html",
-      "photo": "member/ops-japan/tokyo.webp",
+      "photo": "members/nashiro-yuma/tokyo.webp",
       "country": "日本",
       "region": "东亚",
       "city": "japan"
@@ -1400,7 +1400,7 @@
       "id": "ops-kazakhstan",
       "name": "哈萨克斯坦 运营中心",
       "url": "member/ops-kazakhstan/index.html",
-      "photo": "member/ops-kazakhstan/图片4.webp",
+      "photo": "programs/featured/chuhaiban/wu-qunwei/wu-portrait.webp",
       "country": "哈萨克斯坦",
       "region": "中亚",
       "city": "kazakhstan"
@@ -1409,7 +1409,7 @@
       "id": "ops-mena",
       "name": "孙圆儿",
       "url": "member/ops-mena/index.html",
-      "photo": "member/ops-mena/sun-yuaner.webp",
+      "photo": "advisors/sun-yuaner/sun-yuaner.webp",
       "country": "",
       "region": "中东",
       "city": "mena"
@@ -1418,7 +1418,7 @@
       "id": "ops-ningbo",
       "name": "Andy 张东裕",
       "url": "member/ops-ningbo/index.html",
-      "photo": "member/ops-ningbo/ningbo.webp",
+      "photo": "operations/ops-ningbo/ningbo.webp",
       "country": "中国",
       "region": "",
       "city": "ningbo"
@@ -1427,7 +1427,7 @@
       "id": "ops-pakistan",
       "name": "吕小明",
       "url": "member/ops-pakistan/index.html",
-      "photo": "member/ops-pakistan/吕晓明.webp",
+      "photo": "members/lv-xiaoming/吕晓明.webp",
       "country": "巴基斯坦",
       "region": "南亚",
       "city": "pakistan"
@@ -1436,7 +1436,7 @@
       "id": "ops-shenzhen",
       "name": "李妮芳",
       "url": "member/ops-shenzhen/index.html",
-      "photo": "member/ops-shenzhen/linifang.png",
+      "photo": "operations/ops-shenzhen/linifang.png",
       "country": "中国",
       "region": "",
       "city": "shenzhen"
@@ -1445,7 +1445,7 @@
       "id": "ops-singapore",
       "name": "蔡慧敏",
       "url": "member/ops-singapore/index.html",
-      "photo": "member/ops-singapore/singapore.webp",
+      "photo": "operations/ops-singapore/Claudia.jpg",
       "country": "新加坡",
       "region": "东南亚",
       "city": "singapore"
@@ -1454,7 +1454,7 @@
       "id": "ops-suzhou",
       "name": "于溪东",
       "url": "member/ops-suzhou/index.html",
-      "photo": "member/ops-suzhou/suzhou.webp",
+      "photo": "operations/ops-suzhou/suzhou.webp",
       "country": "中国",
       "region": "",
       "city": "suzhou"
@@ -1463,7 +1463,7 @@
       "id": "chi-wenjie",
       "name": "Helen 迟文劼",
       "url": "member/chi-wenjie/index.html",
-      "photo": "member/chi-wenjie/secretary-general.webp",
+      "photo": "advisors/chi-wenjie/secretary-general.webp",
       "country": "中国",
       "region": "",
       "city": "chi-wenjie"
@@ -1472,7 +1472,7 @@
       "id": "ops-us",
       "name": "刘昀",
       "url": "member/ops-us/index.html",
-      "photo": "member/ops-us/yun-liu.jpg",
+      "photo": "members/liu-yun/yun-liu.jpg",
       "country": "美国",
       "region": "美洲",
       "city": "us"

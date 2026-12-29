@@ -14,357 +14,492 @@
 <link rel="stylesheet" href="../../../style.css?v=home-redesign-20261225">
 <style>
 :root{
-  --gtn-deep:#0c201e;--gtn-deep-2:#15302c;--gtn-deep-3:#1d3c36;
-  --gtn-green:#477d70;--gtn-green-2:#82aa9b;--gtn-gold:#d5b67e;
-  --gtn-paper:#f4f2eb;--gtn-paper-2:#eae8df;--gtn-white:#fffefa;
-  --gtn-ink:#1b302c;--gtn-muted:#687771;--gtn-line:rgba(26,53,47,.14);
-  --gtn-max:1240px;--gtn-radius:5px;--gtn-ease:cubic-bezier(.2,.7,.2,1);
-  --gtn-header-height:76px;
+  --gtn-deep:#102824;--gtn-deep-2:#183a33;--gtn-deep-3:#244a40;
+  --gtn-green:#527e70;--gtn-green-2:#91b1a2;--gtn-gold:#d1b27b;
+  --gtn-paper:#f4f2eb;--gtn-paper-2:#e9e7de;--gtn-white:#fffefa;
+  --gtn-ink:#1d302b;--gtn-muted:#68766f;--gtn-line:rgba(28,54,47,.15);
+  --gtn-max:1680px;--gtn-header-height:76px;--gtn-ease:cubic-bezier(.2,.7,.2,1);
 }
+*,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:var(--gtn-header-height);scroll-snap-type:y mandatory;background:var(--gtn-paper)}
-body{margin:0;background:var(--gtn-paper);color:var(--gtn-ink);font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:15px;line-height:1.72;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-body a{-webkit-tap-highlight-color:transparent}
-.gtn-header{position:sticky;top:0;z-index:1000;width:100%;isolation:isolate;background:rgba(12,32,30,.97);color:var(--gtn-white);border-bottom:1px solid rgba(255,255,255,.1);backdrop-filter:blur(14px)}
-.gtn-header-inner{width:min(1420px,calc(100% - 72px));min-height:var(--gtn-header-height);margin:0 auto;display:flex;align-items:center;gap:clamp(12px,1.7vw,24px)}
-.gtn-brand{display:flex;align-items:center;gap:11px;flex:0 0 auto;text-decoration:none;color:var(--gtn-white)}
-.gtn-brand img{width:39px;height:39px;object-fit:contain}
+body{margin:0;background:var(--gtn-paper);color:var(--gtn-ink);font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:15px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{-webkit-tap-highlight-color:transparent}
+.gtn-header{position:sticky;top:0;z-index:1000;width:100%;isolation:isolate;background:rgba(12,32,30,.98);color:var(--gtn-white);border-bottom:1px solid rgba(255,255,255,.1);backdrop-filter:blur(16px)}
+.gtn-header-inner{width:min(1680px,calc(100% - clamp(36px,6vw,112px)));min-height:var(--gtn-header-height);margin:0 auto;display:flex;align-items:center;gap:clamp(12px,1.5vw,24px)}
+.gtn-brand{display:flex;align-items:center;gap:10px;flex:0 0 auto;text-decoration:none;color:var(--gtn-white)}
+.gtn-brand img{width:40px;height:40px;object-fit:contain}
 .gtn-brand-text{display:flex;flex-direction:column;gap:2px;line-height:1.2}
 .gtn-brand-cn{font-family:'Noto Serif SC',serif;font-size:17px;font-weight:700;letter-spacing:.08em}
-.gtn-brand-en{font:9px/1.3 'IBM Plex Mono',monospace;color:var(--gtn-gold);letter-spacing:1.4px}
-.gtn-nav{display:flex;align-items:center;justify-content:flex-end;gap:clamp(10px,1.25vw,20px);margin-left:auto}
-.gtn-nav a{font-size:11px;color:rgba(255,254,250,.78);text-decoration:none;white-space:nowrap;transition:color .2s}
+.gtn-brand-en{font:9px/1.3 'IBM Plex Mono',monospace;color:var(--gtn-gold);letter-spacing:1.2px}
+.gtn-nav{display:flex;align-items:center;justify-content:flex-end;gap:clamp(9px,1.1vw,18px);margin-left:auto}
+.gtn-nav a{font-size:12px;color:rgba(255,254,250,.76);text-decoration:none;white-space:nowrap;transition:color .2s}
 .gtn-nav a:hover,.gtn-nav a[aria-current="page"]{color:var(--gtn-gold)}
-.gtn-header-actions{display:flex;align-items:center;gap:14px;flex:0 0 auto}
+.gtn-header-actions{display:flex;align-items:center;gap:13px;flex:0 0 auto}
 .gtn-lang{font:700 10px 'IBM Plex Mono',monospace;letter-spacing:1px;color:rgba(255,255,255,.72);text-decoration:none}
-.gtn-header-cta{display:inline-flex;align-items:center;justify-content:center;min-height:39px;padding:0 15px;background:var(--gtn-gold);color:var(--gtn-deep);font-size:11px;font-weight:800;text-decoration:none;white-space:nowrap;transition:background .2s}
+.gtn-header-cta{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:0 16px;background:var(--gtn-gold);color:var(--gtn-deep);font-size:12px;font-weight:800;text-decoration:none;white-space:nowrap;transition:background .2s}
 .gtn-header-cta:hover{background:#e5c994}
 .gtn-menu-toggle{display:none;width:42px;height:42px;padding:10px;border:1px solid rgba(255,255,255,.25);background:transparent;color:white;cursor:pointer}
 .gtn-menu-toggle span{display:block;height:1px;background:white;margin:5px 0;transition:transform .2s}
-.gtn-container{width:min(var(--gtn-max),calc(100% - 72px));margin:0 auto}
-.gtn-eyebrow{font:600 10px/1.5 'IBM Plex Mono',monospace;letter-spacing:2px;text-transform:uppercase;color:var(--gtn-green);margin:0 0 12px}
-.gtn-title{font:700 clamp(27px,3vw,39px)/1.32 'Noto Serif SC','Songti SC',serif;letter-spacing:-.025em;color:var(--gtn-ink);margin:0;max-width:930px}
-.gtn-lead{font-size:14px;color:var(--gtn-muted);line-height:1.9;max-width:850px;margin:13px 0 0}
-.gtn-slide{min-height:calc(100svh - var(--gtn-header-height));min-height:calc(100vh - var(--gtn-header-height));display:flex;align-items:center;padding:clamp(24px,3vh,40px) 0;scroll-snap-align:start;scroll-snap-stop:always;position:relative}
+.gtn-program-page{width:100%;margin:0}
+section.gtn-slide{position:relative;display:flex;align-items:center;min-height:calc(100svh - var(--gtn-header-height));padding:clamp(26px,3.6vh,44px) 0;scroll-snap-align:start;scroll-snap-stop:always;scroll-margin-top:0}
+.gtn-slide-inner{width:min(var(--gtn-max),calc(100% - clamp(40px,6vw,112px)));margin:0 auto}
 .gtn-slide.dark{background:var(--gtn-deep);color:var(--gtn-white)}
 .gtn-slide.dark .gtn-title,.gtn-slide.dark h2,.gtn-slide.dark h3{color:var(--gtn-white)}
-.gtn-slide.dark .gtn-eyebrow{color:var(--gtn-gold)}
-.gtn-slide.dark .gtn-lead,.gtn-slide.dark .muted{color:rgba(255,254,250,.68)}
-.gtn-slide-inner{width:min(var(--gtn-max),calc(100% - 72px));margin:0 auto}
-.gtn-slide-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:clamp(18px,2.6vh,30px)}
-.gtn-slide-head-copy{max-width:900px}
-.gtn-hero-layout{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(32px,5vw,72px);align-items:center}
-.gtn-hero-kicker{font:600 10px 'IBM Plex Mono',monospace;letter-spacing:2.2px;color:var(--gtn-green);margin:0 0 20px}
-.gtn-hero-title{font:700 clamp(28px,2.8vw,40px)/1.28 'Noto Serif SC','Songti SC',serif;font-size:clamp(28px,2.8vw,40px)!important;letter-spacing:-.035em;margin:0;color:var(--gtn-ink);white-space:nowrap}
-.gtn-hero-title em{font-style:normal;color:var(--gtn-green)}
-.gtn-hero-sub{font-size:17px;font-weight:600;color:var(--gtn-ink);margin:16px 0 8px}
-.gtn-hero-copy{font-size:13px;color:var(--gtn-muted);line-height:1.95;max-width:720px;margin:0}
-.gtn-hero-image{position:relative;min-height:440px;background:var(--gtn-paper-2);overflow:hidden}
-.gtn-hero-image img{width:100%;height:100%;min-height:440px;object-fit:cover;display:block}
-.gtn-hero-image:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,rgba(8,25,23,.68))}
-.gtn-hero-caption{position:absolute;z-index:1;left:24px;right:24px;bottom:22px;color:white}
-.gtn-hero-caption small{font:10px 'IBM Plex Mono',monospace;letter-spacing:1.4px;color:rgba(255,255,255,.74)}
-.gtn-hero-caption strong{display:block;font:600 20px 'Noto Serif SC',serif;margin-top:6px}
-.gtn-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
-.gtn-btn{display:inline-flex;min-height:43px;align-items:center;justify-content:center;padding:0 18px;text-decoration:none;font-size:12px;font-weight:700;transition:all .2s}
-.gtn-btn-primary{background:var(--gtn-green);color:#fff}.gtn-btn-primary:hover{background:var(--gtn-deep-2)}
-.gtn-btn-secondary{border:1px solid var(--gtn-line);color:var(--gtn-ink);background:transparent}.dark .gtn-btn-secondary{border-color:rgba(255,255,255,.3);color:white}
-.gtn-tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:20px}
-.gtn-tag{display:inline-flex;align-items:center;padding:5px 9px;border:1px solid var(--gtn-line);font-size:10px;color:var(--gtn-muted);letter-spacing:.02em}
-.dark .gtn-tag{border-color:rgba(255,255,255,.2);color:rgba(255,255,255,.75)}
-.gtn-grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.gtn-grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.gtn-grid-4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
-.gtn-card{background:var(--gtn-white);border:1px solid var(--gtn-line);padding:20px 21px;min-width:0}
-.gtn-card.soft{background:var(--gtn-paper-2)}
-.gtn-card.dark-card{background:var(--gtn-deep-2);border-color:rgba(255,255,255,.1);color:white}
-.gtn-card .num{font:600 10px 'IBM Plex Mono',monospace;letter-spacing:1.2px;color:var(--gtn-green);display:block;margin-bottom:9px}
-.gtn-card h3{font:700 18px/1.4 'Noto Serif SC',serif;margin:0 0 8px;color:var(--gtn-ink)}
-.gtn-card p{font-size:12px;line-height:1.85;color:var(--gtn-muted);margin:0}
-.gtn-card ul{margin:10px 0 0;padding-left:17px;color:var(--gtn-muted);font-size:11px;line-height:1.8}
-.gtn-card .micro{font:9px 'IBM Plex Mono',monospace;letter-spacing:1px;color:var(--gtn-muted)}
-.gtn-product-layout{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(22px,4vw,54px);align-items:stretch}
-.gtn-product-copy{display:flex;flex-direction:column;justify-content:center}
-.gtn-product-copy h2{font:700 clamp(25px,2.8vw,36px)/1.38 'Noto Serif SC',serif;margin:0;color:var(--gtn-ink)}
-.gtn-product-copy .pitch{font-size:16px;line-height:1.7;color:var(--gtn-green);font-weight:700;margin:12px 0}
-.gtn-product-copy>p{font-size:13px;line-height:1.9;color:var(--gtn-muted);margin:0 0 12px}
-.gtn-product-media{min-height:410px;position:relative;background:var(--gtn-paper-2);overflow:hidden}
-.gtn-product-media img{width:100%;height:100%;min-height:410px;object-fit:cover;display:block}
-.gtn-product-side{display:grid;grid-template-columns:1fr;gap:12px}
-.gtn-output{border-left:3px solid var(--gtn-green);background:var(--gtn-paper-2);padding:16px 18px}
-.gtn-output h3{font:700 14px 'Noto Serif SC',serif;margin:0 0 7px;color:var(--gtn-ink)}
-.gtn-output p,.gtn-output li{font-size:11px;line-height:1.8;color:var(--gtn-muted)}
-.gtn-output ul{margin:0;padding-left:16px}
-.gtn-output .output-intro{margin-bottom:7px}
-.gtn-pill-list{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
-.gtn-pill{padding:5px 9px;background:rgba(71,125,112,.1);color:var(--gtn-green);font-size:10px}
-.gtn-photo-card{background:var(--gtn-white);border:1px solid var(--gtn-line);overflow:hidden}
-.gtn-photo-card img{width:100%;height:180px;object-fit:cover;display:block}
-.gtn-photo-body{padding:15px 16px 17px}
-.gtn-photo-body h3{font:700 16px/1.4 'Noto Serif SC',serif;margin:0 0 6px;color:var(--gtn-ink)}
-.gtn-photo-body p{font-size:11px;line-height:1.75;color:var(--gtn-muted);margin:0}
-.gtn-photo-body a,.gtn-inline-link{display:inline-block;margin-top:11px;color:var(--gtn-green);font-size:11px;font-weight:700;text-decoration:none}
-.gtn-stat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,.15);margin-top:22px}
-.gtn-stat{background:var(--gtn-deep);padding:16px 17px}
-.gtn-stat strong{font:600 clamp(25px,2.6vw,35px)/1.2 'Source Serif 4',Georgia,serif;color:var(--gtn-gold);display:block}
-.gtn-stat span{display:block;font-size:10px;line-height:1.5;color:rgba(255,255,255,.65);margin-top:5px}
-.gtn-step-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.gtn-step{border-top:2px solid var(--gtn-green);background:var(--gtn-white);padding:15px 17px;min-height:130px}
-.gtn-step .step-no{font:600 10px 'IBM Plex Mono',monospace;color:var(--gtn-green)}
-.gtn-step h3{font:700 15px 'Noto Serif SC',serif;margin:7px 0 5px;color:var(--gtn-ink)}
-.gtn-step p{font-size:11px;line-height:1.7;color:var(--gtn-muted);margin:0}
-.gtn-case-card{background:var(--gtn-white);border:1px solid var(--gtn-line);overflow:hidden}
-.gtn-case-card img{width:100%;height:165px;object-fit:cover;display:block}
-.gtn-case-content{padding:14px 16px 16px}
-.gtn-case-content .case-meta{font:9px 'IBM Plex Mono',monospace;letter-spacing:1px;text-transform:uppercase;color:var(--gtn-green)}
-.gtn-case-content h3{font:700 16px/1.45 'Noto Serif SC',serif;margin:5px 0 7px;color:var(--gtn-ink)}
-.gtn-case-content p{font-size:11px;line-height:1.75;color:var(--gtn-muted);margin:0}
-.gtn-case-content a{display:inline-block;margin-top:9px;color:var(--gtn-green);font-size:10px;font-weight:700;text-decoration:none}
-.gtn-note{font-size:10px;line-height:1.7;color:var(--gtn-muted);margin-top:12px}
-.gtn-dark-panel{background:var(--gtn-deep);color:white;padding:22px 24px}
-.gtn-dark-panel h3{font:700 18px 'Noto Serif SC',serif;margin:0 0 8px;color:white}
-.gtn-dark-panel p,.gtn-dark-panel li{font-size:11px;line-height:1.8;color:rgba(255,255,255,.72)}
-.gtn-dark-panel ul{padding-left:17px;margin:0}
-.gtn-contact-panel{display:grid;grid-template-columns:.85fr 1.15fr;background:var(--gtn-deep);color:var(--gtn-white);box-shadow:0 22px 60px rgba(12,32,30,.12)}
-.gtn-contact-copy{padding:28px 30px}
+.gtn-slide.dark .gtn-lead,.gtn-slide.dark .muted{color:rgba(255,254,250,.7)}
+.gtn-title{font:700 clamp(32px,3.2vw,46px)/1.24 'Noto Serif SC','Songti SC',serif;letter-spacing:-.035em;color:var(--gtn-ink);margin:0;max-width:980px}
+.gtn-lead{font-size:16px;color:var(--gtn-muted);line-height:1.8;max-width:900px;margin:14px 0 0}
+.gtn-eyebrow{font:600 10px/1.5 'IBM Plex Mono',monospace;letter-spacing:2px;text-transform:uppercase;color:var(--gtn-green);margin:0 0 12px}
+.dark .gtn-eyebrow{color:var(--gtn-gold)}
+.slide-head{display:flex;align-items:flex-end;justify-content:space-between;gap:32px;margin-bottom:clamp(20px,2.7vh,32px)}
+.slide-head-copy{max-width:900px}
+.slide-side{max-width:300px;font-size:13px;line-height:1.8;color:var(--gtn-muted);border-left:2px solid var(--gtn-gold);padding:3px 0 3px 17px}
+.dark .slide-side{color:rgba(255,255,255,.68)}
+.gtn-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}
+.gtn-btn{display:inline-flex;min-height:48px;align-items:center;justify-content:center;padding:0 22px;text-decoration:none;font-size:13px;font-weight:700;transition:all .2s}
+.gtn-btn-primary{background:var(--gtn-gold);color:var(--gtn-deep)}.gtn-btn-primary:hover{background:#e7ca91;transform:translateY(-1px)}
+.gtn-btn-secondary{border:1px solid rgba(255,255,255,.4);color:white;background:transparent}.gtn-btn-secondary:hover{border-color:var(--gtn-gold);color:var(--gtn-gold)}
+.gtn-tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
+.gtn-tag{display:inline-flex;align-items:center;padding:6px 11px;border:1px solid rgba(255,255,255,.25);font-size:12px;color:rgba(255,254,250,.82);letter-spacing:.02em}
+.gtn-note{font-size:12px;line-height:1.7;color:var(--gtn-muted);margin:14px 0 0}
+/* Hero: full-bleed photo with gradient scrim */
+.gtn-slide.hero-cover{background:var(--gtn-deep);color:var(--gtn-white);isolation:isolate;overflow:hidden;padding:clamp(56px,7vw,104px) 0 clamp(48px,6vw,80px)}
+.hero-cover .ipp-hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero-cover::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(96deg,rgba(7,28,25,.97) 0%,rgba(9,36,32,.92) 44%,rgba(9,36,32,.62) 72%,rgba(9,36,32,.28) 100%)}
+.gtn-hero-kicker{font:600 11px/1.5 'IBM Plex Mono',monospace;letter-spacing:2.2px;color:var(--gtn-gold);margin:0 0 22px}
+.hero-cover .gtn-hero-title{font:700 clamp(34px,4.6vw,58px)/1.22 'Noto Serif SC','Songti SC',serif;color:var(--gtn-white);max-width:760px;white-space:normal;letter-spacing:-.04em;margin:0}
+.hero-cover .gtn-hero-title em{font-style:normal;color:var(--gtn-gold)}
+.ipp-hero-lead{font-size:clamp(17px,1.7vw,21px);font-weight:600;color:rgba(255,254,250,.94);margin:22px 0 10px;line-height:1.6}
+.ipp-hero-copy{font-size:14px;line-height:1.95;color:rgba(255,254,250,.74);max-width:660px;margin:0}
+.hero-cover .gtn-btn-primary{background:var(--gtn-gold);color:var(--gtn-deep)}
+.hero-cover .gtn-btn-primary:hover{background:#e7ca91}
+.hero-cover .gtn-btn-secondary{border-color:rgba(255,255,255,.4);color:var(--gtn-white)}
+.hero-cover .gtn-tag{border-color:rgba(255,255,255,.25);color:rgba(255,254,250,.82)}
+.ipp-hero-foot{display:flex;align-items:center;gap:14px;margin-top:40px;font:10px/1.5 'IBM Plex Mono',monospace;letter-spacing:1.4px;color:rgba(255,254,250,.55)}
+.ipp-hero-foot:before{content:"";height:1px;width:40px;background:var(--gtn-gold)}
+/* Image/editor guidance */
+.ipp-img{width:100%;height:100%;object-fit:cover;display:block}
+.media-note{margin-top:8px;border-top:1px solid rgba(110,126,116,.25);padding-top:6px;color:var(--gtn-muted);font-size:11px;line-height:1.65}
+.media-note summary{cursor:pointer;list-style:none;color:var(--gtn-green);font-weight:700;display:inline-flex;align-items:center;gap:7px}
+.media-note summary::-webkit-details-marker{display:none}
+.media-note summary::before{content:"＋";font-size:13px;color:var(--gtn-gold)}
+.media-note[open] summary::before{content:"－"}
+.media-note p{margin:6px 0 0;color:var(--gtn-muted)}
+.dark .media-note{border-color:rgba(255,255,255,.16)}.dark .media-note summary,.dark .media-note p{color:rgba(255,255,255,.68)}
+/* Needs */
+.ipp-soft{background:var(--gtn-paper-2)}
+.ipp-need-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--gtn-line);border:1px solid var(--gtn-line)}
+.ipp-need{position:relative;background:var(--gtn-white);padding:clamp(22px,2.3vw,34px);min-height:250px;overflow:hidden}
+.ipp-need::after{content:attr(data-index);position:absolute;right:14px;bottom:-28px;font:700 100px/1 'Source Serif 4',Georgia,serif;color:rgba(82,126,112,.07)}
+.ipp-need .num{font:600 10px 'IBM Plex Mono',monospace;letter-spacing:1.2px;color:var(--gtn-green)}
+.ipp-need h3{font:700 20px/1.4 'Noto Serif SC',serif;margin:20px 0 10px;color:var(--gtn-ink);position:relative;z-index:1}
+.ipp-need p{font-size:14px;line-height:1.85;color:var(--gtn-muted);margin:0;position:relative;z-index:1}
+.ipp-entry{margin-top:22px;padding:19px 24px;background:#dce6dd;display:flex;justify-content:space-between;align-items:center;gap:24px}
+.ipp-entry strong{font-size:15px}.ipp-entry span{font-size:13px;color:var(--gtn-muted)}
+.ipp-entry a{font-size:13px;font-weight:700;color:var(--gtn-green);text-decoration:none;white-space:nowrap}
+/* Programme cards */
+.ipp-program{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,3vw,46px);padding:clamp(24px,3vw,42px);background:var(--gtn-white);border:1px solid var(--gtn-line);align-items:stretch;box-shadow:0 18px 50px rgba(22,44,38,.055)}
+.ipp-program.featured{border-top:4px solid var(--gtn-gold);background:linear-gradient(160deg,rgba(209,178,123,.10),var(--gtn-white) 38%)}
+.ipp-program-copy{display:flex;flex-direction:column;justify-content:center;min-width:0}
+.ipp-code{font:600 10px/1.5 'IBM Plex Mono',monospace;letter-spacing:1.2px;color:var(--gtn-green);margin:0 0 10px}
+.ipp-badge{display:inline-block;align-self:flex-start;background:var(--gtn-gold);color:var(--gtn-deep);font:800 10px 'Noto Sans SC',sans-serif;letter-spacing:.6px;padding:5px 9px;margin:0 0 10px}
+.ipp-program h3{font:700 clamp(26px,2.6vw,36px)/1.32 'Noto Serif SC',serif;color:var(--gtn-ink);margin:0 0 8px}
+.ipp-program-sub{font-size:16px;font-weight:700;color:var(--gtn-green);margin:0 0 12px;line-height:1.6}
+.ipp-program-desc{font-size:14px;color:var(--gtn-muted);line-height:1.85;margin:0 0 17px}
+.ipp-two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,2vw,28px)}
+.ipp-two h4{font:700 11px 'IBM Plex Mono',sans-serif;letter-spacing:.8px;color:var(--gtn-ink);margin:0 0 9px;padding-bottom:7px;border-bottom:1px solid var(--gtn-line)}
+.ipp-list{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+.ipp-list li{font-size:13px;line-height:1.7;color:var(--gtn-muted);position:relative;padding-left:13px}
+.ipp-list li:before{content:"";position:absolute;width:5px;height:5px;border-radius:50%;background:var(--gtn-gold);left:0;top:8px}
+.ipp-list b{color:var(--gtn-ink)}
+.ipp-deliverable{margin-top:14px;padding:13px 15px;background:var(--gtn-paper-2);border-left:3px solid var(--gtn-green);font-size:13px;line-height:1.75;color:var(--gtn-muted)}
+.ipp-deliverable strong{color:var(--gtn-ink)}
+.ipp-program-media{display:flex;flex-direction:column;min-width:0}
+.ipp-program-media figure{margin:0;overflow:hidden;background:var(--gtn-paper-2);height:clamp(300px,42vh,420px);position:relative}
+.ipp-program-media figcaption{font-size:12px;color:var(--gtn-muted);margin-top:9px;line-height:1.6}
+.ipp-market-tag{margin-top:12px;font-size:12px;color:var(--gtn-green);line-height:1.7}
+/* Industry focus */
+.ipp-industry-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.ipp-industry{background:var(--gtn-white);border:1px solid var(--gtn-line);overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.ipp-industry figure{margin:0;aspect-ratio:16/8.5;overflow:hidden;background:var(--gtn-paper-2)}
+.ipp-industry-body{padding:19px 21px 21px;flex:1}
+.ipp-industry strong{display:block;font:700 21px 'Noto Serif SC',serif;margin-bottom:8px}
+.ipp-industry span{display:block;font-size:14px;line-height:1.8;color:var(--gtn-muted)}
+.ipp-disclaimer{font-size:12px;line-height:1.75;color:var(--gtn-muted);margin-top:14px}
+/* Destination page one */
+.dest-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}
+.dest-card{background:var(--gtn-white);border:1px solid var(--gtn-line);min-width:0;display:flex;flex-direction:column;box-shadow:0 10px 30px rgba(20,40,34,.04)}
+.dest-card figure{margin:0;aspect-ratio:16/6.8;overflow:hidden;background:#dbe1d9}
+.dest-body{padding:17px 19px 18px;display:flex;flex-direction:column;flex:1}
+.dest-meta{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:9px;font:600 9px 'IBM Plex Mono',monospace;letter-spacing:.7px;color:var(--gtn-green)}
+.dest-status{display:inline-block;border:1px solid rgba(82,126,112,.3);padding:4px 7px;font:700 10px 'Noto Sans SC',sans-serif;letter-spacing:0;color:var(--gtn-green)}
+.dest-card h3{font:700 23px 'Noto Serif SC',serif;margin:0 0 5px;color:var(--gtn-ink)}
+.dest-cities{font-size:13px;color:var(--gtn-green);font-weight:700;margin-bottom:11px}
+.dest-card p{font-size:13px;line-height:1.75;color:var(--gtn-muted);margin:0 0 9px}
+.dest-card strong{color:var(--gtn-ink)}
+.dest-link{margin-top:auto;padding-top:8px;font-size:12px;color:var(--gtn-green);text-decoration:none;font-weight:700}
+.dest-footnote{margin-top:14px;font-size:11px;color:var(--gtn-muted);line-height:1.7}
+/* Destination page two */
+.eu-layout{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:stretch}
+.eu-cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.eu-card{background:var(--gtn-white);border:1px solid var(--gtn-line);padding:19px 20px;min-width:0}
+.eu-card.wide{grid-column:1/-1}
+.eu-card-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}
+.eu-card h3{font:700 21px 'Noto Serif SC',serif;color:var(--gtn-ink);margin:0}
+.eu-card p{font-size:13px;line-height:1.75;color:var(--gtn-muted);margin:7px 0 0}
+.eu-card .eu-city{font-size:12px;color:var(--gtn-green);font-weight:700}
+.eu-map-panel{background:var(--gtn-deep);color:white;padding:22px;display:flex;flex-direction:column;justify-content:space-between;min-width:0}
+.eu-map-panel h3{font:700 22px 'Noto Serif SC',serif;color:white;margin:0 0 6px}
+.eu-map-panel p{font-size:12px;line-height:1.7;color:rgba(255,255,255,.64);margin:0}
+.eu-map-panel svg{width:100%;height:auto;display:block;margin:14px 0 8px}
+.other-destinations{margin-top:13px;padding-top:13px;border-top:1px solid rgba(255,255,255,.17)}
+.other-destinations strong{font-size:12px;color:var(--gtn-gold)}
+.destination-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.destination-chips span{font-size:10px;color:rgba(255,255,255,.8);border:1px solid rgba(255,255,255,.18);padding:4px 7px}
+/* Supplementary destination records: editorial route cards */
+.field-route-layout{display:grid;grid-template-columns:1.7fr .9fr;gap:18px;align-items:stretch}
+.field-route-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.field-route-card{background:var(--gtn-white);border:1px solid var(--gtn-line);display:flex;flex-direction:column;min-width:0;box-shadow:0 10px 28px rgba(20,40,34,.045)}
+.field-route-visual{position:relative;min-height:150px;padding:17px;overflow:hidden;background:linear-gradient(135deg,#183a33,#355d50);color:white;display:flex;flex-direction:column;justify-content:space-between}
+.field-route-visual:after{content:"";position:absolute;width:170px;height:170px;border:1px solid rgba(209,178,123,.42);border-radius:50%;right:-38px;top:-65px;box-shadow:0 0 0 22px rgba(209,178,123,.06),0 0 0 45px rgba(209,178,123,.04)}
+.field-route-code{position:relative;z-index:1;font:600 10px 'IBM Plex Mono',monospace;letter-spacing:1.4px;color:var(--gtn-gold)}
+.field-route-visual strong{position:relative;z-index:1;font:700 26px/1.3 'Noto Serif SC',serif;max-width:190px}
+.field-route-visual small{position:relative;z-index:1;font-size:10px;color:rgba(255,255,255,.7)}
+.field-route-body{padding:16px 17px 17px;display:flex;flex-direction:column;flex:1}
+.field-route-body .dest-status{align-self:flex-start;margin-bottom:10px}
+.field-route-body h3{font:700 19px 'Noto Serif SC',serif;margin:0 0 7px;color:var(--gtn-ink)}
+.field-route-body p{font-size:13px;line-height:1.65;color:var(--gtn-muted);margin:0 0 9px}
+.field-route-body a{margin-top:auto;padding-top:5px;color:var(--gtn-green);font-size:11px;font-weight:700;text-decoration:none}
+.field-route-aside{background:var(--gtn-deep);color:white;padding:23px;display:flex;flex-direction:column;justify-content:space-between;min-width:0}
+.field-route-aside h3{font:700 23px/1.35 'Noto Serif SC',serif;color:white;margin:0 0 8px}
+.field-route-aside p{font-size:12px;line-height:1.75;color:rgba(255,255,255,.68);margin:0}
+.field-route-aside .destination-chips{margin-top:15px}
+.field-route-aside .destination-chips span{font-size:11px;padding:6px 8px}
+.field-route-aside .field-aside-note{margin-top:16px;padding-top:13px;border-top:1px solid rgba(255,255,255,.17);color:rgba(255,255,255,.55);font-size:11px;line-height:1.65}
+/* Fixed page navigator: desktop slide switching */
+.gtn-page-controls{position:fixed;right:max(8px,calc((100vw - var(--gtn-max))/2 - 36px));top:50%;transform:translateY(-50%);z-index:950;display:flex;flex-direction:column;align-items:center;gap:9px}
+.gtn-page-controls button{width:36px;height:36px;border:1px solid rgba(255,255,255,.28);background:rgba(16,40,36,.92);color:var(--gtn-white);font-size:17px;line-height:1;cursor:pointer;display:grid;place-items:center;transition:background .2s,border-color .2s}
+.gtn-page-controls button:hover{background:var(--gtn-gold);border-color:var(--gtn-gold);color:var(--gtn-deep)}
+.gtn-page-position{display:flex;flex-direction:column;align-items:center;gap:3px;color:var(--gtn-muted);font:600 9px 'IBM Plex Mono',monospace;letter-spacing:.7px}
+.gtn-page-position strong{color:var(--gtn-green);font-size:12px}
+.gtn-page-track{width:2px;height:34px;background:rgba(82,126,112,.2);position:relative;overflow:hidden}
+.gtn-page-track i{position:absolute;left:0;top:0;width:100%;height:0;background:var(--gtn-gold);transition:height .25s}
+@media(max-width:980px){.gtn-page-controls{display:none}.field-route-layout{grid-template-columns:1fr}.field-route-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:620px){.field-route-grid{grid-template-columns:1fr}.field-route-visual{min-height:120px}.field-route-aside{padding:20px}}
+/* Scenario */
+.ipp-scenario{display:grid;grid-template-columns:.82fr 1.18fr;gap:clamp(28px,4vw,58px);align-items:center}
+.ipp-scenario-box{background:var(--gtn-white);color:var(--gtn-ink);padding:clamp(22px,2.5vw,34px);border-top:3px solid var(--gtn-gold)}
+.ipp-scenario-label{display:inline-block;background:rgba(209,178,123,.24);color:#806439;font:700 11px 'Noto Sans SC',sans-serif;letter-spacing:.4px;padding:6px 10px;margin-bottom:13px}
+.ipp-scenario-box h3{font:700 25px/1.35 'Noto Serif SC',serif;color:var(--gtn-ink);margin:0 0 9px}
+.ipp-scenario-box p{font-size:13px;line-height:1.8;color:var(--gtn-muted);margin:0}
+.ipp-scenario-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:19px}
+.ipp-scenario-step{background:var(--gtn-paper-2);padding:13px 11px;min-height:112px}
+.ipp-scenario-step b{display:block;font:700 10px 'IBM Plex Mono',sans-serif;color:var(--gtn-green);margin-bottom:7px}
+.ipp-scenario-step span{display:block;font-size:12px;line-height:1.6;color:var(--gtn-muted)}
+/* Delivery process */
+.ipp-step-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.15)}
+.ipp-step{padding:19px 21px;background:rgba(255,255,255,.035);min-height:128px}
+.ipp-step .num{font:600 10px 'IBM Plex Mono',monospace;letter-spacing:1.4px;color:var(--gtn-gold)}
+.ipp-step h3{font:700 19px 'Noto Serif SC',serif;margin:9px 0 6px;color:var(--gtn-white)}
+.ipp-step p{font-size:13px;line-height:1.7;color:rgba(255,255,255,.67);margin:0}
+.ipp-resp{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px}
+.ipp-resp-card{padding:16px 19px;border:1px solid rgba(255,255,255,.18)}
+.ipp-resp-card h3{font:700 15px 'Noto Serif SC',serif;color:var(--gtn-gold);margin:0 0 8px}
+.ipp-resp-card ul{margin:0;padding-left:17px;color:rgba(255,255,255,.72);font-size:12px;line-height:1.7;display:grid;grid-template-columns:1fr 1fr;gap:3px 18px}
+/* Experience data */
+.ipp-experience{display:grid;grid-template-columns:.75fr 1.25fr;gap:clamp(26px,3.6vw,52px);align-items:start}
+#experience{align-items:center}
+.ipp-experience-head{margin-bottom:clamp(14px,2vh,22px)}
+.ipp-experience-head .slide-head-copy{max-width:none}
+#experience .gtn-title{max-width:none}
+.ipp-experience .gtn-lead{font-size:13px}
+#experience .ipp-metrics{margin-top:1px}
+.ipp-experience .gtn-title{text-wrap:balance}
+@media(min-width:981px){.ipp-experience .gtn-lead{white-space:nowrap}}
+.ipp-experience-copy{min-width:0}
+.ipp-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:11px;margin-top:18px}
+.ipp-metric{border-top:2px solid var(--gtn-green);padding:11px 12px 10px;background:rgba(255,255,255,.58)}
+.ipp-metric strong{font:600 clamp(28px,3vw,40px)/1.05 'Source Serif 4',Georgia,serif;display:block;letter-spacing:-.035em;color:var(--gtn-green)}
+.ipp-metric span{display:block;color:var(--gtn-ink);font-size:12px;font-weight:700;margin-top:7px}
+.ipp-metric small{display:block;color:var(--gtn-muted);font-size:10px;margin-top:2px}
+.ipp-activity-breakdown{margin-top:15px;padding:14px 16px;background:var(--gtn-white);border:1px solid var(--gtn-line)}
+.ipp-activity-breakdown h3{font:700 13px 'Noto Serif SC',serif;margin:0 0 9px}
+.activity-row{display:grid;grid-template-columns:90px 1fr 28px;gap:10px;align-items:center;margin:7px 0;font-size:11px;color:var(--gtn-muted)}
+.activity-bar{height:7px;background:#e4e7df;overflow:hidden}.activity-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--gtn-green),var(--gtn-gold))}
+.activity-row b{font:700 11px 'IBM Plex Mono',monospace;color:var(--gtn-ink);text-align:right}
+.ipp-experience-photos{display:grid;grid-template-rows:auto auto;gap:13px;min-width:0;order:-1}
+.ipp-experience-photo{background:var(--gtn-white);border:1px solid var(--gtn-line);overflow:hidden;display:flex;flex-direction:column;min-height:0}
+.ipp-experience-photo figure{margin:0;aspect-ratio:16/9;overflow:hidden;background:var(--gtn-paper-2)}
+.ipp-experience-photo figcaption{font-size:11px;color:var(--gtn-muted);padding:7px 11px;line-height:1.5}
+.ipp-stats-note{font-size:11px;line-height:1.7;color:var(--gtn-muted);margin:12px 0 0}
+/* Case studies */
+.ipp-case-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.ipp-case{background:var(--gtn-white);border:1px solid var(--gtn-line);display:flex;flex-direction:column;min-width:0}
+.ipp-case figure{margin:0;aspect-ratio:16/7.5;overflow:hidden;background:var(--gtn-paper-2)}
+.ipp-case-body{padding:15px 17px 17px;flex:1;display:flex;flex-direction:column}
+.ipp-case-meta{font:600 9px 'IBM Plex Mono',monospace;letter-spacing:1px;color:var(--gtn-green);margin-bottom:8px}
+.ipp-case h3{font:700 19px/1.4 'Noto Serif SC',serif;color:var(--gtn-ink);margin:0 0 8px}
+.ipp-case p{font-size:13px;line-height:1.7;color:var(--gtn-muted);margin:0 0 10px}
+.ipp-case-role{margin-top:auto;padding:9px 11px;background:var(--gtn-paper-2);font-size:11px;line-height:1.65;color:var(--gtn-ink)}
+.ipp-case-role b{color:var(--gtn-green)}
+.ipp-case-link{margin-top:9px;color:var(--gtn-green);font-size:12px;font-weight:700;text-decoration:none}
+/* Commercial arrangements */
+.ipp-commercial{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.ipp-commercial-card{position:relative;border:1px solid var(--gtn-line);padding:21px 19px;background:var(--gtn-white);min-height:190px;overflow:hidden}
+.ipp-commercial-card .num{font:600 9px 'IBM Plex Mono',monospace;letter-spacing:.7px;color:var(--gtn-green)}
+.ipp-commercial-card h3{font:700 20px 'Noto Serif SC',serif;margin:12px 0 8px;color:var(--gtn-ink)}
+.ipp-commercial-card p{font-size:13px;line-height:1.75;color:var(--gtn-muted);margin:0}
+.ipp-cost{margin-top:14px;background:#e2eae1;padding:18px 22px;display:grid;grid-template-columns:.4fr 1.6fr;gap:20px}
+.ipp-cost h3{font:700 16px 'Noto Serif SC',serif;margin:0;color:var(--gtn-ink)}
+.ipp-cost p{font-size:12px;line-height:1.75;color:var(--gtn-muted);margin:0}
+/* Contact / lead form */
+.gtn-contact-panel{width:100%;display:grid;grid-template-columns:.84fr 1.16fr;background:var(--gtn-deep);color:var(--gtn-white);box-shadow:0 22px 60px rgba(12,32,30,.12)}
+.gtn-contact-copy{padding:clamp(24px,2.5vw,38px)}
 .gtn-contact-copy .gtn-eyebrow{color:var(--gtn-gold)}
-.gtn-contact-copy h2{font:700 clamp(25px,2.7vw,35px)/1.4 'Noto Serif SC',serif;color:white;margin:0}
-.gtn-contact-copy>p{font-size:12px;color:rgba(255,255,255,.68);line-height:1.85;margin:13px 0 0}
-.gtn-contact-list{list-style:none;margin:18px 0 0;padding:0}
-.gtn-contact-list li{padding:8px 0;border-top:1px solid rgba(255,255,255,.12);font-size:10px;color:rgba(255,255,255,.75)}
-.gtn-contact-list li::before{content:"＋";color:var(--gtn-gold);margin-right:8px}
-.gtn-contact-form-wrap{padding:26px 28px;background:var(--gtn-white);color:var(--gtn-ink)}
-.gtn-contact-form-wrap h3{font:700 18px 'Noto Serif SC',serif;margin:0 0 13px}
-.gtn-form-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 12px}
+.gtn-contact-copy h2{font:700 clamp(28px,2.6vw,38px)/1.35 'Noto Serif SC',serif;color:white;margin:0}
+.gtn-contact-copy>p{font-size:14px;color:rgba(255,255,255,.7);line-height:1.8;margin:12px 0 0}
+.ipp-contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;list-style:none;margin:17px 0 0;padding:0}
+.ipp-contact-grid li{padding:9px 10px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.04);font-size:12px;color:rgba(255,254,250,.82)}
+.ipp-contact-grid li::before{content:"＋";color:var(--gtn-gold);margin-right:6px}
+.ipp-contact-photo{margin:16px 0 0;aspect-ratio:16/9;width:100%;overflow:hidden;border:1px solid rgba(255,255,255,.16)}
+.gtn-contact-form-wrap{padding:clamp(22px,2.3vw,34px);background:var(--gtn-white);color:var(--gtn-ink)}
+.gtn-contact-form-wrap h3{font:700 21px 'Noto Serif SC',serif;margin:0 0 7px}
+.gtn-form-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 13px}
 .gtn-field{display:flex;flex-direction:column;gap:5px;min-width:0}
 .gtn-field.full{grid-column:1/-1}
-.gtn-field label{font-size:10px;color:var(--gtn-muted);font-weight:700}
-.gtn-field input,.gtn-field textarea,.gtn-field select{width:100%;border:1px solid #d9ddd6;background:#fbfaf6;padding:10px 11px;color:var(--gtn-ink);font:11px 'Noto Sans SC',sans-serif;border-radius:0;outline:none;min-width:0}
-.gtn-field input:focus,.gtn-field textarea:focus,.gtn-field select:focus{border-color:var(--gtn-green);box-shadow:0 0 0 2px rgba(71,125,112,.1)}
-.gtn-field textarea{min-height:68px;resize:vertical;line-height:1.6}
-.gtn-consent{display:flex;gap:7px;align-items:flex-start;font-size:9px;color:var(--gtn-muted);margin-top:9px}
-.gtn-consent input{width:auto;margin-top:3px;accent-color:var(--gtn-green)}
-.gtn-consent a{color:var(--gtn-green)}
-.gtn-submit-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:12px}
-.gtn-submit{min-height:40px;padding:0 21px;border:0;background:var(--gtn-green);color:white;font:700 11px 'Noto Sans SC',sans-serif;cursor:pointer;transition:background .2s}
+.gtn-field label{font-size:12px;color:var(--gtn-muted);font-weight:700}
+.gtn-field input,.gtn-field textarea,.gtn-field select{width:100%;border:1px solid #d3d9d1;background:#fbfaf6;padding:9px 11px;color:var(--gtn-ink);font:13px 'Noto Sans SC',sans-serif;border-radius:0;outline:none;min-width:0}
+.gtn-field input:focus,.gtn-field textarea:focus,.gtn-field select:focus{border-color:var(--gtn-green);box-shadow:0 0 0 2px rgba(82,126,112,.12)}
+.gtn-field textarea{min-height:58px;resize:vertical;line-height:1.55}
+.gtn-consent{display:flex;gap:7px;align-items:flex-start;font-size:11px;color:var(--gtn-muted);margin-top:10px}
+.gtn-consent input{width:auto;margin-top:3px;accent-color:var(--gtn-green)}.gtn-consent a{color:var(--gtn-green)}
+.gtn-submit-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:10px}
+.gtn-submit{min-height:42px;padding:0 22px;border:0;background:var(--gtn-green);color:white;font:700 12px 'Noto Sans SC',sans-serif;cursor:pointer;transition:background .2s}
 .gtn-submit:hover{background:var(--gtn-deep-2)}.gtn-submit:disabled{opacity:.6;cursor:wait}
-.gtn-form-note{font-size:9px;color:var(--gtn-muted)}
-.gtn-form-status{font-size:10px;line-height:1.7;color:var(--gtn-green);margin:10px 0 0}.gtn-form-status[hidden]{display:none}
-.gtn-header .gtn-brand{color:var(--gtn-white)}
+.gtn-form-note{font-size:11px;color:var(--gtn-muted)}
+.gtn-form-status{font-size:12px;line-height:1.7;color:var(--gtn-green);margin:9px 0 0}.gtn-form-status[hidden]{display:none}.gtn-form-status.error{color:#a64232}
 .footer{scroll-snap-align:end;background:#091a18;color:rgba(255,255,255,.68);padding:34px 24px;text-align:center;border-top:1px solid rgba(255,255,255,.12)}
 .footer a{color:rgba(255,255,255,.72)}.footer .ft-h{color:var(--gtn-gold)}.footer .ft-top,.footer .ft-main{max-width:1240px;margin:0 auto}.footer .ft-brand img{max-height:42px}.footer .ft-copy{color:rgba(255,255,255,.42)}
-.footer .ft-nav a:hover,.footer .ft-social a:hover{color:var(--gtn-gold)}
-.gtn-reveal{opacity:0;transform:translateY(12px);transition:opacity .55s var(--gtn-ease),transform .55s var(--gtn-ease)}.gtn-reveal.in{opacity:1;transform:translateY(0)}
-@media(max-width:1180px){.gtn-header-inner{gap:14px}.gtn-nav{gap:10px}.gtn-nav a{font-size:10px}.gtn-header-cta{font-size:10px;padding:0 10px}}
+.gtn-reveal{opacity:0;transform:translateY(10px);transition:opacity .5s var(--gtn-ease),transform .5s var(--gtn-ease)}.gtn-reveal.in{opacity:1;transform:translateY(0)}
+@media(min-width:981px) and (max-height:820px){
+  section.gtn-slide{padding:17px 0}.slide-head{margin-bottom:16px}.gtn-title{font-size:clamp(29px,2.9vw,38px)}.gtn-lead{font-size:14px;margin-top:9px}
+  .gtn-hero-title{font-size:clamp(36px,3.5vw,49px)}.ipp-hero-lead{margin-top:16px;font-size:17px}.ipp-hero-copy{font-size:13px}.gtn-slide.hero-cover{padding:40px 0}
+  .ipp-need{min-height:215px;padding:20px}.ipp-need h3{font-size:18px;margin:14px 0 8px}.ipp-need p{font-size:13px}
+  .ipp-program{padding:21px 24px;gap:23px}.ipp-program h3{font-size:28px}.ipp-program-sub{font-size:15px}.ipp-program-desc{font-size:13px;margin-bottom:12px}.ipp-two{gap:14px}.ipp-list{gap:5px}.ipp-list li{font-size:12px}.ipp-program-media figure{height:clamp(270px,40vh,340px)}.ipp-deliverable{font-size:12px;margin-top:10px;padding:10px 12px}
+  .dest-card figure{aspect-ratio:16/5.6}.dest-body{padding:11px 13px}.dest-card h3{font-size:19px}.dest-card p{font-size:13px;line-height:1.55;margin-bottom:5px}
+  .eu-card{padding:14px 16px}.eu-card p{font-size:12px}.eu-map-panel{padding:15px}.eu-map-panel svg{height:142px;margin:5px 0;object-fit:contain}
+  .ipp-step{padding:14px 17px;min-height:112px}.ipp-step h3{font-size:17px;margin:7px 0 4px}.ipp-step p{font-size:12px}.ipp-resp{margin-top:12px}.ipp-resp-card{padding:12px 15px}.ipp-resp-card ul{font-size:11px;gap:2px 12px}
+  .ipp-metrics{margin-top:12px;gap:8px}.ipp-metric{padding:8px 9px}.ipp-metric strong{font-size:30px}.ipp-activity-breakdown{margin-top:10px;padding:10px 12px}.ipp-experience-photos{max-height:500px}.ipp-experience-photo figure{aspect-ratio:16/6.6}
+  .ipp-case figure{aspect-ratio:16/6}.ipp-case-body{padding:12px 14px}.ipp-case h3{font-size:17px}.ipp-case p{font-size:12px}.ipp-case-role{font-size:10px}
+  .ipp-commercial-card{padding:16px;min-height:158px}.ipp-commercial-card h3{font-size:17px;margin:9px 0 6px}.ipp-commercial-card p{font-size:12px}.ipp-cost{margin-top:10px;padding:13px 17px}.ipp-cost p{font-size:11px}
+  .field-route-layout{gap:12px}.field-route-visual{min-height:102px}.field-route-body{padding:12px}.field-route-body p{font-size:12px;line-height:1.6}.field-route-aside{padding:15px}.field-route-aside h3{font-size:19px}.field-route-aside .destination-chips span{font-size:10px;padding:4px 6px}
+  .gtn-contact-copy,.gtn-contact-form-wrap{padding:18px 22px}.gtn-contact-copy h2{font-size:29px}.gtn-contact-copy>p{font-size:12px;margin-top:8px}.ipp-contact-grid{margin-top:10px;gap:6px}.ipp-contact-grid li{font-size:11px;padding:7px 8px}.ipp-contact-photo{margin-top:10px;width:min(280px,100%);aspect-ratio:16/9}.gtn-contact-form-wrap h3{font-size:18px}.gtn-form-grid{gap:7px 10px}.gtn-field label{font-size:11px}.gtn-field input,.gtn-field textarea,.gtn-field select{padding:7px 9px;font-size:12px}.gtn-field textarea{min-height:44px}.gtn-consent{margin-top:7px}.gtn-submit-row{margin-top:7px}
+}
+@media(max-width:1180px){.gtn-header-inner{gap:12px}.gtn-nav{gap:9px}.gtn-nav a{font-size:11px}.gtn-header-cta{font-size:11px;padding:0 10px}}
 @media(max-width:980px){
   :root{--gtn-header-height:70px}
   html{scroll-snap-type:y proximity}
   .gtn-header-inner{width:calc(100% - 42px);min-height:70px;gap:12px}
-  .gtn-brand img{width:35px;height:35px}
-  .gtn-menu-toggle{display:block;margin-left:3px}
+  .gtn-brand img{width:36px;height:36px}.gtn-menu-toggle{display:block;margin-left:3px}
   .gtn-nav{display:none;position:absolute;top:70px;left:0;right:0;margin:0;padding:14px 22px 20px;background:rgba(12,32,30,.99);border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 18px 35px rgba(0,0,0,.2);flex-direction:column;align-items:stretch;gap:0}
-  .gtn-nav.open{display:flex}.gtn-nav a{font-size:12px;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.08)}
-  .gtn-header-actions{margin-left:auto}.gtn-header-cta{display:none}
-  .gtn-slide{min-height:auto;padding:58px 0;scroll-snap-align:start;scroll-snap-stop:normal}
-  .gtn-slide-inner,.gtn-container{width:calc(100% - 42px)}
-  .gtn-hero-layout,.gtn-product-layout{grid-template-columns:1fr}
-  .gtn-hero-image,.gtn-hero-image img{min-height:300px;max-height:440px}
-  .gtn-grid-4{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .gtn-product-media,.gtn-product-media img{min-height:260px;max-height:360px}
-  .gtn-contact-panel{grid-template-columns:1fr}
+  .gtn-nav.open{display:flex}.gtn-nav a{font-size:13px;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.08)}.gtn-header-actions{margin-left:auto}.gtn-header-cta{display:none}
+  section.gtn-slide{min-height:auto;padding:48px 0;scroll-snap-stop:normal}.gtn-slide-inner{width:calc(100% - 44px)}
+  .ipp-program,.ipp-scenario,.ipp-experience,.eu-layout{grid-template-columns:1fr}
+  .ipp-experience-photos{margin-top:0}
+  .gtn-slide.hero-cover{padding:52px 0 48px}.gtn-hero-title{font-size:clamp(34px,6vw,48px)}
+  .ipp-need-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ipp-need{min-height:205px}
+  .ipp-program{gap:22px;padding:24px}.ipp-program-media figure{height:auto;aspect-ratio:16/8}
+  .ipp-industry-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .dest-grid{grid-template-columns:1fr 1fr}.dest-card:last-child{grid-column:1/-1}
+  .eu-layout{gap:16px}.eu-map-panel{min-height:270px}.eu-cards{grid-template-columns:1fr 1fr}
+  .ipp-step-grid{grid-template-columns:repeat(2,1fr)}.ipp-resp-card ul{grid-template-columns:1fr}
+  .ipp-experience-photos{grid-template-columns:1fr 1fr;grid-template-rows:auto}.ipp-experience-photo figure{aspect-ratio:16/9}
+  .ipp-case-grid{grid-template-columns:1fr 1fr}.ipp-case:last-child{grid-column:1/-1}
+  .ipp-commercial{grid-template-columns:repeat(2,1fr)}.gtn-contact-panel{grid-template-columns:1fr}
 }
 @media(max-width:620px){
   :root{--gtn-header-height:66px}
-  .gtn-header-inner{width:calc(100% - 30px);min-height:66px}.gtn-brand-cn{font-size:14px}.gtn-brand-en{font-size:8px;letter-spacing:1px}.gtn-header-actions{gap:8px}
-  .gtn-nav{top:66px}
-  .gtn-slide{padding:48px 0}
-  .gtn-slide-inner,.gtn-container{width:calc(100% - 32px)}
-  .gtn-title{font-size:27px}.gtn-lead{font-size:12px}
-  .gtn-hero-title{font-size:28px!important;white-space:normal}.gtn-hero-sub{font-size:15px}.gtn-hero-copy{font-size:12px}
-  .gtn-grid-2,.gtn-grid-3,.gtn-grid-4{grid-template-columns:1fr}
-  .gtn-step-grid{grid-template-columns:1fr 1fr}
-  .gtn-stat-grid{grid-template-columns:repeat(2,1fr)}
-  .gtn-case-card img,.gtn-photo-card img{height:190px}
-  .gtn-contact-copy,.gtn-contact-form-wrap{padding:24px 20px}
-  .gtn-form-grid{grid-template-columns:1fr}.gtn-field.full{grid-column:auto}
-}
-@media(max-height:760px) and (min-width:981px){
-  .gtn-slide{padding:18px 0}.gtn-slide-head{margin-bottom:14px}.gtn-title{font-size:clamp(25px,2.5vw,33px)}
-  .gtn-card{padding:14px 16px}.gtn-card h3{font-size:16px}.gtn-card p,.gtn-card ul{font-size:10px}
-  .gtn-product-media,.gtn-product-media img{min-height:330px}.gtn-stat{padding:12px 14px}
+  .gtn-header-inner{width:calc(100% - 30px);min-height:66px}.gtn-brand-cn{font-size:14px}.gtn-brand-en{font-size:8px;letter-spacing:.7px}.gtn-header-actions{gap:8px}.gtn-nav{top:66px}
+  section.gtn-slide{padding:39px 0}.gtn-slide-inner{width:calc(100% - 32px)}
+  .gtn-title{font-size:28px}.gtn-lead{font-size:14px}.slide-head{display:block;margin-bottom:22px}.slide-side{max-width:none;margin-top:14px}
+  .gtn-slide.hero-cover{padding:46px 0 42px}.gtn-hero-title{font-size:34px}.ipp-hero-lead{font-size:16px;margin-top:16px}.ipp-hero-copy{font-size:13px}.ipp-hero-foot{font-size:9px;letter-spacing:.8px;margin-top:22px}
+  .gtn-actions{margin-top:20px}.gtn-btn{min-height:44px;padding:0 15px;font-size:12px}
+  .ipp-need-grid,.ipp-industry-grid,.ipp-two,.ipp-step-grid,.ipp-resp,.ipp-case-grid,.ipp-commercial,.ipp-cost,.gtn-form-grid,.ipp-contact-grid{grid-template-columns:1fr}
+  .ipp-need{min-height:0;padding:21px}.ipp-entry{align-items:flex-start;flex-direction:column;gap:9px;padding:17px}.ipp-program{padding:19px;gap:17px}.ipp-program h3{font-size:25px}.ipp-program-sub{font-size:14px}.ipp-program-desc{font-size:13px}
+  .ipp-industry-grid{grid-template-columns:1fr}.ipp-industry figure{aspect-ratio:16/8}.dest-grid{grid-template-columns:1fr}.dest-card:last-child{grid-column:auto}.dest-card figure{aspect-ratio:16/8}.dest-card h3{font-size:22px}
+  .eu-cards{grid-template-columns:1fr}.eu-card.wide{grid-column:auto}.eu-map-panel{padding:18px}.ipp-scenario-steps{grid-template-columns:1fr 1fr}.ipp-scenario-step:last-child{grid-column:1/-1}
+  .ipp-resp-card ul{grid-template-columns:1fr}.ipp-metrics{grid-template-columns:repeat(2,1fr)}.ipp-experience-photos{grid-template-columns:1fr;grid-template-rows:auto}.ipp-experience-photo figure{aspect-ratio:16/8}
+  .ipp-case-grid{grid-template-columns:1fr}.ipp-case:last-child{grid-column:auto}.ipp-case figure{aspect-ratio:16/8}
+  .ipp-commercial-card{min-height:0}.ipp-cost{grid-template-columns:1fr}.gtn-contact-copy,.gtn-contact-form-wrap{padding:22px 18px}.gtn-field.full{grid-column:auto}.gtn-field textarea{min-height:86px}.ipp-contact-photo{aspect-ratio:16/9}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.gtn-reveal{opacity:1;transform:none}}
-.gtn-slide[id]{scroll-margin-top:0}
-/* Cover: full-bleed photo + left-to-right deep-green gradient (same as homepage) */
-.gtn-slide.hero-cover{background:var(--gtn-deep);color:var(--gtn-white);isolation:isolate;overflow:hidden}
-.gtn-slide.hero-cover::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(5,27,24,.97) 0%,rgba(7,35,30,.9) 46%,rgba(7,35,30,.55) 68%,rgba(7,35,30,.22) 100%),url('../../../brand/GTN-Industry-Roundtables/images/现场讨论5.webp') center 40%/cover no-repeat}
-.gtn-slide.hero-cover .gtn-hero-layout{grid-template-columns:1fr;gap:0}
-.gtn-slide.hero-cover .gtn-hero-kicker{color:var(--gtn-gold)}
-.gtn-slide.hero-cover .gtn-hero-title{color:var(--gtn-white);font-size:clamp(34px,4.6vw,58px);max-width:760px;white-space:normal;letter-spacing:-.04em}
-.gtn-slide.hero-cover .gtn-hero-title em{color:var(--gtn-gold)}
-.gtn-slide.hero-cover .gtn-hero-sub{color:rgba(255,254,250,.92);font-size:clamp(16px,1.7vw,20px);font-weight:500;margin-top:20px}
-.gtn-slide.hero-cover .gtn-hero-copy{color:rgba(255,254,250,.72);font-size:14px;line-height:1.95;max-width:630px}
-.gtn-slide.hero-cover .gtn-btn-primary{background:var(--gtn-gold);color:var(--gtn-deep)}
-.gtn-slide.hero-cover .gtn-btn-primary:hover{background:#e5c994}
-.gtn-slide.hero-cover .gtn-btn-secondary{border-color:rgba(255,255,255,.34);color:var(--gtn-white)}
-.gtn-slide.hero-cover .gtn-tag{border-color:rgba(255,255,255,.25);color:rgba(255,255,255,.78)}
-.gtn-slide.hero-cover .gtn-hero-image{position:static;min-height:0;background:transparent;overflow:visible}
-.gtn-slide.hero-cover .gtn-hero-image img{display:none}
-.gtn-slide.hero-cover .gtn-hero-image:after{display:none}
-.gtn-slide.hero-cover .gtn-hero-caption{left:auto;right:clamp(24px,5vw,72px);bottom:34px;text-align:right;z-index:1}
-.gtn-slide.hero-cover .gtn-hero-caption small{color:var(--gtn-gold)}
-.gtn-slide.hero-cover .gtn-hero-caption strong{font-size:16px;font-weight:600}
-@media(max-width:980px){
-  .gtn-slide.hero-cover .gtn-hero-image{min-height:0;max-height:none}
-  .gtn-slide.hero-cover .gtn-hero-caption{position:static;text-align:left;margin-top:24px}
-}
-@media(max-width:620px){
-  .gtn-slide.hero-cover .gtn-hero-title{font-size:32px!important}
-}
-
-/* 16:9 image frames + layout fit tuning */
-@media(min-width:981px){
- .gtn-product-media{aspect-ratio:16/9;min-height:0;height:auto}
- .gtn-product-media img{width:100%;height:100%;min-height:0;object-fit:cover;display:block}
- .gtn-photo-card img,.gtn-case-card img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block}
-}
-@media(min-width:981px) and (max-height:800px){
- .gtn-slide{padding:12px 0}
- #programme-04 .gtn-output{padding:10px 12px}
- #programme-04 .gtn-product-copy>p{margin-bottom:8px}
- .gtn-contact-copy{padding:16px 20px}
- .gtn-contact-form-wrap{padding:14px 18px}
- .gtn-form-grid{gap:6px 10px}
- .gtn-field textarea{min-height:46px}
- .gtn-field input,.gtn-field textarea,.gtn-field select{padding:7px 9px}
- .gtn-submit-row{margin-top:6px}
- .gtn-consent{margin-top:5px}
-}
-/* EN fit adjustments — industrial park partnerships (English copy runs longer than Chinese) */
-@media(min-width:981px) and (max-height:920px){
-  /* case-study slide (3 cards) */
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-grid-3) .gtn-slide-head{margin-bottom:12px}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-grid-3) .gtn-title{font-size:clamp(26px,2.8vw,35px)}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-grid-3) .gtn-lead{font-size:12.5px;line-height:1.75;margin-top:8px}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-grid-3) .gtn-grid-3{gap:12px}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-grid-3) .gtn-case-card img{height:auto;max-height:180px}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-grid-3) .gtn-case-content{padding:11px 13px 12px}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-grid-3) .gtn-case-content .case-meta{font-size:8.5px}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-grid-3) .gtn-case-content h3{font-size:15px;line-height:1.38;margin:4px 0 5px}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-grid-3) .gtn-case-content p{font-size:10.6px;line-height:1.62}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-grid-3) .gtn-case-content a{font-size:9.5px;margin-top:7px}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-grid-3) .gtn-note{font-size:9.3px;line-height:1.6;margin-top:7px}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-grid-3) .gtn-note .gtn-inline-link{margin-top:0}
-  /* contact */
-  #contact .gtn-slide-head{margin-bottom:12px}
-  #contact .gtn-title{font-size:clamp(24px,2.6vw,32px)}
-  #contact .gtn-lead{margin-top:8px;line-height:1.75}
-  #contact .gtn-contact-copy{padding:20px 24px}
-  #contact .gtn-contact-copy h2{font-size:clamp(21px,2.4vw,28px)}
-  #contact .gtn-contact-copy>p{margin-top:8px;line-height:1.7}
-  #contact .gtn-contact-list{margin-top:9px}
-  #contact .gtn-contact-list li{font-size:10px;padding:5px 0}
-  #contact .gtn-contact-form-wrap{padding:18px 22px}
-  #contact .gtn-contact-form-wrap h3{font-size:16px;margin-bottom:8px}
-  #contact .gtn-form-grid{gap:6px 11px}
-  #contact .gtn-field{gap:2px}
-  #contact .gtn-field input,#contact .gtn-field textarea,#contact .gtn-field select{padding:6px 9px}
-  #contact .gtn-field textarea{min-height:44px}
-  #contact .gtn-submit-row{margin-top:7px}
-  #contact .gtn-consent{margin-top:5px}
-}
-@media(min-width:981px) and (max-height:820px){
-  .gtn-slide{padding-top:16px;padding-bottom:16px}
-  /* case-study slide */
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-grid-3) .gtn-slide-head{margin-bottom:8px}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-grid-3) .gtn-eyebrow{margin-bottom:6px}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-grid-3) .gtn-title{font-size:clamp(22px,2.2vw,28px);line-height:1.25}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-grid-3) .gtn-lead{font-size:11px;line-height:1.55;margin-top:5px}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-grid-3) .gtn-grid-3{gap:10px}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-grid-3) .gtn-case-card img{max-height:148px}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-grid-3) .gtn-case-content{padding:8px 10px 9px}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-grid-3) .gtn-case-content .case-meta{font-size:7.5px;letter-spacing:.5px}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-grid-3) .gtn-case-content h3{font-size:13.5px;line-height:1.32;margin:2px 0 3px}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-grid-3) .gtn-case-content p{font-size:9.8px;line-height:1.52}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-grid-3) .gtn-case-content a{font-size:8.8px;margin-top:4px}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-grid-3) .gtn-note{font-size:8.8px;line-height:1.5;margin-top:5px}
-  /* product slides */
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-product-layout) .gtn-slide-head{margin-bottom:8px}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-product-layout) .gtn-eyebrow{margin-bottom:6px}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-product-layout) .gtn-title{font-size:clamp(22px,2.2vw,28px);line-height:1.25}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-product-layout) .gtn-lead{font-size:11px;line-height:1.55;margin-top:5px}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-product-layout) .gtn-product-layout{gap:clamp(24px,3vw,42px)}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-product-layout) .gtn-product-copy .pitch{font-size:14.5px;line-height:1.55;margin:0 0 7px}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-product-layout) .gtn-product-copy>p{font-size:11.3px;line-height:1.72;margin-bottom:8px}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-product-layout) .gtn-pill-list{margin-top:8px;gap:5px}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-product-layout) .gtn-pill{font-size:9px;padding:3px 7px}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-product-layout) .gtn-output{padding:10px 12px}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-product-layout) .gtn-output h3{font-size:13px;margin-bottom:4px}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-product-layout) .gtn-output li{font-size:10.2px;line-height:1.68}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-product-layout) .gtn-product-side{gap:9px}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-product-layout) .gtn-note{font-size:9px;line-height:1.5;margin-top:5px}
-  /* delivery steps slide */
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-step-grid) .gtn-slide-head{margin-bottom:8px}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-step-grid) .gtn-eyebrow{margin-bottom:6px}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-step-grid) .gtn-title{font-size:clamp(22px,2.2vw,28px);line-height:1.25}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-step-grid) .gtn-lead{font-size:11px;line-height:1.55;margin-top:5px}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-step-grid) .gtn-step-grid{gap:10px}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-step-grid) .gtn-step{padding:9px 12px;min-height:0}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-step-grid) .gtn-step .step-no{font-size:8.5px}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-step-grid) .gtn-step h3{font-size:13.5px;margin:4px 0 3px}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-step-grid) .gtn-step p{font-size:9.8px;line-height:1.52}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-step-grid) .gtn-grid-2{gap:10px;margin-top:10px!important}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-step-grid) .gtn-dark-panel{padding:11px 15px}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-step-grid) .gtn-dark-panel h3{font-size:14px;margin-bottom:4px}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-step-grid) .gtn-dark-panel li{font-size:9.8px;line-height:1.55}
-  /* cooperation models slide */
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-grid-2):has(> .gtn-slide-inner > .gtn-dark-panel) .gtn-slide-head{margin-bottom:8px}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-grid-2):has(> .gtn-slide-inner > .gtn-dark-panel) .gtn-eyebrow{margin-bottom:6px}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-grid-2):has(> .gtn-slide-inner > .gtn-dark-panel) .gtn-title{font-size:clamp(22px,2.2vw,28px);line-height:1.25}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-grid-2):has(> .gtn-slide-inner > .gtn-dark-panel) .gtn-lead{font-size:11px;line-height:1.55;margin-top:5px}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-grid-2):has(> .gtn-slide-inner > .gtn-dark-panel) .gtn-grid-2{gap:10px}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-grid-2):has(> .gtn-slide-inner > .gtn-dark-panel) .gtn-card{padding:11px 14px}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-grid-2):has(> .gtn-slide-inner > .gtn-dark-panel) .gtn-card .num{font-size:8.5px;margin-bottom:5px}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-grid-2):has(> .gtn-slide-inner > .gtn-dark-panel) .gtn-card h3{font-size:14.5px;margin-bottom:4px}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-grid-2):has(> .gtn-slide-inner > .gtn-dark-panel) .gtn-card p{font-size:10.2px;line-height:1.58}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-grid-2):has(> .gtn-slide-inner > .gtn-dark-panel) .gtn-dark-panel{padding:12px 16px;margin-top:10px!important}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-grid-2):has(> .gtn-slide-inner > .gtn-dark-panel) .gtn-dark-panel h3{font-size:14.5px;margin-bottom:4px}
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-grid-2):has(> .gtn-slide-inner > .gtn-dark-panel) .gtn-dark-panel p,
-  .gtn-slide:has(> .gtn-slide-inner > .gtn-grid-2):has(> .gtn-slide-inner > .gtn-dark-panel) .gtn-dark-panel li{font-size:10.2px;line-height:1.55}
-  /* contact */
-  #contact .gtn-contact-copy{padding:14px 18px}
-  #contact .gtn-contact-copy h2{font-size:19px;line-height:1.3}
-  #contact .gtn-contact-copy>p{font-size:10.5px;line-height:1.55;margin-top:5px}
-  #contact .gtn-contact-list{margin-top:6px}
-  #contact .gtn-contact-list li{font-size:9px;padding:3px 0}
-  #contact .gtn-contact-form-wrap{padding:12px 16px}
-  #contact .gtn-contact-form-wrap h3{font-size:14px;margin-bottom:6px}
-  #contact .gtn-form-grid{gap:4px 9px}
-  #contact .gtn-field input,#contact .gtn-field textarea,#contact .gtn-field select{padding:5px 8px}
-  #contact .gtn-field textarea{min-height:32px}
-  #contact .gtn-submit-row{margin-top:5px}
-  #contact .gtn-consent{margin-top:4px;font-size:8.5px}
-  #contact .gtn-submit{min-height:32px}
-}
-@media(min-width:981px) and (max-width:1120px){
-  #contact .gtn-contact-copy{padding:13px 15px}
-  #contact .gtn-contact-copy h2{font-size:18px;line-height:1.25}
-  #contact .gtn-contact-copy>p{font-size:10px;line-height:1.55;margin-top:5px}
-  #contact .gtn-contact-list li{font-size:8.8px;padding:2px 0}
-  #contact .gtn-contact-form-wrap{padding:11px 14px}
-  #contact .gtn-contact-form-wrap h3{font-size:13px;margin-bottom:5px}
-  #contact .gtn-form-grid{gap:4px 8px}
-  #contact .gtn-field input,#contact .gtn-field textarea,#contact .gtn-field select{padding:5px 7px}
-  #contact .gtn-field textarea{min-height:28px}
-  #contact .gtn-submit-row{margin-top:5px}
-  #contact .gtn-consent{margin-top:4px;font-size:8.2px}
-  #contact .gtn-submit{min-height:30px}
-}
-
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Gateway To New (GTN)","url":"https://gatewaytonew.com/","logo":"https://gatewaytonew.com/assets/img/logo-primary.svg"}</script>
+<style id="en-fit">
+.ipp-two.ipp-three{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:980px){.ipp-two.ipp-three{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.ipp-two.ipp-three{grid-template-columns:1fr}}
+@media (min-width:981px){
+  .ipp-experience .gtn-lead{font-size:12.5px}
+  .ipp-experience-head{margin-bottom:8px}
+  .ipp-metrics{margin-top:8px;gap:7px}
+  .ipp-metric{padding:7px 8px}
+  .ipp-activity-breakdown{margin-top:6px;padding:8px 11px}
+  .activity-row{margin:4px 0}
+  .ipp-stats-note{margin-top:6px}
+  .ipp-experience-photo figcaption{padding:5px 9px}
+  #experience .ipp-experience-photo figure{aspect-ratio:16/8.5}
+  #experience .ipp-experience-photos{gap:9px}
+  .slide-head{margin-bottom:clamp(16px,2vh,26px)}
+  .gtn-lead{font-size:15px;line-height:1.7}
+  .slide-side{font-size:12px;line-height:1.7}
+  .gtn-slide.hero-cover{padding:clamp(40px,4.6vw,66px) 0 clamp(36px,4vw,54px)}
+  .hero-cover .gtn-hero-title{max-width:940px;font-size:clamp(30px,3.2vw,46px)}
+  .ipp-hero-lead{font-size:clamp(16px,1.6vw,20px);margin:18px 0 8px}
+  .ipp-hero-copy{font-size:13.5px;line-height:1.8}
+  .ipp-hero-foot{margin-top:26px}
+  .ipp-program{padding:clamp(20px,2.5vw,36px)}
+  .ipp-program-desc{font-size:13.5px;line-height:1.75;margin-bottom:13px}
+  .ipp-list{gap:6px}
+  .ipp-list li{font-size:12.5px;line-height:1.65}
+  .ipp-deliverable{margin-top:10px;padding:10px 13px;font-size:12.5px;line-height:1.65}
+  .gtn-note{font-size:11.5px;line-height:1.6;margin-top:10px}
+  .ipp-program-media figure{height:clamp(280px,38vh,380px)}
+  #destinations-asia .dest-body{padding:14px 16px 15px}
+  #destinations-asia .dest-card h3{font-size:21px}
+  #destinations-asia .dest-card p{font-size:12.5px;line-height:1.6;margin-bottom:7px}
+  #destinations-asia .dest-cities{font-size:12px;margin-bottom:8px}
+  #destinations-asia .dest-meta{margin-bottom:6px}
+  .dest-footnote{margin-top:9px;font-size:10.5px;line-height:1.6}
+  #destinations-europe .gtn-title{font-size:clamp(26px,2.6vw,38px)}
+  #destinations-europe .gtn-lead{font-size:14px;line-height:1.65}
+  .eu-layout{gap:16px}
+  .eu-cards{gap:10px}
+  .eu-card{padding:13px 15px}
+  .eu-card-top{margin-bottom:5px}
+  .eu-card h3{font-size:19px}
+  .eu-card .eu-city{font-size:11.5px}
+  .eu-card p{font-size:11.5px;line-height:1.55;margin-top:5px}
+  .eu-map-panel{padding:16px}
+  .eu-map-panel h3{font-size:20px}
+  .eu-map-panel p{font-size:11.5px;line-height:1.6}
+  .eu-map-panel svg{margin:8px 0 4px}
+  .other-destinations{margin-top:8px;padding-top:8px}
+  .destination-chips{gap:4px;margin-top:6px}
+  .destination-chips span{font-size:9.5px;padding:3px 6px}
+  .field-route-aside .destination-chips span{font-size:10px;padding:4px 6px}
+  .ipp-experience-head{margin-bottom:10px}
+  .ipp-metrics{gap:8px;margin-top:12px}
+  .ipp-metric{padding:8px 9px}
+  .ipp-metric strong{font-size:clamp(24px,2.4vw,34px)}
+  .ipp-metric span{font-size:11px;margin-top:4px}
+  .ipp-metric small{font-size:9px}
+  .ipp-activity-breakdown{margin-top:9px;padding:9px 12px}
+  .ipp-activity-breakdown h3{font-size:12px;margin-bottom:6px}
+  .activity-row{margin:5px 0}
+  .ipp-stats-note{margin-top:8px;font-size:10.5px}
+  #cases .gtn-lead{font-size:14px;line-height:1.65}
+  .ipp-case figure{aspect-ratio:16/6.4}
+  .ipp-case-body{padding:12px 14px}
+  .ipp-case-meta{margin-bottom:5px}
+  .ipp-case h3{font-size:17px;margin-bottom:6px}
+  .ipp-case p{font-size:12px;line-height:1.6;margin-bottom:8px}
+  .ipp-case-role{padding:7px 9px;font-size:10.5px;line-height:1.55}
+  .gtn-contact-copy{padding:clamp(18px,2vw,30px)}
+  .gtn-contact-form-wrap{padding:clamp(16px,2vw,26px)}
+  .gtn-contact-copy h2{font-size:clamp(23px,2.2vw,32px)}
+  .gtn-contact-copy>p{font-size:12.5px;line-height:1.65;margin-top:8px}
+  .ipp-contact-grid{margin-top:10px;gap:6px}
+  .ipp-contact-grid li{font-size:11px;padding:7px 8px}
+  .ipp-contact-photo{margin-top:10px}
+  .gtn-contact-form-wrap h3{font-size:18px;margin-bottom:4px}
+  .gtn-form-grid{gap:6px 9px}
+  .gtn-field label{font-size:11px}
+  .gtn-field input,.gtn-field textarea,.gtn-field select{padding:7px 9px;font-size:12px}
+  .gtn-field textarea{min-height:44px}
+  .gtn-consent{margin-top:6px}
+  .gtn-submit-row{margin-top:6px}
+  .gtn-submit{min-height:38px}
+}
+@media (min-width:981px) and (max-height:900px){
+  section.gtn-slide{padding:14px 0}
+  .gtn-slide.hero-cover{padding:30px 0 26px}
+  .hero-cover .gtn-hero-title{font-size:clamp(30px,3.4vw,42px)}
+  .ipp-hero-lead{margin-top:12px;font-size:16px}
+  .ipp-hero-copy{font-size:12.5px;line-height:1.7}
+  .ipp-hero-foot{margin-top:16px}
+  .gtn-tags{margin-top:14px}.gtn-actions{margin-top:16px}
+  .slide-head{margin-bottom:14px}
+  .gtn-title{font-size:clamp(26px,2.6vw,34px)}
+  .gtn-lead{font-size:13px;line-height:1.6;margin-top:7px}
+  .slide-side{font-size:11px;line-height:1.55}
+  .ipp-program{padding:16px 20px;gap:18px}
+  .ipp-program-desc{font-size:12px;line-height:1.6;margin-bottom:9px}
+  .ipp-list{gap:3px}.ipp-list li{font-size:11px;line-height:1.55}
+  .ipp-deliverable{margin-top:7px;padding:8px 10px;font-size:11px}
+  .gtn-note{font-size:10.5px;margin-top:7px}
+  .ipp-program-media figure{height:clamp(220px,34vh,300px)}
+  #destinations-europe .gtn-title{font-size:clamp(23px,2.1vw,28px)}
+  #destinations-asia .dest-body{padding:10px 12px}
+  #destinations-asia .dest-card h3{font-size:18px}
+  #destinations-asia .dest-card p{font-size:11px;line-height:1.5;margin-bottom:5px}
+  .dest-card figure{aspect-ratio:16/5.2}
+  .dest-status{font-size:9px;padding:3px 5px}
+  .eu-card{padding:10px 12px}
+  .eu-card h3{font-size:16px}
+  .eu-card p{font-size:10.5px;line-height:1.5}
+  .eu-map-panel{padding:12px}
+  .eu-map-panel h3{font-size:17px}
+  .eu-map-panel svg{height:120px;margin:4px 0;object-fit:contain}
+  .other-destinations{margin-top:6px;padding-top:6px}
+  .destination-chips span{font-size:8.5px;padding:2px 5px}
+  .dest-footnote{margin-top:6px;font-size:9.5px;line-height:1.5}
+  .ipp-experience-head{margin-bottom:6px}
+  .ipp-metrics{margin-top:8px;gap:6px}
+  .ipp-metric{padding:6px 7px}
+  .ipp-metric strong{font-size:24px}
+  .ipp-metric span{font-size:10px;margin-top:2px}
+  .ipp-metric small{font-size:8.5px}
+  .ipp-activity-breakdown{margin-top:6px;padding:7px 9px}
+  .activity-row{margin:3px 0}
+  .ipp-experience-photos{max-height:none}
+  #experience .ipp-experience-photo figure{aspect-ratio:16/5.8}
+  .ipp-case figure{aspect-ratio:16/5.4}
+  .ipp-case-body{padding:9px 11px}
+  .ipp-case h3{font-size:14px;margin-bottom:4px}
+  .ipp-case p{font-size:10.5px;line-height:1.55;margin-bottom:6px}
+  .ipp-case-role{font-size:9.5px;padding:5px 7px}
+  .gtn-contact-copy{padding:16px 18px}
+  .gtn-contact-form-wrap{padding:14px 18px}
+  .gtn-contact-copy h2{font-size:22px}
+  .gtn-contact-copy>p{font-size:11px}
+  .ipp-contact-grid li{font-size:10px;padding:5px 6px}
+  .gtn-contact-form-wrap h3{font-size:16px}
+  .gtn-field input,.gtn-field textarea,.gtn-field select{padding:5px 7px;font-size:11px}
+  .ipp-contact-photo{margin-top:6px;width:min(240px,100%)}
+  .ipp-need{min-height:190px;padding:16px}
+  .ipp-need h3{font-size:17px;margin:10px 0 6px}
+  .ipp-need p{font-size:12px}
+  #programme-02 .ipp-three{grid-template-columns:1.15fr 1fr 1fr}
+  #programme-02 .ipp-program-desc{font-size:11px;line-height:1.5}
+  #programme-02 .ipp-list{gap:2px}
+  #programme-02 .ipp-list li{font-size:10px;line-height:1.45}
+  .ipp-step{padding:10px 14px;min-height:0}
+  .ipp-step h3{font-size:15px;margin:5px 0 3px}
+  .ipp-step p{font-size:11px;line-height:1.5}
+  .ipp-resp{margin-top:8px}
+  .ipp-resp-card{padding:9px 12px}
+  .ipp-resp-card ul{font-size:10px;gap:1px 10px}
+  #programme-03 .ipp-three{grid-template-columns:1.1fr 1fr 1.05fr}
+  #programme-03 .ipp-program-desc{font-size:11px;line-height:1.5}
+  #programme-03 .ipp-list{gap:2px}
+  #programme-03 .ipp-list li{font-size:10px;line-height:1.45}
+  #programme-03 .ipp-program-media figure{height:auto;aspect-ratio:16/11}
+  #programme-03 .gtn-note{font-size:9.5px;line-height:1.5}
+  #destinations-europe .dest-footnote{font-size:9px;line-height:1.45}
+}
+</style>
 </head>
 <body data-prev-page="international-partnerships" data-next-page="industry-association-partnerships">
-
 <header class="gtn-header">
   <div class="gtn-header-inner">
     <a class="gtn-brand" href="../../../en/index.html" aria-label="Gateway To New (GTN) home">
@@ -387,28 +522,271 @@ body a{-webkit-tap-highlight-color:transparent}
     </div>
   </div>
 </header>
-
 <main class="gtn-program-page" id="top">
-<section class="gtn-slide hero-cover" ><div class="gtn-slide-inner"><div class="gtn-hero-layout"><div class="gtn-reveal"><p class="gtn-hero-kicker">INDUSTRIAL PARKS & ECONOMIC DEVELOPMENT ORGANISATIONS</p><h1 class="gtn-hero-title">Take your park's industry strengths<br><em>to global markets and partners.</em></h1><p class="gtn-hero-sub">Organise international industry exchange and cross-regional cooperation around priority industries.</p><p class="gtn-hero-copy">GTN works with domestic and international industry organisations, associations, companies and professional institutions to design and organise global industry exchange, international business activities and cross-regional industry cooperation programmes around the park's lead industries and enterprise needs. From global industry trends and market opportunities to overseas company exchange, technology sourcing and international partner development, GTN creates more opportunities for park enterprises to access international markets, understand industry change and pursue cross-border cooperation.</p><div class="gtn-actions"><a class="gtn-btn gtn-btn-primary" href="#contact">Discuss park cooperation ↗</a><a class="gtn-btn gtn-btn-secondary" href="#programmes">Explore programmes ↓</a></div><div class="gtn-tags"><span class="gtn-tag">INDUSTRY INTERNATIONALISATION</span><span class="gtn-tag">GLOBAL MARKET ACCESS</span><span class="gtn-tag">INDUSTRY RESOURCE COOPERATION</span></div></div><div class="gtn-hero-image gtn-reveal"><img src="../../../brand/GTN-Industry-Roundtables/images/现场讨论5.webp" alt="Industrial park model and solar installation" loading="lazy"><div class="gtn-hero-caption"><small>JAKARTA · SINGAPORE · INTERNATIONAL INDUSTRY NETWORK</small><strong>Take park industries into global markets</strong></div></div></div></div></section><section class="gtn-slide" ><div class="gtn-slide-inner"><div class="gtn-slide-head"><div class="gtn-slide-head-copy"><p class="gtn-eyebrow">INDUSTRIAL PARKS & ECONOMIC DEVELOPMENT</p><h2 class="gtn-title">Park industry development needs a wider international perspective</h2><p class="gtn-lead">Around the park's industry positioning, enterprise needs and annual industry goals, open up global industry intelligence, international business connections and cross-regional cooperation channels.</p></div></div><div class="gtn-grid-2">
-<article class="gtn-card"><span class="num">01 / GLOBAL INDUSTRY</span><h3>Understand global industry trends</h3><p>Track industry developments, supply-chain footprints and market changes across countries and regions, and identify international industry opportunities worth attention.</p></article><article class="gtn-card"><span class="num">02 / MARKET ACCESS</span><h3>Help park enterprises expand into international markets</h3><p>Organise exchange between park enterprises and overseas industry bodies, companies and industry organisations to identify market, technology, supply-chain and business cooperation opportunities.</p></article><article class="gtn-card"><span class="num">03 / TECHNOLOGY & PARTNERS</span><h3>Connect overseas technology and industry resources</h3><p>Around the park's priority industries, source overseas technology companies, suppliers, supply-chain partners and professional institutions.</p></article><article class="gtn-card"><span class="num">04 / LONG-TERM NETWORK</span><h3>Build lasting international industry cooperation</h3><p>Build relationships with overseas industrial parks, associations, trade promotion agencies and companies to develop an international cooperation network serving the park's industry development.</p></article></div></div></section><section class="gtn-slide" id="programmes" ><div class="gtn-slide-inner"><div class="gtn-slide-head"><div class="gtn-slide-head-copy"><p class="gtn-eyebrow">PROGRAMME 01 · GLOBAL INDUSTRY & MARKET OPPORTUNITY EXCHANGE</p><h2 class="gtn-title">Global Industry Trends & Market Briefings</h2></div></div>
-    <div class="gtn-product-layout">
-      <div class="gtn-product-copy"><p class="pitch">Understand global industry change and identify markets and cooperation directions worth attention.</p><p>Around the park's priority industries, bring together domestic and international industry experts, company leaders, industry organisations and professional institutions to discuss global supply-chain layouts, key market developments and potential cooperation directions.</p><div class="gtn-output" style="margin-top:14px"><h3>Key activities</h3><ul><li>Define briefing topics and core questions around the park's lead industries.</li><li>Invite industry experts, companies and industry bodies from relevant countries and regions.</li><li>Organise industry seminars, closed-door roundtables and company exchange.</li><li>Collect international market and industry cooperation needs from key park enterprises.</li><li>Discuss industry trends and potential cooperation opportunities in priority regions.</li><li>Identify overseas institutions and companies worth further contact.</li></ul></div></div>
-      <div class="gtn-product-side"><div class="gtn-product-media"><img src="../../../brand/GTN-Industry-Roundtables/images/现场讨论3.webp" alt="International industry roundtable summit" loading="lazy"></div><div class="gtn-output"><h3>Deliverables</h3><ul><li>Briefing plan and industry topics</li><li>Participating institution, expert and company profiles</li><li>Priority market focus areas and industry discussion notes</li><li>Park enterprise needs summary and potential partners</li><li>Follow-up international exchange and cooperation recommendations</li></ul></div><p class="gtn-note">Work involving formal industry research reports, market data analysis and professional industry judgement can be carried out with relevant research institutions and specialists.</p></div>
-    </div></div></section><section class="gtn-slide" id="programme-02" ><div class="gtn-slide-inner"><div class="gtn-slide-head"><div class="gtn-slide-head-copy"><p class="gtn-eyebrow">PROGRAMME 02 · INTERNATIONAL INDUSTRY BUSINESS MISSION</p><h2 class="gtn-title">Business Missions to Priority Markets</h2></div></div>
-    <div class="gtn-product-layout">
-      <div class="gtn-product-copy"><p class="pitch">Enter target markets and build direct links with local companies and industry organisations.</p><p>Based on the park's priority industries and enterprises' international business needs, organise business delegations to specific countries and regions for company visits, industry exchange and business meetings.</p><div class="gtn-pill-list"><span class="gtn-pill">Singapore &amp; ASEAN</span><span class="gtn-pill">Germany &amp; Europe</span><span class="gtn-pill">Belt and Road emerging markets</span></div><div class="gtn-output" style="margin-top:14px"><h3>Key activities</h3><ul><li>Define the industry focus, target countries and key cities.</li><li>Understand participating companies' products, technologies and cooperation needs.</li><li>Identify target industry bodies, parks, associations and companies.</li><li>Contact and invite local partner organisations and companies.</li><li>Design company visits, thematic meetings, closed-door sessions and one-to-one business discussions.</li><li>Coordinate the delegation's business agenda and local partners.</li><li>Record company exchanges and follow-up cooperation intentions.</li></ul></div></div>
-      <div class="gtn-product-side"><div class="gtn-product-media"><img src="../../../brand/GTN-Industry-Roundtables/images/德国斯图加特.webp" alt="Singapore Tuas Port automated container terminal" loading="lazy"></div><div class="gtn-output"><h3>Deliverables</h3><ul><li>Business mission plan and delegation arrangements</li><li>Participant needs and list of host organisations</li><li>Confirmed visit agenda and business meetings</li><li>Company exchange records and potential cooperation opportunities</li><li>Follow-up contacts and action list</li></ul></div></div>
-    </div></div></section><section class="gtn-slide" id="programme-03" ><div class="gtn-slide-inner"><div class="gtn-slide-head"><div class="gtn-slide-head-copy"><p class="gtn-eyebrow">PROGRAMME 03 · OVERSEAS INDUSTRY PARTNER SOURCING</p><h2 class="gtn-title">Overseas Company & Industry Partner Sourcing</h2></div></div>
-    <div class="gtn-product-layout">
-      <div class="gtn-product-copy"><p class="pitch">Source overseas companies and industry resources of cooperation value based on park enterprise needs.</p><p>Around the park's lead industries and actual enterprise needs, identify relevant technology companies, equipment suppliers, supply-chain partners, potential customers and business partners in target markets.</p><div class="gtn-output" style="margin-top:14px"><h3>Key activities</h3><ul><li>Define priority industries and international cooperation directions.</li><li>Collect technology, supply-chain and market needs from park enterprises.</li><li>Set target markets and partner screening criteria.</li><li>Work with local associations, industry bodies and professional partners on sourcing.</li><li>Prepare profiles of potential partner companies and institutions.</li><li>Arrange business introductions and exchange with the consent of both sides.</li><li>Follow up on communication progress towards further cooperation.</li></ul></div></div>
-      <div class="gtn-product-side"><div class="gtn-product-media"><img src="../../../brand/GTN-Industry-Roundtables/images/现场讨论4.webp" alt="Engineer reviewing factory digital dashboard" loading="lazy"></div><div class="gtn-output"><h3>Deliverables</h3><ul><li>Industry cooperation brief and screening criteria</li><li>Candidate partner profiles and basic information</li><li>Consent-based business introduction records</li><li>Company exchange notes and follow-up list</li></ul></div><p class="gtn-note">The technical capability, credit standing and performance capacity of candidate companies should be further verified by the commissioning party or reviewed by a professional institution.</p></div>
-    </div></div></section><section class="gtn-slide" id="programme-04" ><div class="gtn-slide-inner"><div class="gtn-slide-head"><div class="gtn-slide-head-copy"><p class="gtn-eyebrow">PROGRAMME 04 · ANNUAL INTERNATIONAL INDUSTRY PARTNERSHIP</p><h2 class="gtn-title">Annual International Industry Cooperation Programme</h2><p class="gtn-lead">Integrate international exchange into the park's annual industry development and enterprise service work.</p></div></div><div class="gtn-product-layout"><div class="gtn-product-copy"><p class="pitch">Establish a year-round work plan for parks with continuing international cooperation needs.</p><p>Based on the park's annual industry goals, coordinate industry briefings, overseas business activities, company sourcing and cross-border industry cooperation projects. Start with one priority industry or one target market, then expand gradually based on delivery experience.</p><div class="gtn-pill-list"><span class="gtn-pill">Annual industry themes</span><span class="gtn-pill">International market exchange</span><span class="gtn-pill">Overseas company resources</span><span class="gtn-pill">Programme follow-up</span></div><div class="gtn-output"><h3>Annual plan contents</h3><ul><li>Design of annual priority-industry international cooperation themes.</li><li>Exchange and industry seminars in key global markets.</li><li>Collection and categorisation of park enterprises' international needs.</li><li>Organisation of overseas industry bodies and company resources.</li><li>International business delegations, company visits and targeted resource matching.</li><li>Periodic programme review and next-year cooperation plan.</li></ul></div></div><div class="gtn-product-side"><div class="gtn-product-media"><img src="../../../brand/GTN-Industry-Roundtables/images/第二届出海5.webp" alt="Smart factory production line and equipment visit" loading="lazy"> </div><div class="gtn-output"><h3>Annual cooperation outcomes</h3><ul><li>Annual work plan and programme calendar confirmed by both parties.</li><li>Agreed briefings, business missions and company matching projects.</li><li>Records of exchange with international institutions and companies.</li><li>Industry cooperation opportunity list and periodic operation reports.</li><li>Annual delivery summary and recommendations for the following year.</li></ul></div><p class="gtn-note">The number of activities, market coverage, company coverage, staffing input and dedicated budget should be specified in the annual cooperation plan and contract.</p></div></div></div></section><section class="gtn-slide" ><div class="gtn-slide-inner"><div class="gtn-slide-head"><div class="gtn-slide-head-copy"><p class="gtn-eyebrow">PROJECT DELIVERY</p><h2 class="gtn-title">Build international cooperation programmes from industry needs</h2><p class="gtn-lead">Before each cooperation starts, the scope of work, participants, responsibilities of both parties, delivery timeline, deliverables and fees are confirmed.</p></div></div><div class="gtn-step-grid"><article class="gtn-step"><span class="step-no">STEP 01</span><h3>Industry needs</h3><p>Understand the park's industry positioning, key enterprises, cooperation directions and annual goals.</p></article><article class="gtn-step"><span class="step-no">STEP 02</span><h3>Markets &amp; partners</h3><p>Define target regions and identify relevant overseas institutions, companies and professional partners.</p></article><article class="gtn-step"><span class="step-no">STEP 03</span><h3>Programme design</h3><p>Define the programme plan, participants, discussion topics, delivery schedule and budget.</p></article><article class="gtn-step"><span class="step-no">STEP 04</span><h3>Programme delivery</h3><p>Organise briefings, company visits, business introductions and targeted meetings.</p></article><article class="gtn-step"><span class="step-no">STEP 05</span><h3>Follow-up</h3><p>Compile cooperation needs and coordinate follow-up communication and exchange between the parties.</p></article><article class="gtn-step"><span class="step-no">STEP 06</span><h3>Periodic review</h3><p>Record programme progress, review outcomes and set the next-stage plan.</p></article></div><div class="gtn-grid-2" style="margin-top:14px"><div class="gtn-dark-panel"><h3>Park / commissioning party</h3><ul><li>Define industry objectives and programme needs.</li><li>Provide information on park enterprises and related industries.</li><li>Confirm participating companies, programme budget and key decisions.</li><li>Make judgements on candidate partners and follow-up business matters.</li></ul></div><div class="gtn-dark-panel"><h3>GTN</h3><ul><li>Design programmes and organise domestic and international cooperation resources.</li><li>Contact relevant institutions, companies and professional partners.</li><li>Coordinate programme activities, business exchange and agreed work.</li><li>Compile meeting notes, cooperation needs and periodic progress.</li></ul></div></div></div></section><section class="gtn-slide dark" ><div class="gtn-slide-inner"><div class="gtn-slide-head"><div class="gtn-slide-head-copy"><p class="gtn-eyebrow">GTN EXPERIENCE & NETWORK</p><h2 class="gtn-title">Long-term international business practice and an evolving industry and entrepreneur network</h2><p class="gtn-lead">GTN's programme organisation builds on the founding team's years of international business practice, company visits, institutional exchange and industry networks.</p></div></div><div class="gtn-stat-grid">
-<div class="gtn-stat"><strong>2012</strong><span>Founding team's international business practice began</span></div><div class="gtn-stat"><strong>2024</strong><span>GTN brand established</span></div><div class="gtn-stat"><strong>20+</strong><span>Countries and regions on record</span></div><div class="gtn-stat"><strong data-gtn-event-total>86</strong><span>Activity and cooperation records as of the count date</span></div>
-</div><div class="gtn-grid-3" style="margin-top:14px"><article class="gtn-card"><span class="num">ACTIVITY RECORDS</span><h3><span data-gtn-event-total>86</span> activity and cooperation records</h3><p>Includes <span data-gtn-event-cat="1">17</span> member exchanges, <span data-gtn-event-cat="2">15</span> industry salons, <span data-gtn-event-cat="3">8</span> company visits, <span data-gtn-event-cat="4">38</span> overseas study tours and <span data-gtn-event-cat="5">8</span> open classes.</p></article><article class="gtn-card"><span class="num">BUSINESS NETWORK</span><h3>100+ entrepreneurs and industry professionals</h3><p>Historical network scale; not equal to the number of paid members.</p></article><article class="gtn-card"><span class="num">PARTICIPATION</span><h3>1,000+ cumulative event participations</h3><p>Cumulative across events; not de-duplicated by individual.</p></article></div><p class="gtn-note">Figures are based on the website's public archives as of 4 December 2026. Of the 38 overseas study tours, 29 are historical activities of the founding team from 2012–2019; the GTN brand was established in 2024. Historical activities and activities after the establishment of the GTN brand are counted separately.</p></div></section><section class="gtn-slide" ><div class="gtn-slide-inner"><div class="gtn-slide-head"><div class="gtn-slide-head-copy"><p class="gtn-eyebrow">SELECTED INTERNATIONAL BUSINESS ENGAGEMENTS</p><h2 class="gtn-title">Building connections in real market and industry settings</h2><p class="gtn-lead">The cases below show international business exchanges organised with the founding team's participation, as well as GTN's recorded company resource connections and procurement practice; specific hosting and cooperation roles are subject to each project record.</p></div></div><div class="gtn-grid-3"><article class="gtn-case-card"><img src="../../../brand/gallery-2026/雅加达世贸.webp" alt="Business delegation at World Trade Centre 1" loading="lazy"><div class="gtn-case-content"><span class="case-meta">JAKARTA · NOV 2026</span><h3>Industry and institutional exchange in Jakarta</h3><p>In the business exchange co-organised by the Heqinyi “Specialised and Sophisticated” Entrepreneurs Club and WTC Singapore, Dong Lixin served as delegation leader and agenda coordinator throughout. The exchange involved the China Chamber of Commerce in Indonesia, the Shanghai Chamber of Commerce in Indonesia, iFlytek's Jakarta test base, WIPC, J&amp;T Express and the WTCA Asia Pacific meeting.</p><a href="../../../events/visit-40-2026-indonesia/en/index.html">View project record ↗</a></div></article><article class="gtn-case-card"><img src="../../../brand/gallery-2026/新加坡2.webp" alt="Business institutions visit in Singapore" loading="lazy" style="object-position:center bottom"><div class="gtn-case-content"><span class="case-meta">SINGAPORE · NOV 2026</span><h3>Institutional and company visits in Singapore</h3><p>The same delegation visited the Singapore Chinese Chamber of Commerce &amp; Industry, Enterprise Singapore and LinkedIn, joined DBS and OCBC related exchanges, and held company exchanges with AIDX Tech and Bodynetic.</p><a href="../../../events/visit-41-2026-Singapore/en/index.html">View project record ↗</a></div></article><article class="gtn-case-card"><img src="../../../brand/GTN-Industry-Roundtables/images/走进富轩集团.webp" alt="Fuson Group company visit group photo" loading="lazy"><div class="gtn-case-content"><span class="case-meta">CAMEROON × CHINA</span><h3>Cameroon engineering project: China procurement</h3><p>Responding to the needs of the BUNS Construction engineering project, GTN supported China door, window and furniture industry research, supplier visits and business communication. The project party has completed procurement of Fuson doors and windows products.</p><a href="../../../cases/en/buns-construction-cameroon/index.html">View project record ↗</a></div></article></div><p class="gtn-note"><a class="gtn-inline-link" href="../../../events/en/index.html">View all business mission and event records ↗</a></p><p class="gtn-note">The Singapore and Jakarta business delegation was initiated and organised by the Heqinyi “Specialised and Sophisticated” Entrepreneurs Club in cooperation with WTC Singapore; GTN founder Dong Lixin served as delegation leader and agenda coordinator throughout. These visit records do not imply that all visited organisations are formal partners of GTN.</p></div></section><section class="gtn-slide" ><div class="gtn-slide-inner"><div class="gtn-slide-head"><div class="gtn-slide-head-copy"><p class="gtn-eyebrow">COOPERATION & COMMERCIAL ARRANGEMENTS</p><h2 class="gtn-title">Choose the cooperation model that fits your park's development goals</h2><p class="gtn-lead">Single projects, thematic industry cooperation or annual cooperation are all possible. Before launch, both parties confirm the scope of work, budget, timeline and delivery standards.</p></div></div><div class="gtn-grid-2">
-<article class="gtn-card"><span class="num">01 / PROJECT COMMISSION</span><h3>Single programme commission</h3><p>The park or industry platform commissions GTN to design and deliver a dedicated international cooperation programme around a defined industry theme or target market.</p></article><article class="gtn-card"><span class="num">02 / ANNUAL PROGRAMME</span><h3>Annual cooperation plan</h3><p>Define cooperation themes, programme arrangements, delivery milestones, responsibilities of both parties and annual budget based on annual industry goals.</p></article><article class="gtn-card"><span class="num">03 / JOINT PROGRAMME</span><h3>Co-initiated programme</h3><p>The park and GTN jointly define cooperation directions, contributing enterprise mobilisation, international resources, professional partners or programme funding respectively.</p></article><article class="gtn-card"><span class="num">04 / PARTICIPATING COMPANIES</span><h3>Enterprise participation fees</h3><p>According to the actual content of delegations, thematic events or targeted matching programmes, participating enterprises bear the corresponding participation fees.</p></article></div><div class="gtn-dark-panel" style="margin-top:14px"><h3>Programme fees and scope of work</h3><p>Programme fees are calculated according to industry scope, target markets, programme duration, number of participating enterprises, input from overseas institutions and specific delivery work. Programme design and operation fees, travel, accommodation, venue, translation, expert and local execution costs should be itemised separately or executed according to the contract budget. GTN is responsible for the agreed scope of programme design, international resource organisation, business exchange and progress coordination; professional research, technical verification, legal and tax review, investment due diligence and engineering implementation are undertaken by the relevant professional institutions. International exchange does not guarantee orders, investment or transaction outcomes.</p></div></div></section><section class="gtn-slide" id="contact" ><div class="gtn-slide-inner"><div class="gtn-slide-head"><div class="gtn-slide-head-copy"><p class="gtn-eyebrow">DISCUSS AN INDUSTRY PARTNERSHIP</p><h2 class="gtn-title">Start your park's international cooperation plan with specific industry needs.</h2><p class="gtn-lead">Tell us about the park's priority industries, target markets and desired international cooperation directions. GTN will discuss the scope of cooperation and delivery approach based on programme needs and available resources.</p></div></div><div class="gtn-contact-panel"><div class="gtn-contact-copy"><p class="gtn-eyebrow">WORK WITH GTN</p><h2>Discuss international industry cooperation for your park</h2><p>Industrial parks, economic development zones, science and technology innovation platforms and local industry development bodies are welcome to contact GTN to discuss industry briefings, international business missions, overseas company resources and annual cooperation plans.</p><ul class="gtn-contact-list"><li>Single international industry cooperation programme</li><li>Business missions to priority markets</li><li>Overseas industry partner development</li><li>Annual International Industry Cooperation Programme</li></ul></div><div class="gtn-contact-form-wrap"><h3>Submit a park cooperation enquiry</h3><form class="gtn-lead-form" data-source="industrial-park-partnerships" data-intent="Industrial park international cooperation"><div class="gtn-form-grid"><div class="gtn-field"><label for="field-contactName">Contact name</label><input id="field-contactName" type="text" name="contactName" placeholder="Your name" required></div><div class="gtn-field"><label for="field-company">Organisation / company name</label><input id="field-company" type="text" name="company" placeholder="Enter the full name" required></div><div class="gtn-field"><label for="field-jobTitle">Job title</label><input id="field-jobTitle" type="text" name="jobTitle" placeholder="Your job title"></div><div class="gtn-field"><label for="field-email">Email</label><input id="field-email" type="email" name="email" placeholder="name@example.com" required></div><div class="gtn-field"><label for="field-phone">Phone / WhatsApp</label><input id="field-phone" type="tel" name="phone" placeholder="Country code + phone number"></div><div class="gtn-field"><label for="field-industry">Priority industries</label><select id="field-industry" name="industry" required><option value="">Select one</option><option value="Advanced manufacturing">Advanced manufacturing</option><option value="AI &amp; digital technology">AI &amp; digital technology</option><option value="New energy &amp; power">New energy &amp; power</option><option value="Other industries">Other industries</option></select></div><div class="gtn-field"><label for="field-market">Target markets</label><select id="field-market" name="market"><option value="">Select one</option><option value="Singapore &amp; ASEAN">Singapore &amp; ASEAN</option><option value="Germany &amp; Europe">Germany &amp; Europe</option><option value="Belt and Road emerging markets">Belt and Road emerging markets</option><option value="Other markets">Other markets</option></select></div><div class="gtn-field"><label for="field-programme">Cooperation focus</label><select id="field-programme" name="programme" required><option value="">Select one</option><option value="Global industry briefings">Global industry briefings</option><option value="International business missions">International business missions</option><option value="Overseas industry partner sourcing">Overseas industry partner sourcing</option><option value="Annual International Industry Cooperation Programme">Annual International Industry Cooperation Programme</option><option value="Other">Other</option></select></div><div class="gtn-field full"><label for="field-message">Programme requirements</label><textarea id="field-message" name="message" placeholder="Please briefly describe the park's industry focus, enterprise needs, target markets and desired cooperation." required></textarea></div></div>
-      <label class="gtn-consent"><input type="checkbox" name="consent" required> I agree that GTN may use this information to respond to my enquiry. I have read the <a href="../../../privacy/en/index.html" target="_blank" rel="noopener">Privacy Policy</a>.</label>
-      <div class="gtn-submit-row"><button class="gtn-submit" type="submit">Submit enquiry ↗</button><span class="gtn-form-note">Submitting an enquiry does not confirm a programme. GTN will contact you based on your needs and available resources.</span></div>
-      <p class="gtn-form-status" role="status" aria-live="polite" hidden></p></form></div></div></div></section>
+
+<!-- 01 | Hero: full-bleed photo + gradient scrim -->
+<section class="gtn-slide hero-cover" id="hero">
+  <img class="ipp-hero-bg" src="../../../brand/partners/数据图示_现场讨论5-非洲市场数据介绍.webp" alt="Presentation of African market data during an international business exchange" fetchpriority="high">
+  <div class="gtn-slide-inner"><div class="gtn-reveal">
+    <p class="gtn-hero-kicker">INDUSTRIAL PARKS &amp; ECONOMIC DEVELOPMENT ORGANISATIONS</p>
+    <h1 class="gtn-hero-title">Turn your park's industry strengths<br><em>into international opportunities.</em></h1>
+    <p class="ipp-hero-lead">GTN works with industrial parks, economic development zones and local industry platforms to connect priority industries with overseas companies, institutions and markets.</p>
+    <p class="ipp-hero-copy">From international market briefings and business missions to overseas partner sourcing and year-round cooperation programmes, we help turn specific industry needs into practical cross-border engagement.</p>
+    <div class="gtn-actions"><a class="gtn-btn gtn-btn-primary" href="#contact">Discuss a Programme ↗</a><a class="gtn-btn gtn-btn-secondary" href="../../GTN-Global-Trip/en/index.html">Explore Our Work ↗</a></div>
+    <div class="gtn-tags"><span class="gtn-tag">Industry Development</span><span class="gtn-tag">International Market Access</span><span class="gtn-tag">Overseas Partnerships</span></div>
+    <div class="ipp-hero-foot">SINGAPORE · ASEAN · CENTRAL ASIA · EUROPE</div>
+  </div></div>
+</section>
+
+<!-- 02 | Park needs -->
+<section class="gtn-slide ipp-soft" id="needs">
+  <div class="gtn-slide-inner">
+    <div class="slide-head"><div class="slide-head-copy"><p class="gtn-eyebrow">WHY INTERNATIONAL ENGAGEMENT MATTERS</p><h2 class="gtn-title">Give your park's industries a stronger connection to global markets.</h2><p class="gtn-lead">Industrial development increasingly depends on more than local infrastructure and investment promotion. Park operators also need to understand changes in global supply chains, identify relevant overseas partners and help tenant companies explore opportunities beyond their home market.</p></div><p class="slide-side">GTN works with parks to organise focused international engagement around their industry priorities and the needs of companies in the park.</p></div>
+    <div class="ipp-need-grid">
+      <article class="ipp-need" data-index="01"><span class="num">01</span><h3>Understand global industry developments</h3><p>Follow changes in priority industries, supply chains and target markets. Identify developments that may affect the park's industries and companies.</p></article>
+      <article class="ipp-need" data-index="02"><span class="num">02</span><h3>Help tenant companies explore overseas markets</h3><p>Create opportunities for companies in the park to meet overseas businesses, industry organisations and potential commercial partners.</p></article>
+      <article class="ipp-need" data-index="03"><span class="num">03</span><h3>Identify technology and supply-chain partners</h3><p>Source relevant overseas technology companies, equipment suppliers, manufacturers and other potential partners based on defined business requirements.</p></article>
+      <article class="ipp-need" data-index="04"><span class="num">04</span><h3>Build continuity beyond one-off events</h3><p>Develop a practical programme of market briefings, business visits and company introductions that can support the park's industry development over time.</p></article>
+    </div>
+    <div class="ipp-entry"><div><strong>Start with one priority industry, one target market or one clearly defined company requirement.</strong><br><span>Tell us about your park, priority industries, target markets and the companies or projects you hope to support.</span></div><a href="#contact">Submit a park cooperation enquiry ↗</a></div>
+  </div>
+</section>
+
+<!-- 03 | Programme 01 -->
+<section class="gtn-slide" id="programme-01">
+  <div class="gtn-slide-inner">
+    <div class="slide-head"><div class="slide-head-copy"><p class="gtn-eyebrow">PROGRAMME 01 · GLOBAL INDUSTRY &amp; MARKET BRIEFINGS</p><h2 class="gtn-title">Global Industry &amp; Market Briefings</h2><p class="gtn-lead">Understand where industries are moving — and where new opportunities may emerge.</p></div></div>
+    <article class="ipp-program">
+      <div class="ipp-program-copy"><p class="ipp-program-desc">GTN works with the park to define a focused industry topic and bring together relevant company leaders, overseas organisations, industry specialists and professional partners. Sessions can take the form of market briefings, industry roundtables, closed-door discussions or company case presentations.</p>
+        <div class="ipp-two ipp-three"><div><h4>Typical topics</h4><ul class="ipp-list"><li>Global supply-chain developments and manufacturing trends</li><li>Market entry opportunities in Singapore and Southeast Asia</li><li>German manufacturing, industrial technology and automation</li><li>AI, robotics and digital applications in industry</li><li>New energy, power equipment and energy storage</li><li>Overseas sourcing, distribution and channel development</li></ul></div><div><h4>Key activities</h4><ul class="ipp-list"><li>Define the industry topic and the questions the park wants to address.</li><li>Identify relevant markets, companies and organisations.</li><li>Invite appropriate overseas representatives and industry specialists.</li><li>Organise briefings, roundtables and company discussions.</li><li>Collect international business requirements from participating companies.</li><li>Identify organisations and companies worth further engagement.</li></ul></div><div><h4>Deliverables</h4><ul class="ipp-list"><li>Briefing proposal and agenda</li><li>Profiles of participating organisations, speakers and companies</li><li>Presentation materials and discussion notes, where available</li><li>Summary of participating companies' international interests</li><li>Potential partners and recommended follow-up directions</li></ul></div></div>
+        <p class="gtn-note">Scope note: Formal market research, proprietary data analysis and specialist industry assessments should be commissioned from or delivered with qualified research organisations and subject-matter experts.</p>
+      </div>
+      <div class="ipp-program-media"><figure><img class="ipp-img" src="../../../brand/partners/行业论坛_出海闭门会-大兴侨联2-会场交流.webp" alt="Thematic closed-door industry exchange and forum in progress" loading="lazy"></figure><figcaption>Thematic industry sharing and closed-door exchange</figcaption></div>
+    </article>
+  </div>
+</section>
+
+<!-- 04 | Programme 02 -->
+<section class="gtn-slide" id="programme-02">
+  <div class="gtn-slide-inner">
+    <div class="slide-head"><div class="slide-head-copy"><p class="gtn-eyebrow">PROGRAMME 02 · INTERNATIONAL BUSINESS MISSIONS</p><h2 class="gtn-title">International Business Missions</h2><p class="gtn-lead">Meet relevant companies and institutions in the markets that matter to your industries.</p></div></div>
+    <article class="ipp-program">
+      <div class="ipp-program-copy"><p class="ipp-program-desc">A well-designed business mission should have a clear industry focus and a defined business purpose. It should give participants access to relevant organisations, companies and decision-makers — not simply fill an itinerary with visits. GTN works with the park to organise focused business delegations based on the needs of its priority industries and tenant companies.</p>
+        <div class="ipp-two ipp-three"><div><h4>Possible engagement formats</h4><ul class="ipp-list"><li><b>Industry organisations and chambers</b> Meet local chambers of commerce, trade associations and industry bodies to understand the business environment and identify relevant contacts.</li><li><b>Industrial parks and economic development agencies</b> Learn about local industrial clusters, investment conditions, infrastructure and business support services.</li><li><b>Company headquarters and factories</b> Visit manufacturers, technology companies and operating businesses to understand their products, capabilities and market practices.</li><li><b>Business meetings and one-to-one discussions</b> Arrange focused discussions around specific company requirements, potential supply-chain relationships or market opportunities.</li></ul></div><div><h4>Key activities</h4><ul class="ipp-list"><li>Define the industry focus, target countries and key cities.</li><li>Collect the participating companies' business and cooperation requirements.</li><li>Identify relevant overseas organisations, parks and companies.</li><li>Contact prospective hosts and confirm their willingness to receive the delegation.</li><li>Develop the business agenda, meeting topics and visit sequence.</li><li>Coordinate the agreed activities with local counterparts.</li><li>Record discussions, business interests and follow-up actions.</li></ul></div><div><h4>Deliverables</h4><ul class="ipp-list"><li>Business mission proposal and itinerary</li><li>Participating company profiles and requirements</li><li>List of target organisations and contact status</li><li>Confirmed visit agenda and meeting arrangements</li><li>Visit records and potential cooperation opportunities</li><li>Follow-up contact and action list</li></ul></div></div>
+        <p class="gtn-note">Visit status: GTN distinguishes between confirmed meetings, meetings under discussion and prospective contacts. A company or institution is not presented as a confirmed host until its participation has been agreed.</p>
+      </div>
+      <div class="ipp-program-media"><figure><img class="ipp-img" src="../../../brand/partners/工厂参访_实地考察2-非洲代表团参观企业展厅.webp" alt="Overseas business delegation visiting a company showroom" loading="lazy"></figure><figcaption>Overseas delegation visiting a company showroom</figcaption></div>
+    </article>
+  </div>
+</section>
+
+<!-- 05 | Programme 03 -->
+<section class="gtn-slide" id="programme-03">
+  <div class="gtn-slide-inner">
+    <div class="slide-head"><div class="slide-head-copy"><p class="gtn-eyebrow">PROGRAMME 03 · OVERSEAS PARTNER SOURCING &amp; INTRODUCTIONS</p><h2 class="gtn-title">Overseas Partner Sourcing &amp; Introductions</h2><p class="gtn-lead">Start with a business requirement. Identify companies that may be able to meet it.</p></div></div>
+    <article class="ipp-program">
+      <div class="ipp-program-copy"><p class="ipp-program-desc">Some international opportunities require more than a group visit or an industry event. A park's tenant company may be looking for overseas customers, distributors, technology providers, equipment suppliers or supply-chain partners. GTN helps scope the requirement, identify potential companies in relevant markets and coordinate initial business introductions where both parties are interested.</p>
+        <div class="ipp-two ipp-three"><div><h4>Three areas of partner sourcing</h4><ul class="ipp-list"><li><b>Overseas customers and market channels</b> Identify potential buyers, distributors, agents, channel partners and other commercial contacts for companies seeking to expand into overseas markets.</li><li><b>Technology and supply-chain partners</b> Identify technology companies, equipment suppliers, manufacturers and upstream or downstream partners relevant to a company's product or technical requirements.</li><li><b>Industry and institutional partners</b> Identify overseas associations, industrial platforms, development organisations and companies for wider industry cooperation.</li></ul></div><div><h4>Key activities</h4><ul class="ipp-list"><li>Clarify the company's requirement and intended cooperation outcome.</li><li>Define target markets and partner selection criteria.</li><li>Work with relevant local organisations and professional contacts to identify candidates.</li><li>Review publicly available company information and prepare candidate profiles.</li><li>Explain why each candidate may be relevant to the stated requirement.</li><li>Arrange introductions with the consent of both parties.</li><li>Record discussions and agree on possible next steps.</li></ul></div><div><h4>Partner Sourcing Report</h4><p class="gtn-note" style="margin:0 0 6px">Depending on the agreed scope, the report may include:</p><ul class="ipp-list"><li>Candidate company or organisation name</li><li>Country, city and business activity</li><li>Relevant products, services or capabilities</li><li>Reason for potential fit with the stated requirement</li><li>Publicly available or authorised contact information</li><li>Current contact status</li><li>Matters requiring further verification</li><li>Suggested next steps</li></ul></div></div>
+        <p class="gtn-note">Important: GTN's sourcing and introduction work does not replace commercial, technical, financial, legal or compliance due diligence. Candidate companies' qualifications, technical capabilities, financial standing and delivery capacity must be independently verified by the commissioning organisation or qualified professionals. GTN does not guarantee orders, investment or completed transactions.</p>
+      </div>
+      <div class="ipp-program-media"><figure><img class="ipp-img" src="../../../brand/partners/工厂参访_实地考察-非洲代表团考察床垫产品.webp" alt="Overseas buyer inspecting products on site and exchanging with the supplier" loading="lazy"></figure><figcaption>Overseas buyer inspecting company products and production on site</figcaption></div>
+    </article>
+  </div>
+</section>
+
+<!-- 06 | Programme 04 -->
+<section class="gtn-slide" id="programme-04">
+  <div class="gtn-slide-inner">
+    <div class="slide-head"><div class="slide-head-copy"><p class="gtn-eyebrow">PROGRAMME 04 · ANNUAL INTERNATIONAL INDUSTRY COOPERATION PROGRAMME</p><h2 class="gtn-title">Annual International Industry Cooperation Programme</h2><p class="gtn-lead">Turn individual exchanges into a structured programme of year-round engagement.</p></div></div>
+    <article class="ipp-program">
+      <div class="ipp-program-copy"><p class="ipp-program-desc">For parks with ongoing international development objectives, GTN can work with the management team to develop an annual programme around selected industries, target markets and tenant-company needs. The programme may combine market briefings, overseas business missions, partner sourcing and selected cooperation projects. Its scope should reflect the park's actual priorities and available resources — not an arbitrary number of events.</p>
+        <div class="ipp-two"><div><h4>A practical annual cycle</h4><ul class="ipp-list"><li><b>01 / Set annual priorities</b> Review the park's industry objectives, tenant-company needs and target markets. Agree on the themes and expected outcomes for the year.</li><li><b>02 / Build market understanding</b> Organise relevant industry briefings, expert discussions and exchanges with overseas organisations.</li><li><b>03 / Engage companies and partners</b> Arrange business missions, company visits and targeted introductions based on the agreed industry priorities.</li><li><b>04 / Review progress and next steps</b> Record completed activities, company requirements, contacts and follow-up progress. Use the review to shape the next phase.</li></ul></div><div><h4>Possible annual deliverables</h4><ul class="ipp-list"><li>Annual international engagement plan</li><li>Priority industries and target-market outline</li><li>Agreed briefing and business-mission calendar</li><li>Records of overseas institutional and company engagement</li><li>Tenant-company requirements and potential partner leads</li><li>Periodic progress updates and annual review</li><li>Recommendations for the following year's programme</li></ul></div></div>
+        <p class="gtn-note">The number of activities, markets, participating companies, staffing requirements, delivery responsibilities and budget are agreed in advance and documented in the annual plan and contract.</p>
+      </div>
+      <div class="ipp-program-media"><figure><img class="ipp-img" src="../../../brand/partners/商务访问_现场讨论3-中外代表团会谈.webp" alt="Chinese and overseas delegations in business talks on industry cooperation" loading="lazy"></figure><figcaption>Business exchange and project follow-up between Chinese and overseas delegations</figcaption></div>
+    </article>
+  </div>
+</section>
+
+<!-- 07 | Industry focus -->
+<section class="gtn-slide ipp-soft" id="industries">
+  <div class="gtn-slide-inner">
+    <div class="slide-head"><div class="slide-head-copy"><p class="gtn-eyebrow">INDUSTRY FOCUS</p><h2 class="gtn-title">Start with the industries that matter to your park.</h2><p class="gtn-lead">GTN develops each programme around a defined industry focus and the requirements of participating companies.</p></div></div>
+    <div class="ipp-industry-grid">
+      <article class="ipp-industry"><figure><img class="ipp-img" src="../../../brand/img/industry/技术展示_01先进制造-机械臂自动化生产线.webp" alt="Advanced manufacturing illustration: robotic arm automated production line" loading="lazy"></figure><div class="ipp-industry-body"><strong>Advanced Manufacturing &amp; Industrial Technology</strong><span>Industrial equipment, automotive components, precision manufacturing, industrial automation and advanced materials.</span></div></article>
+      <article class="ipp-industry"><figure><img class="ipp-img" src="../../../brand/img/industry/02 AI与数字科技.webp" alt="AI, robotics and digital technology illustration" loading="lazy"></figure><div class="ipp-industry-body"><strong>AI, Robotics &amp; Digital Technology</strong><span>Industrial AI, enterprise applications, robotics, spatial intelligence and digital transformation.</span></div></article>
+      <article class="ipp-industry"><figure><img class="ipp-img" src="../../../brand/img/industry/03 新能源与电力.webp" alt="New energy and power illustration" loading="lazy"></figure><div class="ipp-industry-body"><strong>New Energy &amp; Power</strong><span>Energy storage, power equipment, renewable energy, smart grids and related industrial supply chains.</span></div></article>
+    </div>
+    <p class="ipp-disclaimer">Other industry priorities: Additional industries can be considered when there is a clear project requirement and suitable market or partner availability. These are areas of focus for programme development. They should not be read as a claim that GTN maintains an established partner network in every sub-sector.</p>
+  </div>
+</section>
+
+<!-- 08 | Southeast Asia destinations -->
+<section class="gtn-slide" id="destinations-asia">
+  <div class="gtn-slide-inner">
+    <div class="slide-head"><div class="slide-head-copy"><p class="gtn-eyebrow">PRIORITY MARKETS · REGION 01 — SINGAPORE &amp; ASEAN</p><h2 class="gtn-title">Connect with markets through industry needs.</h2><p class="gtn-lead">GTN's international engagement draws on business experience and activity records across several regions. The appropriate market, city and local counterparts are selected for each project based on the industry requirement and partner availability. Singapore offers a regional base for understanding ASEAN business networks, while markets such as Indonesia, Vietnam, Malaysia and Thailand provide different manufacturing, supply-chain and market opportunities.</p></div><p class="slide-side">Singapore · Indonesia · Vietnam · Malaysia · Thailand<br>Areas of interest: Advanced manufacturing, technology applications, regional headquarters, logistics, cross-border trade and business services.</p></div>
+    <div class="dest-grid">
+      <article class="dest-card"><figure><img class="ipp-img" style="object-position:top" src="../../../brand/partners/商务访问_越南4.2-海鑫汇跨境出海交流合影.webp" alt="Cross-border expansion exchange group photo (Vietnam)" loading="lazy"></figure><div class="dest-body"><div class="dest-meta"><span>01 / VIETNAM</span><span class="dest-status">Ho Chi Minh City · recorded Oct 2025</span></div><h3>Vietnam</h3><div class="dest-cities">Ho Chi Minh City · Hanoi (listed on destination page)</div><p><strong>Industry focus:</strong> New energy vehicles, auto parts, electronics manufacturing, industrial parks, industrial real estate, infrastructure and investment entry.</p><p><strong>Resources listed on the Global Trip page:</strong> VinFast, Chery Vietnam-related projects, Hung Yen's Hung Phu Industrial Park, BECAMEX, Dragon Group, BOE, An Dong auto parts market, China Chamber of Commerce in Vietnam Ho Chi Minh City Branch.</p><a class="dest-link" href="../../../events/visit-30-2025-hochiminh-vietnam/index.html">View Ho Chi Minh City visit record ↗</a></div></article>
+      <article class="dest-card"><figure><img class="ipp-img" src="../../../brand/partners/商务访问_印尼万信达产业园-新加坡世贸中心访问合影.webp" alt="Business visit group photo related to WIPC Industrial Park, Indonesia" loading="lazy"></figure><div class="dest-body"><div class="dest-meta"><span>02 / INDONESIA</span><span class="dest-status">Jakarta · completed Nov 2026</span></div><h3>Indonesia</h3><div class="dest-cities">Jakarta and surrounding industrial areas</div><p><strong>Field exchange record:</strong> China Chamber of Commerce in Indonesia, Shanghai Chamber of Commerce in Indonesia, WIPC Group, iFlytek Jakarta Test Base, J&amp;T Express Indonesia, WTCA Asia Pacific meeting and business matchmaking with WTCA global members.</p><p><strong>Industry focus:</strong> Industrial parks, company landing, manufacturing, AI and digital technology, logistics and supply chain, cross-border trade.</p><a class="dest-link" href="../../../events/visit-40-2026-indonesia/en/index.html">View Jakarta visit record ↗</a></div></article>
+      <article class="dest-card"><figure><img class="ipp-img" src="../../../brand/GTN-Trade-Missions/园区实景_新加坡 Singapore Tuas Port 自动化港口全景.webp" alt="Panoramic view of Singapore Tuas Port automated terminal" loading="lazy"></figure><div class="dest-body"><div class="dest-meta"><span>03 / SINGAPORE</span><span class="dest-status">Singapore · completed Nov 2026</span></div><h3>Singapore</h3><div class="dest-cities">Core business district and industry institutions</div><p><strong>Field exchange record:</strong> Singapore Chinese Chamber of Commerce &amp; Industry, Enterprise Singapore, LinkedIn Singapore office, DBS Bank, and attended an OCBC thematic briefing on cross-border landing.</p><p><strong>Company exchange:</strong> Technology and local companies including AIDX Tech and Bodynetic; focus on regional headquarters, company internationalisation, cross-border finance, technology innovation and ASEAN market connectivity.</p><a class="dest-link" href="../../../events/visit-41-2026-Singapore/en/index.html">View Singapore visit record ↗</a></div></article>
+    </div>
+    <p class="dest-footnote">Note: companies and industry resources listed on the Vietnam destination page do not mean each has been visited on site; completed visits are subject to the corresponding Events record. Any new visit requires renewed confirmation of the host's willingness, access conditions and specific itinerary.</p>
+  </div>
+</section>
+
+<!-- 09 | Europe & Central Asia destinations -->
+<section class="gtn-slide ipp-soft" id="destinations-europe">
+  <div class="gtn-slide-inner">
+    <div class="slide-head"><div class="slide-head-copy"><p class="gtn-eyebrow">PRIORITY MARKETS · REGION 02 &amp; 03 — GERMANY &amp; EUROPE · CENTRAL ASIA &amp; OTHER EMERGING MARKETS</p><h2 class="gtn-title">Germany &amp; Europe · Central Asia &amp; Other Emerging Markets</h2><p class="gtn-lead">GTN's historical study-tour records include German industrial cities such as Stuttgart, Munich, Frankfurt, Hanover and Nuremberg, as well as other European destinations. GTN has a recorded business visit to Almaty, Kazakhstan. Other markets, including Uzbekistan, the Middle East, South Asia and selected African markets, may be explored according to project needs and local partner availability.</p></div></div>
+    <div class="eu-layout">
+      <div class="eu-cards">
+        <article class="eu-card"><div class="eu-card-top"><h3>Germany</h3><span class="dest-status">Historical study-tour records</span></div><div class="eu-city">Germany · France · Belgium · the Netherlands · Austria · Central Europe</div><p><strong>Areas of interest:</strong> Advanced manufacturing, automotive, industrial automation, engineering, high-end equipment and industrial technology.</p></article>
+        <article class="eu-card"><div class="eu-card-top"><h3>Central Asia &amp; Other Emerging Markets</h3><span class="dest-status">Kazakhstan · recorded visit</span></div><div class="eu-city">Kazakhstan · Uzbekistan and other markets considered case by case</div><p><strong>Areas of interest:</strong> Industrial development, energy, infrastructure, manufacturing, supply chains and cross-border trade.</p><p><strong>Recorded visit:</strong> Almaty, Kazakhstan.</p><a class="dest-link" href="../../../events/visit-35-2026-kazakhstan/index.html">View Kazakhstan event record ↗</a></article>
+        <article class="eu-card wide"><div class="eu-card-top"><h3>Hungary · Central &amp; Eastern Europe</h3><span class="dest-status">Budapest · completed Jan 2026</span></div><div class="eu-city">Budapest and surrounding core areas</div><p><strong>Focus of visit:</strong> Localisation paths for Chinese brands entering Central &amp; Eastern Europe, warehousing and logistics, factories and retail channels, engineering cooperation and commercial real estate. The event record mentions OBI, Praktiker, IKEA, SYNERGY and CBRE among market observation and exchange contacts.</p><a class="dest-link" href="../../../events/visit-36-2026-budapest-hungary/index.html">View Hungary visit record ↗</a></article>
+      </div>
+      <aside class="eu-map-panel">
+        <div><p class="gtn-eyebrow">GTN GLOBAL TRIP FOOTPRINT</p><h3>From industrial centres to emerging markets.</h3><p>A schematic of recorded visit regions; not drawn to scale and not representing resident offices or a continuous partner network.</p></div>
+        <svg viewBox="0 0 520 245" role="img" aria-label="Schematic of GTN Global Trip historical visit regions in Europe and Asia">
+          <defs><linearGradient id="routeLine" x1="0" x2="1"><stop offset="0" stop-color="#d1b27b"/><stop offset="1" stop-color="#91b1a2"/></linearGradient></defs>
+          <path d="M28 124 C105 45 155 53 225 95 S345 180 486 103" fill="none" stroke="url(#routeLine)" stroke-width="2" stroke-dasharray="5 7" opacity=".9"/>
+          <path d="M70 82 C118 23 188 28 230 90 M230 90 C285 120 335 98 400 63" fill="none" stroke="rgba(255,255,255,.22)" stroke-width="1"/>
+          <g fill="#d1b27b"><circle cx="74" cy="84" r="6"/><circle cx="128" cy="114" r="5"/><circle cx="228" cy="94" r="7"/><circle cx="337" cy="151" r="6"/><circle cx="433" cy="106" r="5"/></g>
+          <g fill="#fffefa" font-family="Arial,sans-serif" font-size="12"><text x="42" y="65">EUROPE</text><text x="89" y="138">Germany</text><text x="185" y="72">Central Europe</text><text x="290" y="180">Central Asia</text><text x="408" y="87">ASEAN</text></g>
+          <g fill="rgba(255,255,255,.5)" font-family="Arial,sans-serif" font-size="9"><text x="45" y="224">FRANCE · BENELUX · AUSTRIA · CZECHIA</text><text x="303" y="224">KAZAKHSTAN · SINGAPORE · INDONESIA</text></g>
+        </svg>
+        <div class="other-destinations"><strong>Other historical destinations (selected)</strong><div class="destination-chips"><span>Kuala Lumpur</span><span>Johor Bahru</span><span>Bangkok</span><span>Nuremberg</span><span>Český Krumlov</span><span>České Budějovice</span><span>Vienna</span><span>Prague</span><span>Karlovy Vary</span><span>Bratislava</span><span>Brussels</span><span>Amsterdam</span><span>Paris</span><span>Luxembourg</span><span>Okinawa</span><span>Jeju Island</span><span>Maldives</span></div></div>
+        <details class="media-note"><summary>Map note</summary><p>This is a schematic of regional relationships, not a navigation map or precise geographic coordinate chart. To upgrade it to a map image, plot the countries and cities with activity records using three statuses: "Completed visit / Historical record / Planned route".</p></details>
+      </aside>
+    </div>
+    <p class="dest-footnote">Important: A destination in GTN's historical records is not the same as an active local office or a guaranteed host network. Past visits, current relationships and proposed routes are identified separately. Each new programme is subject to local confirmation. Past-visit records and an archive of study tours are separate from a current partner network.</p>
+  </div>
+</section>
+
+<!-- 10 | Malaysia & Thailand supplementary visits -->
+<section class="gtn-slide" id="destinations-extended">
+  <div class="gtn-slide-inner">
+    <div class="slide-head"><div class="slide-head-copy"><p class="gtn-eyebrow">MORE FIELD VISITS · MALAYSIA &amp; THAILAND</p><h2 class="gtn-title">Malaysia and Thailand: additional real market-visit records.</h2><p class="gtn-lead">Beyond Singapore, Indonesia and Vietnam, the GTN Global Trip archive also records visits in Kuala Lumpur, Johor Bahru and Bangkok. These routes can be a reference for parks selecting Southeast Asia visit themes.</p></div><p class="slide-side">All entries below are completed-visit records listed on the Global Trip pages; historical destination archives and currently arrangeable itineraries must still be confirmed separately.</p></div>
+    <div class="field-route-layout">
+      <div class="field-route-grid">
+        <article class="field-route-card"><div class="field-route-visual"><span class="field-route-code">VISIT 31 · 2025.10</span><strong>Kuala Lumpur<br>Malaysia</strong><small>Digital economy · Company globalisation · Localised operations</small></div><div class="field-route-body"><span class="dest-status">Completed visit record</span><h3>TikTok Malaysia visit</h3><p>Following Chinese internet companies' globalisation practice, observe the platform's content ecosystem, localisation strategy and e-commerce applications in the Malaysian market.</p><a href="../../../events/visit-31-2025-tiktok-kuala-lumpur-malaysia/index.html">View VISIT-31 event record ↗</a></div></article>
+        <article class="field-route-card"><div class="field-route-visual"><span class="field-route-code">VISIT 32 · 2025.08</span><strong>Johor Bahru<br>Johor</strong><small>JS-SEZ · AIDC · Industry infrastructure</small></div><div class="field-route-body"><span class="dest-status">Completed visit record</span><h3>Johor Bahru market visit, Malaysia</h3><p>From Singapore, visit Johor to learn about the Johor–Singapore Special Economic Zone, data centres, industry relocation, infrastructure and cross-border regional collaboration.</p><a href="../../../events/visit-32-2025-johor-malaysia/index.html">View VISIT-32 event record ↗</a></div></article>
+        <article class="field-route-card"><div class="field-route-visual"><span class="field-route-code">VISIT 34 · 2025.08</span><strong>Bangkok<br>Thailand</strong><small>Digital services · Southeast Asia market · Company practice</small></div><div class="field-route-body"><span class="dest-status">Completed visit record</span><h3>Bangkok industry visit, Thailand</h3><p>Following Manycore's Southeast Asia market practice, learn how Chinese technology service companies apply their business and localise in Thailand and the wider region.</p><a href="../../../events/visit-34-2025-coohom-bangkok-thailand/index.html">View VISIT-34 event record ↗</a></div></article>
+      </div>
+      <aside class="field-route-aside"><div><p class="gtn-eyebrow">REGIONAL ROUTE ARCHIVE</p><h3>Southeast Asia visits are not a single-city trip.</h3><p>The GTN Global Trip archive also includes an August 2025 Singapore visit to Beyondsoft and a 2014 historical visit to Kuala Lumpur. Combined with the 2026 Singapore and Indonesia visit records, market, institution and company visits can be combined around a park's industry theme.</p><div class="destination-chips"><span>Singapore · Aug 2025</span><span>Singapore · Nov 2026</span><span>Kuala Lumpur · 2014</span><span>Kuala Lumpur · Oct 2025</span><span>Johor Bahru · Aug 2025</span><span>Bangkok · Aug 2025</span><span>Jakarta · Nov 2026</span><span>Ho Chi Minh City · Oct 2025</span></div></div><div class="field-aside-note">There is also an August 2025 Singapore visit to Beyondsoft (VISIT-33) and a 2014 historical visit to Kuala Lumpur. Specific organisers, participants and visit content are subject to the corresponding event detail page.<br><a href="../../../events/visit-33-2025-beyondsoft-singapore/index.html" style="color:var(--gtn-gold);font-weight:700;text-decoration:none">View VISIT-33 Singapore visit ↗</a><br><a href="../../GTN-Global-Trip/en/index.html" style="color:var(--gtn-gold);font-weight:700;text-decoration:none">Open the full GTN Global Trip archive ↗</a></div></aside>
+    </div>
+  </div>
+</section>
+
+<!-- 11 | Illustrative scenario -->
+<section class="gtn-slide dark" id="scenario">
+  <div class="gtn-slide-inner ipp-scenario">
+    <div><p class="gtn-eyebrow">HOW A PROGRAMME COULD TAKE SHAPE</p><h2 class="gtn-title">Example: Connecting a manufacturing park in China with German industry.</h2><p class="gtn-lead">A park focused on advanced manufacturing wants to help its tenant companies understand German industrial technology and identify potential equipment or technology partners. A possible programme could include:</p></div>
+    <div class="ipp-scenario-box"><span class="ipp-scenario-label">Illustrative scenario · not a completed project</span><div class="ipp-scenario-steps"><div class="ipp-scenario-step"><b>01 / Define the requirement</b><span>The park identifies two or three priority areas, such as industrial automation, precision equipment or automotive components.</span></div><div class="ipp-scenario-step"><b>02 / Identify the relevant market</b><span>GTN and the park define the target cities, company profiles and types of institutions that may be relevant.</span></div><div class="ipp-scenario-step"><b>03 / Develop the business agenda</b><span>Potential companies, industry organisations and technical institutions are approached. Meetings are included only when the host has confirmed.</span></div><div class="ipp-scenario-step"><b>04 / Organise the visit</b><span>The delegation visits selected companies and organisations and holds discussions around the needs of participating tenant companies.</span></div><div class="ipp-scenario-step"><b>05 / Record opportunities and next steps</b><span>The park receives meeting notes, company requirements, potential partner information and a follow-up action list.</span></div></div><p class="gtn-note">This is an example of how a programme could be structured. It is not a description of a completed GTN project or a confirmed German partner network.</p></div>
+  </div>
+</section>
+
+<!-- 12 | Project delivery process -->
+<section class="gtn-slide dark" id="process">
+  <div class="gtn-slide-inner">
+    <div class="slide-head"><div class="slide-head-copy"><p class="gtn-eyebrow">PROJECT DELIVERY</p><h2 class="gtn-title">From an industry requirement to a workable international programme.</h2><p class="gtn-lead">Each project begins with a defined objective. Before delivery, GTN and the commissioning organisation agree on the scope, participants, responsibilities, timeline, deliverables and budget.</p></div></div>
+    <div class="ipp-step-grid">
+      <article class="ipp-step"><span class="num">STEP 01</span><h3>Define industry needs</h3><p>Understand the park's priorities, tenant-company requirements and intended cooperation outcomes.<br><strong>Output:</strong> Project brief and agreed objectives.</p></article>
+      <article class="ipp-step"><span class="num">STEP 02</span><h3>Select markets &amp; partners</h3><p>Identify relevant countries, cities, organisations and potential companies based on the defined requirements.<br><strong>Output:</strong> Target-market outline and candidate list.</p></article>
+      <article class="ipp-step"><span class="num">STEP 03</span><h3>Design the programme</h3><p>Develop the agenda, participating-company profile, meeting topics, delivery plan and budget.<br><strong>Output:</strong> Programme proposal and delivery plan.</p></article>
+      <article class="ipp-step"><span class="num">STEP 04</span><h3>Confirm the scope</h3><p>Confirm participating companies, host organisations, responsibilities, timing and commercial terms.<br><strong>Output:</strong> Confirmed scope, responsibilities and agreed agenda.</p></article>
+      <article class="ipp-step"><span class="num">STEP 05</span><h3>Deliver the programme</h3><p>Coordinate briefings, visits, meetings, introductions and other agreed activities.<br><strong>Output:</strong> Activity records, meeting notes and agreed deliverables.</p></article>
+      <article class="ipp-step"><span class="num">STEP 06</span><h3>Follow up &amp; review</h3><p>Compile company requirements, discussions and potential cooperation opportunities. Agree on further actions where appropriate.<br><strong>Output:</strong> Follow-up list and programme review.</p></article>
+    </div>
+    <div class="ipp-resp"><div class="ipp-resp-card"><h3>The park / commissioning organisation</h3><ul><li>Define industry priorities and programme objectives.</li><li>Provide relevant information about the park and tenant companies.</li><li>Confirm participating companies, budget and key decisions.</li><li>Assess potential partners and make commercial decisions.</li></ul></div><div class="ipp-resp-card"><h3>GTN</h3><ul><li>Design the agreed programme and business agenda.</li><li>Coordinate relevant domestic and overseas organisations.</li><li>Contact companies, institutions and professional partners.</li><li>Organise agreed visits, meetings and business exchanges.</li><li>Compile meeting notes, company requirements and progress records.</li></ul></div></div>
+  </div>
+</section>
+
+<!-- 13 | Experience data -->
+<section class="gtn-slide ipp-soft" id="experience">
+  <div class="gtn-slide-inner">
+    <div class="slide-head ipp-experience-head"><div class="slide-head-copy"><p class="gtn-eyebrow">EXPERIENCE &amp; SELECTED ENGAGEMENTS</p><h2 class="gtn-title">Built on years of international business practice.</h2><p class="gtn-lead">GTN's programme work draws on the founding team's experience in international business, company visits and institutional exchange, alongside activities carried out under the GTN brand since its establishment.</p></div></div>
+    <div class="ipp-experience">
+    <div class="ipp-experience-copy">
+      <div class="ipp-metrics">
+        <div class="ipp-metric"><strong>2012</strong><span>The founding team's international business practice began.</span></div>
+        <div class="ipp-metric"><strong>2024</strong><span>The GTN brand was established.</span></div>
+        <div class="ipp-metric"><strong>20+</strong><span>Countries and territories represented in activity records.</span></div>
+        <div class="ipp-metric"><strong data-gtn-event-total>86</strong><span>Activity and cooperation records.</span></div>
+        <div class="ipp-metric"><strong>100+</strong><span>Entrepreneurs and industry professionals in the historical network.</span></div>
+        <div class="ipp-metric"><strong>1,000+</strong><span>Cumulative event participations across GTN activities.</span></div>
+      </div>
+      <div class="ipp-activity-breakdown"><h3>Activity record breakdown</h3>
+        <div class="activity-row"><span>Overseas study tours</span><div class="activity-bar"><i style="width:100%"></i></div><b data-gtn-event-cat="4">38</b></div>
+        <div class="activity-row"><span>Member exchanges</span><div class="activity-bar"><i style="width:44.7%"></i></div><b data-gtn-event-cat="1">17</b></div>
+        <div class="activity-row"><span>Industry salons</span><div class="activity-bar"><i style="width:39.5%"></i></div><b data-gtn-event-cat="2">15</b></div>
+        <div class="activity-row"><span>Company visits</span><div class="activity-bar"><i style="width:21.1%"></i></div><b data-gtn-event-cat="3">8</b></div>
+        <div class="activity-row"><span>Open classes</span><div class="activity-bar"><i style="width:21.1%"></i></div><b data-gtn-event-cat="5">8</b></div>
+      </div>
+      <p class="ipp-stats-note">Data note: Figures are based on GTN's public records as of 4 December 2026. Of the 38 overseas study tours, 29 are historical activities of the founding team from 2012 to 2019. The 100+ figure refers to entrepreneurs and industry professionals in GTN's historical network, not paid membership. Cumulative attendance is not de-duplicated by individual.</p>
+    </div>
+    <div class="ipp-experience-photos">
+      <div class="ipp-experience-photo"><figure><img class="ipp-img" src="../../../brand/partners/商务访问_印尼极兔-2026访问合影.webp" alt="2026 business visit group photo at J&amp;T Express Indonesia" loading="lazy"></figure><figcaption>Business visit to J&amp;T Express Indonesia</figcaption></div>
+      <div class="ipp-experience-photo"><figure><img class="ipp-img" src="../../../brand/partners/数据图示_印尼极兔董立鑫分享-印尼电商市场数据图.webp" alt="Sharing Indonesia e-commerce market data during the J&amp;T Express exchange" loading="lazy"></figure><figcaption>Market sharing during the Indonesia company exchange</figcaption></div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- 14 | Case studies -->
+<section class="gtn-slide" id="cases">
+  <div class="gtn-slide-inner">
+    <div class="slide-head"><div class="slide-head-copy"><p class="gtn-eyebrow">SELECTED INTERNATIONAL ENGAGEMENTS</p><h2 class="gtn-title">Selected international engagements</h2></div></div>
+    <div class="ipp-case-grid">
+      <article class="ipp-case"><figure><img class="ipp-img" src="../../../brand/partners/机构合作_雅加达世贸-世界贸易中心1号访问合影.webp" alt="Business delegation group photo at World Trade Centre 1, Jakarta" loading="lazy"></figure><div class="ipp-case-body"><div class="ipp-case-meta">JAKARTA · NOVEMBER 2026</div><h3>Industry and institutional exchange in Indonesia</h3><p>A business delegation initiated by the Heqinyi "Specialised and Sophisticated" Entrepreneurs Club and organised in cooperation with WTC Singapore visited the China Chamber of Commerce in Indonesia, the Shanghai Chamber of Commerce in Indonesia, iFlytek's Jakarta test base, WIPC and J&amp;T Express, and took part in the WTCA Asia-Pacific meeting.</p><div class="ipp-case-role">GTN founder Dong Lixin served as delegation leader and agenda coordinator throughout the programme.</div><a class="ipp-case-link" href="../../../events/visit-40-2026-indonesia/en/index.html">View the Jakarta visit record ↗</a></div></article>
+      <article class="ipp-case"><figure><img class="ipp-img" src="../../../brand/partners/机构合作_新加坡2-新加坡中华总商会访问合影.webp" alt="Visit group photo at Singapore Chinese Chamber of Commerce &amp; Industry" loading="lazy"></figure><div class="ipp-case-body"><div class="ipp-case-meta">SINGAPORE · NOVEMBER 2026</div><h3>Institutional and company visits</h3><p>The same delegation visited the Singapore Chinese Chamber of Commerce &amp; Industry, Enterprise Singapore and LinkedIn, and took part in exchanges involving DBS and OCBC, as well as meetings with local companies.</p><a class="ipp-case-link" href="../../../events/visit-41-2026-Singapore/en/index.html">View the Singapore visit record ↗</a></div></article>
+      <article class="ipp-case"><figure><img class="ipp-img" src="../../../brand/partners/工厂参访_走进富轩集团-企业参访合影.webp" alt="Group photo of the company visit to Fuson Group" loading="lazy"></figure><div class="ipp-case-body"><div class="ipp-case-meta">CAMEROON × CHINA</div><h3>Construction procurement and supplier engagement</h3><p>For a construction project in Cameroon, GTN supported industry scoping, supplier visits and business communication in China for windows, doors and furniture. The project party subsequently purchased products from Fuson Windows &amp; Doors. This records a completed product procurement, not completion of the wider construction project.</p><a class="ipp-case-link" href="../../../cases/en/buns-construction-cameroon/index.html">View the project record ↗</a></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- 15 | Commercial arrangements -->
+<section class="gtn-slide ipp-soft" id="commercial">
+  <div class="gtn-slide-inner">
+    <div class="slide-head"><div class="slide-head-copy"><p class="gtn-eyebrow">COOPERATION MODELS &amp; COMMERCIAL ARRANGEMENTS</p><h2 class="gtn-title">Choose a cooperation model that fits your park's objectives.</h2></div></div>
+    <div class="ipp-commercial">
+      <article class="ipp-commercial-card"><span class="num">01 / PROJECT COMMISSION</span><h3>Project commission</h3><p>The park commissions GTN to design and deliver a specific international programme around a defined industry, company requirement or target market.</p></article>
+      <article class="ipp-commercial-card"><span class="num">02 / ANNUAL PROGRAMME</span><h3>Annual programme</h3><p>Both parties agree on annual priorities, programme themes, activities, responsibilities and budget.</p></article>
+      <article class="ipp-commercial-card"><span class="num">03 / JOINT INITIATIVE</span><h3>Joint initiative</h3><p>The park and GTN jointly develop a programme, contributing agreed resources such as company mobilisation, overseas contacts, professional partners or programme funding.</p></article>
+      <article class="ipp-commercial-card"><span class="num">04 / PARTICIPATING COMPANIES</span><h3>Participating companies</h3><p>For selected delegations, briefings or targeted matchmaking activities, participating companies may pay a fee based on the agreed programme scope.</p></article>
+    </div>
+    <div class="ipp-cost"><h3>Programme fees and scope</h3><p>Fees depend on the industry focus, target market, programme duration, number of participating companies, overseas coordination requirements and delivery work involved. The proposal will distinguish, as applicable, between programme design and management fees and direct costs such as travel, accommodation, venues, interpretation, expert participation and local execution. GTN is responsible for the agreed scope of programme design, overseas coordination, business exchange and follow-up. Formal research, technical verification, legal and tax advice, investment due diligence and engineering implementation should be undertaken by qualified specialists. Business introductions and international exchange do not guarantee orders, investment or transaction outcomes.</p></div>
+  </div>
+</section>
+
+<!-- 16 | Cooperation enquiry form -->
+<section class="gtn-slide" id="contact">
+  <div class="gtn-slide-inner">
+    <div class="gtn-contact-panel">
+      <div class="gtn-contact-copy"><p class="gtn-eyebrow">DISCUSS AN INDUSTRY PARTNERSHIP</p><h2>What international opportunities are you looking to develop?</h2><p>Tell us about your park, priority industries, target markets and the companies or projects you hope to support. GTN will review the information and discuss a suitable programme scope based on your requirements and available resources.</p><figure class="ipp-contact-photo"><img class="ipp-img" src="../../../brand/partners/商务访问_现场讨论3-中外代表团会谈.webp" alt="Chinese and overseas delegations in business talks on industry cooperation" loading="lazy"></figure></div>
+      <div class="gtn-contact-form-wrap"><h3>Submit a park cooperation enquiry</h3>
+        <form class="gtn-lead-form" data-source="industrial-park-partnerships" data-intent="Industrial park international cooperation">
+          <div class="gtn-form-grid">
+            <div class="gtn-field"><label for="field-contactName">Contact name *</label><input id="field-contactName" type="text" name="contactName" placeholder="Your name" required></div>
+            <div class="gtn-field"><label for="field-company">Organisation / park name *</label><input id="field-company" type="text" name="company" placeholder="Enter the full name" required></div>
+            <div class="gtn-field"><label for="field-jobTitle">Job title</label><input id="field-jobTitle" type="text" name="jobTitle" placeholder="Your job title"></div>
+            <div class="gtn-field"><label for="field-email">Business email *</label><input id="field-email" type="email" name="email" placeholder="name@example.com" required></div>
+            <div class="gtn-field"><label for="field-phone">Phone / WhatsApp *</label><input id="field-phone" type="tel" name="phone" placeholder="Country code + phone number" required></div>
+            <div class="gtn-field"><label for="field-parkType">Park type</label><select id="field-parkType" name="parkType"><option value="">Select one</option><option>Industrial Park</option><option>Economic Development Zone</option><option>Science &amp; Technology Park</option><option>Local Industry Platform</option><option>Other</option></select></div>
+            <div class="gtn-field"><label for="field-industry">Priority industries</label><select id="field-industry" name="industry"><option value="">Select one</option><option>Advanced Manufacturing</option><option>Automotive &amp; Components</option><option>AI &amp; Digital Technology</option><option>Robotics &amp; Automation</option><option>New Energy &amp; Power</option><option>Other</option></select></div>
+            <div class="gtn-field"><label for="field-tenantCount">Number of tenant companies</label><select id="field-tenantCount" name="tenantCount"><option value="">Select one</option><option>Under 100</option><option>100–500</option><option>500–1,000</option><option>1,000–5,000</option><option>More than 5,000</option><option>Not sure</option></select></div>
+            <div class="gtn-field"><label for="field-market">Target markets</label><select id="field-market" name="market"><option value="">Select one</option><option>Singapore</option><option>Indonesia</option><option>Vietnam</option><option>Malaysia</option><option>Thailand</option><option>Germany</option><option>Wider Europe</option><option>Central Asia</option><option>Middle East</option><option>Africa</option><option>Other</option><option>Not yet decided</option></select></div>
+            <div class="gtn-field"><label for="field-programme">Cooperation focus</label><select id="field-programme" name="programme"><option value="">Select one</option><option>Industry Briefing</option><option>International Business Mission</option><option>Overseas Partner Sourcing</option><option>Technology &amp; Supply-chain Cooperation</option><option>Tenant-company Market Development</option><option>Annual Programme</option><option>Other</option></select></div>
+            <div class="gtn-field"><label for="field-stage">Current stage</label><select id="field-stage" name="stage"><option value="">Select one</option><option>Exploring opportunities</option><option>Defining industry priorities</option><option>Collecting tenant-company requirements</option><option>Looking for specific partners</option><option>Planning a business mission</option><option>Considering an annual programme</option></select></div>
+            <div class="gtn-field full"><label for="field-message">Programme requirements</label><textarea id="field-message" name="message" placeholder="Please describe your park's industry focus, the companies you aim to support, your target markets and the type of international engagement you have in mind."></textarea></div>
+          </div>
+          <label class="gtn-consent"><input type="checkbox" name="consent" required> I agree that GTN may use the information provided to respond to this enquiry. I have read the <a href="../../../privacy/en/index.html" target="_blank" rel="noopener">Privacy Policy</a>.</label>
+          <div class="gtn-submit-row"><button class="gtn-submit" type="submit">Submit Enquiry ↗</button><span class="gtn-form-note">Submitting an enquiry does not confirm a programme. GTN will review your requirements and contact you to discuss possible next steps.</span></div>
+          <p class="gtn-form-status" role="status" aria-live="polite" hidden></p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
 </main>
 <footer class="footer" data-depth="3"></footer>
 <script src="../../../data/marquee.js"></script>
@@ -423,17 +801,47 @@ body a{-webkit-tap-highlight-color:transparent}
 (function(){
   const nav=document.getElementById('gtnNav');
   const toggle=document.getElementById('gtnMenuToggle');
-  if(toggle&&nav){toggle.addEventListener('click',function(){const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',open?'true':'false');});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');}));}
+  if(toggle&&nav){
+    toggle.addEventListener('click',function(){const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',open?'true':'false');});
+    nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');}));
+  }
   const reveals=[...document.querySelectorAll('.gtn-reveal')];
   if('IntersectionObserver' in window){const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.08});reveals.forEach(el=>io.observe(el));}else{reveals.forEach(el=>el.classList.add('in'));}
   const slides=[...document.querySelectorAll('.gtn-slide')];
-  function moveSlide(delta){if(!slides.length)return;if(delta<0&&window.scrollY+window.innerHeight>=document.documentElement.scrollHeight-4){slides[slides.length-1].scrollIntoView({behavior:'smooth',block:'start'});return;}const hh=parseInt(getComputedStyle(document.documentElement).getPropertyValue('--gtn-header-height'))||76;let idx=0,dist=Infinity;slides.forEach((s,i)=>{const d=Math.abs(s.getBoundingClientRect().top-hh);if(d<dist){dist=d;idx=i;}});const i=idx+delta;if(i<0){window.scrollTo({top:0,behavior:'smooth'});return;}if(i>=slides.length){window.scrollTo({top:document.documentElement.scrollHeight,behavior:'smooth'});return;}slides[i].scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});}
-  const prev=document.body.dataset.prevPage;const next=document.body.dataset.nextPage;
+  const currentCount=document.getElementById('gtnCurrentSlide');
+  const totalCount=document.getElementById('gtnTotalSlides');
+  const progress=document.getElementById('gtnSlideProgress');
+  if(totalCount)totalCount.textContent=String(slides.length).padStart(2,'0');
+  let currentIndex=0;
+  function updatePageIndicator(index){
+    currentIndex=Math.max(0,Math.min(slides.length-1,index));
+    if(currentCount)currentCount.textContent=String(currentIndex+1).padStart(2,'0');
+    if(progress)progress.style.height=((currentIndex+1)/Math.max(1,slides.length)*100)+'%';
+  }
+  if('IntersectionObserver' in window&&slides.length){
+    const pageObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){const i=slides.indexOf(entry.target);if(i>=0)updatePageIndicator(i);}}),{threshold:.55});
+    slides.forEach(slide=>pageObserver.observe(slide));
+  }
+  function moveSlide(delta){
+    if(!slides.length||window.matchMedia('(max-width:980px)').matches)return;
+    const headerH=document.querySelector('.gtn-header')?.offsetHeight||76;
+    let idx=currentIndex,best=Infinity;
+    slides.forEach((slide,i)=>{const distance=Math.abs(slide.getBoundingClientRect().top-headerH);if(distance<best){best=distance;idx=i;}});
+    const next=Math.max(0,Math.min(slides.length-1,idx+delta));
+    const target=slides[next];
+    if(target){updatePageIndicator(next);target.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});}
+  }
+  document.getElementById('gtnPrevSlide')?.addEventListener('click',()=>moveSlide(-1));
+  document.getElementById('gtnNextSlide')?.addEventListener('click',()=>moveSlide(1));
   document.addEventListener('keydown',function(e){
-    if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)return;
-    const t=e.target;const tag=(t&&t.tagName||'').toLowerCase();if(['input','textarea','select','button'].includes(tag)||t.isContentEditable)return;
+    if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey||window.matchMedia('(max-width:980px)').matches)return;
+    const t=e.target;const tag=(t&&t.tagName||'').toLowerCase();
+    const pageControl=!!t?.closest?.('.gtn-page-controls');
+    if(['input','textarea','select'].includes(tag)||t?.isContentEditable||(tag==='button'&&!pageControl))return;
     if(['ArrowDown','ArrowRight','PageDown'].includes(e.key)){e.preventDefault();moveSlide(1);}
     else if(['ArrowUp','ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();moveSlide(-1);}
+    else if(e.key==='Home'){e.preventDefault();moveSlide(-currentIndex);}
+    else if(e.key==='End'){e.preventDefault();moveSlide(slides.length-currentIndex-1);}
   });
   document.querySelectorAll('.gtn-lead-form').forEach(form=>{
     form.addEventListener('submit',function(ev){
@@ -444,11 +852,11 @@ body a{-webkit-tap-highlight-color:transparent}
       const details=[];for(const [k,v] of data.entries()){if(!omit.has(k)&&String(v).trim())details.push(k+': '+String(v).trim());}
       const payload={name:get('contactName'),company:get('company'),contact:contact,brief:details.join('\n'),source:form.dataset.source||location.pathname,intents:form.dataset.intent||'Programme Partnership'};
       const status=form.querySelector('.gtn-form-status');const submit=form.querySelector('[type="submit"]');
-      form.dataset.busy='1';if(submit){submit.disabled=true;submit.dataset.old=submit.textContent;submit.textContent='SUBMITTING…';}
+      form.dataset.busy='1';if(submit){submit.disabled=true;submit.dataset.old=submit.textContent;submit.textContent='Submitting…';}
       fetch('/feishu-proxy',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)})
         .then(r=>{if(!r.ok)throw new Error('network');return r.json();})
         .then(result=>{if(!result||!result.ok)throw new Error('submit');if(status){status.hidden=false;status.textContent='Thank you. Your enquiry has been submitted.';status.classList.remove('error');}form.reset();})
-        .catch(()=>{if(status){status.hidden=false;status.textContent='We could not submit your enquiry. Please try again later or contact GTN using the details at the bottom of this page.';status.classList.add('error');}})
+        .catch(()=>{if(status){status.hidden=false;status.textContent='We could not submit your enquiry. Please try again later, or contact GTN using the details at the bottom of this page.';status.classList.add('error');}})
         .finally(()=>{form.dataset.busy='';if(submit){submit.disabled=false;submit.textContent=submit.dataset.old||'Submit enquiry';}});
     });
   });
