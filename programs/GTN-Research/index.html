@@ -153,7 +153,6 @@
       
       <a href="../../programs/GTN-Research/index.html">产业闭门研讨</a>
       <a href="../../programs/singapore-china/index.html">新加坡 ⇄ 中国科技跨境项目</a>
-      <a href="../../calendar.html">近期日程</a>
       <a href="../../courses/index.html">出海增长陪伴</a>
       <a href="../../programs/featured/chuhaiban/index.html">和君商学院出海班</a>
     </div>
@@ -469,7 +468,7 @@
     }).sort(function(a,b){return String(a.date_start||'9999').localeCompare(String(b.date_start||'9999'));}).slice(0,1);
     var cHtml=cal.length?('<ul class="desk-list">'+cal.map(function(c){
       return '<li><span class="desk-t">'+esc(monthOnly(c.date_text)||'')+'　'+esc(c.product)+'</span><span class="desk-status">'+esc(c.status==='planning'?'筹备中 · 登记意向':(c.status||''))+'</span></li>';
-    }).join('')+'</ul><a class="desk-more" href="../../calendar.html">查看完整日程 &rarr;</a>'):undefined;
+    }).join('')+'</ul>'):undefined;
 
     left.innerHTML = mod('01','研究报告',rHtml) + mod('02','往期考察与调研',eHtml);
     right.innerHTML = mod('03','对口顾问',aHtml) + mod('04','当地运营中心',oHtml) + mod('05','下一次相关活动',cHtml);

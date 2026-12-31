@@ -52,8 +52,10 @@
     .gtn-section-head-copy{max-width:780px}
     .gtn-section-title{font:700 clamp(27px,3.3vw,42px)/1.35 'Noto Serif SC','Songti SC',serif;letter-spacing:-.02em;color:var(--gtn-ink);margin:0}
     .gtn-section-lead{max-width:760px;margin:14px 0 0;color:var(--gtn-muted);font-size:15px;line-height:1.9}
-    .gtn-inline-link{display:inline-flex;align-items:center;gap:9px;color:var(--gtn-green);font-size:13px;font-weight:700;text-decoration:none;border-bottom:1px solid rgba(71,125,112,.45);padding-bottom:4px;white-space:nowrap;transition:gap .2s,color .2s}
-    .gtn-inline-link:hover{gap:14px;color:var(--gtn-deep)}
+    .gtn-inline-link{display:inline-flex;align-items:center;gap:8px;color:var(--gtn-green);font-size:14px;font-weight:800;text-decoration:none;border-bottom:2px solid rgba(71,125,112,.55);padding-bottom:5px;white-space:nowrap;transition:gap .2s,color .2s,border-color .2s}
+    .gtn-inline-link span{display:inline-block;transition:transform .2s}
+    .gtn-inline-link:hover{gap:12px;color:var(--gtn-deep);border-color:var(--gtn-deep)}
+    .gtn-inline-link:hover span{transform:translateX(4px)}
     .gtn-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;text-decoration:none;font-size:13px;font-weight:700;letter-spacing:.02em;transition:transform .2s,background .2s,border-color .2s;color:var(--gtn-ink);border:1px solid transparent;border-radius:2px}
     .gtn-btn:hover{transform:translateY(-2px)}
     .gtn-btn-primary{background:var(--gtn-gold);color:var(--gtn-deep)}
@@ -118,17 +120,18 @@
     .gtn-card-no{font:11px 'IBM Plex Mono',monospace;color:var(--gtn-green);letter-spacing:1.5px}
     .gtn-audience-card h3{font:700 19px/1.5 'Noto Serif SC',serif;color:var(--gtn-ink);margin:22px 0 8px}
     .gtn-audience-card p{font-size:13px;line-height:1.85;color:var(--gtn-muted);margin:0}
-    .gtn-audience-foot{margin-top:auto;padding-top:20px;font-size:11px;color:var(--gtn-green);font-weight:700}
-    .gtn-audience-foot::after{content:"↗";margin-left:8px}
+    .gtn-audience-foot{margin-top:auto;padding-top:18px;display:flex;flex-direction:column;gap:11px;font-size:11px;line-height:1.65;color:var(--gtn-muted);font-weight:400}
+    .gtn-audience-cta{display:flex;align-items:center;justify-content:space-between;gap:8px;padding-top:10px;border-top:1px solid var(--gtn-line);color:var(--gtn-green);font-size:12px;font-weight:800;letter-spacing:.02em;transition:color .2s}
+    .gtn-audience-cta i{font-style:normal;transition:transform .2s}
+    .gtn-audience-card:hover .gtn-audience-cta{color:var(--gtn-deep)}
+    .gtn-audience-card:hover .gtn-audience-cta i{transform:translateX(4px)}
     .gtn-audience-img{display:none}
     /* Programs */
     .gtn-programs{background:var(--gtn-white)}
     .gtn-program-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-    .gtn-program-card{display:grid;grid-template-columns:minmax(180px,.72fr) minmax(0,1.28fr);min-height:300px;background:var(--gtn-paper);border:1px solid var(--gtn-line);transition:border-color .25s,transform .25s}
-    .gtn-program-card:hover{border-color:rgba(71,125,112,.55);transform:translateY(-3px)}
+    .gtn-program-card{display:grid;grid-template-columns:minmax(180px,.72fr) minmax(0,1.28fr);min-height:300px;background:var(--gtn-paper);border:1px solid var(--gtn-line)}
     .gtn-program-image{position:relative;min-height:100%;overflow:hidden;background:var(--gtn-deep-2)}
-    .gtn-program-image img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s var(--gtn-ease)}
-    .gtn-program-card:hover .gtn-program-image img{transform:scale(1.045)}
+    .gtn-program-image img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
     .gtn-program-image::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(8,25,22,.34),transparent 68%)}
     .gtn-program-image-no{position:absolute;z-index:2;left:17px;top:15px;color:white;font:10px 'IBM Plex Mono',monospace;letter-spacing:1.3px}
     .gtn-program-body{display:flex;flex-direction:column;padding:25px 25px 22px}
@@ -139,8 +142,8 @@
     .gtn-program-meta{margin-top:14px;padding-top:12px;border-top:1px solid var(--gtn-line);font-size:11px;line-height:1.7;color:var(--gtn-ink)}
     .gtn-program-meta strong{color:var(--gtn-green);font-weight:700}
     .gtn-program-action{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:18px}
-    .gtn-program-action a{font-size:11px;color:var(--gtn-green);font-weight:800;text-decoration:none}
-    .gtn-program-action a:hover{color:var(--gtn-deep)}
+    .gtn-program-action a{font-size:11.5px;color:var(--gtn-green);font-weight:800;text-decoration:none;border:1px solid rgba(71,125,112,.55);border-radius:2px;padding:6px 12px;background:rgba(255,254,250,.75);transition:background .2s,color .2s,border-color .2s}
+    .gtn-program-action a:hover{background:var(--gtn-green);border-color:var(--gtn-green);color:#fff}
     .gtn-program-action span{font:10px 'IBM Plex Mono',monospace;color:#a2aaa2}
     /* Industry and regions */
     .gtn-sectors{background:var(--gtn-paper-2)}
@@ -155,8 +158,7 @@
     .gtn-regions-head p{max-width:570px;margin:0;font-size:12px;color:var(--gtn-muted);line-height:1.8}
     .gtn-region-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
     .gtn-region-card{position:relative;min-height:260px;overflow:hidden;background:var(--gtn-deep);color:white}
-    .gtn-region-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.76;transition:transform .6s var(--gtn-ease)}
-    .gtn-region-card:hover img{transform:scale(1.05)}
+    .gtn-region-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.76}
     .gtn-region-card::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(8,23,20,.94),rgba(8,23,20,.06) 84%)}
     .gtn-region-content{position:absolute;z-index:2;left:22px;right:20px;bottom:20px}
     .gtn-region-no{font:9px 'IBM Plex Mono',monospace;color:var(--gtn-gold);letter-spacing:1.4px}
@@ -166,11 +168,9 @@
     /* Cases */
     .gtn-cases{background:var(--gtn-white)}
     .gtn-case-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}
-    .gtn-case-card{display:flex;flex-direction:column;border:1px solid var(--gtn-line);background:var(--gtn-paper);min-width:0;transition:transform .25s,border-color .25s}
-    .gtn-case-card:hover{transform:translateY(-4px);border-color:rgba(71,125,112,.52)}
+    .gtn-case-card{display:flex;flex-direction:column;border:1px solid var(--gtn-line);background:var(--gtn-paper);min-width:0}
     .gtn-case-visual{height:220px;position:relative;overflow:hidden;background:var(--gtn-deep-2)}
-    .gtn-case-visual img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--gtn-ease)}
-    .gtn-case-card:hover .gtn-case-visual img{transform:scale(1.04)}
+    .gtn-case-visual img{width:100%;height:100%;object-fit:cover}
     .gtn-case-pair{display:grid;grid-template-columns:1fr 1fr;gap:2px;height:100%}
     .gtn-case-pair img{min-width:0;min-height:0}
     .gtn-case-label{position:absolute;left:15px;top:14px;padding:5px 9px;background:rgba(12,32,30,.86);color:var(--gtn-gold);font:9px 'IBM Plex Mono',monospace;letter-spacing:1px}
@@ -181,8 +181,8 @@
     .gtn-case-status{margin-top:14px;padding-top:12px;border-top:1px solid var(--gtn-line);font-size:11px;color:var(--gtn-ink)}
     .gtn-case-status b{color:var(--gtn-green)}
     .gtn-case-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:17px}
-    .gtn-case-links a{font-size:11px;color:var(--gtn-green);font-weight:800;text-decoration:none}
-    .gtn-case-links a:hover{text-decoration:underline}
+    .gtn-case-links a{display:inline-flex;align-items:center;gap:8px;font-size:12px;color:var(--gtn-green);font-weight:800;text-decoration:none;border:1px solid rgba(71,125,112,.55);border-radius:2px;padding:7px 14px;background:rgba(255,254,250,.75);transition:background .2s,color .2s,border-color .2s}
+    .gtn-case-links a:hover{background:var(--gtn-green);border-color:var(--gtn-green);color:#fff;text-decoration:none}
     .gtn-case-footnote{margin:22px 0 0;color:var(--gtn-muted);font-size:10.5px;line-height:1.8}
     /* Work process */
     .gtn-process{background:#e9e7de}
@@ -201,8 +201,8 @@
     .gtn-process-col p{font-size:11px;line-height:1.85;color:var(--gtn-muted);margin:0}
     .gtn-process-boundary{margin:18px 0 0;padding:13px 16px;background:rgba(21,48,44,.055);font-size:10.5px;color:var(--gtn-muted);line-height:1.8}
     .gtn-process-network{margin:16px 0 0;font-size:12.5px;color:#44554d;line-height:1.8}
-    .gtn-process-network a{color:var(--gtn-green);font-weight:700;text-decoration:none}
-    .gtn-process-network a:hover{color:var(--gtn-deep)}
+    .gtn-process-network a{color:var(--gtn-green);font-weight:800;text-decoration:none;border-bottom:1px solid rgba(71,125,112,.55);padding-bottom:2px;white-space:nowrap}
+    .gtn-process-network a:hover{color:var(--gtn-deep);border-color:var(--gtn-deep)}
     /* Proof / why GTN */
     .gtn-proof{position:relative;background:var(--gtn-deep);color:var(--gtn-white);overflow:hidden}
     .gtn-proof::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 80% 20%,rgba(71,125,112,.18),transparent 44%);pointer-events:none}
@@ -223,8 +223,7 @@
     .gtn-proof-photo-grid{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:180px 180px;gap:9px}
     .gtn-proof-photo{position:relative;overflow:hidden;background:var(--gtn-deep-2)}
     .gtn-proof-photo:first-child{grid-row:span 2}
-    .gtn-proof-photo img{width:100%;height:100%;object-fit:cover;opacity:.88;transition:transform .55s}
-    .gtn-proof-photo:hover img{transform:scale(1.05)}
+    .gtn-proof-photo img{width:100%;height:100%;object-fit:cover;opacity:.88}
     .gtn-proof-photo span{position:absolute;left:10px;bottom:9px;padding:4px 7px;background:rgba(8,25,22,.78);font-size:9px;color:white}
     .gtn-proof-points{display:grid;grid-template-columns:1fr 1fr;gap:17px 22px}
     .gtn-proof-point{padding-top:13px;border-top:1px solid rgba(255,255,255,.17)}
@@ -293,11 +292,12 @@
     .gtn-insight-img{height:190px;overflow:hidden;background:var(--gtn-deep-2)}
     .gtn-insight-img img{width:100%;height:100%;object-fit:cover;transition:transform .55s}
     .gtn-insight-card:hover .gtn-insight-img img{transform:scale(1.04)}
-    .gtn-insight-copy{padding:19px 20px 21px}
+    .gtn-insight-copy{padding:19px 20px 21px;display:flex;flex-direction:column;flex:1}
     .gtn-insight-copy small{font:9px 'IBM Plex Mono',monospace;color:var(--gtn-green);letter-spacing:1.4px}
     .gtn-insight-copy h3{font:700 18px 'Noto Serif SC',serif;color:var(--gtn-ink);margin:8px 0}
     .gtn-insight-copy p{font-size:11px;color:var(--gtn-muted);line-height:1.8;margin:0}
-    .gtn-insight-copy b{display:inline-block;margin-top:14px;color:var(--gtn-green);font-size:11px}
+    .gtn-insight-copy b{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:auto;padding-top:12px;border-top:1px solid var(--gtn-line);color:var(--gtn-green);font-size:12px;font-weight:800;transition:color .2s}
+    .gtn-insight-card:hover .gtn-insight-copy b{color:var(--gtn-deep)}
     
 html.fs-on{scroll-padding-top:calc(var(--gtn-header-height) + 1px)}
 html.fs-on .gtn-section,html.fs-on .gtn-contact,html.fs-on #members{scroll-margin-top:0}
@@ -595,7 +595,7 @@ html body .gtn-home-redesign main>section[id],html body #members{scroll-margin-t
 .gtn-insights .gtn-insight-copy small{font-size:9.5px;letter-spacing:1.2px}
 .gtn-insights .gtn-insight-copy h3{font-size:19px!important;margin:10px 0}
 .gtn-insights .gtn-insight-copy p{font-size:12px;line-height:1.8}
-.gtn-insights .gtn-insight-copy b{font-size:11px;margin-top:14px}
+.gtn-insights .gtn-insight-copy b{font-size:11px;margin-top:auto;padding-top:12px}
 
 /* 11 / Contact */
 .gtn-contact{min-height:calc(100svh - var(--gtn-header-height));min-height:calc(100vh - var(--gtn-header-height));display:flex;align-items:center;padding:16px 0}
@@ -892,7 +892,7 @@ html.fs-on .gtn-insights .gtn-insight-copy{padding:28px 30px 30px}
 html.fs-on .gtn-insights .gtn-insight-copy small{font-size:11.5px!important}
 html.fs-on .gtn-insights .gtn-insight-copy h3{font-size:24px!important;margin:12px 0}
 html.fs-on .gtn-insights .gtn-insight-copy p{font-size:14px!important;line-height:1.82}
-html.fs-on .gtn-insights .gtn-insight-copy b{font-size:13px!important;margin-top:18px}
+html.fs-on .gtn-insights .gtn-insight-copy b{font-size:13px!important;margin-top:auto;padding-top:18px}
 html.fs-on #insights .gtn-eyebrow{margin-bottom:18px}
 html.fs-on #insights .gtn-section-title{margin-bottom:18px}
 html.fs-on #insights .gtn-section-lead{margin-top:16px}
@@ -1003,28 +1003,28 @@ html.fs-on .gtn-entity-tags{font-size:10.5px!important;padding-top:3px}
               <h3>产业园区与地方产业平台</h3>
               <p>希望推动本地产业国际化，寻找海外产业资源、技术企业、市场渠道和国际合作伙伴。</p>
               <div class="gtn-audience-img"><img src="brand/img/industrial-park-partnerships/园区实景_光伏风电与模块化产业园全景-9.webp" alt="产业园与新能源产业设施" loading="lazy"></div>
-              <div class="gtn-audience-foot">国际产业交流 · 海外机构合作 · 产业链资源对接</div>
+              <div class="gtn-audience-foot"><span>国际产业交流 · 海外机构合作 · 产业链资源对接</span><span class="gtn-audience-cta">了解该合作方向 <i>↗</i></span></div>
             </a>
             <a class="gtn-audience-card gtn-reveal" href="programs/industry-association-partnerships/index.html">
               <span class="gtn-card-no">02 / ASSOCIATIONS</span>
               <h3>行业协会与产业组织</h3>
               <p>希望帮助会员企业了解海外产业趋势、拓展国际联系，组织专题市场交流和企业互访。</p>
               <div class="gtn-audience-img"><img src="brand/img/industrial-park-partnerships/行业论坛_国际产业专题圆桌-5.webp" alt="行业协会专题圆桌交流" loading="lazy"></div>
-              <div class="gtn-audience-foot">国际代表团 · 专题研讨 · 会员企业海外交流</div>
+              <div class="gtn-audience-foot"><span>国际代表团 · 专题研讨 · 会员企业海外交流</span><span class="gtn-audience-cta">了解该合作方向 <i>↗</i></span></div>
             </a>
             <a class="gtn-audience-card gtn-reveal" href="programs/corporate-cross-border-projects/index.html">
               <span class="gtn-card-no">03 / ENTERPRISES</span>
               <h3>企业集团与产业链企业</h3>
               <p>希望了解产业链全球布局，寻找海外技术、客户、供应商、产能及战略合作对象。</p>
               <div class="gtn-audience-img"><img src="brand/img/industrial-park-partnerships/技术展示_产品C园区海外产业合作伙伴计划-机械臂展示.webp" alt="企业跨境技术与供应链合作" loading="lazy"></div>
-              <div class="gtn-audience-foot">市场交流 · 供应链寻源 · 定向商务洽谈</div>
+              <div class="gtn-audience-foot"><span>市场交流 · 供应链寻源 · 定向商务洽谈</span><span class="gtn-audience-cta">了解该合作方向 <i>↗</i></span></div>
             </a>
             <a class="gtn-audience-card gtn-reveal" href="programs/international-partnerships/index.html">
               <span class="gtn-card-no">04 / INTERNATIONAL PARTNERS</span>
               <h3>海外商协会与国际产业机构</h3>
               <p>希望连接中国的产业集群、企业和合作平台，开展双向商务交流与联合项目。</p>
               <div class="gtn-audience-img"><img src="brand/portrait/机构合作_柏林驻华联络处1-交流合影.webp" alt="柏林驻华联络处交流合影" loading="lazy"></div>
-              <div class="gtn-audience-foot">中国企业资源 · 联合项目 · 区域合作</div>
+              <div class="gtn-audience-foot"><span>中国企业资源 · 联合项目 · 区域合作</span><span class="gtn-audience-cta">了解该合作方向 <i>↗</i></span></div>
             </a>
           </div>
         </div>
@@ -1076,7 +1076,7 @@ html.fs-on .gtn-entity-tags{font-size:10.5px!important;padding-top:3px}
               </div>
             </article>
             <article class="gtn-program-card gtn-reveal">
-              <div class="gtn-program-image"><span class="gtn-program-image-no">PROGRAM 04</span><picture><source media="(max-width:560px)" srcset="brand/portrait/mobile/机构合作_WTCA首席执行官Annette Gregg-年会合影.webp"><img src="brand/portrait/机构合作_WTCA首席执行官Annette Gregg-合影.webp" alt="WTCA首席执行官 Annette Gregg 在WTCA亚太会议2026现场" loading="lazy"></picture></div>
+              <div class="gtn-program-image"><span class="gtn-program-image-no">PROGRAM 04</span><picture><source media="(max-width:560px)" srcset="brand/portrait/mobile/机构合作_WTCA首席执行官Annette%20Gregg-年会合影.webp"><img src="brand/portrait/机构合作_WTCA首席执行官Annette Gregg-合影.webp" alt="WTCA首席执行官 Annette Gregg 在WTCA亚太会议2026现场" loading="lazy"></picture></div>
               <div class="gtn-program-body">
                 <span class="gtn-program-kicker">ANNUAL INTERNATIONAL COOPERATION</span>
                 <h3>园区／协会年度国际合作计划</h3>
@@ -1175,7 +1175,7 @@ html.fs-on .gtn-entity-tags{font-size:10.5px!important;padding-top:3px}
               </div>
             </article>
             <article class="gtn-case-card gtn-reveal">
-              <div class="gtn-case-visual"><img src="cases/image/case-singapore-china-ai-3d-data.webp" alt="AI训练三维空间数据概念图，非项目数据样本" loading="lazy"><span class="gtn-case-label">SINGAPORE × CHINA · AI DATA</span></div>
+              <div class="gtn-case-visual"><img src="cases/ai-3d-data/3d-ai.webp" alt="AI训练三维空间数据概念图，非项目数据样本" loading="lazy"><span class="gtn-case-label">SINGAPORE × CHINA · AI DATA</span></div>
               <div class="gtn-case-body">
                 <span class="gtn-case-region">CROSS-BORDER TECHNOLOGY MATCHING</span>
                 <h3>新加坡 AI 训练三维数据资源对接</h3>
@@ -1372,14 +1372,16 @@ html.fs-on .gtn-entity-tags{font-size:10.5px!important;padding-top:3px}
           #hm-news .gtn-insight-copy small{font-size:8.5px;letter-spacing:1px}
           #hm-news .gtn-insight-copy h3{font-size:14.5px!important;line-height:1.38;margin:6px 0}
           #hm-news .gtn-insight-copy p{font-size:10.5px;line-height:1.62;margin:0}
-          #hm-news .gtn-insight-copy b{font-size:10px;margin-top:8px}
+          #hm-news .gtn-insight-copy b{font-size:10px;margin-top:auto;padding-top:8px}
           #hm-news .hm-news-latest{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 18px;margin-top:clamp(10px,1.5vh,16px)}
-          #hm-news .hm-news-latest a{display:flex;align-items:baseline;gap:10px;min-width:0;padding:6px 0;border-top:1px solid rgba(0,0,0,.08);color:inherit;text-decoration:none;font-size:12.5px;line-height:1.55}
-          #hm-news .hm-news-latest a:hover{opacity:.75}
+          #hm-news .hm-news-latest a{display:flex;align-items:baseline;gap:10px;min-width:0;padding:6px 8px;margin:0 -8px;border-top:1px solid rgba(0,0,0,.08);color:inherit;text-decoration:none;font-size:12.5px;line-height:1.55;transition:background .2s,color .2s}
+          #hm-news .hm-news-latest a::after{content:"→";flex:0 0 auto;color:var(--gtn-green);font-weight:700;transition:transform .2s}
+          #hm-news .hm-news-latest a:hover{background:rgba(71,125,112,.09);color:var(--gtn-deep)}
+          #hm-news .hm-news-latest a:hover::after{transform:translateX(4px)}
           #hm-news .hm-news-latest span{flex:0 0 auto;color:#B08A3E;font:700 11px 'IBM Plex Mono',monospace}
-          #hm-news .hm-news-latest b{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:500}
+          #hm-news .hm-news-latest b{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:500}
           #hm-news .hm-news-bottom{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:10px;font-size:11.5px;opacity:.8}
-          #hm-news .hm-news-bottom a{color:#B08A3E;text-decoration:none;font-weight:700}
+          #hm-news .hm-news-bottom a{color:#B08A3E;text-decoration:none;font-weight:700;border-bottom:1px solid rgba(176,138,62,.5);padding-bottom:2px}
           @media(max-width:1100px){#hm-news .gtn-insight-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#hm-news .gtn-insight-img{height:160px}}
           @media(max-width:720px){#hm-news .hm-news-latest{grid-template-columns:1fr}#hm-news .gtn-insight-grid{grid-template-columns:1fr}}
         </style>
@@ -1491,7 +1493,6 @@ html.fs-on .gtn-entity-tags{font-size:10.5px!important;padding-top:3px}
         <nav class="ft-nav" aria-label="页尾导航">
           <div class="ft-nav-col">
             <a href="/research/reports/index.html">产业出海研究报告</a>
-            <a href="/calendar.html">出海日程</a>
             <a href="/programs/GTN-China-Tour/index.html">全球 CEO 中国行</a>
             <a href="/about/faq/index.html">常见问题</a>
             <a href="/advisors/index.html">专家顾问</a>

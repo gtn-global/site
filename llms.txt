@@ -60,6 +60,7 @@
 - [张雅莉｜全球财富配置与家族财富传承实践｜海鑫汇](https://gatewaytonew.com/members/zhang-yali/)：海鑫汇专家顾问张雅莉是全球财富与家族办公室专家，专注全球财富配置与家族财富传承，具备跨境资产与家族办公室服务实战能力。
 - [Zhao Weidong | ADVISORS | GTN](https://gatewaytonew.com/members/zhao-weidong/en/)：Zhao Weidong — Corporate restructuring &amp; investment advisor — GTN Global Network ADVISORS.
 - [赵伟栋｜困境投资、价值创造与全球化投资实践｜海鑫汇](https://gatewaytonew.com/members/zhao-weidong/)：海鑫汇专家顾问赵伟栋是北京博雅春芽投资有限公司创始人、董事长，专注困境投资与价值创造，具备全球化投资与企业重组的实战能力。
+- [孙有彬｜海特新能董事长｜海鑫汇全球会员](https://gatewaytonew.com/members/sun-youbin/)：孙有彬，海特新能董事长，关注新能源电力电气领域。海鑫汇 GTN 全球企业家与产业人士网络成员档案。
 
 
 ## 运营中心
@@ -76,8 +77,6 @@
 ## 核心页面
 
 - [常见问题 FAQ｜海鑫汇 GTN](https://gatewaytonew.com/about/faq/)：海鑫汇 GTN 常见问题：是否承诺成交、活动收费、创始人身份披露、GatewayToNew CEO tour 是什么。另附出海前先问自己的四个问题。
-- [Upcoming Events & Field Visits | Gateway To New (GTN)](https://gatewaytonew.com/calendar-en)：Confirmed GTN events, field visits and programmes — only confirmed entries appear here, with dates, location, type and registration.
-- [出海行程与活动日程｜海鑫汇 GTN](https://gatewaytonew.com/calendar)：海鑫汇 GTN 出海行程与活动日程：只显示确认过的条目，含时间、名称、类型、状态与报名方式。近期暂无确认日程时，可登记意向，有新日程第一时间通知。
 - [航空物流技术资源对接｜GTN 案例](https://gatewaytonew.com/cases/aerial-logistics/case-aerial-logistics.html)：航空物流企业与无人机技术资源对接案例。
 - [AI 三维数据资源对接｜GTN 案例](https://gatewaytonew.com/cases/ai-3d-data/case-ai-3d-data.html)：AI 训练三维数据采购与资源连接案例。
 - [喀麦隆 BUNS Construction｜中国工程配套产业考察与采购 · GTN 案例](https://gatewaytonew.com/cases/buns-construction-cameroon/)：喀麦隆 BUNS Construction 中国工程配套产业考察与采购案例：围绕工程项目需求开展门窗、家具产业调研与供应商考察，最终完成富轩门窗产品采购。
@@ -295,12 +294,10 @@
 - [中国新能源电力电气出海研究报告 | 海鑫汇 Gateway To New](https://gatewaytonew.com/research/researchreport/cleantech-cover.html)：海鑫汇 Gateway To New (GTN) 中国新能源电力电气出海研究报告系列海报，呈现该产业研究报告的主题与发布信息。
 - [中国新能源电力电气出海研究报告 | 海鑫汇 Gateway To New](https://gatewaytonew.com/research/researchreport/cover.html)：海鑫汇 Gateway To New (GTN) 中国新能源电力电气出海研究报告系列海报，呈现该产业研究报告的主题与发布信息。
 - [Hejun Group / Hejun Consulting | STRATEGIC PARTNERS | GTN](https://gatewaytonew.com/strategic-partners/en/hejun.html)：Hejun Group / Hejun Consulting — — GTN Global Network STRATEGIC PARTNERS.
-- [STRATEGIC PARTNERS | Global Network | GTN](https://gatewaytonew.com/strategic-partners/en/)：GTN Global Network — STRATEGIC PARTNERS: searchable profiles by industry, region and capability.
 - [International Trade Club of Chicago | STRATEGIC PARTNERS | GTN](https://gatewaytonew.com/strategic-partners/en/itcc.html)：International Trade Club of Chicago — — GTN Global Network STRATEGIC PARTNERS.
 - [University of International Business and Economics | STRATEGIC PARTNERS | GTN](https://gatewaytonew.com/strategic-partners/en/uibe.html)：University of International Business and Economics — — GTN Global Network STRATEGIC PARTNERS.
 - [World Trade Center Singapore | STRATEGIC PARTNERS | GTN](https://gatewaytonew.com/strategic-partners/en/wtc-singapore.html)：World Trade Center Singapore — — GTN Global Network STRATEGIC PARTNERS.
 - [和君集团 / 和君咨询 | 战略合作伙伴 | GTN](https://gatewaytonew.com/strategic-partners/hejun.html)：和君集团 / 和君咨询 — — GTN Global Network 战略合作伙伴.
-- [STRATEGIC PARTNERS 战略合作伙伴 | 海鑫汇 GTN](https://gatewaytonew.com/strategic-partners/)：海鑫汇 GTN 全球网络 STRATEGIC PARTNERS｜按产业、区域与资源能力搜索战略合作伙伴档案。
 - [International Trade Club of Chicago | 战略合作伙伴 | GTN](https://gatewaytonew.com/strategic-partners/itcc.html)：International Trade Club of Chicago — — GTN Global Network 战略合作伙伴.
 - [海鑫汇相关新闻报道 · 海鑫汇内容中心](https://gatewaytonew.com/strategic-partners/news/)：海鑫汇与和君集团、学术机构、国际组织的关系型报道，及行业媒体报道，附原文链接。News coverage and event reports on 海鑫汇 and its partners, with original source links.
 - [对外经济贸易大学 | 战略合作伙伴 | GTN](https://gatewaytonew.com/strategic-partners/uibe.html)：对外经济贸易大学 — — GTN Global Network 战略合作伙伴.

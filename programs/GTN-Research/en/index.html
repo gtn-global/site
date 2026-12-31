@@ -154,7 +154,6 @@
 
 <a href="../../../programs/GTN-Research/en/index.html">Industry Roundtables</a>
 <a href="../../../programs/singapore-china/en/index.html">Singapore–China Technology Programme</a>
-<a href="../../../calendar-en.html">Upcoming Events</a>
 <a href="../../../courses/en/index.html">Global Growth Programme</a>
 <a href="../../../programs/featured/chuhaiban/en/index.html">Hejun Business School Global Expansion Programme</a>
 </div>
@@ -177,8 +176,8 @@
     <div class="gtn-cover-grid">
       <div>
         <p class="gtn-cover-kicker">INDUSTRY &amp; MARKET OPPORTUNITY</p>
-        <h1>Global industry chains &amp;<span>regional opportunities</span></h1>
-        <p class="gtn-cover-lead">Start with judgement: how industry chains are laid out globally, and where the opportunities may be.</p>
+        <h1>Global Industry Value Chains and <span>Regional Opportunities</span></h1>
+        <p class="gtn-cover-lead">Start with evidence: understand how global industry value chains are organised and where regional opportunities may lie.</p>
         <p class="gtn-cover-desc">Around one specific industry, we bring together industry experts, company representatives and overseas institutions to exchange views on the global distribution of industry chains, regional trends, market demand and potential cooperation directions — helping the client shortlist markets and topics worth acting on.</p>
       </div>
       <div class="gtn-cover-visual" aria-hidden="true"></div>
@@ -193,7 +192,7 @@
 <section class="section-cn alt gtn-page" id="track-record">
  <div class="section-inner">
   <div class="section-head">
-   <div><div class="section-label">SELECTED COMPANY VISITS</div><h2 class="section-title">The Chinese companies<br>we have visited.</h2></div>
+   <div><div class="section-label">SELECTED COMPANY VISITS</div><h2 class="section-title">Company Visits<br>in China</h2></div>
    <p class="section-desc">Below are the publicly recorded company visits, industry study tours and exchange activities of GTN and its partners. They show our practice in organising company visits and industry exchanges, and do not mean these activities were all dedicated overseas CEO delegations.</p>
   </div>
   <div class="proof-gallery">
@@ -476,7 +475,7 @@
     }).sort(function(a,b){return String(a.date_start||'9999').localeCompare(String(b.date_start||'9999'));}).slice(0,1);
     var cHtml=cal.length?('<ul class="desk-list">'+cal.map(function(c){
       return '<li><span class="desk-t">'+esc(monthOnly(c.date_text)||'')+'　'+esc(c.product)+'</span><span class="desk-status">'+esc(c.status==='planning'?'筹备中 · 登记意向':(c.status||''))+'</span></li>';
-    }).join('')+'</ul><a class="desk-more" href="../../../calendar.html">查看完整日程 &rarr;</a>'):undefined;
+    }).join('')+'</ul>'):undefined;
 
     left.innerHTML = mod('01','研究报告',rHtml) + mod('02','往期考察与调研',eHtml);
     right.innerHTML = mod('03','对口顾问',aHtml) + mod('04','当地运营中心',oHtml) + mod('05','下一次相关活动',cHtml);

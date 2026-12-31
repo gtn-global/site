@@ -292,12 +292,10 @@ syncEventBreakdown();
 // ---- 统一 footer：内容只在这里定义一次，所有页面（含三级页）共用 ----
 const FOOTER_LINKS = [
   { label: '产业出海研究报告', en: 'Industry Research Reports', href: 'research/reports/index.html', hrefEn: 'research/reports/en/index.html' },
-  { label: '出海日程', en: 'Global Events', href: 'calendar.html', hrefEn: 'calendar-en.html' },
 
   { label: '全球 CEO 中国行', en: 'Global CEO China Tour', href: 'programs/GTN-China-Tour/index.html', hrefEn: 'programs/GTN-China-Tour/en/index.html' },
   { label: '常见问题', en: 'FAQ', href: 'about/faq/index.html' },
   { label: '专家顾问', en: 'Expert Advisors', href: 'advisors/index.html', hrefEn: 'advisors/en/index.html' },
-  { label: '战略合作伙伴与生态', en: 'Strategic Partners and Ecosystem', href: 'strategic-partners/index.html', hrefEn: 'strategic-partners/en/index.html' },
   { label: '全球生态', en: 'Global Ecosystem', href: 'https://gatewaytonew.com/#network' },
   { label: '出海调研', en: 'Global Field Research', href: 'events/index.html', hrefEn: 'events/en/index.html' },
   { label: '新闻报道', en: 'News and Insights', href: 'strategic-partners/news/index.html' }
@@ -395,7 +393,7 @@ renderClocks();
   var isHome = false;
   try {
     var pn = decodeURIComponent(location.pathname);
-    if (prefix === '' && /(^|\/)index\.html$/i.test(pn)) isHome = true;
+    if (/(^|\/)index\.html$/i.test(pn) && (prefix === '' || (prefix === '../' && /\/en\/index\.html$/i.test(pn)))) isHome = true;
   } catch (e) {}
   var isEn = false;
   try {
