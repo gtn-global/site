@@ -629,7 +629,7 @@ details.ref-details[open] summary:after{content:"－"}
    <div class="manual-viewer" id="ceoManual">
     <div class="manual-stage" id="manualStage">
      <button type="button" class="manual-arrow manual-prev" id="manualPrev" aria-label="Previous page">‹</button>
-     <img id="manualImg" src="https://gatewaytonew.com/programs/GTN-China-Tour/manual/webp/1.webp" alt="CEO Tour brochure (English) page 1" loading="lazy">
+     <img id="manualImg" src="../../../brand/GTN-Industry-Roundtables/manual/webp/1.webp" alt="CEO Tour brochure (English) page 1" loading="lazy">
      <button type="button" class="manual-arrow manual-next" id="manualNext" aria-label="Next page">›</button>
      <span class="manual-count" id="manualCount">1 / 6</span>
     </div>
@@ -684,7 +684,7 @@ details.ref-details[open] summary:after{content:"－"}
  var nav=document.getElementById('primary-nav'), toggle=document.querySelector('.nav-toggle');
  if(toggle&&nav){toggle.addEventListener('click',function(){var open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',open?'true':'false');});}
  Array.prototype.forEach.call(document.querySelectorAll('.nav-caret'),function(btn){btn.addEventListener('click',function(e){e.preventDefault();var item=btn.closest('.nav-item');var drop=item?item.querySelector('.nav-drop'):null;if(!drop)return;var open=drop.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');});});
- const total=6, base='https://gatewaytonew.com/programs/GTN-China-Tour/manual/webp/', ext='webp'; let index=0;
+ const total=6, base='../../../brand/GTN-Industry-Roundtables/manual/webp/', ext='webp'; let index=0;
  const img=document.getElementById('manualImg'), count=document.getElementById('manualCount'), dots=document.getElementById('manualDots');
  const prev=document.getElementById('manualPrev'), next=document.getElementById('manualNext'), stage=document.getElementById('manualStage');
  if(img&&dots&&prev&&next){

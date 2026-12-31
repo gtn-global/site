@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
@@ -185,17 +185,20 @@
     .gtn-process-panel{padding:36px;background:var(--gtn-white);border:1px solid var(--gtn-line)}
     .gtn-process-flow{display:grid;grid-template-columns:repeat(5,1fr);gap:0;position:relative}
     .gtn-process-flow::before{content:"";position:absolute;top:21px;left:8%;right:8%;height:1px;background:linear-gradient(90deg,var(--gtn-green),rgba(71,125,112,.25));z-index:0}
-    .gtn-process-step{position:relative;z-index:1;padding:0 14px 0 0}
+    .gtn-process-step{position:relative;z-index:1;padding:0 14px 0 0;display:flex;flex-direction:column}
     .gtn-process-step:last-child{padding-right:0}
     .gtn-process-dot{width:42px;height:42px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:var(--gtn-deep-2);border:4px solid var(--gtn-white);box-shadow:0 0 0 1px rgba(71,125,112,.35);color:var(--gtn-gold);font:11px 'IBM Plex Mono',monospace}
     .gtn-process-step h3{font:700 16px 'Noto Serif SC',serif;margin:17px 0 8px;color:var(--gtn-ink)}
-    .gtn-process-step p{font-size:11px;line-height:1.8;color:var(--gtn-muted);margin:0}
-    .gtn-process-output{margin-top:13px;padding-top:11px;border-top:1px solid var(--gtn-line);font-size:10px;line-height:1.7;color:var(--gtn-green);font-weight:700}
+    .gtn-process-step p{font-size:11px;line-height:1.8;color:var(--gtn-muted);margin:0 0 13px}
+    .gtn-process-output{margin-top:auto;padding-top:11px;border-top:1px solid var(--gtn-line);font-size:10px;line-height:1.7;color:var(--gtn-green);font-weight:700}
     .gtn-process-bottom{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}
     .gtn-process-col{padding:20px;background:#f4f2eb;border-left:2px solid var(--gtn-green)}
     .gtn-process-col h4{font:700 14px 'Noto Serif SC',serif;margin:0 0 8px;color:var(--gtn-ink)}
     .gtn-process-col p{font-size:11px;line-height:1.85;color:var(--gtn-muted);margin:0}
     .gtn-process-boundary{margin:18px 0 0;padding:13px 16px;background:rgba(21,48,44,.055);font-size:10.5px;color:var(--gtn-muted);line-height:1.8}
+    .gtn-process-network{margin:16px 0 0;font-size:12.5px;color:#44554d;line-height:1.8}
+    .gtn-process-network a{color:var(--gtn-green);font-weight:700;text-decoration:none}
+    .gtn-process-network a:hover{color:var(--gtn-deep)}
     /* Proof / why GTN */
     .gtn-proof{position:relative;background:var(--gtn-deep);color:var(--gtn-white);overflow:hidden}
     .gtn-proof::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 80% 20%,rgba(71,125,112,.18),transparent 44%);pointer-events:none}
@@ -812,7 +815,8 @@ html.fs-on .gtn-process-dot{width:54px;height:54px;font-size:13px!important;bord
 html.fs-on .gtn-process-flow::before{top:27px}
 html.fs-on .gtn-process-step h3{font-size:20px!important;margin:18px 0 10px}
 html.fs-on .gtn-process-step p{font-size:14px!important;line-height:1.78}
-html.fs-on .gtn-process-output{font-size:12.5px!important;margin-top:14px;padding:12px 14px}
+html.fs-on .gtn-process-step p{margin-bottom:14px}
+    html.fs-on .gtn-process-output{font-size:12.5px!important;margin-top:auto;padding:12px 14px}
 html.fs-on .gtn-process-bottom{gap:22px;margin-top:32px;padding-top:26px}
 html.fs-on .gtn-process-col{padding:24px 26px}
 html.fs-on .gtn-process-col h4{font-size:17px!important;margin-bottom:10px}
@@ -927,7 +931,7 @@ html.fs-on .gtn-entity-tags{font-size:10.5px!important;padding-top:3px}
         <a href="#industries">Industries &amp; Markets</a>
         <a href="#cases">Projects</a>
         <a href="#process">How We Work</a>
-        <a href="../advisors/en/index.html">Partners</a>
+        <a href="#experience">Record</a>
         <a href="#members">Entrepreneurs</a>
         <a href="#insights">Insights</a>
       </nav>
@@ -1142,6 +1146,7 @@ html.fs-on .gtn-entity-tags{font-size:10.5px!important;padding-top:3px}
             <div class="gtn-process-col"><h4>What GTN Coordinates</h4><p>Programme design, partner identification, institutional outreach, business agendas, project coordination, records and agreed follow-up.</p></div>
             <div class="gtn-process-col"><h4>What the Project Leaves Behind</h4><p>Agreed scope, target contacts, agendas, business discussion records, identified opportunities, next actions and a progress review.</p></div>
           </div>
+          <p class="gtn-process-network">Partner network: GTN's industry experts, advisers and partner organisations are listed by sector and region on the partner network page. <a href="../advisors/en/index.html">Explore the partner network ↗</a></p>
           <p class="gtn-process-boundary"><strong>Scope and responsibilities:</strong> GTN coordinates the agreed programme, institutional and company engagement, business meetings and follow-up process. GTN does not guarantee orders, investment, financing or market entry outcomes. Technical validation, legal and regulatory review, tax, intellectual property, certification and specialist implementation are handled by the client or qualified providers.</p>
         </div>
       </div>
