@@ -9,7 +9,7 @@
 <link rel="alternate" hreflang="zh-CN" href="https://gatewaytonew.com/programs/industry-association-partnerships/">
 <link rel="alternate" hreflang="en" href="https://gatewaytonew.com/en/">
 <link rel="icon" href="../../favicon.ico" type="image/x-icon">
-<meta property="og:type" content="website"><meta property="og:site_name" content="海鑫汇 GTN"><meta property="og:url" content="https://gatewaytonew.com/programs/industry-association-partnerships/"><meta property="og:title" content="行业协会与产业组织｜海鑫汇 GTN 全球产业合作"><meta property="og:description" content="面向行业协会、商会、产业联盟及专业委员会，围绕会员企业国际业务需求，组织国际市场交流、商务代表团、企业匹配及年度会员合作计划。"><meta property="og:image" content="https://gatewaytonew.com/brand/GTN-logo/2.webp">
+<meta property="og:type" content="website"><meta property="og:site_name" content="海鑫汇 GTN"><meta property="og:url" content="https://gatewaytonew.com/programs/industry-association-partnerships/"><meta property="og:title" content="行业协会与产业组织｜海鑫汇 GTN 全球产业合作"><meta property="og:description" content="面向行业协会、商会、产业联盟及专业委员会，围绕会员企业国际业务需求，组织国际市场交流、商务代表团、企业匹配及年度会员合作计划。"><meta property="og:image" content="https://gatewaytonew.com/brand/GTN-logo/数据图示_GTN品牌海报-CHINA GLOBAL BUSINESS AND TALENT CONNECTION-2.webp">
 <link rel="stylesheet" href="../../style.css?v=home-redesign-20261225">
 <style>
 :root{
@@ -194,7 +194,7 @@ body a{-webkit-tap-highlight-color:transparent}
 .gtn-slide[id]{scroll-margin-top:0}
 /* Cover: full-bleed photo + left-to-right deep-green gradient (same as homepage) */
 .gtn-slide.hero-cover{background:var(--gtn-deep);color:var(--gtn-white);isolation:isolate;overflow:hidden}
-.gtn-slide.hero-cover::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(5,27,24,.97) 0%,rgba(7,35,30,.9) 46%,rgba(7,35,30,.55) 68%,rgba(7,35,30,.22) 100%),url('../../brand/partners/商务访问_群核科技-访问合影.webp') center 40%/cover no-repeat}
+.gtn-slide.hero-cover::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(5,27,24,.97) 0%,rgba(7,35,30,.9) 46%,rgba(7,35,30,.55) 68%,rgba(7,35,30,.22) 100%),url('../../brand/GTN-Company-Visits/商务访问_群核科技-访问合影.webp') center 40%/cover no-repeat}
 .gtn-slide.hero-cover .gtn-hero-layout{grid-template-columns:1fr;gap:0}
 .gtn-slide.hero-cover .gtn-hero-kicker{color:var(--gtn-gold)}
 .gtn-slide.hero-cover .gtn-hero-title{color:var(--gtn-white);font-size:clamp(34px,4.6vw,58px);max-width:760px;white-space:normal;letter-spacing:-.04em}
@@ -624,6 +624,68 @@ body{background:var(--v3-paper)}
 #regions .v3-region .v3-media img{aspect-ratio:auto;height:236px}
 @media(max-width:980px){#regions .v3-region .v3-media img{height:210px}}
 @media(max-width:620px){#regions .v3-region .v3-media img{height:220px}}
+
+/* PROGRAMME 01 & 02: more spacious left column */
+#programme-01 .v3-detail-copy .leadline,#programme-02 .v3-detail-copy .leadline{margin:0 0 18px;line-height:1.6}
+#programme-01 .v3-detail-copy>p,#programme-02 .v3-detail-copy>p{line-height:2.05;margin:0 0 20px}
+#programme-01 .v3-panel-pair,#programme-02 .v3-panel-pair{gap:16px}
+#programme-01 .v3-panel,#programme-02 .v3-panel{padding:18px 20px}
+#programme-01 .v3-panel h3,#programme-02 .v3-panel h3{margin-bottom:12px}
+#programme-01 .v3-panel ul,#programme-02 .v3-panel ul{gap:9px}
+#programme-01 .v3-panel li,#programme-02 .v3-panel li{line-height:1.9}
+#programme-01 .v3-panel-pair+.v3-panel,#programme-02 .v3-panel-pair+.v3-panel{margin-top:16px!important}
+
+/* 2024 / 2025 Hejun Town association cases: five 16:9 photos fill the page, all copy in one box below */
+#case-2024,#case-2025{--v3-case-gap:clamp(8px,1vw,14px);padding-top:clamp(8px,1.2vh,16px);padding-bottom:clamp(8px,1.2vh,16px);align-items:stretch}
+#case-2024 .v3-shell,#case-2025 .v3-shell{width:calc(100% - 48px);max-width:none;display:flex;flex-direction:column}
+#case-2024 .v3-head,#case-2025 .v3-head{margin-bottom:clamp(10px,1.6vh,20px)}
+.v3-case-stage{width:min(100%,calc((100svh - var(--gtn-header-height) - 250px) * 3.1));margin:0 auto;flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;gap:clamp(10px,1.6vh,18px)}
+.v3-case-media{display:grid;grid-template-columns:minmax(0,1.0945fr) minmax(0,1fr);gap:var(--v3-case-gap);align-items:start}
+.v3-case-thumbs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--v3-case-gap);min-width:0}
+.v3-case-photo{margin:0;min-width:0;background:var(--v3-white);border:1px solid var(--v3-line);overflow:hidden}
+.v3-case-photo img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.v3-case-photo figcaption{padding:6px 9px;background:rgba(12,32,30,.92);color:rgba(255,254,250,.88);font-size:9px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.v3-case-lead figcaption{font-size:10.5px;padding:8px 11px}
+.v3-case-info{flex:1;max-height:230px;min-height:0;background:var(--v3-white);border:1px solid var(--v3-line);padding:clamp(10px,1.5vh,18px) clamp(14px,1.6vw,22px);display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1.98fr);gap:clamp(14px,2vw,30px);align-items:center}
+.v3-case-info-lead p{font-size:11.5px;line-height:1.7;color:var(--v3-muted);margin:0 0 8px}
+.v3-case-credits{display:flex;flex-wrap:wrap;gap:5px}
+.v3-case-credits span{font-size:9px;line-height:1.4;padding:3px 7px;border:1px solid var(--v3-line);color:var(--v3-green);background:rgba(71,125,112,.06)}
+.v3-case-info-main{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,1.2vw,18px);min-width:0}
+.v3-case-point{border-left:2px solid var(--v3-green);padding-left:10px;min-width:0}
+.v3-case-point .v3-no{font:600 9px 'IBM Plex Mono',monospace;letter-spacing:1.1px;color:var(--v3-green);display:block;margin-bottom:4px}
+.v3-case-point strong{display:block;font:700 14px/1.4 'Noto Serif SC',serif;color:var(--v3-ink);margin-bottom:4px}
+.v3-case-point p{font-size:10.5px;line-height:1.6;color:var(--v3-muted);margin:0}
+.v3-case-info-foot{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:8px;border-top:1px solid var(--v3-line);flex-wrap:wrap}
+.v3-case-value{font-size:10.5px;line-height:1.6;color:var(--v3-muted)}
+.v3-case-value b{color:var(--v3-green);font-weight:700;margin-right:6px}
+.v3-case-links{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.v3-case-links .v3-link{margin-top:0}
+@media(max-height:820px) and (min-width:981px){
+ #case-2024 .v3-head,#case-2025 .v3-head{margin-bottom:8px}
+ #case-2024 .v3-deck,#case-2025 .v3-deck{font-size:11.5px;margin-top:5px}
+ .v3-case-stage{gap:8px}
+ .v3-case-info{padding:7px 12px;gap:12px}.v3-case-info-lead p{font-size:9.5px;line-height:1.55;margin-bottom:4px}
+ .v3-case-credits span{font-size:8.5px;padding:2px 6px}
+ .v3-case-point strong{font-size:12px;margin-bottom:3px}.v3-case-point p{font-size:9px;line-height:1.5}
+ .v3-case-info-foot{padding-top:5px}
+ .v3-case-value{font-size:9.5px;line-height:1.5}
+ .v3-case-photo figcaption{padding:5px 7px;font-size:8.5px}.v3-case-lead figcaption{padding:6px 9px;font-size:9.5px}
+}
+@media(max-width:980px){
+ #case-2024 .v3-shell,#case-2025 .v3-shell{width:calc(100% - 42px);display:block}
+ .v3-case-stage{width:100%;display:block;flex:none}
+ .v3-case-media{grid-template-columns:1fr}
+ .v3-case-info{display:block;max-height:none;margin-top:var(--v3-case-gap)}
+ .v3-case-info-lead{margin-bottom:12px}
+ .v3-case-info-main{grid-template-columns:1fr 1fr}
+ .v3-case-info-foot{align-items:flex-start;flex-direction:column}
+}
+@media(max-width:620px){
+ #case-2024 .v3-shell,#case-2025 .v3-shell{width:calc(100% - 32px)}
+ .v3-case-thumbs{grid-template-columns:1fr}
+ .v3-case-info-main{grid-template-columns:1fr}
+ .v3-case-photo figcaption,.v3-case-lead figcaption{white-space:normal;text-overflow:clip}
+}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"海鑫汇 GTN / Gateway To New","url":"https://gatewaytonew.com/","logo":"https://gatewaytonew.com/assets/img/logo-primary.svg"}</script>
 </head>
@@ -651,11 +713,11 @@ body{background:var(--v3-paper)}
   </div>
 </header>
 <main class="gtn-program-page" id="top">
-<section class="gtn-slide hero-cover" ><div class="gtn-slide-inner"><div class="gtn-hero-layout"><div><p class="gtn-hero-kicker">BUSINESS ASSOCIATIONS & INDUSTRY ORGANISATIONS</p><h1 class="gtn-hero-title">让行业交流走向全球，<br><em>让会员企业连接更多产业伙伴。</em></h1><p class="gtn-hero-sub">围绕会员企业的国际业务需求，组织有价值的市场交流与商务合作。</p><p class="gtn-hero-copy">GTN 与行业协会、商会及产业组织合作，围绕会员企业的国际业务需求，组织全球市场专题交流、国际商务访问、企业合作伙伴引荐及年度国际交流活动。通过连接海外商协会、产业机构和企业，为会员企业创造更多了解国际市场、接触海外产业资源和拓展商业合作的机会。</p><div class="gtn-actions"><a class="gtn-btn gtn-btn-primary" href="#contact">共同策划会员国际交流 ↗</a><a class="gtn-btn gtn-btn-secondary" href="#products">查看合作内容 ↓</a></div><div class="gtn-tags"><span class="gtn-tag">会员国际服务</span><span class="gtn-tag">行业交流</span><span class="gtn-tag">海外商务合作</span></div></div><div class="gtn-hero-image"><img src="../../brand/partners/商务访问_群核科技-访问合影.webp" alt="行业协会正式圆桌会议" loading="lazy"><div class="gtn-hero-caption"><small>INDUSTRY EXCHANGE · COMPANY VISITS</small><strong>把会员的行业联系延伸到全球</strong></div></div></div></div></section>
+<section class="gtn-slide hero-cover" ><div class="gtn-slide-inner"><div class="gtn-hero-layout"><div><p class="gtn-hero-kicker">BUSINESS ASSOCIATIONS & INDUSTRY ORGANISATIONS</p><h1 class="gtn-hero-title">让行业交流走向全球，<br><em>让会员企业连接更多产业伙伴。</em></h1><p class="gtn-hero-sub">围绕会员企业的国际业务需求，组织有价值的市场交流与商务合作。</p><p class="gtn-hero-copy">GTN 与行业协会、商会及产业组织合作，围绕会员企业的国际业务需求，组织全球市场专题交流、国际商务访问、企业合作伙伴引荐及年度国际交流活动。通过连接海外商协会、产业机构和企业，为会员企业创造更多了解国际市场、接触海外产业资源和拓展商业合作的机会。</p><div class="gtn-actions"><a class="gtn-btn gtn-btn-primary" href="#contact">共同策划会员国际交流 ↗</a><a class="gtn-btn gtn-btn-secondary" href="#products">查看合作内容 ↓</a></div><div class="gtn-tags"><span class="gtn-tag">会员国际服务</span><span class="gtn-tag">行业交流</span><span class="gtn-tag">海外商务合作</span></div></div><div class="gtn-hero-image"><img src="../../brand/GTN-Company-Visits/商务访问_群核科技-访问合影.webp" alt="行业协会正式圆桌会议" loading="lazy"><div class="gtn-hero-caption"><small>INDUSTRY EXCHANGE · COMPANY VISITS</small><strong>把会员的行业联系延伸到全球</strong></div></div></div></div></section>
 
 <section class="gtn-slide v3-slide" id="audience">
  <div class="v3-shell">
-  <div class="v3-head"><div class="v3-head-main"><p class="v3-kicker">WHO THIS PAGE IS FOR</p><h2 class="v3-h2">为协会增加一项真正面向会员企业的国际服务能力。</h2><p class="v3-deck">本页主要面向行业协会会长、秘书长、会员服务负责人及国际合作部门。你们需要的不是多办一场活动，而是让会员企业的海外需求有机会被组织、被回应、被持续跟进。</p></div><span class="v3-page-label">02 / 15</span></div>
+  <div class="v3-head"><div class="v3-head-main"><p class="v3-kicker">WHO THIS PAGE IS FOR</p><h2 class="v3-h2">为协会增加一项真正面向会员企业的国际服务能力。</h2><p class="v3-deck">本页主要面向行业协会会长、秘书长、会员服务负责人及国际合作部门。你们需要的不是多办一场活动，而是让会员企业的海外需求有机会被组织、被回应、被持续跟进。</p></div><span class="v3-page-label">02 / 17</span></div>
   <div class="v3-two">
    <div>
     <div class="v3-role-grid">
@@ -682,7 +744,7 @@ body{background:var(--v3-paper)}
 
 <section class="gtn-slide v3-slide" id="association-case-jd">
  <div class="v3-shell">
-  <div class="v3-head"><div class="v3-head-main"><p class="v3-kicker">DIRECT ASSOCIATION CASE · MEMBER VISIT</p><h2 class="v3-h2">协会组织会员走进企业：广东省门窗协会 × 京东零售。</h2><p class="v3-deck">这是GTN现有资料中，最直接体现“协会组织会员企业开展集体参访”的案例。它回答的是：协会如何围绕会员共同需求，组织一次有明确商务主题的企业交流。</p></div><span class="v3-page-label">03 / 15</span></div>
+  <div class="v3-head"><div class="v3-head-main"><p class="v3-kicker">DIRECT ASSOCIATION CASE · MEMBER VISIT</p><h2 class="v3-h2">协会组织会员走进企业：广东省门窗协会 × 京东零售。</h2><p class="v3-deck">这是GTN现有资料中，最直接体现“协会组织会员企业开展集体参访”的案例。它回答的是：协会如何围绕会员共同需求，组织一次有明确商务主题的企业交流。</p></div><span class="v3-page-label">03 / 17</span></div>
   <div class="v3-two">
    <div>
     <p class="v3-proof-meta">JULY 2024 · 15 MEMBER COMPANIES</p>
@@ -697,8 +759,60 @@ body{background:var(--v3-paper)}
     <a class="v3-link" href="../../events/tour-11-jd-retail/" target="_blank" rel="noopener">查看活动记录 ↗</a>
    </div>
    <div>
-    <figure class="v3-media wide"><img src="../../brand/partners/商务访问_京东-广东省门窗协会莅临交流合影.webp" alt="广东省门窗协会组织15家会员企业走进京东零售的参访合影" loading="lazy"><figcaption>广东省门窗协会组织会员企业走进京东零售｜2024年7月</figcaption></figure>
+    <figure class="v3-media wide"><img src="../../brand/GTN-Company-Visits/商务访问_京东-广东省门窗协会莅临交流合影.webp" alt="广东省门窗协会组织15家会员企业走进京东零售的参访合影" loading="lazy"><figcaption>广东省门窗协会组织会员企业走进京东零售｜2024年7月</figcaption></figure>
     <div class="v3-callout" style="margin-top:12px">这个案例证明的是协会会员组织与企业参访的实际场景，不应延伸表述为GTN承接了协会年度国际服务项目，也不应把国内参访写成海外访问案例。</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="gtn-slide v3-slide" id="case-2024">
+ <div class="v3-shell">
+  <div class="v3-head"><div class="v3-head-main"><p class="v3-kicker">GTN-INITIATED INDUSTRY SUMMIT · 2024</p><h2 class="v3-h2">围绕地方产业带，发起企业出海交流。</h2><p class="v3-deck">首届和君小镇出海峰会暨2024家居建材高质出海峰会｜2024年12月16日 · 江西赣州 · 和君小镇</p></div><span class="v3-page-label">04 / 17</span></div>
+  <div class="v3-case-stage">
+   <div class="v3-case-media" aria-label="2024首届和君小镇出海峰会五张横版照片">
+    <figure class="v3-case-photo v3-case-lead"><img src="../../brand/GTN-Industry-Roundtables/images/行业论坛_第一届出海2-2024家具建材出海峰会合影.webp" alt="南康区家具协会组织会员企业参会合影" loading="lazy"><figcaption>南康区家具协会组织会员企业参会合影</figcaption></figure>
+    <div class="v3-case-thumbs">
+     <figure class="v3-case-photo"><img src="../../brand/GTN-Seminars/行业论坛_阳晓群-2024南康区家具协会副会长.webp" alt="阳晓群副会长致辞" loading="lazy"><figcaption>阳晓群 · 南康区家具协会副会长致辞</figcaption></figure>
+     <figure class="v3-case-photo"><img src="../../brand/GTN-Seminars/行业论坛_陆畅-2024中国国际工程咨询协会副秘书长.webp" alt="陆畅副秘书长致辞" loading="lazy"><figcaption>陆畅 · 中国国际工程咨询协会副秘书长致辞</figcaption></figure>
+     <figure class="v3-case-photo"><img src="../../brand/GTN-Seminars/%E8%A1%8C%E4%B8%9A%E8%AE%BA%E5%9D%9B_%E8%82%96%E6%B3%BD%E5%BD%AC-2024%E8%B5%A3%E5%B7%9E%E5%B8%82%E8%B4%B8%E4%BF%83%E4%BC%9A%E5%89%AF%E4%BC%9A%E9%95%BF.webp" alt="肖泽彬专职副会长致辞" loading="lazy"><figcaption>肖泽彬 · 赣州国际商会专职副会长致辞</figcaption></figure>
+     <figure class="v3-case-photo"><img src="../../brand/GTN-Seminars/行业论坛_丁祖源-2024赣州国际商会秘书长.webp" alt="丁祖源秘书长出席活动" loading="lazy"><figcaption>丁祖源 · 赣州国际商会秘书长出席</figcaption></figure>
+    </div>
+   </div>
+   <div class="v3-case-info">
+    <div class="v3-case-info-lead"><p>董立鑫、海鑫汇发起并承办本次峰会。南康区家具协会组织会员企业参与，地方商贸组织及专业机构代表出席并致辞，围绕家具建材企业出海开展交流。</p><div class="v3-case-credits"><span>发起及承办：董立鑫 / 海鑫汇 GTN</span><span>协会组织：南康区家具协会</span></div></div>
+    <div class="v3-case-info-main">
+     <div class="v3-case-point"><span class="v3-no">01 / 协会会员参与</span><strong>南康区家具协会组织会员企业参会</strong><p>南康区家具协会组织会员企业参加，副会长阳晓群致辞。</p></div>
+     <div class="v3-case-point"><span class="v3-no">02 / 地方商贸组织</span><strong>地方商贸组织代表出席致辞</strong><p>赣州市贸促会党组成员、副会长，赣州国际商会专职副会长肖泽彬致辞；秘书长丁祖源出席。</p></div>
+     <div class="v3-case-point"><span class="v3-no">03 / 专业机构参与</span><strong>中国国际工程咨询协会参与交流</strong><p>中国国际工程咨询协会副秘书长陆畅出席并致辞。</p></div>
+    </div>
+    <div class="v3-case-info-foot"><div class="v3-case-value"><b>对协会的意义</b>围绕产业共性议题组织会员参与，让行业协会、专业机构与地方商贸组织进入同一交流场景。</div><div class="v3-case-links"><a class="v3-link" href="https://www.10100.com/article/5521480" target="_blank" rel="noopener">查看活动报道 ↗</a><a class="v3-link" href="https://mp.weixin.qq.com/s/QVxq429ByRxt7fFLWSPg1g" target="_blank" rel="noopener">查看微信报道 ↗</a></div></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="gtn-slide v3-slide" id="case-2025">
+ <div class="v3-shell">
+  <div class="v3-head"><div class="v3-head-main"><p class="v3-kicker">GTN-INITIATED BUSINESS EXCHANGE · 2025</p><h2 class="v3-h2">连接地方商会与国际行业网络，共议企业出海。</h2><p class="v3-deck">第二届和君小镇·中国企业出海交流会｜2025年11月29—30日 · 江西赣州 · 和君小镇</p></div><span class="v3-page-label">05 / 17</span></div>
+  <div class="v3-case-stage">
+   <div class="v3-case-media" aria-label="2025第二届和君小镇中国企业出海交流会五张横版照片">
+    <figure class="v3-case-photo v3-case-lead"><img src="../../brand/GTN-Seminars/行业论坛_魏文清-中国汽车工业协会副秘书长.webp" alt="魏文清专务副秘书长分享" loading="lazy"><figcaption>魏文清 · 中国汽车工业协会专务副秘书长分享</figcaption></figure>
+    <div class="v3-case-thumbs">
+     <figure class="v3-case-photo"><img src="../../brand/GTN-Seminars/行业论坛_肖泽彬-2025赣州国际商会会长.webp" alt="肖泽彬会长致辞" loading="lazy"><figcaption>肖泽彬 · 赣州国际商会会长致辞</figcaption></figure>
+     <figure class="v3-case-photo"><img src="../../brand/GTN-Seminars/机构合作_赣州国际商会与和君小镇教培合作.webp" alt="赣州国际商会与和君小镇教培合作基地签约" loading="lazy"><figcaption>赣州国际商会与和君小镇教培合作基地签约</figcaption></figure>
+     <figure class="v3-case-photo"><img src="../../brand/GTN-Seminars/机构合作_赣州国际商会龚斌肖泽彬与董立鑫合影.webp" alt="龚斌、肖泽彬与董立鑫合影" loading="lazy"><figcaption>龚斌、肖泽彬与董立鑫合影</figcaption></figure>
+     <figure class="v3-case-photo"><img src="../../brand/GTN-Seminars/行业论坛_朱小兰-WTCA亚太区商贸服务顾问委员会主席.webp" alt="朱小兰亚太区商贸服务顾问委员会主席分享" loading="lazy"><figcaption>朱小兰 · WTCA亚太区商贸服务顾问委员会主席分享</figcaption></figure>
+    </div>
+   </div>
+   <div class="v3-case-info">
+    <div class="v3-case-info-lead"><p>董立鑫、海鑫汇发起并承办本次交流会，汇聚地方商会、国际商务组织及产业代表。赣州国际商会负责人致辞并参与合作签约，WTCA及中国汽车工业协会代表作专题分享。</p><div class="v3-case-credits"><span>发起及承办：董立鑫 / 海鑫汇 GTN</span><span>联合主办：和君集团、和君职业学院</span><span>董立鑫：大会主持及开幕致辞；赣州国际商会出海顾问</span></div></div>
+    <div class="v3-case-info-main">
+     <div class="v3-case-point"><span class="v3-no">01 / 地方商会参与及签约</span><strong>赣州国际商会致辞并参与签约</strong><p>赣州国际商会会长肖泽彬致辞；赣州国际商会与和君小镇教培合作基地签约。</p></div>
+     <div class="v3-case-point"><span class="v3-no">02 / 国际商务网络</span><strong>世界贸易中心协会代表分享</strong><p>世界贸易中心协会（WTCA）亚太区商贸服务顾问委员会主席朱小兰作专题分享。</p></div>
+     <div class="v3-case-point"><span class="v3-no">03 / 行业组织参与</span><strong>中国汽车工业协会专题分享</strong><p>中国汽车工业协会专务副秘书长魏文清分享中国汽车出海趋势。</p></div>
+    </div>
+    <div class="v3-case-info-foot"><div class="v3-case-value"><b>对协会的意义</b>通过GTN发起承办的出海交流平台，让地方商会、行业组织与国际商务网络同场交流，形成后续联系机会。</div><div class="v3-case-links"><a class="v3-link" href="https://m.hejun.com/page92?article_id=3402" target="_blank" rel="noopener">查看和君集团活动报道 ↗</a></div></div>
    </div>
   </div>
  </div>
@@ -706,15 +820,15 @@ body{background:var(--v3-paper)}
 
 <section class="gtn-slide v3-slide v3-dark" id="heqinyi-cooperation">
  <div class="v3-shell">
-  <div class="v3-head"><div class="v3-head-main"><p class="v3-kicker">RECURRING JOINT PROGRAMMES · HEQINYI</p><h2 class="v3-h2">与和勤易开展多次联合项目：从智谱AI，到印尼与新加坡商务考察。</h2><p class="v3-deck">这组项目证明GTN能够与企业家组织共同策划国内企业参访，并在海外考察中承担行程统筹、机构联络和商务议程对接工作。</p></div><span class="v3-page-label">04 / 15</span></div>
+  <div class="v3-head"><div class="v3-head-main"><p class="v3-kicker">RECURRING JOINT PROGRAMMES · HEQINYI</p><h2 class="v3-h2">与和勤易开展多次联合项目：从智谱AI，到印尼与新加坡商务考察。</h2><p class="v3-deck">这组项目证明GTN能够与企业家组织共同策划国内企业参访，并在海外考察中承担行程统筹、机构联络和商务议程对接工作。</p></div><span class="v3-page-label">06 / 17</span></div>
   <div class="v3-timeline">
-   <div class="v3-timeline-card"><article class="v3-card dark-card"><figure class="v3-media"><img src="../../brand/GTN-Trade-Missions/images/和勤易智谱1.webp" alt="海鑫汇GTN与和勤易企业家代表团参访智谱AI" loading="lazy"></figure><div class="v3-card-content"><span class="v3-proof-meta">23 APR 2026 · BEIJING</span><h3>走进智谱AI</h3><p>GTN与和勤易“专精特新”企业家俱乐部共同主办企业交流活动，参观智谱AI总部展厅，围绕大模型技术、产业应用和企业国际化展开交流。</p></div></article></div>
-   <div class="v3-timeline-card"><article class="v3-card dark-card"><figure class="v3-media"><img src="../../brand/GTN-Trade-Missions/images/和勤易印尼.webp" alt="和勤易企业家俱乐部印尼商务考察代表团" loading="lazy"></figure><div class="v3-card-content"><span class="v3-proof-meta">18–22 NOV 2026 · JAKARTA</span><h3>印尼商务考察</h3><p>和勤易组织企业家代表团，新加坡世界贸易中心合作开展。董立鑫担任全程领队及议程对接人，访问商协会、产业园区、科技企业及物流企业。</p></div></article></div>
-   <div class="v3-timeline-card"><article class="v3-card dark-card"><figure class="v3-media"><img src="../../brand/GTN-Trade-Missions/images/和勤易新加坡.webp" alt="和勤易企业家俱乐部新加坡商务考察代表团" loading="lazy"></figure><div class="v3-card-content"><span class="v3-proof-meta">22–24 NOV 2026 · SINGAPORE</span><h3>新加坡商务考察</h3><p>同一考察团走访新加坡中华总商会、Enterprise Singapore、LinkedIn及相关金融机构，了解商业网络、企业国际化和区域枢纽功能。</p></div></article></div>
+   <div class="v3-timeline-card"><article class="v3-card dark-card"><figure class="v3-media"><img src="../../brand/GTN-Trade-Missions/images/商务访问_和勤易智谱1-参访合影.webp" alt="海鑫汇GTN与和勤易企业家代表团参访智谱AI" loading="lazy"></figure><div class="v3-card-content"><span class="v3-proof-meta">23 APR 2026 · BEIJING</span><h3>走进智谱AI</h3><p>GTN与和勤易“专精特新”企业家俱乐部共同主办企业交流活动，参观智谱AI总部展厅，围绕大模型技术、产业应用和企业国际化展开交流。</p></div></article></div>
+   <div class="v3-timeline-card"><article class="v3-card dark-card"><figure class="v3-media"><img src="../../brand/GTN-Trade-Missions/images/商务访问_和勤易印尼-参访合影.webp" alt="和勤易企业家俱乐部印尼商务考察代表团" loading="lazy"></figure><div class="v3-card-content"><span class="v3-proof-meta">18–22 NOV 2026 · JAKARTA</span><h3>印尼商务考察</h3><p>和勤易组织企业家代表团，新加坡世界贸易中心合作开展。董立鑫担任全程领队及议程对接人，访问商协会、产业园区、科技企业及物流企业。</p></div></article></div>
+   <div class="v3-timeline-card"><article class="v3-card dark-card"><figure class="v3-media"><img src="../../brand/GTN-Trade-Missions/images/商务访问_和勤易新加坡-参访合影.webp" alt="和勤易企业家俱乐部新加坡商务考察代表团" loading="lazy"></figure><div class="v3-card-content"><span class="v3-proof-meta">22–24 NOV 2026 · SINGAPORE</span><h3>新加坡商务考察</h3><p>同一考察团走访新加坡中华总商会、Enterprise Singapore、LinkedIn及相关金融机构，了解商业网络、企业国际化和区域枢纽功能。</p></div></article></div>
   </div>
   <div class="v3-two" style="grid-template-columns:1.22fr .78fr;gap:16px;margin-top:14px">
    <div class="v3-callout"><strong style="color:var(--v3-gold)">访问与交流对象包括</strong><br>印尼中国总商会、印尼上海总商会、科大讯飞雅加达试验基地、万信达集团（WIPC）、J&T Express Indonesia、新加坡中华总商会、Enterprise Singapore、LinkedIn，以及DBS、OCBC相关交流；并参加WTCA亚太会议，与不同城市的WTC代表交流。以上为具体项目访问和交流记录，不代表均为GTN签约合作伙伴。</div>
-   <figure class="v3-media-proof" style="margin:0;background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.15)"><img src="../../brand/GTN-Trade-Missions/images/印尼上海总商会 (2).webp" alt="国际日报关于企业家代表团参访印尼上海总商会的报道版面" loading="lazy"><div><strong style="color:#fffefa">媒体报道｜《国际日报》</strong><p style="color:rgba(255,255,255,.68)">《双向赋能深耕东盟｜科创企业家代表团参访印尼上海总商会》<br>报道了2026年11月19日代表团与当地商会围绕产业落地、资源互通和市场合作开展的经贸座谈。报道提及初步合作共识，不代表已签署正式协议。</p></div></figure>
+   <figure class="v3-media-proof" style="margin:0;background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.15)"><img src="../../brand/GTN-Trade-Missions/images/数据图示_国际日报报道-印尼上海总商会与东盟科创企业家座谈.webp" alt="国际日报关于企业家代表团参访印尼上海总商会的报道版面" loading="lazy"><div><strong style="color:#fffefa">媒体报道｜《国际日报》</strong><p style="color:rgba(255,255,255,.68)">《双向赋能深耕东盟｜科创企业家代表团参访印尼上海总商会》<br>报道了2026年11月19日代表团与当地商会围绕产业落地、资源互通和市场合作开展的经贸座谈。报道提及初步合作共识，不代表已签署正式协议。</p></div></figure>
   </div>
   <div style="display:flex;gap:16px;flex-wrap:wrap;margin-top:10px"><a class="v3-link" href="https://gatewaytonew.com/events/visit-40-2026-indonesia/" target="_blank" rel="noopener">查看雅加达考察记录 ↗</a><a class="v3-link" href="https://gatewaytonew.com/events/visit-41-2026-Singapore/" target="_blank" rel="noopener">查看新加坡考察记录 ↗</a><a class="v3-link" href="https://gatewaytonew.com/events/tour-05-zhipu/" target="_blank" rel="noopener">查看智谱AI活动 ↗</a></div>
  </div>
@@ -722,9 +836,9 @@ body{background:var(--v3-paper)}
 
 <section class="gtn-slide v3-slide" id="industry-speaking">
  <div class="v3-shell">
-  <div class="v3-head"><div class="v3-head-main"><p class="v3-kicker">ASSOCIATION & INDUSTRY FORUMS</p><h2 class="v3-h2">面向协会与产业组织，开展企业出海主题分享。</h2><p class="v3-deck">除了组织参访，GTN创始人董立鑫也参与协会、侨联及产业服务机构举办的主题交流，分享市场观察、国际商务网络与企业出海实践。</p></div><span class="v3-page-label">05 / 15</span></div>
+  <div class="v3-head"><div class="v3-head-main"><p class="v3-kicker">ASSOCIATION & INDUSTRY FORUMS</p><h2 class="v3-h2">面向协会与产业组织，开展企业出海主题分享。</h2><p class="v3-deck">除了组织参访，GTN创始人董立鑫也参与协会、侨联及产业服务机构举办的主题交流，分享市场观察、国际商务网络与企业出海实践。</p></div><span class="v3-page-label">07 / 17</span></div>
   <div class="v3-forum-layout">
-   <figure class="v3-forum-photo"><img src="../../brand/partners/行业论坛_出海闭门会-青岛市服务贸易协会1-主题分享.webp" alt="青岛市服务贸易协会年度交流会上董立鑫作主题演讲" loading="lazy"></figure>
+   <figure class="v3-forum-photo"><img src="../../brand/GTN-Seminars/行业论坛_出海闭门会-青岛市服务贸易协会1-主题分享.webp" alt="青岛市服务贸易协会年度交流会上董立鑫作主题演讲" loading="lazy"></figure>
    <div class="v3-forum-list">
     <article class="v3-forum-row"><span class="meta">15 SEP 2026 · BEIJING</span><h3>大兴侨联企业出海专题交流</h3><p>在“激活新质生产力 赋能企业扬帆出海”专题活动中，董立鑫围绕“立足新加坡，辐射全球：破局企业出海新路径”进行主题分享。活动由大兴区侨联、民建大兴科技专委会等组织共同举办。</p></article>
     <article class="v3-forum-row"><span class="meta">23 DEC 2026 · QINGDAO</span><h3>青岛市服务贸易协会年度交流会</h3><p>在2026青岛服务贸易产业发展交流会暨协会年会上，董立鑫以“从走出去到扎下来：2027出海本地化实践的市场、模式与节奏”为题作主题分享。</p></article>
@@ -737,7 +851,7 @@ body{background:var(--v3-paper)}
 
 <section class="gtn-slide v3-slide" id="service-map">
  <div class="v3-shell">
-  <div class="v3-head"><div class="v3-head-main"><p class="v3-kicker">FOUR MEMBER SERVICE PATHWAYS</p><h2 class="v3-h2">协会可以和GTN开展哪几类合作？</h2><p class="v3-deck">从会员共同关心的市场问题，到企业明确的商务需求，再到全年持续服务。协会可单独选择，也可按实际目标组合开展。</p></div><span class="v3-page-label">06 / 15</span></div>
+  <div class="v3-head"><div class="v3-head-main"><p class="v3-kicker">FOUR MEMBER SERVICE PATHWAYS</p><h2 class="v3-h2">协会可以和GTN开展哪几类合作？</h2><p class="v3-deck">从会员共同关心的市场问题，到企业明确的商务需求，再到全年持续服务。协会可单独选择，也可按实际目标组合开展。</p></div><span class="v3-page-label">08 / 17</span></div>
   <div class="v3-four">
    <article class="v3-product-card"><span class="index">01 / UNDERSTAND</span><h3>国际市场专题交流</h3><p>围绕目标国家、产业趋势和海外经营问题，组织专题分享、闭门研讨和企业案例交流。</p><div class="tail">适合：先了解市场与方向</div></article>
    <article class="v3-product-card"><span class="index">02 / VISIT</span><h3>会员企业海外商务访问</h3><p>组织会员走进海外商协会、产业机构、园区、企业总部和工厂，开展面对面商务交流。</p><div class="tail">适合：已有共同目标市场</div></article>
@@ -750,7 +864,7 @@ body{background:var(--v3-paper)}
 
 <section class="gtn-slide v3-slide" id="programme-01">
  <div class="v3-shell">
-  <div class="v3-head"><div class="v3-head-main"><p class="v3-kicker">PROGRAMME 01 · INTERNATIONAL MARKET BRIEFINGS & ROUNDTABLES</p><h2 class="v3-h2">国际市场专题交流</h2><p class="v3-deck">让会员先了解目标市场，再判断是否需要组织访问或企业对接。</p></div><span class="v3-page-label">07 / 15</span></div>
+  <div class="v3-head"><div class="v3-head-main"><p class="v3-kicker">PROGRAMME 01 · INTERNATIONAL MARKET BRIEFINGS & ROUNDTABLES</p><h2 class="v3-h2">国际市场专题交流</h2><p class="v3-deck">让会员先了解目标市场，再判断是否需要组织访问或企业对接。</p></div><span class="v3-page-label">09 / 17</span></div>
   <div class="v3-product-detail">
    <div class="v3-detail-copy"><p class="leadline">围绕会员共同关心的国家、产业和经营问题，组织有针对性的国际交流。</p><p>适用于会员对某个海外市场有兴趣，但尚未形成明确商务访问计划的情况。GTN根据协会行业特点，确定专题议题，联系相关海外商协会、企业代表、产业人士及专业机构，组织专题分享、闭门圆桌和企业案例交流。</p>
     <div class="v3-panel-pair">
@@ -759,14 +873,14 @@ body{background:var(--v3-paper)}
     </div>
     <p class="v3-media-note">正式国别研究、市场数据分析及专业法律、投资判断不属于普通专题交流交付范围，需另行委托相应专业机构。</p>
    </div>
-   <div class="v3-output-stack"><figure class="v3-media wide"><img src="../../brand/partners/行业论坛_出海闭门会-大兴侨联2-会场交流.webp" alt="企业出海专题交流会场现场" loading="lazy"><figcaption>专题分享、闭门研讨与企业案例交流</figcaption></figure></div>
+   <div class="v3-output-stack"><figure class="v3-media wide"><img src="../../brand/GTN-Trade-Missions/images/机构合作_新加坡中华总商会2-访问合影.webp" alt="代表团走访新加坡中华总商会" loading="lazy"><figcaption>代表团走访新加坡中华总商会</figcaption></figure><div class="v3-output-highlight" style="margin-top:10px"><h3>新加坡中华总商会</h3><p>立杰律师事务所、海底捞国际控股、翔晟基建工程、大华银行、GoGoX 新加坡、禹徽资本、华侨银行、红元素健康国际、SYMMATRIX、泰睿国际、CLA Southeast Asia</p></div></div>
   </div>
  </div>
 </section>
 
 <section class="gtn-slide v3-slide" id="programme-02">
  <div class="v3-shell">
-  <div class="v3-head"><div class="v3-head-main"><p class="v3-kicker">PROGRAMME 02 · INTERNATIONAL BUSINESS MISSIONS</p><h2 class="v3-h2">会员企业海外商务访问</h2><p class="v3-deck">围绕协会行业和会员需求，组织有明确商务主题的国际代表团。</p></div><span class="v3-page-label">08 / 15</span></div>
+  <div class="v3-head"><div class="v3-head-main"><p class="v3-kicker">PROGRAMME 02 · INTERNATIONAL BUSINESS MISSIONS</p><h2 class="v3-h2">会员企业海外商务访问</h2><p class="v3-deck">围绕协会行业和会员需求，组织有明确商务主题的国际代表团。</p></div><span class="v3-page-label">10 / 17</span></div>
   <div class="v3-product-detail">
    <div class="v3-detail-copy"><p class="leadline">不是普通出境考察，而是提前明确访问对象、议题和企业需求。</p><p>协会组织会员企业，GTN在约定范围内负责国际项目设计、当地商协会和企业联系、商务议程及访问协调。访问内容可包括商协会交流、企业总部及工厂参访、园区访问、专题会议和一对一商务交流。</p>
     <div class="v3-panel-pair">
@@ -774,31 +888,31 @@ body{background:var(--v3-paper)}
      <div class="v3-panel"><h3>项目交付</h3><ul><li>代表团策划与执行方案</li><li>会员企业需求及访问对象清单</li><li>经对方确认的机构、企业及议程</li><li>商务交流记录及潜在合作机会</li><li>后续联系和行动清单</li></ul></div>
     </div>
    </div>
-   <div class="v3-output-stack"><figure class="v3-media wide"><img src="../../brand/GTN-Trade-Missions/images/机构合作_印尼中国商会总会.webp" alt="企业家代表团走访印尼中国总商会" loading="lazy"><figcaption>代表团走访商协会及企业机构｜雅加达商务考察</figcaption></figure></div>
+   <div class="v3-output-stack"><figure class="v3-media wide"><img src="../../brand/GTN-Trade-Missions/images/机构合作_印尼中国商会总会.webp" alt="企业家代表团走访印尼中国总商会" loading="lazy"><figcaption>代表团走访商协会及企业机构｜雅加达商务考察</figcaption></figure><div class="v3-output-highlight" style="margin-top:10px"><h3>印尼中国总商会</h3><p>中国银行雅加达分行、华友印尼区域管理中心、星火科技、中国电信印尼、中天科技印尼、印尼大华</p></div></div>
   </div>
  </div>
 </section>
 
 <section class="gtn-slide v3-slide" id="programme-03">
  <div class="v3-shell">
-  <div class="v3-head"><div class="v3-head-main"><p class="v3-kicker">PROGRAMME 03 · MEMBER BUSINESS MATCHMAKING</p><h2 class="v3-h2">会员企业定向商务匹配</h2><p class="v3-deck">针对已有明确国际业务需求的会员企业，开展定向寻源和商务引荐。</p></div><span class="v3-page-label">09 / 15</span></div>
+  <div class="v3-head"><div class="v3-head-main"><p class="v3-kicker">PROGRAMME 03 · MEMBER BUSINESS MATCHMAKING</p><h2 class="v3-h2">会员企业定向商务匹配</h2><p class="v3-deck">针对已有明确国际业务需求的会员企业，开展定向寻源和商务引荐。</p></div><span class="v3-page-label">11 / 17</span></div>
   <div class="v3-product-detail">
    <div class="v3-detail-copy"><p class="leadline">从一家会员企业的实际需求出发，而不是给会员一份未经筛选的海外企业名单。</p><p>围绕采购、技术、供应链、客户开发和渠道拓展需求，GTN收集企业情况，明确目标市场与筛选条件，通过当地商协会、产业机构及专业伙伴寻找候选对象，并在双方同意后安排商务引荐。</p>
     <div class="v3-three" style="grid-template-columns:1fr 1fr;gap:9px"><article class="v3-card"><span class="v3-no">01 / CUSTOMER</span><h3>海外客户与渠道</h3><p>潜在客户、经销商、代理商及采购方。</p></article><article class="v3-card"><span class="v3-no">02 / SUPPLY</span><h3>供应链与技术</h3><p>设备、材料、技术企业及上下游伙伴。</p></article><article class="v3-card" style="grid-column:1/-1"><span class="v3-no">03 / INSTITUTION</span><h3>产业机构与合作组织</h3><p>海外行业组织、园区及联合项目伙伴。</p></article></div>
    </div>
-   <div class="v3-output-stack"><figure class="v3-media wide"><img src="../../brand/partners/商务访问_现场讨论-研究院座谈交流.webp" alt="企业代表围绕具体业务需求开展商务交流" loading="lazy"><figcaption>需求明确后，组织候选对象筛选及定向交流</figcaption></figure><div class="v3-output-highlight"><h3>核心交付｜会员企业国际商务匹配报告</h3><p>候选对象名称、所在国家与城市、主营业务、需求匹配点、公开或经授权的联系方式、接触状态、待核实事项及下一步建议。</p></div></div>
+   <div class="v3-output-stack"><figure class="v3-media wide"><img src="../../brand/GTN-Industry-Roundtables/images/商务访问_现场讨论-研究院座谈交流.webp" alt="企业代表围绕具体业务需求开展商务交流" loading="lazy"><figcaption>需求明确后，组织候选对象筛选及定向交流</figcaption></figure><div class="v3-output-highlight"><h3>核心交付｜会员企业国际商务匹配报告</h3><p>候选对象名称、所在国家与城市、主营业务、需求匹配点、公开或经授权的联系方式、接触状态、待核实事项及下一步建议。</p></div></div>
   </div>
  </div>
 </section>
 
 <section class="gtn-slide v3-slide" id="programme-04">
  <div class="v3-shell">
-  <div class="v3-head"><div class="v3-head-main"><p class="v3-kicker">PROGRAMME 04 · ANNUAL INTERNATIONAL MEMBER ENGAGEMENT</p><h2 class="v3-h2">年度国际会员服务计划</h2><p class="v3-deck">把市场交流、海外访问、会员匹配和阶段复盘，纳入协会年度会员服务安排。</p></div><span class="v3-page-label">10 / 15</span></div>
+  <div class="v3-head"><div class="v3-head-main"><p class="v3-kicker">PROGRAMME 04 · ANNUAL INTERNATIONAL MEMBER ENGAGEMENT</p><h2 class="v3-h2">年度国际会员服务计划</h2><p class="v3-deck">把市场交流、海外访问、会员匹配和阶段复盘，纳入协会年度会员服务安排。</p></div><span class="v3-page-label">12 / 17</span></div>
   <div class="v3-product-detail">
    <div class="v3-detail-copy"><p class="v3-proof-meta">A YEAR-ROUND PROGRAMME</p><h3 class="v3-proof-title">不必频繁办活动，关键是围绕年度目标安排合适的服务。</h3><p>GTN根据协会年度工作重点、会员企业国际业务需求和可投入预算，共同制定年度计划。</p><p>活动数量、市场范围、会员覆盖和项目交付均以双方确认的年度方案为准。</p>
     <div class="v3-panel"><h3>年度合作交付</h3><ul><li>双方确认的年度计划和项目日程</li><li>会员企业参与及需求记录</li><li>专题活动、访问和商务项目记录</li><li>海外机构与企业交流记录</li><li>阶段总结及下一年度合作建议</li></ul></div>
    </div>
-   <div class="v3-output-stack"><figure class="v3-media wide"><img src="../../brand/partners/行业论坛_第一届出海4-2024家具建材出海峰会主会场.webp" alt="企业出海主题峰会与行业交流活动现场" loading="lazy"><figcaption>年度国际会员交流可组合专题活动、代表团和定向项目</figcaption></figure></div>
+   <div class="v3-output-stack"><figure class="v3-media wide"><img src="../../brand/GTN-Industry-Roundtables/images/行业论坛_第一届出海4-2024家具建材出海峰会主会场.webp" alt="企业出海主题峰会与行业交流活动现场" loading="lazy"><figcaption>年度国际会员交流可组合专题活动、代表团和定向项目</figcaption></figure></div>
   </div>
   <div class="v3-process" style="grid-template-columns:repeat(4,1fr);margin-top:14px">
    <div class="v3-process-item"><span class="step">PHASE 01</span><h3>需求与主题</h3><p>了解会员需求，确定年度重点产业和市场。</p></div>
@@ -811,11 +925,11 @@ body{background:var(--v3-paper)}
 
 <section class="gtn-slide v3-slide" id="regions">
  <div class="v3-shell">
-  <div class="v3-head"><div class="v3-head-main"><p class="v3-kicker">MARKETS & DESTINATIONS</p><h2 class="v3-h2">三个重点区域，按会员产业需求选择目标市场。</h2><p class="v3-deck">以下目的地来自GTN全球行公开档案及近期考察记录。已完成考察、历史实践和规划线路分别标注，不将区域方向等同于当前可随时安排的访问资源。</p></div><span class="v3-page-label">11 / 15</span></div>
+  <div class="v3-head"><div class="v3-head-main"><p class="v3-kicker">MARKETS & DESTINATIONS</p><h2 class="v3-h2">三个重点区域，按会员产业需求选择目标市场。</h2><p class="v3-deck">以下目的地来自GTN全球行公开档案及近期考察记录。已完成考察、历史实践和规划线路分别标注，不将区域方向等同于当前可随时安排的访问资源。</p></div><span class="v3-page-label">13 / 17</span></div>
   <div class="v3-region-grid">
-   <article class="v3-region"><figure class="v3-media"><img src="../../brand/GTN-Trade-Missions/images/和勤易印尼.webp" alt="海鑫汇与和勤易企业家代表团在印尼开展商务考察" loading="lazy"></figure><div class="region-content"><span class="region-no">REGION 01</span><h3>新加坡及东盟</h3><p><strong>关注方向：</strong>先进制造、AI与数字科技、商协会网络、物流供应链、跨境金融及企业本地化经营。</p><p><strong>交流记录：</strong>印尼中国总商会、印尼上海总商会、WIPC、科大讯飞雅加达试验基地、J&T Express、新加坡中华总商会、Enterprise Singapore、LinkedIn等。</p><div class="region-state">近期已完成：雅加达（2026.11）｜新加坡（2026.11）</div></div></article>
-   <article class="v3-region"><figure class="v3-media"><img src="../../brand/partners/商务访问_德国斯图加特4-罗托公司合影.webp" alt="德国斯图加特罗托公司商务参访合影" loading="lazy"></figure><div class="region-content"><span class="region-no">REGION 02</span><h3>德国及欧洲</h3><p><strong>已有历史考察记录：</strong>德国法兰克福、汉诺威、柏林、布隆贝格、斯图加特、沃尔夫斯堡、慕尼黑；以及布鲁塞尔、阿姆斯特丹、巴黎、卢森堡、维也纳、布拉格、布拉迪斯拉发、布达佩斯等。</p><p><strong>关注方向：</strong>先进制造、汽车产业、工业自动化、工业软件、能源转型及全球化经营。</p><div class="region-state">公开全球行档案包含2012—2018年多次德国及欧洲历史考察记录。</div></div></article>
-   <article class="v3-region"><figure class="v3-media"><img src="../../brand/GTN-Trade-Missions/images/和勤易中亚.webp" alt="中亚市场考察相关现场照片，活动组织关系以具体档案为准" loading="lazy"></figure><div class="region-content"><span class="region-no">REGION 03</span><h3>中亚及其他新兴市场</h3><p><strong>已有考察记录：</strong>哈萨克斯坦阿拉木图（2026年5月）。公开活动档案将该项目标注为和君商学院出海班相关活动。</p><p><strong>规划线路：</strong>乌兹别克斯坦塔什干。</p><p><strong>关注方向：</strong>新能源、新材料、工业制造、汽车组装、基础设施、跨境物流和欧亚市场。</p><div class="region-state">其他新兴市场需按协会行业、企业需求及当地执行条件单独评估，不代表已有常态化访问安排。</div></div></article>
+   <article class="v3-region"><figure class="v3-media"><img src="../../brand/GTN-Trade-Missions/images/商务访问_和勤易印尼-参访合影.webp" alt="海鑫汇与和勤易企业家代表团在印尼开展商务考察" loading="lazy"></figure><div class="region-content"><span class="region-no">REGION 01</span><h3>新加坡及东盟</h3><p><strong>关注方向：</strong>先进制造、AI与数字科技、商协会网络、物流供应链、跨境金融及企业本地化经营。</p><p><strong>交流记录：</strong>印尼中国总商会、印尼上海总商会、WIPC、科大讯飞雅加达试验基地、J&T Express、新加坡中华总商会、Enterprise Singapore、LinkedIn等。</p><div class="region-state">近期已完成：雅加达（2026.11）｜新加坡（2026.11）</div></div></article>
+   <article class="v3-region"><figure class="v3-media"><img src="../../brand/GTN-Trade-Missions/images/商务访问_德国斯图加特4-RoroFrankAG合影.webp" alt="德国斯图加特罗托公司商务参访合影" loading="lazy"></figure><div class="region-content"><span class="region-no">REGION 02</span><h3>德国及欧洲</h3><p><strong>已有历史考察记录：</strong>德国法兰克福、汉诺威、柏林、布隆贝格、斯图加特、沃尔夫斯堡、慕尼黑；以及布鲁塞尔、阿姆斯特丹、巴黎、卢森堡、维也纳、布拉格、布拉迪斯拉发、布达佩斯等。</p><p><strong>关注方向：</strong>先进制造、汽车产业、工业自动化、工业软件、能源转型及全球化经营。</p><div class="region-state">公开全球行档案包含2012—2018年多次德国及欧洲历史考察记录。</div></div></article>
+   <article class="v3-region"><figure class="v3-media"><img src="../../brand/GTN-Trade-Missions/images/商务访问_和勤易中亚-参访合影.webp" alt="中亚市场考察相关现场照片，活动组织关系以具体档案为准" loading="lazy"></figure><div class="region-content"><span class="region-no">REGION 03</span><h3>中亚及其他新兴市场</h3><p><strong>已有考察记录：</strong>哈萨克斯坦阿拉木图（2026年5月）。公开活动档案将该项目标注为和君商学院出海班相关活动。</p><p><strong>规划线路：</strong>乌兹别克斯坦塔什干。</p><p><strong>关注方向：</strong>新能源、新材料、工业制造、汽车组装、基础设施、跨境物流和欧亚市场。</p><div class="region-state">其他新兴市场需按协会行业、企业需求及当地执行条件单独评估，不代表已有常态化访问安排。</div></div></article>
   </div>
   <div class="v3-callout" style="margin-top:12px">全球行公开档案收录2012—2026年38场海外考察记录；其中包含创始团队早期历史实践与品牌成立后的活动。具体活动组织主体以各项目详情页为准。</div>
   <a class="v3-link" href="https://gatewaytonew.com/programs/GTN-Global-Trip/" target="_blank" rel="noopener">查看GTN全球行全部考察记录 ↗</a>
@@ -824,7 +938,7 @@ body{background:var(--v3-paper)}
 
 <section class="gtn-slide v3-slide" id="company-visits">
  <div class="v3-shell">
-  <div class="v3-head"><div class="v3-head-main"><p class="v3-kicker">SELECTED COMPANY VISITS & INDUSTRY EXCHANGES</p><h2 class="v3-h2">企业参访记录：覆盖科技、制造、数字化与供应链。</h2><p class="v3-deck">以下精选8项公开企业参访档案，展示GTN参与组织或协同开展不同产业交流的实践。它们是执行经验，不全部等同于协会委托项目。</p></div><span class="v3-page-label">12 / 15</span></div>
+  <div class="v3-head"><div class="v3-head-main"><p class="v3-kicker">SELECTED COMPANY VISITS & INDUSTRY EXCHANGES</p><h2 class="v3-h2">企业参访记录：覆盖科技、制造、数字化与供应链。</h2><p class="v3-deck">以下精选8项公开企业参访档案，展示GTN参与组织或协同开展不同产业交流的实践。它们是执行经验，不全部等同于协会委托项目。</p></div><span class="v3-page-label">14 / 17</span></div>
   <div class="v3-visit-grid">
    <article class="v3-visit"><span class="when">2026.11 · JAKARTA</span><h3>极兔速递｜物流与供应链</h3><p>与J&T Express Indonesia市场总监Erick交流，了解东南亚物流网络。</p><span class="v3-relation">印尼商务考察期间访问</span><a href="https://gatewaytonew.com/events/tour-09-jt-express/" target="_blank" rel="noopener">查看详情 ↗</a></article>
    <article class="v3-visit"><span class="when">2026.11 · SINGAPORE</span><h3>LinkedIn｜全球专业网络</h3><p>了解全球人才连接、企业专业形象与国际商务关系网络。</p><span class="v3-relation">新加坡商务考察期间访问</span><a href="https://gatewaytonew.com/events/tour-10-linkedin/" target="_blank" rel="noopener">查看详情 ↗</a></article>
@@ -841,7 +955,7 @@ body{background:var(--v3-paper)}
 
 <section class="gtn-slide v3-slide v3-dark" id="delivery-model">
  <div class="v3-shell">
-  <div class="v3-head"><div class="v3-head-main"><p class="v3-kicker">HOW A PROJECT WORKS</p><h2 class="v3-h2">协会组织会员，GTN连接海外，双方按约定推进项目。</h2><p class="v3-deck">协会不需要独立承担全部海外联系和活动策划工作。项目启动前先明确目标、参与企业、工作范围、预算及交付。</p></div><span class="v3-page-label">13 / 15</span></div>
+  <div class="v3-head"><div class="v3-head-main"><p class="v3-kicker">HOW A PROJECT WORKS</p><h2 class="v3-h2">协会组织会员，GTN连接海外，双方按约定推进项目。</h2><p class="v3-deck">协会不需要独立承担全部海外联系和活动策划工作。项目启动前先明确目标、参与企业、工作范围、预算及交付。</p></div><span class="v3-page-label">15 / 17</span></div>
   <div class="v3-process">
    <div class="v3-process-item"><span class="step">STEP 01</span><h3>会员需求梳理</h3><p>了解行业特点、会员结构、目标市场和具体问题。</p></div>
    <div class="v3-process-item"><span class="step">STEP 02</span><h3>方案与资源联系</h3><p>确定项目主题、访问对象、商务议程和预算。</p></div>
@@ -858,7 +972,7 @@ body{background:var(--v3-paper)}
 
 <section class="gtn-slide v3-slide" id="commercial-model">
  <div class="v3-shell">
-  <div class="v3-head"><div class="v3-head-main"><p class="v3-kicker">COOPERATION OPTIONS & COMMERCIAL TERMS</p><h2 class="v3-h2">根据协会服务目标，确定合作方式与项目经费。</h2><p class="v3-deck">从单场专题交流到年度会员服务计划，项目范围、费用承担和参与方式均在启动前明确。</p></div><span class="v3-page-label">14 / 15</span></div>
+  <div class="v3-head"><div class="v3-head-main"><p class="v3-kicker">COOPERATION OPTIONS & COMMERCIAL TERMS</p><h2 class="v3-h2">根据协会服务目标，确定合作方式与项目经费。</h2><p class="v3-deck">从单场专题交流到年度会员服务计划，项目范围、费用承担和参与方式均在启动前明确。</p></div><span class="v3-page-label">16 / 17</span></div>
   <div class="v3-model-grid">
    <article class="v3-model"><span class="n">01 / COMMISSION</span><h3>协会项目委托</h3><p>协会根据会员服务预算，委托GTN策划专题交流、商务访问或定向企业匹配。</p></article>
    <article class="v3-model"><span class="n">02 / JOINT INITIATIVE</span><h3>联合策划活动</h3><p>双方共同确定主题、参与企业、海外合作方和活动安排，按职责投入资源。</p></article>
@@ -880,7 +994,7 @@ body{background:var(--v3-paper)}
 
 <section class="gtn-slide v3-slide" id="contact">
  <div class="v3-shell">
-  <div class="v3-head"><div class="v3-head-main"><p class="v3-kicker">PLAN AN INTERNATIONAL MEMBER PROGRAMME</p><h2 class="v3-h2">从一项会员需求开始，讨论协会的国际服务计划。</h2></div><span class="v3-page-label">15 / 15</span></div>
+  <div class="v3-head"><div class="v3-head-main"><p class="v3-kicker">PLAN AN INTERNATIONAL MEMBER PROGRAMME</p><h2 class="v3-h2">从一项会员需求开始，讨论协会的国际服务计划。</h2></div><span class="v3-page-label">17 / 17</span></div>
   <div class="v3-contact">
    <div class="v3-contact-copy"><p class="v3-kicker">WORK WITH GTN</p><h2>共同策划会员国际商务服务。</h2><p>不必一开始就规划大型活动。可以从一个产业议题、一组会员企业或一个具体海外市场开始。</p><div class="v3-contact-points"><span>国际市场专题交流</span><span>会员企业海外商务访问</span><span>会员企业定向商务匹配</span><span>年度国际会员服务计划</span></div></div>
    <div class="v3-contact-form"><h3>提交协会合作意向</h3>

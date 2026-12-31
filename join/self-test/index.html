@@ -9,7 +9,7 @@
 <meta property="og:description" content="五个核心维度、15 道题目，快速判断企业全球化准备度，生成五维雷达图与行动建议。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://gatewaytonew.com/join/self-test/">
-<meta property="og:image" content="https://gatewaytonew.com/brand/GTN-logo/2.webp">
+<meta property="og:image" content="https://gatewaytonew.com/brand/GTN-logo/数据图示_GTN品牌海报-CHINA GLOBAL BUSINESS AND TALENT CONNECTION-2.webp">
 <link rel="stylesheet" href="../../style.css">
 <style>
 /* Full-width subline for this page */
@@ -432,6 +432,30 @@
       .catch(function(e){console.error(e);if(errEl){errEl.textContent='提交失败，请稍后重试';errEl.hidden=false;}if(btn){btn.disabled=false;btn.textContent='提交登记';}f.dataset.busy='';});
   });
   document.addEventListener('click',function(e){var b=e.target.closest('[data-source]');if(b){(window.openIntent||openIntent)(b.getAttribute('data-product'),b.getAttribute('data-source')||'product-interest',b.textContent.trim());}});
+})();
+</script>
+<script>
+(function(){
+  var lock=0;
+  function headerH(){var h=document.querySelector('header');if(!h)return 0;var p=getComputedStyle(h).position;if(p!=='fixed'&&p!=='sticky')return 0;return h.getBoundingClientRect().height;}
+  function step(dir){
+    if(Date.now()<lock)return;
+    var vh=Math.max(240,window.innerHeight-headerH()-16);
+    var max=Math.max(0,document.documentElement.scrollHeight-window.innerHeight);
+    var cur=window.pageYOffset;
+    var target=dir>0?Math.min(max,cur+vh):Math.max(0,cur-vh);
+    if(Math.abs(target-cur)<4)return;
+    lock=Date.now()+650;
+    window.scrollTo({top:target,behavior:'smooth'});
+  }
+  window.addEventListener('keydown',function(e){
+    if(e.defaultPrevented||e.ctrlKey||e.metaKey||e.altKey)return;
+    var t=e.target;
+    if(t&&(t.tagName==='INPUT'||t.tagName==='TEXTAREA'||t.tagName==='SELECT'||t.isContentEditable))return;
+    if(document.querySelector('.intent-modal:not([hidden]),.mlb,dialog[open]'))return;
+    if(e.key==='ArrowRight'||e.key==='ArrowDown'){e.preventDefault();step(1);}
+    else if(e.key==='ArrowLeft'||e.key==='ArrowUp'){e.preventDefault();step(-1);}
+  },{passive:false});
 })();
 </script>
 </body>

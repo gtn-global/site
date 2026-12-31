@@ -101,7 +101,6 @@ html{scroll-behavior:smooth;scroll-padding-top:88px}body{background:var(--paper,
       <a href="../../../../en/index.html#network">Network Overview</a>
       <a href="../../../../advisors/en/index.html">Industry Advisors</a>
       <a href="../../../../operations/en/index.html">Regional Operating Partners</a>
-      <a href="../../../../strategic-partners/en/index.html">Institutional &amp; Regional Partners</a>
     </div>
   </div>
   <div class="nav-item"><span class="nav-row"><a href="../../../../members/en/index.html" class="nav-top">International Members</a></span></div>
@@ -280,6 +279,33 @@ html{scroll-behavior:smooth;scroll-padding-top:88px}body{background:var(--paper,
   if(toggle&&nav){toggle.addEventListener('click',function(){var open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',open?'true':'false');});}
   Array.prototype.forEach.call(document.querySelectorAll('.nav-caret'),function(btn){btn.addEventListener('click',function(e){e.preventDefault();var item=btn.closest('.nav-item');var drop=item?item.querySelector('.nav-drop'):null;if(!drop)return;var open=drop.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');});});
   Array.prototype.forEach.call(document.querySelectorAll('.nav-links a'),function(a){a.addEventListener('click',function(){if(nav)nav.classList.remove('open');if(toggle)toggle.setAttribute('aria-expanded','false');});});
+})();
+</script>
+<script>
+(function(){
+  var secs=[].slice.call(document.querySelectorAll('section')).filter(function(s){return !(s.parentElement&&s.parentElement.closest('section'));});
+  if(secs.length<2)return;
+  var lock=0;
+  function headerH(){var h=document.querySelector('header');if(!h)return 0;var p=getComputedStyle(h).position;if(p!=='fixed'&&p!=='sticky')return 0;return h.getBoundingClientRect().height;}
+  function cur(){var y=window.pageYOffset+headerH()+12,best=0;for(var i=0;i<secs.length;i++){var t=secs[i].getBoundingClientRect().top+window.pageYOffset;if(t<=y)best=i;}return best;}
+  function go(i){
+    if(Date.now()<lock)return;
+    lock=Date.now()+700;
+    var top;
+    if(i<0)top=0;
+    else if(i>=secs.length)top=Math.max(0,document.documentElement.scrollHeight-window.innerHeight);
+    else top=Math.max(0,secs[i].getBoundingClientRect().top+window.pageYOffset-headerH());
+    window.scrollTo({top:top,behavior:'smooth'});
+  }
+  window.addEventListener('keydown',function(e){
+    if(e.ctrlKey||e.metaKey||e.altKey)return;
+    var t=e.target;
+    if(t&&(t.tagName==='INPUT'||t.tagName==='TEXTAREA'||t.tagName==='SELECT'||t.isContentEditable))return;
+    var k=e.key;
+    if(k!=='ArrowRight'&&k!=='ArrowDown'&&k!=='ArrowLeft'&&k!=='ArrowUp')return;
+    e.preventDefault();
+    go(cur()+((k==='ArrowRight'||k==='ArrowDown')?1:-1));
+  },{passive:false});
 })();
 </script>
 </body>

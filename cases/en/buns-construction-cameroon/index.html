@@ -141,10 +141,10 @@ a.gtn-back:hover{color:#c3a16b;opacity:1}
     <h2>On-site record in China</h2>
     <p>These photographs document the visits to industry associations and manufacturers during the study tour.</p>
     <div class="buns-gallery-grid">
-      <figure><img src="../../../programs/GTN-China-Tour/images/走进门窗协会.webp" alt="BUNS team visiting the Guangdong Door &amp; Window Association" loading="lazy"><figcaption>Guangdong Door &amp; Window Association</figcaption></figure>
-      <figure><img src="../../../programs/GTN-China-Tour/images/走进富轩集团.webp" alt="BUNS team visiting Fuxuan Doors &amp; Windows" loading="lazy"><figcaption>Fuxuan Doors &amp; Windows</figcaption></figure>
-      <figure><img src="../../../programs/GTN-China-Tour/images/走进家具协会.webp" alt="BUNS team visiting the Foshan Furniture Industry Association" loading="lazy"><figcaption>Foshan Furniture Industry Association</figcaption></figure>
-      <figure><img src="../../../programs/GTN-China-Tour/images/走进华伦帝诗.webp" alt="BUNS team visiting Hualundishi Furniture" loading="lazy"><figcaption>Hualundishi Furniture</figcaption></figure>
+      <figure><img src="../../../brand/GTN-Industry-Roundtables/images/走进门窗协会.webp" alt="BUNS team visiting the Guangdong Door &amp; Window Association" loading="lazy"><figcaption>Guangdong Door &amp; Window Association</figcaption></figure>
+      <figure><img src="../../../brand/GTN-Industry-Roundtables/images/走进富轩集团.webp" alt="BUNS team visiting Fuxuan Doors &amp; Windows" loading="lazy"><figcaption>Fuxuan Doors &amp; Windows</figcaption></figure>
+      <figure><img src="../../../brand/GTN-Industry-Roundtables/images/走进家具协会.webp" alt="BUNS team visiting the Foshan Furniture Industry Association" loading="lazy"><figcaption>Foshan Furniture Industry Association</figcaption></figure>
+      <figure><img src="../../../brand/GTN-Industry-Roundtables/images/走进华伦帝诗.webp" alt="BUNS team visiting Hualundishi Furniture" loading="lazy"><figcaption>Hualundishi Furniture</figcaption></figure>
     </div>
   </section>
 
@@ -254,6 +254,33 @@ a.gtn-back:hover{color:#c3a16b;opacity:1}
   restore();
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', injectBack);
   else injectBack();
+})();
+</script>
+<script>
+(function(){
+  var secs=[].slice.call(document.querySelectorAll('section')).filter(function(s){return !(s.parentElement&&s.parentElement.closest('section'));});
+  if(secs.length<2)return;
+  var lock=0;
+  function headerH(){var h=document.querySelector('header');if(!h)return 0;var p=getComputedStyle(h).position;if(p!=='fixed'&&p!=='sticky')return 0;return h.getBoundingClientRect().height;}
+  function cur(){var y=window.pageYOffset+headerH()+12,best=0;for(var i=0;i<secs.length;i++){var t=secs[i].getBoundingClientRect().top+window.pageYOffset;if(t<=y)best=i;}return best;}
+  function go(i){
+    if(Date.now()<lock)return;
+    lock=Date.now()+700;
+    var top;
+    if(i<0)top=0;
+    else if(i>=secs.length)top=Math.max(0,document.documentElement.scrollHeight-window.innerHeight);
+    else top=Math.max(0,secs[i].getBoundingClientRect().top+window.pageYOffset-headerH());
+    window.scrollTo({top:top,behavior:'smooth'});
+  }
+  window.addEventListener('keydown',function(e){
+    if(e.ctrlKey||e.metaKey||e.altKey)return;
+    var t=e.target;
+    if(t&&(t.tagName==='INPUT'||t.tagName==='TEXTAREA'||t.tagName==='SELECT'||t.isContentEditable))return;
+    var k=e.key;
+    if(k!=='ArrowRight'&&k!=='ArrowDown'&&k!=='ArrowLeft'&&k!=='ArrowUp')return;
+    e.preventDefault();
+    go(cur()+((k==='ArrowRight'||k==='ArrowDown')?1:-1));
+  },{passive:false});
 })();
 </script>
 </body>

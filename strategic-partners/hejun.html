@@ -23,11 +23,35 @@
 <body class="gtn-zh-page gtn-network-page">
 <header class="topbar"><div class="topbar-inner"><a href="../index.html" class="wordmark"><img src="../assets/img/logo-g.svg" alt="GTN" class="logo-wordmark"></a><a href="../strategic-partners/" class="subpage-back">← 返回战略合作伙伴</a></div></header>
 <main class="gn-page"><div class="gn-wrap gn-detail"><div class="gn-eyebrow">GLOBAL NETWORK / 战略合作伙伴</div>
-<div class="gn-detail-head"><img class="gn-detail-photo" src="../brand/partners/行业论坛_with-hejun-consulting-和君商学北京校友新年交流会.webp" alt="和君集团 / 和君咨询" onerror="this.style.display=""none"""><div><h1>和君集团 / 和君咨询</h1><p></p><p style="color:var(--ink-soft);font-size:13px;">Project Partner</p></div></div>
+<div class="gn-detail-head"><img class="gn-detail-photo" src="../brand/GTN-Member-Meetups/行业论坛_with-hejun-consulting-和君商学北京校友新年交流会.webp" alt="和君集团 / 和君咨询" onerror="this.style.display=""none"""><div><h1>和君集团 / 和君咨询</h1><p></p><p style="color:var(--ink-soft);font-size:13px;">Project Partner</p></div></div>
 <div class="gn-sect"><h2>INDUSTRY</h2><div class="gn-tags"><span class="gn-tag ">国际贸易、物流与专业服务</span><span class="gn-tag ">教育与人才</span></div></div>
 <div class="gn-sect"><h2>REGION</h2><div class="gn-tags"><span class="gn-tag reg">中国</span></div></div>
 <div class="gn-sect"><h2>ROLE &amp; RESOURCE CAPABILITY</h2><div class="gn-tags"><span class="gn-tag cap">Strategic Advisory</span><span class="gn-tag cap">Education &amp; Training</span></div></div>
 <div class="gn-sect"><h2>介绍</h2><p>和君集团 / 和君咨询与海鑫汇保持项目合作，相关报道见原始介绍。</p></div>
 <div class="gn-sect"><h2>相关链接</h2><p><a href="news/#hejun" target="_blank" rel="noopener">原始介绍 →</a></p></div>
 </div></main>
-<footer class="footer" data-depth="3"></footer><script src="../script.js" defer></script></body></html>
+<footer class="footer" data-depth="3"></footer><script src="../script.js" defer></script><script>
+(function(){
+  var lock=0;
+  function headerH(){var h=document.querySelector('header');if(!h)return 0;var p=getComputedStyle(h).position;if(p!=='fixed'&&p!=='sticky')return 0;return h.getBoundingClientRect().height;}
+  function step(dir){
+    if(Date.now()<lock)return;
+    var vh=Math.max(240,window.innerHeight-headerH()-16);
+    var max=Math.max(0,document.documentElement.scrollHeight-window.innerHeight);
+    var cur=window.pageYOffset;
+    var target=dir>0?Math.min(max,cur+vh):Math.max(0,cur-vh);
+    if(Math.abs(target-cur)<4)return;
+    lock=Date.now()+650;
+    window.scrollTo({top:target,behavior:'smooth'});
+  }
+  window.addEventListener('keydown',function(e){
+    if(e.defaultPrevented||e.ctrlKey||e.metaKey||e.altKey)return;
+    var t=e.target;
+    if(t&&(t.tagName==='INPUT'||t.tagName==='TEXTAREA'||t.tagName==='SELECT'||t.isContentEditable))return;
+    if(document.querySelector('.intent-modal:not([hidden]),.mlb,dialog[open]'))return;
+    if(e.key==='ArrowRight'||e.key==='ArrowDown'){e.preventDefault();step(1);}
+    else if(e.key==='ArrowLeft'||e.key==='ArrowUp'){e.preventDefault();step(-1);}
+  },{passive:false});
+})();
+</script>
+</body></html>

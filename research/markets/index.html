@@ -28,7 +28,7 @@
   }
   </script>
   <style id="gtn-topbar-sync">
-    .topbar.topbar--dark{position:relative!important;background:#0c1f1e!important;color:#fff!important;border-bottom:1px solid rgba(226,201,154,.22)!important;box-shadow:none!important}
+    .topbar.topbar--dark{position:sticky!important;top:0;background:#0c1f1e!important;color:#fff!important;border-bottom:1px solid rgba(226,201,154,.22)!important;box-shadow:none!important}
     .topbar.topbar--dark .wordmark,.topbar.topbar--dark .nav-top,.topbar.topbar--dark .nav-links>a{color:#fff!important}
     .topbar.topbar--dark .logo-wordmark{filter:none!important}
     .topbar.topbar--dark .wm-text .sub{color:#e2c99a!important}
@@ -204,7 +204,6 @@
       <a href="../../index.html#network">全球网络总览</a>
       <a href="../../advisors/index.html">产业顾问</a>
       <a href="../../operations/index.html">区域运营伙伴</a>
-      <a href="../../strategic-partners/index.html">机构与区域伙伴</a>
     </div>
   </div>
   <div class="nav-item"><span class="nav-row"><a href="../../members/index.html" class="nav-top">国际会员</a></span></div>
@@ -268,7 +267,7 @@
 
       <div class="market-card-grid">
         <article class="market-card">
-          <div class="market-card-media"><img src="../../brand/partners/机构合作_新加坡2-2-新加坡中华总商会访问合影.webp" alt="印度尼西亚 + 新加坡市场考察" loading="lazy"></div>
+          <div class="market-card-media"><img src="../../brand/GTN-Trade-Missions/images/机构合作_新加坡中华总商会2-访问合影.webp" alt="印度尼西亚 + 新加坡市场考察" loading="lazy"></div>
           <div class="market-card-body">
             <div class="market-card-meta"><span class="market-card-index">01 / 市场考察</span><span class="market-status">近期考察</span></div>
             <p class="market-country-en">雅加达 + 新加坡</p>
@@ -290,7 +289,7 @@
         </article>
 
         <article class="market-card">
-          <div class="market-card-media"><img src="../../brand/partners/商务访问_德国斯图加特4-罗托公司合影.webp" alt="德国 + 法国市场考察" loading="lazy"></div>
+          <div class="market-card-media"><img src="../../brand/GTN-Trade-Missions/images/商务访问_德国斯图加特4-RoroFrankAG合影.webp" alt="德国 + 法国市场考察" loading="lazy"></div>
           <div class="market-card-body">
             <div class="market-card-meta"><span class="market-card-index">03 / 市场考察</span><span class="market-status">欧洲市场考察</span></div>
             <p class="market-country-en">欧洲市场考察</p>
@@ -404,5 +403,32 @@
 </main>
 <footer class="footer" data-depth="2"></footer>
 <script src="../../script.js" defer></script>
+<script>
+(function(){
+  var secs=[].slice.call(document.querySelectorAll('section')).filter(function(s){return !(s.parentElement&&s.parentElement.closest('section'));});
+  if(secs.length<2)return;
+  var lock=0;
+  function headerH(){var h=document.querySelector('header');if(!h)return 0;var p=getComputedStyle(h).position;if(p!=='fixed'&&p!=='sticky')return 0;return h.getBoundingClientRect().height;}
+  function cur(){var y=window.pageYOffset+headerH()+12,best=0;for(var i=0;i<secs.length;i++){var t=secs[i].getBoundingClientRect().top+window.pageYOffset;if(t<=y)best=i;}return best;}
+  function go(i){
+    if(Date.now()<lock)return;
+    lock=Date.now()+700;
+    var top;
+    if(i<0)top=0;
+    else if(i>=secs.length)top=Math.max(0,document.documentElement.scrollHeight-window.innerHeight);
+    else top=Math.max(0,secs[i].getBoundingClientRect().top+window.pageYOffset-headerH());
+    window.scrollTo({top:top,behavior:'smooth'});
+  }
+  window.addEventListener('keydown',function(e){
+    if(e.ctrlKey||e.metaKey||e.altKey)return;
+    var t=e.target;
+    if(t&&(t.tagName==='INPUT'||t.tagName==='TEXTAREA'||t.tagName==='SELECT'||t.isContentEditable))return;
+    var k=e.key;
+    if(k!=='ArrowRight'&&k!=='ArrowDown'&&k!=='ArrowLeft'&&k!=='ArrowUp')return;
+    e.preventDefault();
+    go(cur()+((k==='ArrowRight'||k==='ArrowDown')?1:-1));
+  },{passive:false});
+})();
+</script>
 </body>
 </html>

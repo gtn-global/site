@@ -251,7 +251,6 @@ body.case-page{
       <a href="../index.html#network">全球网络总览</a>
       <a href="../advisors/index.html">产业顾问</a>
       <a href="../operations/index.html">区域运营伙伴</a>
-      <a href="../strategic-partners/index.html">机构与区域伙伴</a>
     </div>
   </div>
   <div class="nav-item"><span class="nav-row"><a href="../members/index.html" class="nav-top">国际会员</a></span></div>
@@ -417,7 +416,7 @@ body.case-page{
 
           <article class="case-card" id="case-cameroon" data-country="cameroon" data-type="sourcing">
             <div class="case-card-visual has-image">
-              <img class="case-card-img" src="../programs/GTN-China-Tour/images/%E8%B5%B0%E8%BF%9B%E5%AF%8C%E8%BD%A9%E9%9B%86%E5%9B%A2.webp" alt="BUNS 团队走访富轩门窗" loading="lazy" decoding="async">
+              <img class="case-card-img" src="../brand/GTN-Industry-Roundtables/images/%E8%B5%B0%E8%BF%9B%E5%AF%8C%E8%BD%A9%E9%9B%86%E5%9B%A2.webp" alt="BUNS 团队走访富轩门窗" loading="lazy" decoding="async">
               <div><span class="case-card-country">喀麦隆 × 中国</span><span class="case-card-type">工程配套采购</span></div>
             </div>
             <div class="case-card-body">
@@ -481,6 +480,33 @@ var nav=document.getElementById('primary-nav');var toggle=document.querySelector
 if(toggle&&nav){toggle.addEventListener('click',function(){var open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',open?'true':'false');});}
 Array.prototype.forEach.call(document.querySelectorAll('.nav-caret'),function(btn){btn.addEventListener('click',function(e){e.preventDefault();var item=btn.closest('.nav-item');var drop=item?item.querySelector('.nav-drop'):null;if(!drop)return;var open=drop.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');});});
 Array.prototype.forEach.call(document.querySelectorAll('.nav-links a'),function(a){a.addEventListener('click',function(){if(nav)nav.classList.remove('open');if(toggle)toggle.setAttribute('aria-expanded','false');});});
+})();
+</script>
+<script>
+(function(){
+  var secs=[].slice.call(document.querySelectorAll('section')).filter(function(s){return !(s.parentElement&&s.parentElement.closest('section'));});
+  if(secs.length<2)return;
+  var lock=0;
+  function headerH(){var h=document.querySelector('header');if(!h)return 0;var p=getComputedStyle(h).position;if(p!=='fixed'&&p!=='sticky')return 0;return h.getBoundingClientRect().height;}
+  function cur(){var y=window.pageYOffset+headerH()+12,best=0;for(var i=0;i<secs.length;i++){var t=secs[i].getBoundingClientRect().top+window.pageYOffset;if(t<=y)best=i;}return best;}
+  function go(i){
+    if(Date.now()<lock)return;
+    lock=Date.now()+700;
+    var top;
+    if(i<0)top=0;
+    else if(i>=secs.length)top=Math.max(0,document.documentElement.scrollHeight-window.innerHeight);
+    else top=Math.max(0,secs[i].getBoundingClientRect().top+window.pageYOffset-headerH());
+    window.scrollTo({top:top,behavior:'smooth'});
+  }
+  window.addEventListener('keydown',function(e){
+    if(e.ctrlKey||e.metaKey||e.altKey)return;
+    var t=e.target;
+    if(t&&(t.tagName==='INPUT'||t.tagName==='TEXTAREA'||t.tagName==='SELECT'||t.isContentEditable))return;
+    var k=e.key;
+    if(k!=='ArrowRight'&&k!=='ArrowDown'&&k!=='ArrowLeft'&&k!=='ArrowUp')return;
+    e.preventDefault();
+    go(cur()+((k==='ArrowRight'||k==='ArrowDown')?1:-1));
+  },{passive:false});
 })();
 </script>
 </body>

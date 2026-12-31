@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-CN" class="gtn-paged">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -41,6 +41,17 @@
 .ie-item{display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-size:var(--fs-small);border:1px solid var(--rule);border-radius:14px;padding:6px 12px;}
 .ie-item img{width:24px;height:24px;border-radius:50%;object-fit:cover;}
 .ie-item:hover{border-color:var(--seal);color:var(--brass);}
+/* 整屏翻页三屏适配（通用翻页与封面样式见 zh-pages.css） */
+.gtn-paged #track-record{min-height:100svh;padding:94px 28px 18px;display:flex;align-items:center}
+.gtn-paged #track-record .section-inner{width:100%}
+.gtn-paged #track-record .section-head{margin-bottom:20px!important}
+.gtn-paged #track-record .proof-gallery{grid-template-rows:repeat(2,clamp(172px,25vh,220px))}
+.gtn-paged #track-record .proof-note{margin-top:10px}
+.gtn-paged #research-evidence{min-height:100svh;padding:94px 28px 18px;display:flex;align-items:center}
+.gtn-paged #research-evidence .evidence-block{width:min(1240px,100%);margin:0 auto}
+.gtn-paged #research-evidence .evidence-recent li{line-height:1.85;padding:6px 0;font-size:13px}
+.gtn-paged #research-evidence .evidence-recent li a{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:inline-block;max-width:calc(100% - 90px);vertical-align:middle}
+@media(max-width:760px){.gtn-paged #track-record .proof-gallery{grid-template-rows:repeat(5,180px)}.gtn-paged #research-evidence .evidence-recent li a{white-space:normal;max-width:none}}
 </style>
 <style>
 .evidence-cover{display:block;width:100%;height:auto;margin:0 0 20px;border-radius:4px;}
@@ -131,7 +142,6 @@
       <a href="../../index.html#network">全球网络总览</a>
       <a href="../../advisors/index.html">产业顾问</a>
       <a href="../../operations/index.html">区域运营伙伴</a>
-      <a href="../../strategic-partners/index.html">机构与区域伙伴</a>
     </div>
   </div>
   <div class="nav-item"><span class="nav-row"><a href="../../members/index.html" class="nav-top">国际会员</a></span></div>
@@ -160,14 +170,26 @@
 <!-- NAV-SYNC:END -->
   </div>
 </header>
-<section class="zh-hero"><div class="zh-wrap">
-  <p class="zh-kicker">项目 / GTN RESEARCH</p>
-  <h1>产业闭门研讨，<em>把问题说透。</em></h1>
-  <p class="zh-lead">围绕一个具体产业问题，将经营者、顾问与机构放在同一张桌前。</p>
-  <div class="zh-hero-meta"><span>闭门研讨</span><i></i><span>产业</span><i></i><span>判断</span></div>
-</div></section>
+<section class="gtn-page gtn-page-cover" id="cover">
+  <div class="gtn-cover-orb"></div>
+  <div class="zh-wrap gtn-cover-inner">
+    <div class="gtn-cover-grid">
+      <div>
+        <p class="gtn-cover-kicker">INDUSTRY &amp; MARKET OPPORTUNITY</p>
+        <h1>全球产业链与<span>区域机会研判</span></h1>
+        <p class="gtn-cover-lead">先判断：产业链在全球如何布局，机会可能在哪里。</p>
+        <p class="gtn-cover-desc">围绕一个具体产业，联合行业人士、企业代表及海外机构，交流产业链全球分布、区域发展趋势、市场需求及潜在合作方向，帮助委托方筛选值得进一步行动的市场与议题。</p>
+      </div>
+      <div class="gtn-cover-visual" aria-hidden="true"></div>
+    </div>
+    <div class="gtn-cover-strip">
+      <div><strong>适合</strong><span>产业园区、地方产业平台、行业协会、产业集团。</span></div>
+      <div><strong>形成</strong><span>重点市场候选方向、机构与企业线索、产业交流议题及后续行动建议。</span></div>
+    </div>
+  </div>
+</section>
 
-<section class="section-cn alt" id="track-record">
+<section class="section-cn alt gtn-page" id="track-record">
  <div class="section-inner">
   <div class="section-head">
    <div><div class="section-label">SELECTED COMPANY VISITS / 企业参访实践</div><h2 class="section-title">先看我们走进过<br>哪些中国企业。</h2></div>
@@ -198,7 +220,7 @@
   <p class="proof-note">以上为已公开活动记录。具体主办、联合主办及参与机构以各活动详情页披露为准。点击图片可查看完整活动记录。</p>
  </div>
 </section>
-<section class="section">
+<section class="section gtn-page" id="research-evidence">
   <section class="evidence-block">
   <h2 class="evidence-title">精选活动记录</h2>
   <p class="evidence-stat">精选 15 场活动记录 · 完整历史以 Events 为准</p>
@@ -569,6 +591,38 @@
     if(reduce){ track.style.overflowX='auto'; return; }
     Array.prototype.forEach.call(row.children,function(n){row.appendChild(n.cloneNode(true));});
   });
+})();
+</script>
+<script>
+(function(){
+  var pages=[].slice.call(document.querySelectorAll('.gtn-page'));
+  if(pages.length<2)return;
+  var lock=0;
+  function idx(){
+    var y=window.pageYOffset+10,best=0,dist=1e9;
+    for(var i=0;i<pages.length;i++){
+      var top=pages[i].getBoundingClientRect().top+window.pageYOffset;
+      var d=Math.abs(top-y);
+      if(d<dist){dist=d;best=i;}
+    }
+    return best;
+  }
+  function go(i){
+    if(Date.now()<lock)return;
+    if(i<0){lock=Date.now()+650;window.scrollTo({top:0,behavior:'smooth'});return;}
+    if(i>=pages.length){lock=Date.now()+650;window.scrollTo({top:document.documentElement.scrollHeight,behavior:'smooth'});return;}
+    lock=Date.now()+650;
+    window.scrollTo({top:Math.max(0,pages[i].getBoundingClientRect().top+window.pageYOffset),behavior:'smooth'});
+  }
+  window.addEventListener('keydown',function(e){
+    if(e.ctrlKey||e.metaKey||e.altKey)return;
+    var t=e.target;
+    if(t&&(t.tagName==='INPUT'||t.tagName==='TEXTAREA'||t.tagName==='SELECT'||t.isContentEditable))return;
+    var k=e.key;
+    if(k!=='ArrowRight'&&k!=='ArrowDown'&&k!=='ArrowLeft'&&k!=='ArrowUp')return;
+    e.preventDefault();
+    go(idx()+((k==='ArrowRight'||k==='ArrowDown')?1:-1));
+  },{passive:false});
 })();
 </script>
 </body>

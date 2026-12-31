@@ -35,7 +35,7 @@
 .en-wrap{width:min(var(--en-container),calc(100% - 2*var(--en-gutter)));margin-inline:auto}
 
 /* ---- header: reuse global topbar, restyle inside this page only ---- */
-.gtn-en-page .topbar{position:absolute!important;top:0;left:0;right:0;z-index:100;height:auto!important;min-height:82px;background:transparent!important;border-bottom:1px solid var(--en-line-light)!important;box-shadow:none!important;color:var(--en-white)!important}
+.gtn-en-page .topbar{position:fixed!important;top:0;left:0;right:0;z-index:300;height:auto!important;min-height:82px;background:var(--en-deep)!important;border-bottom:1px solid var(--en-line-light)!important;box-shadow:none!important;color:var(--en-white)!important}
 .gtn-en-page .topbar-inner{width:min(1320px,calc(100% - 88px))!important;max-width:none!important;min-height:82px;margin:0 auto!important;padding:0!important;display:flex;align-items:center;gap:24px}
 .gtn-en-page .wordmark{display:flex;align-items:center;gap:11px;min-width:250px;text-decoration:none;color:var(--en-white)!important}
 .gtn-en-page .logo-wordmark{width:42px;height:42px;object-fit:contain;filter:none;opacity:.93}

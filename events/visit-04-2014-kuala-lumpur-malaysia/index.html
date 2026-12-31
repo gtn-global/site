@@ -115,7 +115,6 @@
       <a href="../../index.html#network">全球网络总览</a>
       <a href="../../advisors/index.html">产业顾问</a>
       <a href="../../operations/index.html">区域运营伙伴</a>
-      <a href="../../strategic-partners/index.html">机构与区域伙伴</a>
     </div>
   </div>
   <div class="nav-item"><span class="nav-row"><a href="../../members/index.html" class="nav-top">国际会员</a></span></div>
@@ -335,6 +334,30 @@
 
 <script src="../../script.js"></script>
 
+<script>
+(function(){
+  var lock=0;
+  function headerH(){var h=document.querySelector('header');if(!h)return 0;var p=getComputedStyle(h).position;if(p!=='fixed'&&p!=='sticky')return 0;return h.getBoundingClientRect().height;}
+  function step(dir){
+    if(Date.now()<lock)return;
+    var vh=Math.max(240,window.innerHeight-headerH()-16);
+    var max=Math.max(0,document.documentElement.scrollHeight-window.innerHeight);
+    var cur=window.pageYOffset;
+    var target=dir>0?Math.min(max,cur+vh):Math.max(0,cur-vh);
+    if(Math.abs(target-cur)<4)return;
+    lock=Date.now()+650;
+    window.scrollTo({top:target,behavior:'smooth'});
+  }
+  window.addEventListener('keydown',function(e){
+    if(e.defaultPrevented||e.ctrlKey||e.metaKey||e.altKey)return;
+    var t=e.target;
+    if(t&&(t.tagName==='INPUT'||t.tagName==='TEXTAREA'||t.tagName==='SELECT'||t.isContentEditable))return;
+    if(document.querySelector('.intent-modal:not([hidden]),.mlb,dialog[open]'))return;
+    if(e.key==='ArrowRight'||e.key==='ArrowDown'){e.preventDefault();step(1);}
+    else if(e.key==='ArrowLeft'||e.key==='ArrowUp'){e.preventDefault();step(-1);}
+  },{passive:false});
+})();
+</script>
 </body>
 
 </html>

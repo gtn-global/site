@@ -10,7 +10,7 @@
   <meta property="og:url" content="https://gatewaytonew.com/research/reports/cleantech/">
   <meta property="og:title" content="中国新能源出海研究报告——从产品出口到全球生态｜海鑫汇 GTN">
   <meta property="og:description" content="由和君咨询电力电气事业部与世界贸易中心协会新加坡世贸联合研究发布，系统研究中国新能源产业全球化的路径、市场与未来。">
-  <meta property="og:image" content="https://gatewaytonew.com/brand/GTN-logo/2.webp">
+  <meta property="og:image" content="https://gatewaytonew.com/brand/GTN-logo/数据图示_GTN品牌海报-CHINA GLOBAL BUSINESS AND TALENT CONNECTION-2.webp">
   <meta property="og:site_name" content="Gateway To New (GTN)">
   <script type="application/ld+json">
   {
@@ -214,7 +214,6 @@
       <a href="../../../index.html#network">全球网络总览</a>
       <a href="../../../advisors/index.html">产业顾问</a>
       <a href="../../../operations/index.html">区域运营伙伴</a>
-      <a href="../../../strategic-partners/index.html">机构与区域伙伴</a>
     </div>
   </div>
   <div class="nav-item"><span class="nav-row"><a href="../../../members/index.html" class="nav-top">国际会员</a></span></div>
@@ -395,6 +394,33 @@
   if(toggle&&nav){toggle.addEventListener('click',function(){var open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',open?'true':'false');});}
   Array.prototype.forEach.call(document.querySelectorAll('.nav-caret'),function(btn){btn.addEventListener('click',function(e){e.preventDefault();var item=btn.closest('.nav-item');var drop=item?item.querySelector('.nav-drop'):null;if(!drop)return;var open=drop.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');});});
   Array.prototype.forEach.call(document.querySelectorAll('.nav-links a'),function(a){a.addEventListener('click',function(){if(nav)nav.classList.remove('open');if(toggle)toggle.setAttribute('aria-expanded','false');});});
+})();
+</script>
+<script>
+(function(){
+  var secs=[].slice.call(document.querySelectorAll('section')).filter(function(s){return !(s.parentElement&&s.parentElement.closest('section'));});
+  if(secs.length<2)return;
+  var lock=0;
+  function headerH(){var h=document.querySelector('header');if(!h)return 0;var p=getComputedStyle(h).position;if(p!=='fixed'&&p!=='sticky')return 0;return h.getBoundingClientRect().height;}
+  function cur(){var y=window.pageYOffset+headerH()+12,best=0;for(var i=0;i<secs.length;i++){var t=secs[i].getBoundingClientRect().top+window.pageYOffset;if(t<=y)best=i;}return best;}
+  function go(i){
+    if(Date.now()<lock)return;
+    lock=Date.now()+700;
+    var top;
+    if(i<0)top=0;
+    else if(i>=secs.length)top=Math.max(0,document.documentElement.scrollHeight-window.innerHeight);
+    else top=Math.max(0,secs[i].getBoundingClientRect().top+window.pageYOffset-headerH());
+    window.scrollTo({top:top,behavior:'smooth'});
+  }
+  window.addEventListener('keydown',function(e){
+    if(e.ctrlKey||e.metaKey||e.altKey)return;
+    var t=e.target;
+    if(t&&(t.tagName==='INPUT'||t.tagName==='TEXTAREA'||t.tagName==='SELECT'||t.isContentEditable))return;
+    var k=e.key;
+    if(k!=='ArrowRight'&&k!=='ArrowDown'&&k!=='ArrowLeft'&&k!=='ArrowUp')return;
+    e.preventDefault();
+    go(cur()+((k==='ArrowRight'||k==='ArrowDown')?1:-1));
+  },{passive:false});
 })();
 </script>
 </body>

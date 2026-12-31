@@ -546,3 +546,39 @@ renderClocks();
     }
   }
 })();
+
+// ---- 通用整屏翻页：仅 html.gtn-paged 页面启用，方向键 / PageUp / PageDown / Home / End ----
+(function () {
+  if (!document.documentElement.classList.contains('gtn-paged')) return;
+  var pages = Array.prototype.slice.call(document.querySelectorAll('.gtn-page'));
+  if (!pages.length) return;
+  var footer = document.querySelector('.footer') || document.querySelector('body footer');
+  if (footer && footer.offsetHeight) pages.push(footer);
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function topOf(el) { return Math.round(el.getBoundingClientRect().top + (window.scrollY || pageYOffset || 0)); }
+  function maxScroll() { return Math.max(0, document.documentElement.scrollHeight - (window.innerHeight || 0)); }
+  function stopTop(el) { return Math.min(topOf(el), maxScroll()); }
+  function currentIndex() {
+    if ((window.scrollY || pageYOffset || 0) >= maxScroll() - 2) return pages.length - 1;
+    var y = (window.scrollY || pageYOffset || 0) + (window.innerHeight || 0) * 0.35;
+    var idx = 0;
+    pages.forEach(function (p, i) { if (stopTop(p) <= y) idx = i; });
+    return idx;
+  }
+  function go(i) {
+    i = Math.max(0, Math.min(pages.length - 1, i));
+    window.scrollTo({ top: stopTop(pages[i]), behavior: reduce ? 'auto' : 'smooth' });
+  }
+  document.addEventListener('keydown', function (e) {
+    if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    var t = e.target, tag = (t && t.tagName || '').toLowerCase();
+    if (['input', 'textarea', 'select'].indexOf(tag) >= 0 || (t && t.isContentEditable)) return;
+    var modal = document.querySelector('.intent-modal:not([hidden])');
+    if (modal) return;
+    var i = currentIndex();
+    if (['ArrowDown', 'ArrowRight', 'PageDown'].indexOf(e.key) >= 0) { e.preventDefault(); go(i + 1); }
+    else if (['ArrowUp', 'ArrowLeft', 'PageUp'].indexOf(e.key) >= 0) { e.preventDefault(); go(i - 1); }
+    else if (e.key === 'Home') { e.preventDefault(); go(0); }
+    else if (e.key === 'End') { e.preventDefault(); go(pages.length - 1); }
+  });
+})();

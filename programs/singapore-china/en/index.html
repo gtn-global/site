@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="gtn-paged">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -12,9 +12,11 @@
 <link rel="alternate" hreflang="x-default" href="https://gatewaytonew.com/programs/singapore-china/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Singapore ⇄ China Technology Programmes｜Gateway To New (GTN)">
-<meta property="og:description" content="GTN Singapore ⇄ China technology programmes: the Singapore Launchpad Business Mission, the 6-week China Market Validation programme, and Chinese industry demand matched with Singapore solutions.">
+<meta property="og:description" content="GTN Singapore ⇄ China technology programmes: the Singapore Launchpad Business Mission, the 6-week China Market Validation programme, and Chinese industry demand matched with Singapore solutions. Fixed cycles, scheduled meetings, follow-up after the programme.">
 <meta property="og:url" content="https://gatewaytonew.com/programs/singapore-china/en/">
 <meta property="og:site_name" content="Gateway To New (GTN)">
+<link rel="stylesheet" href="../../../style.css">
+<link rel="stylesheet" href="../../../zh-pages.css">
 <style>
 :root{
   --ink:#132b29;
@@ -271,12 +273,87 @@ button{font:inherit}
  .flow-step:nth-child(n) .flow-dot{left:-5px;top:16px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
-</style>
-<style>
-/* 统一返回按钮样式（与全站一致） */
+/* 统一返回按钮：全站同一套样式 */
 a.gtn-back{display:inline-flex;align-items:center;gap:6px;font:600 12px 'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;letter-spacing:.06em;line-height:1.4;color:inherit;text-decoration:none;opacity:.88;transition:color .2s,opacity .2s;cursor:pointer}
 a.gtn-back:hover{color:#c3a16b;opacity:1}
 @media(max-width:560px){a.gtn-back{font-size:11.5px}}
+/* 引用根目录公共样式后的本页兼容 + 整屏翻页适配（通用翻页与封面样式见 zh-pages.css） */
+.section{max-width:none!important;margin:0!important;padding:var(--pad) 0!important}
+.section + .section{border-top:0!important}
+.section-title{font-size:clamp(24px,2.7vw,34px)!important;color:inherit}
+.section-head{margin-bottom:20px!important}
+.site-footer .footer-brand{margin-bottom:0}
+.gtn-paged .page{overflow:visible}
+.gtn-paged main > section.section{padding:82px 0 24px!important;align-items:center}
+.gtn-paged main > section.section>.container{width:min(1240px,calc(100% - 88px));margin-inline:auto}
+.gtn-paged .hero{min-height:100svh;padding:96px 0 36px;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
+.gtn-paged .hero>.container{width:min(1240px,calc(100% - 88px));margin-inline:auto}
+.gtn-paged .hero>.hero-orb{width:520px;height:520px}
+.gtn-paged .hero h1{font-size:clamp(34px,4.2vw,56px)!important}
+@media(max-height:800px){
+.gtn-paged #programmes .section-head{margin-bottom:12px!important}
+.gtn-paged #programmes .prog{padding:14px 14px 12px}
+.gtn-paged #programmes .prog h3{font-size:18px;margin:7px 0 5px}
+.gtn-paged #programmes .prog dl{gap:4px}
+.gtn-paged #programmes .prog dd,.gtn-paged #programmes .gain li{line-height:1.5}
+.gtn-paged #programmes .gain{margin-top:7px;padding-top:7px}
+.gtn-paged #programmes .fee-note{margin-top:6px;padding:5px 8px}
+.gtn-paged #programmes .prog-foot{padding-top:8px}
+}
+@media(max-height:740px){
+.gtn-paged #programmes .prog h3{font-size:17px;margin:5px 0 4px}
+.gtn-paged #programmes .prog-line{font-size:11.2px;margin-bottom:8px}
+.gtn-paged #programmes .prog dd,.gtn-paged #programmes .gain li{font-size:10.8px}
+.gtn-paged #programmes .section-intro{font-size:11.5px}
+}
+</style>
+<style>
+/* English programme cards run longer — tighten to keep one screen per section */
+.gtn-paged #programmes .section-head{margin-bottom:12px!important}
+.gtn-paged #programmes .section-title{font-size:clamp(26px,2.8vw,38px)!important}
+.gtn-paged #programmes .section-intro{font-size:12px;line-height:1.6}
+.gtn-paged #programmes .prog{padding:12px 14px 10px}
+.gtn-paged #programmes .prog h3{font-size:17px;margin:5px 0 4px}
+.gtn-paged #programmes .prog-line{font-size:11.5px;margin-bottom:6px;line-height:1.5}
+.gtn-paged #programmes .prog dl{gap:3px}
+.gtn-paged #programmes .prog dd,.gtn-paged #programmes .gain li{font-size:11px;line-height:1.45}
+.gtn-paged #programmes .gain{margin-top:5px;padding-top:5px}
+.gtn-paged #programmes .fee-note{margin-top:5px;padding:4px 7px;font-size:9.5px;line-height:1.45}
+.gtn-paged #programmes .prog-foot{padding-top:6px;gap:6px}
+.gtn-paged #programmes .tag{font-size:9.5px;padding:3px 7px}
+@media(max-height:800px){
+.gtn-paged #programmes .section-head{margin-bottom:8px!important}
+.gtn-paged #programmes .prog{padding:9px 12px 8px}
+.gtn-paged #programmes .prog-line{margin-bottom:4px}
+.gtn-paged #programmes .prog dd,.gtn-paged #programmes .gain li{font-size:10.2px;line-height:1.4}
+.gtn-paged #programmes .prog h3{font-size:15.5px}
+.gtn-paged #programmes .prog-line{font-size:10.6px}
+.gtn-paged #programmes .fee-note{font-size:9px}
+.gtn-paged #programmes .section-intro{font-size:11px}
+}
+@media(max-height:740px){
+.gtn-paged #programmes .section-head{margin-bottom:8px!important}
+.gtn-paged #programmes .section-head{gap:20px}
+.gtn-paged #programmes .prog{padding:9px 12px 8px}
+.gtn-paged #programmes .prog h3{font-size:14.5px;margin:4px 0 3px}
+.gtn-paged #programmes .prog-line{font-size:10px;margin-bottom:4px;line-height:1.45}
+.gtn-paged #programmes .prog dl{gap:2px}
+.gtn-paged #programmes .prog dl>div{grid-template-columns:54px 1fr;gap:6px}
+.gtn-paged #programmes .prog dt{font-size:7.5px;padding-top:2px}
+.gtn-paged #programmes .prog dd,.gtn-paged #programmes .gain li{font-size:9.5px;line-height:1.38}
+.gtn-paged #programmes .prog dd li{margin-bottom:0}
+.gtn-paged #programmes .gain{margin-top:4px;padding-top:4px}
+.gtn-paged #programmes .gain li{margin-bottom:0}
+.gtn-paged #programmes .fee-note{margin-top:4px;padding:3px 6px;font-size:8.5px;line-height:1.4}
+.gtn-paged #programmes .prog-foot{padding-top:4px}
+.gtn-paged #programmes .prog-btn{padding:5px 8px;font-size:9px}
+.gtn-paged #programmes .tag{font-size:8.5px;padding:2px 6px}
+.gtn-paged #programmes .section-title{font-size:clamp(24px,2.4vw,30px)!important}
+}
+</style>
+<style>
+/* 全局 style.css 的 .tag 为事件卡绝对定位，此处恢复项目卡标签为普通流 */
+.gtn-paged #programmes .prog .tag{position:static;top:auto;right:auto;margin:0}
 </style>
 </head>
 <body>
@@ -286,10 +363,10 @@ a.gtn-back:hover{color:#c3a16b;opacity:1}
   <div class="container header-inner">
     <a class="brand" href="../../../en/index.html" aria-label="Gateway To New home">
       <img src="../../../assets/img/logo-g.svg" alt="Gateway To New" width="39" height="39" style="width:39px;height:39px;display:block;flex:0 0 39px">
-      <span class="brand-word">GATEWAY TO NEW</span>
+      <span class="brand-word">GATEWAY TO NEW<small>GLOBAL CHINESE-SPEAKING ENTREPRENEURS CLUB</small></span>
     </a>
     <nav class="main-nav" id="mainNav" aria-label="Main navigation">
-      <a href="../index.html">← Back</a>
+      <a class="gtn-back" href="../../../en/index.html">← Back</a>
       <a href="#programmes">Programmes</a>
       <a href="#why">Why GTN</a>
       <a href="#case">Case</a>
@@ -306,21 +383,20 @@ a.gtn-back:hover{color:#c3a16b;opacity:1}
 </header>
 
 <main>
-<section class="hero" aria-labelledby="hero-title">
+<section class="hero gtn-page" id="cover" aria-labelledby="hero-title">
   <div class="hero-orb"></div>
   <div class="container">
     <div class="hero-content">
       <div class="hero-copy reveal visible">
-        <div class="eyebrow light hero-kicker">Singapore ⇄ China · Technology programmes</div>
-        <h1 class="display" id="hero-title">Singapore ⇄ China<span>technology programmes.</span></h1>
-        <p class="hero-position">Connecting Singapore technology companies with Chinese industry demand — and helping Chinese technology companies use Singapore as a regional base.</p>
-        <p class="hero-lead">Three cross-border programmes: Singapore companies entering China, Chinese companies setting up in Singapore, and Chinese industry demand matched with Singapore solutions. Fixed cycles, scheduled meetings, follow-up after the programme ends.</p>
+        <div class="eyebrow light hero-kicker">TECHNOLOGY &amp; SUPPLY CHAIN MATCHING</div>
+        <h1 class="display" id="hero-title">Cross-border technology &amp;<span>supply chain matching.</span></h1>
+        <p class="hero-position">Start from a real need: find the companies and technology resources that can answer it.</p>
+        <p class="hero-lead">For a company's technology, equipment, supply chain or market cooperation needs, we organise requirement scoping, resource sourcing, candidate discussions, solution exchanges and commercial terms discussion, moving both sides into substantive evaluation.</p>
         <div class="hero-actions">
-          <a class="button button-primary" href="mailto:gatewaytonew@gmail.com?subject=Apply%20-%20GTN%20Singapore-China%20technology%20programmes">Apply to join a programme <span class="arrow">↗</span></a>
-          <a class="button button-ghost" href="mailto:gatewaytonew@gmail.com?subject=Institutional%20partnership%20-%20request%20the%20GTN%20Singapore-China%20programme%20proposal">Institutional partnership: request the proposal <span class="arrow">↗</span></a>
+          <a class="button button-primary" href="#programmes">View the Singapore–China technology programmes <span class="arrow">↗</span></a>
         </div>
       </div>
-      <div class="hero-art reveal" aria-label="GTN's cross-regional network linking Singapore, China and ASEAN markets">
+      <div class="hero-art reveal visible" aria-label="GTN's cross-regional network linking Singapore, China and ASEAN markets">
         <div class="map-art">
           <svg viewBox="0 0 620 480" role="img" aria-label="Abstract network routes linking Singapore with China and ASEAN markets">
             <defs>
@@ -348,7 +424,7 @@ a.gtn-back:hover{color:#c3a16b;opacity:1}
         </div>
       </div>
     </div>
-    <div class="hero-bottom reveal" aria-label="November 2026 Singapore mission and overseas mission figures">
+    <div class="hero-bottom reveal visible" aria-label="November 2026 Singapore mission and overseas mission figures">
       <div class="metric"><strong>10+</strong><span>Chinese entrepreneurs, Singapore mission, November 2026</span></div>
       <div class="metric"><strong>5</strong><span>Singapore institutions visited</span></div>
       <div class="metric"><strong>2</strong><span>Singapore enterprises met</span></div>
@@ -358,7 +434,7 @@ a.gtn-back:hover{color:#c3a16b;opacity:1}
   </div>
 </section>
 
-<section class="section section-white" id="programmes">
+<section class="section section-white gtn-page" id="programmes">
   <div class="container">
     <div class="section-head reveal">
       <div><span class="section-index">01 / Programmes</span><h2 class="section-title display">Pick one —<br><em>all run to the same specification.</em></h2></div>
@@ -441,7 +517,7 @@ a.gtn-back:hover{color:#c3a16b;opacity:1}
   </div>
 </section>
 
-<section class="section section-paper" id="why">
+<section class="section section-paper gtn-page" id="why">
   <div class="container">
     <div class="section-head reveal">
       <div><span class="section-index">02 / Why GTN</span><h2 class="section-title display">Networks at both ends,<br><em>someone to execute in between.</em></h2></div>
@@ -456,7 +532,7 @@ a.gtn-back:hover{color:#c3a16b;opacity:1}
   </div>
 </section>
 
-<section class="section section-white" id="case">
+<section class="section section-white gtn-page" id="case">
   <div class="container">
     <div class="section-head reveal">
       <div><span class="section-index">03 / Case · VISIT-41</span><h2 class="section-title display">November 2026,<br><em>three days in Singapore.</em></h2></div>
@@ -473,16 +549,16 @@ a.gtn-back:hover{color:#c3a16b;opacity:1}
         <a class="case-link" href="../../../events/en/">View all practice records <span>↗</span></a>
       </div>
       <div class="case-photos reveal">
-        <a class="case-photo" href="../../../events/visit-41-2026-Singapore/index.html" aria-label="View the VISIT-41 record: Singapore Chinese Chamber of Commerce &amp; Industry"><img src="../../../events/visit-41-2026-Singapore/新加坡中华总商会2.jpg" alt="VISIT-41 delegates at the Singapore Chinese Chamber of Commerce and Industry" loading="lazy" width="640" height="480"></a>
-        <a class="case-photo" href="../../../events/visit-41-2026-Singapore/index.html" aria-label="View the VISIT-41 record: LinkedIn Singapore"><img src="../../../events/visit-41-2026-Singapore/新加坡linkedin.jpg" alt="VISIT-41 delegates visiting LinkedIn Singapore" loading="lazy" width="640" height="480"></a>
-        <a class="case-photo" href="../../../events/visit-41-2026-Singapore/index.html" aria-label="View the VISIT-41 record: AIDX"><img src="../../../events/visit-41-2026-Singapore/AIDX%20Tech.jpg" alt="VISIT-41 delegates in discussion with AIDX" loading="lazy" width="640" height="480"></a>
-        <a class="case-photo" href="../../../events/visit-41-2026-Singapore/index.html" aria-label="View the VISIT-41 record: Singapore"><img src="../../../events/visit-41-2026-Singapore/新加坡狮城.jpg" alt="Singapore" loading="lazy" width="640" height="480"></a>
+        <a class="case-photo" href="../../../events/visit-41-2026-Singapore/en/index.html" aria-label="View the VISIT-41 record: Singapore Chinese Chamber of Commerce &amp; Industry"><img src="../../../events/visit-41-2026-Singapore/新加坡中华总商会2.jpg" alt="VISIT-41 delegates at the Singapore Chinese Chamber of Commerce and Industry" loading="lazy" width="640" height="480"></a>
+        <a class="case-photo" href="../../../events/visit-41-2026-Singapore/en/index.html" aria-label="View the VISIT-41 record: LinkedIn Singapore"><img src="../../../events/visit-41-2026-Singapore/新加坡linkedin.jpg" alt="VISIT-41 delegates visiting LinkedIn Singapore" loading="lazy" width="640" height="480"></a>
+        <a class="case-photo" href="../../../events/visit-41-2026-Singapore/en/index.html" aria-label="View the VISIT-41 record: AIDX"><img src="../../../events/visit-41-2026-Singapore/AIDX%20Tech.jpg" alt="VISIT-41 delegates in discussion with AIDX" loading="lazy" width="640" height="480"></a>
+        <a class="case-photo" href="../../../events/visit-41-2026-Singapore/en/index.html" aria-label="View the VISIT-41 record: Singapore"><img src="../../../events/visit-41-2026-Singapore/新加坡狮城.jpg" alt="Singapore" loading="lazy" width="640" height="480"></a>
       </div>
     </div>
   </div>
 </section>
 
-<section class="section section-paper" id="flow">
+<section class="section section-paper gtn-page" id="flow">
   <div class="container">
     <div class="section-head reveal">
       <div><span class="section-index">04 / How It Works</span><h2 class="section-title display">Six steps,<br><em>each with a deliverable.</em></h2></div>
@@ -499,7 +575,7 @@ a.gtn-back:hover{color:#c3a16b;opacity:1}
   </div>
 </section>
 
-<section class="section section-white" id="faq">
+<section class="section section-white gtn-page" id="faq">
   <div class="container">
     <div class="section-head reveal">
       <div><span class="section-index">05 / FAQ</span><h2 class="section-title display">Six things<br><em>asked before applying.</em></h2></div>
@@ -516,7 +592,7 @@ a.gtn-back:hover{color:#c3a16b;opacity:1}
   </div>
 </section>
 
-<section class="section section-dark" id="contact">
+<section class="section section-dark gtn-page" id="contact">
   <div class="container">
     <div class="section-head reveal">
       <div><span class="section-index" style="color:var(--gold-light)">06 / Contact</span><h2 class="section-title display">Apply to join,<br><em>or run it with us.</em></h2></div>
@@ -585,107 +661,35 @@ a.gtn-back:hover{color:#c3a16b;opacity:1}
 })();
 </script>
 <script>
-/* 统一返回按钮：回到来源页并恢复原滚动位置，并在顶部导航与底部自动加返回按钮 */
-(function () {
-  var KEY = 'gtn:scroll:';
-  var pathKey = function () { return location.pathname + location.search; };
-  try { if ('scrollRestoration' in history) history.scrollRestoration = 'manual'; } catch (e) {}
-  var prefix = (function () {
-    var ss = document.getElementsByTagName('script');
-    for (var i = 0; i < ss.length; i++) {
-      var src = ss[i].src || '';
-      if (/script\.js(\?|#|$)/.test(src)) {
-        try {
-          var rootPath = decodeURIComponent(new URL(src).pathname).replace(/script\.js$/, '');
-          var pageDir = decodeURIComponent(location.pathname).replace(/[^/]*$/, '');
-          if (pageDir.indexOf(rootPath) === 0) {
-            var rel = pageDir.slice(rootPath.length);
-            return new Array(rel.split('/').filter(Boolean).length + 1).join('../');
-          }
-        } catch (e) {}
-      }
+(function(){
+  var pages=[].slice.call(document.querySelectorAll('.gtn-page'));
+  if(pages.length<2)return;
+  var lock=0;
+  function idx(){
+    var y=window.pageYOffset+10,best=0,dist=1e9;
+    for(var i=0;i<pages.length;i++){
+      var top=pages[i].getBoundingClientRect().top+window.pageYOffset;
+      var d=Math.abs(top-y);
+      if(d<dist){dist=d;best=i;}
     }
-    return '../../../';
-  })();
-  var isHome = false;
-  try {
-    var pn = decodeURIComponent(location.pathname);
-    if (prefix === '' && /(^|\/)index\.html$/i.test(pn)) isHome = true;
-    if (prefix === '../' && /\/en\/index\.html$/i.test(pn)) isHome = true;
-  } catch (e) {}
-  var isEn = false;
-  try {
-    var lg = (document.documentElement.getAttribute('lang') || '').toLowerCase();
-    isEn = lg.indexOf('en') === 0 || /\/en\//i.test(decodeURIComponent(location.pathname));
-  } catch (e) {}
-  var save = function () {
-    try { sessionStorage.setItem(KEY + pathKey(), String(window.scrollY || window.pageYOffset || 0)); } catch (e) {}
-  };
-  var restore = function () {
-    var raw;
-    try { raw = sessionStorage.getItem(KEY + pathKey()); } catch (e) { return; }
-    if (raw == null) return;
-    var y = parseInt(raw, 10) || 0;
-    try { sessionStorage.removeItem(KEY + pathKey()); } catch (e) {}
-    var html = document.documentElement;
-    var oldSB = html.style.scrollBehavior;
-    html.style.scrollBehavior = 'auto';
-    var tries = 0;
-    var apply = function () {
-      window.scrollTo(0, y);
-      tries++;
-      if (Math.abs((window.scrollY || 0) - y) > 2 && tries < 90) {
-        requestAnimationFrame(apply);
-      } else {
-        html.style.scrollBehavior = oldSB;
-      }
-    };
-    var start = function () { apply(); setTimeout(apply, 150); setTimeout(apply, 500); };
-    if (document.readyState === 'complete') start();
-    else window.addEventListener('load', start);
-  };
-  var injectBack = function () {
-    if (isHome) return;
-    var href = prefix + 'index.html';
-    var link = '<a class="gtn-back" href="' + href + '">&larr; ' + (isEn ? 'Back' : '返回上一页') + '</a>';
-    var nav = document.querySelector('#primary-nav, #gtnNav, #gtn-nav, .gtn-nav, .nav-links, .main-nav, .bd-nav, header nav');
-    if (nav && !nav.querySelector('.gtn-back')) {
-      nav.insertAdjacentHTML('afterbegin', link);
-    } else if (!nav) {
-      var header = document.querySelector('header');
-      if (header && !header.querySelector('.gtn-back')) {
-        var top = header.querySelector('.topbar-inner, .gtn-header-inner, .site-header-inner, .header-inner') || header;
-        top.insertAdjacentHTML('beforeend', link);
-      } else if (!header) {
-        var main = document.querySelector('main');
-        if (main && !main.querySelector('.gtn-back')) main.insertAdjacentHTML('afterbegin', link);
-      }
-    }
-    var footer = document.querySelector('footer');
-    if (footer && !footer.querySelector('.gtn-back')) {
-      var holder = footer.querySelector('.ft-nav-col:last-child, .ft-nav, .site-footer-inner, .footer-inner, .footer-bottom, .footer-nav, .bottom-bar') || footer;
-      holder.insertAdjacentHTML('beforeend', link);
-    }
-  };
-  window.addEventListener('pagehide', save);
-  window.addEventListener('pageshow', function (e) { if (e.persisted) restore(); });
-  document.addEventListener('click', function (e) {
-    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
-    if (!a) return;
-    if (a.target === '_blank' || a.hasAttribute('download')) return;
-    var ahref = a.getAttribute('href') || '';
-    if (!ahref || ahref.charAt(0) === '#' || /^(mailto:|tel:|javascript:)/i.test(ahref)) return;
-    if (a.classList.contains('gtn-back')) {
-      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
-      if (history.length > 1) { e.preventDefault(); history.back(); return; }
-      save();
-      return;
-    }
-    save();
-  }, true);
-  restore();
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', injectBack);
-  else injectBack();
+    return best;
+  }
+  function go(i){
+    if(Date.now()<lock)return;
+    if(i<0){lock=Date.now()+650;window.scrollTo({top:0,behavior:'smooth'});return;}
+    if(i>=pages.length){lock=Date.now()+650;window.scrollTo({top:document.documentElement.scrollHeight,behavior:'smooth'});return;}
+    lock=Date.now()+650;
+    window.scrollTo({top:Math.max(0,pages[i].getBoundingClientRect().top+window.pageYOffset),behavior:'smooth'});
+  }
+  window.addEventListener('keydown',function(e){
+    if(e.ctrlKey||e.metaKey||e.altKey)return;
+    var t=e.target;
+    if(t&&(t.tagName==='INPUT'||t.tagName==='TEXTAREA'||t.tagName==='SELECT'||t.isContentEditable))return;
+    var k=e.key;
+    if(k!=='ArrowRight'&&k!=='ArrowDown'&&k!=='ArrowLeft'&&k!=='ArrowUp')return;
+    e.preventDefault();
+    go(idx()+((k==='ArrowRight'||k==='ArrowDown')?1:-1));
+  },{passive:false});
 })();
 </script>
 </body>

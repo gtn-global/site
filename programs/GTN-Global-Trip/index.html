@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-CN" class="gtn-paged">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -46,6 +46,52 @@
 .hero-hint{text-align:center;font-size:14px;color:var(--ink-soft);margin:4px auto 26px;}
 .evidence-recent a{text-decoration:none;}
 .evidence-recent a:hover{text-decoration:none;}
+/* 整屏翻页适配（通用翻页与封面样式见 zh-pages.css） */
+.gtn-paged #overview{flex-direction:column;justify-content:center;align-items:stretch;padding:82px 32px 18px}
+.gtn-paged #overview>*{width:min(1376px,100%);margin-left:auto;margin-right:auto}
+.gtn-paged #overview .overview-head{display:flex;align-items:baseline;justify-content:center;gap:16px;flex-wrap:wrap}
+.gtn-paged #overview .overview-head .eyebrow{margin:0;font-size:11px}
+.gtn-paged #overview .overview-head .headline{margin:0;font-size:30px!important;line-height:1.1}
+.gtn-paged #overview .profile-embed{width:min(100%,calc((100svh - 170px) * 16 / 9));max-width:none;margin:10px auto 0;box-shadow:0 10px 30px color-mix(in srgb, var(--dark) 14%, transparent)}
+.gtn-paged #overview .profile-embed iframe{display:block;width:100%;height:auto;aspect-ratio:16/9}
+.gtn-paged #records{padding:82px 32px 18px;align-items:center}
+.gtn-paged #records .evidence-block{width:min(1320px,100%);margin:0 auto;padding-top:0;border-top:0}
+.gtn-paged #records .evidence-title{font-size:24px}
+.gtn-paged #records .evidence-stat{margin-bottom:12px;font-size:12px}
+.gtn-paged #records .evidence-recent{display:grid;grid-template-columns:1fr 1fr;column-gap:36px}
+.gtn-paged #records .evidence-recent li{padding:4px 0;gap:8px;flex-wrap:nowrap;font-size:12.5px;line-height:1.5;border-bottom:1px solid rgba(19,43,41,.1)}
+.gtn-paged #records .evidence-recent li a{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.gtn-paged #records .evidence-date{flex:0 0 auto;margin-left:0;font-size:11px}
+.gtn-paged #recent{flex-direction:column;justify-content:center;align-items:stretch;padding:82px 32px 18px}
+.gtn-paged #recent>*{width:min(1160px,100%);margin-left:auto;margin-right:auto}
+.gtn-paged #recent .completed-visits{margin:0;max-width:none}
+.gtn-paged #recent .completed-visits-head{margin-bottom:14px}
+.gtn-paged #recent .completed-visits-head p{margin-top:6px;font-size:12.5px;line-height:1.7}
+.gtn-paged #recent .completed-visits-grid{gap:16px}
+.gtn-paged #recent .cv-media{aspect-ratio:16/7}
+.gtn-paged #recent .cv-body{padding:14px 18px 16px}
+.gtn-paged #recent .cv-body h3{font-size:18px}
+.gtn-paged #recent .product-cta{margin:14px auto 0}
+.gtn-paged .where-go{padding:0!important;overflow:visible}
+.gtn-paged .where-go .case-shell{width:min(1210px,calc(100% - 64px))}
+.gtn-paged .where-grid{display:block}
+.gtn-paged .where-head{max-width:none;margin:0;padding:82px 0 24px;display:flex;flex-direction:column;justify-content:center;align-items:center}
+.gtn-paged .where-head>*{width:100%}
+.gtn-paged .dest-page{padding:82px 0 24px}
+.gtn-paged .dest-page .dest-card{width:100%}
+.gtn-paged .dest-page .dest-body{padding:20px 26px 20px}
+.gtn-paged .dest-page .dest-cta{width:100%}
+@media(max-width:1080px){.gtn-paged .where-go .case-shell{width:calc(100% - 48px)}}
+@media(max-width:900px){
+.gtn-paged #records .evidence-recent{grid-template-columns:1fr}
+.gtn-paged #records .evidence-recent li a{white-space:normal}
+.gtn-paged #overview .profile-embed{width:100%}
+}
+@media(max-height:760px){
+.gtn-paged #records .evidence-recent li{padding:2px 0}
+.gtn-paged .dest-page .dest-body{padding:16px 26px}
+.gtn-paged .dest-page .dest-block{margin-top:12px}
+}
 </style>
   <link rel="stylesheet" href="../../zh-pages.css">
 
@@ -181,7 +227,6 @@
       <a href="../../index.html#network">全球网络总览</a>
       <a href="../../advisors/index.html">产业顾问</a>
       <a href="../../operations/index.html">区域运营伙伴</a>
-      <a href="../../strategic-partners/index.html">机构与区域伙伴</a>
     </div>
   </div>
   <div class="nav-item"><span class="nav-row"><a href="../../members/index.html" class="nav-top">国际会员</a></span></div>
@@ -210,19 +255,36 @@
 <!-- NAV-SYNC:END -->
   </div>
 </header>
-<section class="zh-hero"><div class="zh-wrap">
-  <p class="zh-kicker">项目 / GLOBAL TRIP</p>
-  <h1>走出去，<em>亲眼看。</em></h1>
-  <p class="zh-lead">GTN 全球行把企业带进真实市场，在现场理解产业、渠道与本地合作。</p>
-  <div class="zh-hero-meta"><span>海外考察</span><i></i><span>产业现场</span><i></i><span>合作连接</span></div>
-</div></section>
+<section class="gtn-page gtn-page-cover" id="cover">
+  <div class="gtn-cover-orb"></div>
+  <div class="zh-wrap gtn-cover-inner">
+    <div class="gtn-cover-grid">
+      <div>
+        <p class="gtn-cover-kicker">INDUSTRY MISSION &amp; BUSINESS VISITS</p>
+        <h1>国际产业考察与<span>企业互访</span></h1>
+        <p class="gtn-cover-lead">走进目标市场：见机构、访企业、了解真实经营环境。</p>
+        <p class="gtn-cover-desc">围绕确定的产业主题和目标市场，组织企业代表团，提前筛选当地机构与企业，安排定向拜访、企业交流、产业圆桌及一对一商务会议。</p>
+        <a class="gtn-cover-cta" href="#overview">了解海鑫汇全球行 <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="gtn-cover-visual" aria-hidden="true"></div>
+    </div>
+    <div class="gtn-cover-strip">
+      <div><strong>适合</strong><span>产业园区、行业协会、企业集团及有共同需求的企业团组。</span></div>
+      <div><strong>形成</strong><span>确认的访问议程、拜访对象、交流记录与后续联系清单。</span></div>
+    </div>
+  </div>
+</section>
 
-<section class="section">
-  <div class="eyebrow">概览 / OVERVIEW</div>
-  <h1 class="headline reveal">海鑫汇全球行</h1>
+<section class="section gtn-page" id="overview">
+  <div class="overview-head">
+    <div class="eyebrow">概览 / OVERVIEW</div>
+    <h1 class="headline reveal">海鑫汇全球行</h1>
+  </div>
   <div class="profile-embed">
     <iframe src="../../brand/GTN-Trade-Missions/global-trip-gallery-grouped.html" title="海鑫汇全球行 · 海外考察图集" loading="lazy"></iframe>
   </div>
+</section>
+<section class="section gtn-page" id="records">
 <section class="evidence-block">
   <h2 class="evidence-title">实证 · 全部海外考察记录</h2>
   <p class="evidence-stat">以下为 2012–2026 年全部 38 场海外考察记录，逐条展开，不设折叠；各活动的组织与参与主体以详情页为准。</p>
@@ -267,6 +329,8 @@
     <li><a href="../../events/visit-41-2026-Singapore/index.html">新加坡｜以区域枢纽思维，重新理解企业出海的下一步</a> <span class="evidence-date">2026-11</span></li>
   </ul>
 </section>
+</section>
+<section class="section gtn-page" id="recent">
   <section class="completed-visits" aria-labelledby="completedVisitsTitle">
     <div class="completed-visits-head">
       <div class="eyebrow">RECENT COMPLETED VISITS</div>
@@ -306,7 +370,7 @@
 </section>
 
 <section class="case-section where-go" id="where-we-go"><div class="case-shell">
-      <div class="where-head">
+      <div class="where-head gtn-page">
         <p class="case-section-kicker">WHERE WE GO</p>
         <h2>全球商务考察<em>目的地</em></h2>
         <p class="where-leadline">从东南亚到中亚，从欧洲工业中心到新兴市场。</p>
@@ -314,7 +378,7 @@
         <p class="where-status-note">已完成考察以 Events 活动记录为准；规划中线路与目的地资源不代表 GTN 已经组织的活动。</p>
       </div>
       <div class="where-grid">
-        <article class="dest-card">
+        <section class="gtn-page dest-page"><article class="dest-card">
           <div class="dest-media"><img src="../../brand/GTN-Trade-Missions/%E5%B7%A5%E5%8E%82%E5%8F%82%E8%AE%BF_%E8%B6%8A%E5%8D%97%20Vietnam-%E6%B1%BD%E8%BD%A6%E8%A3%85%E9%85%8D%E7%94%9F%E4%BA%A7%E7%BA%BF.webp" alt="越南商务考察" loading="lazy">
             <span class="dest-index">01</span><span class="dest-flags" aria-hidden="true">🇻🇳</span><span class="dest-city-overlay">Hanoi · Ho Chi Minh City</span>
           </div>
@@ -328,15 +392,15 @@
                 <div class="dest-group"><h4>工业园区与产业投资</h4><ul><li>兴安省兴富工业园区</li><li>BECAMEX 集团</li></ul></div>
                 <div class="dest-group"><h4>本土综合产业集团</h4><ul><li>Dragon Group（升龙集团）</li></ul></div>
                 <div class="dest-group"><h4>电子制造与汽车产业</h4><ul><li>BOE 京东方</li><li>安东汽配市场</li></ul></div>
-                <div class="dest-group"><h4>商协会与商业网络</h4><ul><li>中国越南胡志明市分会</li></ul></div>
+                <div class="dest-group"><h4>商协会与商业网络</h4><ul><li>中国越南胡志明市分会</li><li>KCV</li></ul></div>
               </div>
             </div>
             <div class="dest-direction"><span class="dest-label">重点考察产业</span><p>新能源汽车、汽车制造、汽车零部件、电子制造、工业园区、工业地产、基础设施建设、投资与企业落地。</p></div>
             <span class="dest-status">规划考察线路</span>
           </div>
-        </article>
+        </article></section>
 
-        <article class="dest-card">
+        <section class="gtn-page dest-page"><article class="dest-card">
           <div class="dest-media"><img src="../../brand/GTN-Trade-Missions/%E5%B7%A5%E5%8E%82%E5%8F%82%E8%AE%BF_%E5%8D%B0%E5%BA%A6%E5%B0%BC%E8%A5%BF%E4%BA%9A%20Indonesia-%E5%B7%A5%E5%8E%82%E5%8C%85%E8%A3%85%E7%94%9F%E4%BA%A7%E7%BA%BF.webp" alt="印度尼西亚商务考察" loading="lazy">
             <span class="dest-index">02</span><span class="dest-flags" aria-hidden="true">🇮🇩</span><span class="dest-city-overlay">Jakarta · Indonesia</span>
           </div>
@@ -357,9 +421,9 @@
             <div class="dest-direction"><span class="dest-label">重点考察产业</span><p>产业投资、工业园区、制造业、企业落地、人工智能、企业数字化、通信技术、物流与供应链、跨境贸易。</p></div>
             <span class="dest-status is-experienced">已有考察经验</span>
           </div>
-        </article>
+        </article></section>
 
-        <article class="dest-card">
+        <section class="gtn-page dest-page"><article class="dest-card">
           <div class="dest-media"><img src="../../brand/GTN-Trade-Missions/%E5%9B%AD%E5%8C%BA%E5%AE%9E%E6%99%AF_%E6%96%B0%E5%8A%A0%E5%9D%A1%20Singapore%20Tuas%20Port%20%E8%87%AA%E5%8A%A8%E5%8C%96%E6%B8%AF%E5%8F%A3%E5%85%A8%E6%99%AF.webp" alt="新加坡商务考察" loading="lazy">
             <span class="dest-index">03</span><span class="dest-flags" aria-hidden="true">🇸🇬</span><span class="dest-city-overlay">Singapore</span>
           </div>
@@ -380,9 +444,9 @@
             <div class="dest-direction"><span class="dest-label">重点考察产业</span><p>企业国际化、区域总部布局、跨境投资、金融服务、科技创新、人工智能、全球人才连接、专业服务、物流与东南亚市场拓展。</p></div>
             <span class="dest-status is-experienced">已有考察经验</span>
           </div>
-        </article>
+        </article></section>
 
-        <article class="dest-card">
+        <section class="gtn-page dest-page"><article class="dest-card">
           <div class="dest-media"><img src="../../brand/GTN-Trade-Missions/%E9%A1%B9%E7%9B%AE%E6%A1%88%E4%BE%8B_%E4%B8%AD%E4%BA%9A%20Central%20Asia-%E9%98%BF%E6%8B%89%E6%9C%A8%E5%9B%BE%E5%9F%8E%E5%B8%82%E5%BB%BA%E8%AE%BE%E5%B7%A5%E7%A8%8B.webp" alt="中亚商务考察" loading="lazy">
             <span class="dest-index">04</span><span class="dest-flags" aria-hidden="true">🇺🇿 🇰🇿</span><span class="dest-city-overlay">Tashkent · Almaty</span>
           </div>
@@ -402,9 +466,9 @@
             <div class="dest-direction"><span class="dest-label">重点考察产业</span><p>新能源、新材料、工业制造、电子制造、汽车组装、基础设施建设、跨境物流、数字科技、金融科技、能源及欧亚市场。</p></div>
             <span class="dest-status is-experienced">哈萨克斯坦已考察 · 乌兹别克斯坦规划中</span>
           </div>
-        </article>
+        </article></section>
 
-        <article class="dest-card">
+        <section class="gtn-page dest-page"><article class="dest-card">
           <div class="dest-media"><img src="../../brand/GTN-Trade-Missions/%E6%8A%80%E6%9C%AF%E5%B1%95%E7%A4%BA_%E5%BE%B7%E5%9B%BD%20Germany-%E6%B1%BD%E8%BD%A6%E5%88%B6%E9%80%A0%E8%87%AA%E5%8A%A8%E5%8C%96%E4%BA%A7%E7%BA%BF.webp" alt="德国商务考察" loading="lazy">
             <span class="dest-index">05</span><span class="dest-flags" aria-hidden="true">🇩🇪</span><span class="dest-city-overlay">Frankfurt · Hannover · Berlin · Blomberg · Stuttgart · Wolfsburg · Munich</span>
           </div>
@@ -426,9 +490,9 @@
             <div class="dest-direction"><span class="dest-label">重点考察产业</span><p>德国工业4.0、智能制造、汽车制造、智慧出行、工业自动化、工业软件、消费电子、能源转型、化工、工业设备及全球化经营。</p></div>
             <span class="dest-status">规划考察线路</span>
           </div>
-        </article>
+        </article></section>
 
-        <article class="dest-cta">
+        <section class="gtn-page dest-page"><article class="dest-cta">
           <span class="dcta-kicker">BEYOND BORDERS. INTO BUSINESS.</span>
           <h3>走进全球市场，<br>连接产业与商业机会。</h3>
           <p>从东南亚制造业与新兴市场，到中亚产业投资与欧亚市场，再到德国工业体系与全球技术创新平台，GTN 持续组织不同主题的国际商务考察。</p>
@@ -436,7 +500,7 @@
           <p style="margin-top:18px;font-weight:700;color:#10231a">有意向考察的国家、地区或产业方向？欢迎与 GTN 沟通，探索适合企业发展需求的国际商务考察计划。</p>
           <a href="../project/index.html">与 GTN 沟通 <span aria-hidden="true">→</span></a>
           <span class="dcta-sign">GTN · GATEWAY TO NEW</span>
-        </article>
+        </article></section>
       </div>
     </div></section>
 
@@ -518,6 +582,38 @@
   });
   f.addEventListener('load',function(){ local(); setTimeout(local,300); });
   window.addEventListener('resize',function(){ setTimeout(local,150); });
+})();
+</script>
+<script>
+(function(){
+  var pages=[].slice.call(document.querySelectorAll('.gtn-page'));
+  if(pages.length<2)return;
+  var lock=0;
+  function idx(){
+    var y=window.pageYOffset+10,best=0,dist=1e9;
+    for(var i=0;i<pages.length;i++){
+      var top=pages[i].getBoundingClientRect().top+window.pageYOffset;
+      var d=Math.abs(top-y);
+      if(d<dist){dist=d;best=i;}
+    }
+    return best;
+  }
+  function go(i){
+    if(Date.now()<lock)return;
+    if(i<0){lock=Date.now()+650;window.scrollTo({top:0,behavior:'smooth'});return;}
+    if(i>=pages.length){lock=Date.now()+650;window.scrollTo({top:document.documentElement.scrollHeight,behavior:'smooth'});return;}
+    lock=Date.now()+650;
+    window.scrollTo({top:Math.max(0,pages[i].getBoundingClientRect().top+window.pageYOffset),behavior:'smooth'});
+  }
+  window.addEventListener('keydown',function(e){
+    if(e.ctrlKey||e.metaKey||e.altKey)return;
+    var t=e.target;
+    if(t&&(t.tagName==='INPUT'||t.tagName==='TEXTAREA'||t.tagName==='SELECT'||t.isContentEditable))return;
+    var k=e.key;
+    if(k!=='ArrowRight'&&k!=='ArrowDown'&&k!=='ArrowLeft'&&k!=='ArrowUp')return;
+    e.preventDefault();
+    go(idx()+((k==='ArrowRight'||k==='ArrowDown')?1:-1));
+  },{passive:false});
 })();
 </script>
 </body>

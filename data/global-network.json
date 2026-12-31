@@ -448,7 +448,7 @@
                          "id":  "zhao-weidong",
                          "name":  "赵伟栋",
                          "role":  "Investor",
-                         "photo":  "advisors/zhao-weidong/adv-03.webp",
+                         "photo":  "members/zhao-weidong/adv-03.webp",
                          "url":  "advisors/zhao-weidong/index.html",
                          "industries":  [
                                             "finance"
@@ -657,7 +657,7 @@
                          "id":  "tian-guo",
                          "name":  "田果",
                          "role":  "Investor",
-                         "photo":  "advisors/tian-guo/adv-07.webp",
+                         "photo":  "members/tian-guo/adv-07.webp",
                          "url":  "advisors/tian-guo/index.html",
                          "industries":  [
 
@@ -707,7 +707,7 @@
                          "id":  "zhang-chenggang",
                          "name":  "张成刚",
                          "role":  "Industry Advisor",
-                         "photo":  "advisors/zhang-chenggang/adv-08.webp",
+                         "photo":  "members/zhang-chenggang/adv-08.webp",
                          "url":  "advisors/zhang-chenggang/index.html",
                          "industries":  [
                                             "education"
@@ -808,7 +808,7 @@
                          "id":  "chen-jiale",
                          "name":  "陈佳乐",
                          "role":  "Industry Advisor",
-                         "photo":  "advisors/chen-jiale/adv-10.webp",
+                         "photo":  "members/chen-jiale/adv-10.webp",
                          "url":  "advisors/chen-jiale/index.html",
                          "industries":  [
                                             "low-altitude-economy",
@@ -859,7 +859,7 @@
                          "id":  "zhang-yali",
                          "name":  "张雅莉",
                          "role":  "Investment Advisor",
-                         "photo":  "advisors/zhang-yali/adv-11.webp",
+                         "photo":  "members/zhang-yali/adv-11.webp",
                          "url":  "advisors/zhang-yali/index.html",
                          "industries":  [
                                             "finance",
@@ -910,7 +910,7 @@
                          "id":  "zhang-guanghui",
                          "name":  "张光辉",
                          "role":  "Industry Advisor",
-                         "photo":  "advisors/zhang-guanghui/adv-01.webp",
+                         "photo":  "members/zhang-guanghui/cutout.webp",
                          "url":  "advisors/zhang-guanghui/index.html",
                          "industries":  [
                                             "education"
@@ -1013,7 +1013,7 @@
                          "id":  "chen-junwen",
                          "name":  "陈俊文（大麦哥）",
                          "role":  "Industry Advisor",
-                         "photo":  "advisors/chen-junwen/chen-junwen.webp",
+                         "photo":  "members/chen-junwen/chen-junwen.webp",
                          "url":  "advisors/chen-junwen/index.html",
                          "industries":  [
                                             "international-trade"
@@ -1063,7 +1063,7 @@
                          "id":  "donglixin",
                          "name":  "董立鑫",
                          "role":  "Founder \u0026 CEO · Global Leadership",
-                         "photo":  "operations/donglixin/donglixin.webp",
+                         "photo":  "advisors/brucedong/avatar.webp",
                          "url":  "operations/donglixin/index.html",
                          "category":  "GLOBAL OPERATIONS",
                          "memberType":  "Global Leadership",
@@ -1238,7 +1238,7 @@
                          "id":  "ops-kazakhstan",
                          "name":  "武群威",
                          "role":  "运营中心负责人",
-                         "photo":  "operations/图片4.webp",
+                         "photo":  "programs/featured/chuhaiban/wu-qunwei/图片4.webp",
                          "url":  "operations/index.html",
                          "category":  "GLOBAL OPERATIONS",
                          "memberType":  "Operations",
@@ -1460,7 +1460,7 @@
                          "id":  "ops-singapore",
                          "name":  "Claudia 蔡慧敏",
                          "role":  "运营中心负责人",
-                         "photo":  "operations/singapore.webp",
+                         "photo":  "operations/ops-singapore/Claudia.jpg",
                          "url":  "operations/index.html",
                          "category":  "GLOBAL OPERATIONS",
                          "memberType":  "Operations",
@@ -2048,7 +2048,7 @@
                                               "channel-partnerships",
                                               "government-relations"
                                           ],
-                         "photo":  "partners/商务访问_with-itcc-合影交流.jpg",
+                         "photo":  "brand/GTN-Member-Meetups/商务访问_with-itcc-合影交流.jpg",
                          "url":  "events/media-14-itcc-mou/index.html",
                          "en":  {
                                     "name":  "International Trade Club of Chicago",
@@ -2088,7 +2088,7 @@
                                               "strategic-advisory",
                                               "education-training"
                                           ],
-                         "photo":  "partners/行业论坛_with-hejun-consulting-和君商学北京校友新年交流会.webp",
+                         "photo":  "brand/GTN-Member-Meetups/行业论坛_with-hejun-consulting-和君商学北京校友新年交流会.webp",
                          "url":  "partners/news-index.html#hejun",
                          "en":  {
                                     "name":  "Hejun Group / Hejun Consulting",
@@ -2126,7 +2126,7 @@
                                               "market-access",
                                               "channel-partnerships"
                                           ],
-                         "photo":  "partners/with-WTC-Singapore.webp",
+                         "photo":  "brand/partners/with-WTC-Singapore.webp",
                          "url":  "partners/news-index.html#wtca",
                          "en":  {
                                     "name":  "World Trade Center Singapore",
@@ -2165,7 +2165,7 @@
                                               "education-training",
                                               "research-innovation"
                                           ],
-                         "photo":  "partners/with-uibe-sie.webp",
+                         "photo":  "brand/GTN-Industry-Roundtables/images/机构合作_with-uibe-sie-对外经贸大学SIE揭牌仪式.webp",
                          "url":  "partners/news-index.html#academic",
                          "en":  {
                                     "name":  "University of International Business and Economics",

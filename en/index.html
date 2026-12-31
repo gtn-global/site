@@ -15,7 +15,7 @@
   <meta property="og:url" content="https://gatewaytonew.com/en/">
   <meta property="og:title" content="Gateway To New (GTN) | Connecting Industries Across Borders">
   <meta property="og:description" content="International industry programmes, business missions and cross-border partnerships connecting China with global markets.">
-  <meta property="og:image" content="https://gatewaytonew.com/brand/GTN-logo/2.webp">
+  <meta property="og:image" content="https://gatewaytonew.com/brand/GTN-logo/数据图示_GTN品牌海报-CHINA GLOBAL BUSINESS AND TALENT CONNECTION-2.webp">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="../style.css?v=home-redesign-en-20261225">
   <style>
@@ -292,7 +292,7 @@
     .gtn-insight-copy p{font-size:11px;color:var(--gtn-muted);line-height:1.8;margin:0}
     .gtn-insight-copy b{display:inline-block;margin-top:14px;color:var(--gtn-green);font-size:11px}
     
-html.fs-on{scroll-padding-top:var(--gtn-header-height)}
+html.fs-on{scroll-padding-top:calc(var(--gtn-header-height) + 1px)}
 html.fs-on .gtn-section,html.fs-on .gtn-contact,html.fs-on #members{scroll-margin-top:0}
 html.fs-on .gtn-proof-stat-grid{margin:14px 0 12px!important}
 html.fs-on .gtn-proof-stat{padding:14px 14px 12px}
@@ -398,7 +398,7 @@ html.fs-on .gtn-cases .gtn-case-body{padding:20px 24px 18px}
   <style>
     /* English-first typography and one-screen editorial layout. Natural scrolling is retained. */
     :root{--gtn-header-height:76px;--gtn-en-font:Inter,"Helvetica Neue",Arial,sans-serif;--gtn-en-display:"Aptos Display",Inter,"Helvetica Neue",Arial,sans-serif}
-    html{scroll-padding-top:var(--gtn-header-height);scroll-behavior:smooth}
+    html{scroll-padding-top:calc(var(--gtn-header-height) + 1px);scroll-behavior:smooth}
     body{font-family:var(--gtn-en-font);font-size:14px;line-height:1.62;letter-spacing:0;color:var(--gtn-ink)}
     .gtn-home-redesign,.gtn-home-redesign *{box-sizing:border-box}
     .gtn-home-redesign h1,.gtn-home-redesign h2,.gtn-home-redesign h3,.gtn-home-redesign h4,.gtn-home-redesign p,.gtn-home-redesign li,.gtn-home-redesign a,.gtn-home-redesign label,.gtn-home-redesign button,.gtn-home-redesign input,.gtn-home-redesign textarea{font-family:var(--gtn-en-font)}
@@ -411,7 +411,8 @@ html.fs-on .gtn-cases .gtn-case-body{padding:20px 24px 18px}
     .gtn-nav a{font-size:11px;letter-spacing:.005em}
     .gtn-header-cta{font-size:11px;padding:0 13px}
     .gtn-lang{font-family:var(--gtn-en-font);font-weight:700;letter-spacing:.04em}
-    .gtn-section{min-height:calc(100svh - var(--gtn-header-height));min-height:calc(100vh - var(--gtn-header-height));display:flex;align-items:center;padding:clamp(28px,3.2vh,46px) 0;scroll-margin-top:var(--gtn-header-height)}
+    html body .gtn-home-redesign main>section[id],html body #members{scroll-margin-top:0!important}
+    .gtn-section{min-height:calc(100svh - var(--gtn-header-height));min-height:calc(100vh - var(--gtn-header-height));display:flex;align-items:center;padding:clamp(28px,3.2vh,46px) 0;scroll-margin-top:0}
 .gtn-programs,.gtn-sectors,.gtn-cases,.gtn-proof,.gtn-partners{align-items:flex-start;padding-top:clamp(20px,2.6vh,34px)}
     .gtn-section>.gtn-container{width:min(1360px,calc(100% - 72px))}
     .gtn-section-head{align-items:flex-end;margin-bottom:clamp(17px,2.2vh,27px);gap:22px}
@@ -549,7 +550,7 @@ html.fs-on .gtn-cases .gtn-case-body{padding:20px 24px 18px}
     .gtn-partners .gtn-partner-photo{display:block;width:100%;height:150px;object-fit:cover;object-position:center;margin-bottom:12px;background:#e8e6de}
 
     /* Member network keeps the existing homepage visual concept. */
-    #members{min-height:calc(100svh - var(--gtn-header-height));min-height:calc(100vh - var(--gtn-header-height));display:flex;align-items:center;padding:36px 0 30px;scroll-margin-top:var(--gtn-header-height)}
+    #members{min-height:calc(100svh - var(--gtn-header-height));min-height:calc(100vh - var(--gtn-header-height));display:flex;align-items:center;padding:36px 0 30px;scroll-margin-top:0}
     #members .sp-head{margin-bottom:25px}
     #members .sp-tag{font-size:9px;letter-spacing:1.7px}
     #members .sp-title{font-family:var(--gtn-en-display);font-size:clamp(28px,3.3vw,46px);letter-spacing:-.025em;line-height:1.13;margin-bottom:18px}
@@ -926,7 +927,7 @@ html.fs-on .gtn-entity-tags{font-size:10.5px!important;padding-top:3px}
         <a href="#industries">Industries &amp; Markets</a>
         <a href="#cases">Projects</a>
         <a href="#process">How We Work</a>
-        <a href="#partners">Partners</a>
+        <a href="../advisors/en/index.html">Partners</a>
         <a href="#members">Entrepreneurs</a>
         <a href="#insights">Insights</a>
       </nav>
@@ -995,7 +996,7 @@ html.fs-on .gtn-entity-tags{font-size:10.5px!important;padding-top:3px}
             <span class="gtn-card-no">04 / INTERNATIONAL PARTNERS</span>
             <h3>International Organisations &amp; Industry Partners</h3>
             <p>Looking to connect with Chinese companies, industrial clusters and local business networks, or develop joint programmes in China and other markets?</p>
-            <div class="gtn-audience-img"><img src="../brand/portrait/柏林驻华联络处1.webp" alt="Group photo at the Berlin liaison office in Beijing" loading="lazy"></div>
+            <div class="gtn-audience-img"><img src="../brand/portrait/机构合作_柏林驻华联络处1-交流合影.webp" alt="Group photo at the Berlin liaison office in Beijing" loading="lazy"></div>
             <div class="gtn-audience-foot">China market connections · Joint programmes · Regional cooperation</div>
           </a>
         </div>
@@ -1012,7 +1013,7 @@ html.fs-on .gtn-entity-tags{font-size:10.5px!important;padding-top:3px}
         </div><a class="gtn-inline-link" href="../programs/singapore-china/en/index.html">Explore a current cross-border programme <span>↗</span></a></div>
         <div class="gtn-program-grid">
           <article class="gtn-program-card gtn-reveal">
-            <div class="gtn-program-image"><span class="gtn-program-image-no">PROGRAMME 01</span><picture><source media="(max-width:560px)" srcset="../brand/portrait/mobile/program-01-mobile.webp"><img src="../brand/portrait/WTCA 首席执行官 Annette Gregg.webp" alt="Annette Gregg, CEO of WTCA, at the WTCA Asia Pacific Conference 2026" loading="lazy"></picture></div>
+            <div class="gtn-program-image"><span class="gtn-program-image-no">PROGRAMME 01</span><picture><source media="(max-width:560px)" srcset="../brand/portrait/mobile/行业论坛_第二届中国企业出海交流会主会场.webp"><img src="../brand/portrait/行业论坛_中国汽车出海论坛主会场-1.webp" alt="GTN industry forum and business gathering" loading="lazy"></picture></div>
             <div class="gtn-program-body">
               <span class="gtn-program-kicker">INDUSTRY &amp; MARKET OPPORTUNITY</span>
               <h3>Global Industry &amp; Market Opportunity Briefings</h3>
@@ -1023,7 +1024,7 @@ html.fs-on .gtn-entity-tags{font-size:10.5px!important;padding-top:3px}
             </div>
           </article>
           <article class="gtn-program-card gtn-reveal">
-            <div class="gtn-program-image"><span class="gtn-program-image-no">PROGRAMME 02</span><picture><source media="(max-width:560px)" srcset="../brand/portrait/mobile/program-02-mobile.webp"><img src="../brand/portrait/印尼报纸.webp" alt="Indonesian newspaper coverage of the Chinese business delegation's visit to Jakarta" loading="lazy"></picture></div>
+            <div class="gtn-program-image"><span class="gtn-program-image-no">PROGRAMME 02</span><picture><source media="(max-width:560px)" srcset="../brand/portrait/mobile/数据图示_国际日报报道-东盟科创企业家代表团参访印尼上海总商会.webp"><img src="../brand/portrait/数据图示_国际日报报道-印尼上海总商会相关报道整版.webp" alt="Indonesian newspaper coverage of the Chinese business delegation's visit to Jakarta" loading="lazy"></picture></div>
             <div class="gtn-program-body">
               <span class="gtn-program-kicker">INDUSTRY MISSIONS &amp; BUSINESS VISITS</span>
               <h3>Targeted International Industry Missions</h3>
@@ -1034,7 +1035,7 @@ html.fs-on .gtn-entity-tags{font-size:10.5px!important;padding-top:3px}
             </div>
           </article>
           <article class="gtn-program-card gtn-reveal">
-            <div class="gtn-program-image"><span class="gtn-program-image-no">PROGRAMME 03</span><picture><source media="(max-width:560px)" srcset="../brand/portrait/mobile/program-03-mobile.webp"><img src="../brand/portrait/喀麦隆考察.webp" alt="Cameroonian entrepreneur visiting a Chinese materials and furniture manufacturer" loading="lazy"></picture></div>
+            <div class="gtn-program-image"><span class="gtn-program-image-no">PROGRAMME 03</span><picture><source media="(max-width:560px)" srcset="../brand/portrait/mobile/工厂参访_喀麦隆考察-产品选样.webp"><img src="../brand/portrait/工厂参访_喀麦隆考察-企业产品选样.webp" alt="Cameroonian entrepreneur visiting a Chinese materials and furniture manufacturer" loading="lazy"></picture></div>
             <div class="gtn-program-body">
               <span class="gtn-program-kicker">TECHNOLOGY &amp; INDUSTRY MATCHMAKING</span>
               <h3>Cross-Border Technology &amp; Industry Matchmaking</h3>
@@ -1045,7 +1046,7 @@ html.fs-on .gtn-entity-tags{font-size:10.5px!important;padding-top:3px}
             </div>
           </article>
           <article class="gtn-program-card gtn-reveal">
-            <div class="gtn-program-image"><span class="gtn-program-image-no">PROGRAMME 04</span><picture><source media="(max-width:560px)" srcset="../brand/portrait/mobile/program-04-mobile.webp"><img src="../brand/portrait/IMG_9273-1.webp" alt="GTN industry forum and business gathering" loading="lazy"></picture></div>
+            <div class="gtn-program-image"><span class="gtn-program-image-no">PROGRAMME 04</span><picture><source media="(max-width:560px)" srcset="../brand/portrait/mobile/机构合作_WTCA首席执行官Annette Gregg-年会合影.webp"><img src="../brand/portrait/机构合作_WTCA首席执行官Annette Gregg-合影.webp" alt="Annette Gregg, CEO of WTCA, at the WTCA Asia Pacific Conference 2026" loading="lazy"></picture></div>
             <div class="gtn-program-body">
               <span class="gtn-program-kicker">ANNUAL INSTITUTIONAL PARTNERSHIP</span>
               <h3>Annual International Industry Partnership Programme</h3>
@@ -1074,9 +1075,9 @@ html.fs-on .gtn-entity-tags{font-size:10.5px!important;padding-top:3px}
         </div>
         <div class="gtn-regions-head gtn-reveal"><h3>Priority Markets</h3><p>Our international engagement is built on business experience and partner networks. The scope of each programme is determined by industry needs and local conditions.</p></div>
         <div class="gtn-region-grid">
-          <article class="gtn-region-card gtn-reveal"><img src="../brand/partners/机构合作_新加坡2-新加坡中华总商会访问合影.webp" alt="Business engagement in Singapore" loading="lazy"><div class="gtn-region-content"><span class="gtn-region-no">REGION 01</span><h4>Singapore &amp; ASEAN</h4><p>Regional headquarters, advanced manufacturing, AI applications, cross-border finance and supply chain connections. Singapore serves as a hub for engagement across Indonesia, Malaysia, Vietnam, Thailand and other ASEAN markets.</p></div></article>
-          <article class="gtn-region-card gtn-reveal"><img src="../brand/partners/机构合作_柏林驻华联络处2-柏林代表团合影.webp" alt="Germany and European business engagement" loading="lazy"><div class="gtn-region-content"><span class="gtn-region-no">REGION 02</span><h4>Germany &amp; Europe</h4><p>Advanced manufacturing, industrial automation, automotive and high-end equipment, with a focus on Germany's industrial clusters and wider European value chains.</p></div></article>
-          <article class="gtn-region-card gtn-reveal"><img src="../brand/Bruce-Embassy/伊拉克-艾哈迈德·贝尔瓦利.webp" alt="Emerging market industrial engagement" loading="lazy"><div class="gtn-region-content"><span class="gtn-region-no">REGION 03</span><h4>Emerging Markets along Belt and Road Corridors</h4><p>Opportunities in Central Asia, the Middle East, South Asia and Africa across industrial development, project supply, energy and supply chains, subject to local partner availability.</p></div></article>
+          <article class="gtn-region-card gtn-reveal"><img src="../brand/GTN-Trade-Missions/images/机构合作_新加坡中华总商会2-访问合影.webp" alt="Business engagement in Singapore" loading="lazy"><div class="gtn-region-content"><span class="gtn-region-no">REGION 01</span><h4>Singapore &amp; ASEAN</h4><p>Regional headquarters, advanced manufacturing, AI applications, cross-border finance and supply chain connections. Singapore serves as a hub for engagement across Indonesia, Malaysia, Vietnam, Thailand and other ASEAN markets.</p></div></article>
+          <article class="gtn-region-card gtn-reveal"><img src="../brand/GTN-Member-Meetups/机构合作_柏林驻华联络处2-柏林代表团合影.webp" alt="Germany and European business engagement" loading="lazy"><div class="gtn-region-content"><span class="gtn-region-no">REGION 02</span><h4>Germany &amp; Europe</h4><p>Advanced manufacturing, industrial automation, automotive and high-end equipment, with a focus on Germany's industrial clusters and wider European value chains.</p></div></article>
+          <article class="gtn-region-card gtn-reveal"><img src="../brand/Bruce-Embassy/商务访问_伊拉克-艾哈迈德·贝尔瓦利.webp" alt="Emerging market industrial engagement" loading="lazy"><div class="gtn-region-content"><span class="gtn-region-no">REGION 03</span><h4>Emerging Markets along Belt and Road Corridors</h4><p>Opportunities in Central Asia, the Middle East, South Asia and Africa across industrial development, project supply, energy and supply chains, subject to local partner availability.</p></div></article>
         </div>
         <p class="gtn-sector-note">These are priority industry and market areas, not a representation that GTN maintains offices or permanent teams in every country or industry. Project coverage is confirmed case by case.</p>
       </div>
@@ -1171,9 +1172,9 @@ html.fs-on .gtn-entity-tags{font-size:10.5px!important;padding-top:3px}
         </div>
         <div class="gtn-proof-content gtn-reveal">
           <div class="gtn-proof-photo-grid">
-            <div class="gtn-proof-photo"><img src="../brand/partners/商务访问_linkedin-代表团合影.webp" alt="Visit to LinkedIn Singapore office" loading="lazy"><span>LINKEDIN · SINGAPORE</span></div>
-            <div class="gtn-proof-photo"><img src="../brand/partners/商务访问_京东-广东省门窗协会莅临交流合影.webp" alt="Visit to JD.com group photo" loading="lazy"><span>JD.COM</span></div>
-            <div class="gtn-proof-photo"><img src="../brand/partners/商务访问_智谱-新加坡世贸中心参访智谱AI合影.webp" alt="Visit to Z.AI group photo" loading="lazy"><span>Z.AI · BEIJING</span></div>
+            <div class="gtn-proof-photo"><img src="../brand/GTN-Company-Visits/商务访问_linkedin-代表团合影.webp" alt="Visit to LinkedIn Singapore office" loading="lazy"><span>LINKEDIN · SINGAPORE</span></div>
+            <div class="gtn-proof-photo"><img src="../brand/GTN-Company-Visits/商务访问_京东-广东省门窗协会莅临交流合影.webp" alt="Visit to JD.com group photo" loading="lazy"><span>JD.COM</span></div>
+            <div class="gtn-proof-photo"><img src="../brand/GTN-Company-Visits/商务访问_智谱-新加坡世贸中心参访智谱AI合影.webp" alt="Visit to Z.AI group photo" loading="lazy"><span>Z.AI · BEIJING</span></div>
           </div>
           <div class="gtn-proof-points">
             <article class="gtn-proof-point"><h3>Cross-Market Business Missions</h3><p>Experience organising overseas company visits, institutional meetings, industry exchanges and business agendas across more than 20 countries and regions.</p></article>
@@ -1199,10 +1200,10 @@ html.fs-on .gtn-entity-tags{font-size:10.5px!important;padding-top:3px}
           <p class="gtn-eyebrow">INTERNATIONAL NETWORK &amp; PARTNERSHIPS</p>
           <h2 class="gtn-section-title">Working with organisations that know their markets.</h2>
           <p class="gtn-section-lead">Cross-border programmes depend on local knowledge, institutional access and relevant industry relationships. GTN works with organisations and specialists in China and overseas markets, with relationship status clearly distinguished.</p>
-        </div><a class="gtn-inline-link" href="../strategic-partners/en/index.html">Explore the partner network <span>↗</span></a></div>
+        </div></div>
         <div class="gtn-partner-grid">
           <article class="gtn-partner-card gtn-reveal">
-            <img class="gtn-partner-photo" src="../brand/partners/商务访问_with-itcc-合影交流.webp" alt="Cooperation with ITCC" loading="lazy">
+            <img class="gtn-partner-photo" src="../brand/GTN-Member-Meetups/商务访问_with-itcc-合影交流.webp" alt="Cooperation with ITCC" loading="lazy">
             <h3>Established Cooperation &amp; Project Experience</h3>
             <ul class="gtn-partner-list">
               <li><strong>ITCC · Chicago International Trade Club</strong><span class="gtn-partner-status">Strategic cooperation agreement signed</span></li>
@@ -1224,7 +1225,7 @@ html.fs-on .gtn-entity-tags{font-size:10.5px!important;padding-top:3px}
             </ul>
           </article>
           <article class="gtn-partner-card wide gtn-reveal">
-            <img class="gtn-partner-photo" src="../brand/partners/行业论坛_第二届出海5-李木斋餐厅全体合影.webp" alt="Industry platform and cooperation exchange" loading="lazy">
+            <img class="gtn-partner-photo" src="../brand/GTN-Industry-Roundtables/images/行业论坛_第二届出海5-李木斋餐厅全体合影.webp" alt="Industry platform and cooperation exchange" loading="lazy">
             <h3>Potential Cooperation Pipeline in China</h3>
             <div class="gtn-partner-subtitle">Industrial Parks &amp; Platforms</div>
             <p>Industrial parks, free trade zones, international hubs and innovation platforms.</p>
@@ -1269,7 +1270,7 @@ html.fs-on .gtn-entity-tags{font-size:10.5px!important;padding-top:3px}
         <div class="gtn-insight-grid">
           <a class="gtn-insight-card gtn-reveal" href="../research/reports/en/index.html"><div class="gtn-insight-img"><img src="../research/reports/image.webp" alt="Industry research and report launch" style="object-position:top" loading="lazy"></div><div class="gtn-insight-copy"><small>INDUSTRY RESEARCH</small><h3>Industry Research &amp; Reports</h3><p>Research materials, market trends and international business cases across advanced manufacturing, AI, new energy and related industries.</p><b>Explore research reports ↗</b></div></a>
           <a class="gtn-insight-card gtn-reveal" href="../research/markets/en/index.html"><div class="gtn-insight-img"><img src="../research/markets/Indonesia/市场进入报告-印尼.webp" alt="Country and market insights report" style="object-position:top" loading="lazy"></div><div class="gtn-insight-copy"><small>MARKET INTELLIGENCE</small><h3>Country &amp; Market Insights</h3><p>Business environments, industry structures, market developments and cross-border cooperation opportunities in selected countries and regions.</p><b>Explore market insights ↗</b></div></a>
-          <a class="gtn-insight-card gtn-reveal" href="../events/en/"><div class="gtn-insight-img"><img src="../brand/partners/商务访问_群核科技-访问合影.webp" alt="Company visit to Manycore Tech" style="object-position:top" loading="lazy"></div><div class="gtn-insight-copy"><small>EVENTS &amp; PRACTICE</small><h3>Events &amp; Business Engagement</h3><p>Entrepreneur exchanges, industry roundtables, company visits, international business missions and institutional engagement.</p><b>Explore the activity archive ↗</b></div></a>
+          <a class="gtn-insight-card gtn-reveal" href="../events/en/"><div class="gtn-insight-img"><img src="../brand/GTN-Company-Visits/商务访问_群核科技-访问合影.webp" alt="Company visit to Manycore Tech" style="object-position:top" loading="lazy"></div><div class="gtn-insight-copy"><small>EVENTS &amp; PRACTICE</small><h3>Events &amp; Business Engagement</h3><p>Entrepreneur exchanges, industry roundtables, company visits, international business missions and institutional engagement.</p><b>Explore the activity archive ↗</b></div></a>
         </div>
       </div>
     </section>
@@ -1305,10 +1306,10 @@ html.fs-on .gtn-entity-tags{font-size:10.5px!important;padding-top:3px}
           <p class="gtn-section-lead">Follow GTN’s progress in connecting entrepreneurs worldwide, facilitating international business exchanges, advancing industry collaboration and sharing research and practical insights.</p>
         </div></div>
         <div class="gtn-insight-grid">
-          <a class="gtn-insight-card gtn-reveal" href="../events/en/index.html#gtn-news"><div class="gtn-insight-img"><img src="../brand/partners/机构合作_雅加达世贸-世界贸易中心1号访问合影.webp" alt="At the WTCA Asia Pacific Conference: Building Regional Connections." loading="lazy"></div><div class="gtn-insight-copy"><small>INTERNATIONAL EXCHANGE · 2026</small><h3>At the WTCA Asia Pacific Conference: Building Regional Connections.</h3><p>In 2026, GTN joined its partners at the World Trade Centers Association Asia Pacific Conference, engaging with regional institutions, companies and industry resources.</p><b>View more news ↗</b></div></a>
-          <a class="gtn-insight-card gtn-reveal" href="../events/en/index.html#gtn-news"><div class="gtn-insight-img"><img src="../brand/partners/商务访问_现场讨论4-和君总部交流合影.webp" alt="Bringing International Member Companies and Chinese Businesses Together." loading="lazy"></div><div class="gtn-insight-copy"><small>INDUSTRY COLLABORATION · 2026</small><h3>Bringing International Member Companies and Chinese Businesses Together.</h3><p>In Singapore, GTN organised face-to-face exchanges between international member companies AIDX and Bodynetic and representatives of Chinese businesses. Discussions covered company profiles, industry needs and potential directions for cross-regional collaboration.</p><b>View more news ↗</b></div></a>
-          <a class="gtn-insight-card gtn-reveal" href="../events/en/index.html#gtn-news"><div class="gtn-insight-img"><img src="../brand/partners/商务访问_德国斯图加特-罗托公司合影.webp" alt="Entrepreneurs Across Regions Build Lasting Business Connections." loading="lazy"></div><div class="gtn-insight-copy"><small>GLOBAL NETWORK · 2025</small><h3>Entrepreneurs Across Regions Build Lasting Business Connections.</h3><p>Entrepreneurs, industry advisors and investors from Singapore, Berlin, Chicago and different industries across China connected through member meetups, company visits and business activities.</p><b>View more news ↗</b></div></a>
-          <a class="gtn-insight-card gtn-reveal" href="../events/en/index.html#gtn-news"><div class="gtn-insight-img"><img src="../brand/partners/行业论坛_第一届出海4-2024家具建材出海峰会主会场.webp" alt="GTN Hosted Its Inaugural Going Global Summit." style="object-position:top" loading="lazy"></div><div class="gtn-insight-copy"><small>BRAND EVENT · 2024</small><h3>GTN Hosted Its Inaugural Going Global Summit.</h3><p>The summit brought together manufacturing entrepreneurs expanding overseas, technology and cross-border commerce platforms, industry organisations and guests from multiple countries and regions — marking the beginning of GTN’s ongoing work to connect entrepreneurs worldwide.</p><b>View more news ↗</b></div></a>
+          <a class="gtn-insight-card gtn-reveal" href="../events/en/index.html#gtn-news"><div class="gtn-insight-img"><img src="../brand/GTN-Trade-Missions/images/机构合作_雅加达世贸-世界贸易中心1号访问合影.webp" alt="At the WTCA Asia Pacific Conference: Building Regional Connections." loading="lazy"></div><div class="gtn-insight-copy"><small>INTERNATIONAL EXCHANGE · 2026</small><h3>At the WTCA Asia Pacific Conference: Building Regional Connections.</h3><p>In 2026, GTN joined its partners at the World Trade Centers Association Asia Pacific Conference, engaging with regional institutions, companies and industry resources.</p><b>View more news ↗</b></div></a>
+          <a class="gtn-insight-card gtn-reveal" href="../events/en/index.html#gtn-news"><div class="gtn-insight-img"><img src="../brand/GTN-Industry-Roundtables/images/商务访问_现场讨论4-和君总部交流合影.webp" alt="Bringing International Member Companies and Chinese Businesses Together." loading="lazy"></div><div class="gtn-insight-copy"><small>INDUSTRY COLLABORATION · 2026</small><h3>Bringing International Member Companies and Chinese Businesses Together.</h3><p>In Singapore, GTN organised face-to-face exchanges between international member companies AIDX and Bodynetic and representatives of Chinese businesses. Discussions covered company profiles, industry needs and potential directions for cross-regional collaboration.</p><b>View more news ↗</b></div></a>
+          <a class="gtn-insight-card gtn-reveal" href="../events/en/index.html#gtn-news"><div class="gtn-insight-img"><img src="../brand/GTN-Trade-Missions/images/商务访问_德国斯图加特4-RoroFrankAG合影.webp" alt="Entrepreneurs Across Regions Build Lasting Business Connections." loading="lazy"></div><div class="gtn-insight-copy"><small>GLOBAL NETWORK · 2025</small><h3>Entrepreneurs Across Regions Build Lasting Business Connections.</h3><p>Entrepreneurs, industry advisors and investors from Singapore, Berlin, Chicago and different industries across China connected through member meetups, company visits and business activities.</p><b>View more news ↗</b></div></a>
+          <a class="gtn-insight-card gtn-reveal" href="../events/en/index.html#gtn-news"><div class="gtn-insight-img"><img src="../brand/GTN-Industry-Roundtables/images/行业论坛_第一届出海4-2024家具建材出海峰会主会场.webp" alt="GTN Hosted Its Inaugural Going Global Summit." style="object-position:top" loading="lazy"></div><div class="gtn-insight-copy"><small>BRAND EVENT · 2024</small><h3>GTN Hosted Its Inaugural Going Global Summit.</h3><p>The summit brought together manufacturing entrepreneurs expanding overseas, technology and cross-border commerce platforms, industry organisations and guests from multiple countries and regions — marking the beginning of GTN’s ongoing work to connect entrepreneurs worldwide.</p><b>View more news ↗</b></div></a>
         </div>
         <div class="hm-news-latest">
           <a href="../events/media-17-qingdao-service-trade/en/index.html"><span>2026-12</span><b>Exploring Global Expansion and Strengthening Qingdao’s Service Trade Sector: 2026 Qingdao Service Trade Industry Development Exchange Conference and Qingdao Service Trade Association Annual Meeting.</b></a>

@@ -45,7 +45,7 @@
   "keywords": "海鑫汇, 海鑫汇 GTN, Gateway To New, 陈俊文, 大麦哥, 外贸营销咨询, 海外市场开发, 外贸团队建设, 华南产业连接"
 }
 </script>
-<style id="gtn-topbar-sync">.topbar.topbar--dark{position:relative!important;background:#0c1f1e!important;color:#fff!important;border-bottom:1px solid rgba(226,201,154,.22)!important;box-shadow:none!important}.topbar.topbar--dark .wordmark,.topbar.topbar--dark .nav-top,.topbar.topbar--dark .nav-links>a{color:#fff!important}.topbar.topbar--dark .logo-wordmark{filter:none!important}.topbar.topbar--dark .wm-text .sub{color:#e2c99a!important}.topbar.topbar--dark .wm-text .slogan{color:rgba(255,255,255,.7)!important}.topbar.topbar--dark .lang-switch,.topbar.topbar--dark .lang-switch a,.topbar.topbar--dark .lang-switch b{color:rgba(255,255,255,.75)!important}.topbar.topbar--dark .lang-switch b{color:#e2c99a!important}.topbar.topbar--dark .nav-toggle{border-color:rgba(255,255,255,.35)!important;color:#fff!important}</style>
+<style id="gtn-topbar-sync">.topbar.topbar--dark{position:sticky!important;top:0;background:#0c1f1e!important;color:#fff!important;border-bottom:1px solid rgba(226,201,154,.22)!important;box-shadow:none!important}.topbar.topbar--dark .wordmark,.topbar.topbar--dark .nav-top,.topbar.topbar--dark .nav-links>a{color:#fff!important}.topbar.topbar--dark .logo-wordmark{filter:none!important}.topbar.topbar--dark .wm-text .sub{color:#e2c99a!important}.topbar.topbar--dark .wm-text .slogan{color:rgba(255,255,255,.7)!important}.topbar.topbar--dark .lang-switch,.topbar.topbar--dark .lang-switch a,.topbar.topbar--dark .lang-switch b{color:rgba(255,255,255,.75)!important}.topbar.topbar--dark .lang-switch b{color:#e2c99a!important}.topbar.topbar--dark .nav-toggle{border-color:rgba(255,255,255,.35)!important;color:#fff!important}</style>
 </head>
 
 <body class="legacy-expert">
@@ -100,7 +100,6 @@
       <a href="../../index.html#network">全球网络总览</a>
       <a href="../../advisors/index.html">产业顾问</a>
       <a href="../../operations/index.html">区域运营伙伴</a>
-      <a href="../../strategic-partners/index.html">机构与区域伙伴</a>
     </div>
   </div>
   <div class="nav-item"><span class="nav-row"><a href="../../members/index.html" class="nav-top">国际会员</a></span></div>
@@ -211,6 +210,33 @@
   </footer>
 
   <script src="../../script.js"></script>
+<script>
+(function(){
+  var secs=[].slice.call(document.querySelectorAll('section')).filter(function(s){return !(s.parentElement&&s.parentElement.closest('section'));});
+  if(secs.length<2)return;
+  var lock=0;
+  function headerH(){var h=document.querySelector('header');if(!h)return 0;var p=getComputedStyle(h).position;if(p!=='fixed'&&p!=='sticky')return 0;return h.getBoundingClientRect().height;}
+  function cur(){var y=window.pageYOffset+headerH()+12,best=0;for(var i=0;i<secs.length;i++){var t=secs[i].getBoundingClientRect().top+window.pageYOffset;if(t<=y)best=i;}return best;}
+  function go(i){
+    if(Date.now()<lock)return;
+    lock=Date.now()+700;
+    var top;
+    if(i<0)top=0;
+    else if(i>=secs.length)top=Math.max(0,document.documentElement.scrollHeight-window.innerHeight);
+    else top=Math.max(0,secs[i].getBoundingClientRect().top+window.pageYOffset-headerH());
+    window.scrollTo({top:top,behavior:'smooth'});
+  }
+  window.addEventListener('keydown',function(e){
+    if(e.ctrlKey||e.metaKey||e.altKey)return;
+    var t=e.target;
+    if(t&&(t.tagName==='INPUT'||t.tagName==='TEXTAREA'||t.tagName==='SELECT'||t.isContentEditable))return;
+    var k=e.key;
+    if(k!=='ArrowRight'&&k!=='ArrowDown'&&k!=='ArrowLeft'&&k!=='ArrowUp')return;
+    e.preventDefault();
+    go(cur()+((k==='ArrowRight'||k==='ArrowDown')?1:-1));
+  },{passive:false});
+})();
+</script>
 </body>
 
 </html>

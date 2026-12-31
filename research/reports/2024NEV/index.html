@@ -99,7 +99,6 @@ html{scroll-behavior:smooth;scroll-padding-top:88px}body{background:var(--paper,
       <a href="../../../index.html#network">全球网络总览</a>
       <a href="../../../advisors/index.html">产业顾问</a>
       <a href="../../../operations/index.html">区域运营伙伴</a>
-      <a href="../../../strategic-partners/index.html">机构与区域伙伴</a>
     </div>
   </div>
   <div class="nav-item"><span class="nav-row"><a href="../../../members/index.html" class="nav-top">国际会员</a></span></div>
@@ -136,7 +135,7 @@ html{scroll-behavior:smooth;scroll-padding-top:88px}body{background:var(--paper,
       <p class="nev-en">CHINA NEW ENERGY VEHICLE GLOBALIZATION · INDUSTRY REPORT</p>
       <div class="nev-rule"></div>
       <p class="nev-publisher"><strong>原报告联合发布</strong><br>霞光智库 × 和君咨询</p>
-      <p class="nev-presenters"><a href="../../../advisors/wang-gaoge/">王高歌</a>、<a href="../../../operations/donglixin/">董立鑫 Bruce Dong</a></p>
+      <p class="nev-presenters"><a href="../../../advisors/wang-gaoge/">王高歌</a>、<a href="../../../advisors/brucedong/">董立鑫 Bruce Dong</a></p>
       <div class="nev-cover-bottom">
         <div class="nev-cover-facts"><span><b>10</b> 个出海趋势</span><span><b>4</b> 个研究维度</span><span><b>33</b> 页研究报告</span><span>公开发布 <b>2024.04.26</b></span></div>
         <div class="nev-actions"><a class="nev-btn" href="#report-summary">阅读报告导读 ↓</a><a class="nev-btn primary" href="https://www.36kr.com/p/2749932058808963" target="_blank" rel="noopener noreferrer">阅读公开发布 ↗</a></div>
@@ -238,7 +237,7 @@ html{scroll-behavior:smooth;scroll-padding-top:88px}body{background:var(--paper,
       <div class="section-head"><div><p class="eyebrow">PRESENTERS / 本页发布人</p><h2>发布人</h2></div><p>人物身份链接至海鑫汇公开个人档案；原报告的机构联合发布信息另行标注。</p></div>
       <div class="profile-grid">
         <a class="profile-card" href="../../../advisors/wang-gaoge/" target="_blank" rel="noopener noreferrer"><small>GTN ADVISOR / 01</small><b>王高歌</b><span>海鑫汇专家顾问 · 和君咨询合伙人 · 企业管理咨询专家</span><em>查看海鑫汇个人档案 ↗</em></a>
-        <a class="profile-card" href="../../../operations/donglixin/" target="_blank" rel="noopener noreferrer"><small>GTN FOUNDER / 02</small><b>董立鑫 Bruce Dong</b><span>海鑫汇全球华语企业家俱乐部发起人 · 和君咨询合伙人 · 新加坡世贸中心秘书长兼 COO</span><em>查看海鑫汇个人档案 ↗</em></a>
+        <a class="profile-card" href="../../../advisors/brucedong/" target="_blank" rel="noopener noreferrer"><small>GTN FOUNDER / 02</small><b>董立鑫 Bruce Dong</b><span>海鑫汇全球华语企业家俱乐部发起人 · 和君咨询合伙人 · 新加坡世贸中心秘书长兼 COO</span><em>查看海鑫汇个人档案 ↗</em></a>
       </div>
     </section>
 
@@ -278,6 +277,33 @@ html{scroll-behavior:smooth;scroll-padding-top:88px}body{background:var(--paper,
   if(toggle&&nav){toggle.addEventListener('click',function(){var open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',open?'true':'false');});}
   Array.prototype.forEach.call(document.querySelectorAll('.nav-caret'),function(btn){btn.addEventListener('click',function(e){e.preventDefault();var item=btn.closest('.nav-item');var drop=item?item.querySelector('.nav-drop'):null;if(!drop)return;var open=drop.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');});});
   Array.prototype.forEach.call(document.querySelectorAll('.nav-links a'),function(a){a.addEventListener('click',function(){if(nav)nav.classList.remove('open');if(toggle)toggle.setAttribute('aria-expanded','false');});});
+})();
+</script>
+<script>
+(function(){
+  var secs=[].slice.call(document.querySelectorAll('section')).filter(function(s){return !(s.parentElement&&s.parentElement.closest('section'));});
+  if(secs.length<2)return;
+  var lock=0;
+  function headerH(){var h=document.querySelector('header');if(!h)return 0;var p=getComputedStyle(h).position;if(p!=='fixed'&&p!=='sticky')return 0;return h.getBoundingClientRect().height;}
+  function cur(){var y=window.pageYOffset+headerH()+12,best=0;for(var i=0;i<secs.length;i++){var t=secs[i].getBoundingClientRect().top+window.pageYOffset;if(t<=y)best=i;}return best;}
+  function go(i){
+    if(Date.now()<lock)return;
+    lock=Date.now()+700;
+    var top;
+    if(i<0)top=0;
+    else if(i>=secs.length)top=Math.max(0,document.documentElement.scrollHeight-window.innerHeight);
+    else top=Math.max(0,secs[i].getBoundingClientRect().top+window.pageYOffset-headerH());
+    window.scrollTo({top:top,behavior:'smooth'});
+  }
+  window.addEventListener('keydown',function(e){
+    if(e.ctrlKey||e.metaKey||e.altKey)return;
+    var t=e.target;
+    if(t&&(t.tagName==='INPUT'||t.tagName==='TEXTAREA'||t.tagName==='SELECT'||t.isContentEditable))return;
+    var k=e.key;
+    if(k!=='ArrowRight'&&k!=='ArrowDown'&&k!=='ArrowLeft'&&k!=='ArrowUp')return;
+    e.preventDefault();
+    go(cur()+((k==='ArrowRight'||k==='ArrowDown')?1:-1));
+  },{passive:false});
 })();
 </script>
 </body>

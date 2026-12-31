@@ -25,7 +25,7 @@
 .zh-wrap{width:min(var(--zh-container),calc(100% - 2*var(--zh-gutter)));margin-inline:auto}
 
 /* header —— 复用全站 topbar，仅在此页重做 */
-.gtn-zh-page .topbar{position:absolute!important;top:0;left:0;right:0;z-index:100;height:auto!important;min-height:82px;background:transparent!important;border-bottom:1px solid var(--zh-line-light)!important;box-shadow:none!important;color:var(--zh-white)!important}
+.gtn-zh-page .topbar{position:fixed!important;top:0;left:0;right:0;z-index:300;height:auto!important;min-height:82px;background:var(--zh-deep)!important;border-bottom:1px solid var(--zh-line-light)!important;box-shadow:none!important;color:var(--zh-white)!important}
 .gtn-zh-page .topbar-inner{width:min(1320px,calc(100% - 88px))!important;max-width:none!important;min-height:82px;margin:0 auto!important;padding:0!important;display:flex;align-items:center;gap:24px}
 .gtn-zh-page .wordmark{display:flex;align-items:center;gap:11px;min-width:250px;color:var(--zh-white)!important}
 .gtn-zh-page .logo-wordmark{width:42px;height:42px;object-fit:contain;filter:none;opacity:.94}
@@ -179,3 +179,45 @@
 .gtn-network-page .gn-cat b{color:var(--zh-gold);font-family:var(--zh-serif);font-size:16px;letter-spacing:0}
 .gtn-network-page .gn-cat span{color:var(--zh-ink);font-size:13px}
 @media(prefers-reduced-motion:reduce){.gtn-network-page *{animation:none!important;transition:none!important}}
+
+/* ============================================================
+   通用整屏翻页（仅 html.gtn-paged 页面启用，不影响其他二级页）
+   用法：<html class="gtn-paged">，需要整屏的区块加 .gtn-page，
+   封面再加 .gtn-page-hero 与一张 .gtn-page-bg 背景图。
+   ============================================================ */
+html.gtn-paged{scroll-snap-type:y mandatory;scroll-padding-top:0}
+html.gtn-paged .gtn-zh-page .topbar{position:fixed!important;top:0;left:0;right:0;z-index:1000;height:82px!important;min-height:82px;background:var(--zh-deep)!important;border-bottom:1px solid var(--zh-line-light)!important;color:var(--zh-white)!important}
+html.gtn-paged header.site-header{position:fixed!important;top:0;left:0;right:0;z-index:1000;height:82px;background:var(--zh-deep)!important;border-bottom:1px solid var(--zh-line-light)!important;color:var(--zh-white)!important}
+.gtn-paged .gtn-page{position:relative;display:flex;align-items:center;min-height:100svh;padding-top:82px;scroll-snap-align:start;scroll-snap-stop:always;scroll-margin-top:0}
+.gtn-paged .gtn-page>*{width:100%}
+.gtn-paged .gtn-page>.zh-wrap{width:min(var(--zh-container),calc(100% - 2*var(--zh-gutter)));margin-inline:auto}
+.gtn-paged .footer,.gtn-paged footer.site-footer{scroll-snap-align:end;scroll-snap-stop:normal}
+/* 通用整屏封面：深绿渐变 + 细网格 + 金色同心圆，左右两栏 + 底部信息条 */
+.gtn-paged .gtn-page-cover{color:var(--zh-white)!important;background:var(--zh-deep)!important;isolation:isolate;overflow:hidden;padding:82px 0 0}
+.gtn-paged .gtn-page-cover::before{content:"";position:absolute;inset:0;z-index:-2;background:radial-gradient(ellipse at 80% 30%,rgba(76,132,116,.3),transparent 42%),radial-gradient(ellipse at 12% 86%,rgba(195,161,107,.13),transparent 38%),linear-gradient(115deg,#0c1f1e 0%,#173431 56%,#102725 100%)}
+.gtn-paged .gtn-page-cover::after{content:"";position:absolute;inset:0;z-index:-1;opacity:.14;background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:72px 72px;mask-image:linear-gradient(to bottom,black,transparent 90%);pointer-events:none}
+.gtn-paged .gtn-cover-orb{position:absolute;width:520px;height:520px;border:1px solid rgba(195,161,107,.2);border-radius:50%;right:-110px;top:40px;z-index:-1;pointer-events:none}
+.gtn-paged .gtn-cover-orb::before,.gtn-paged .gtn-cover-orb::after{content:"";position:absolute;border:1px solid rgba(195,161,107,.16);border-radius:50%;inset:50px}
+.gtn-paged .gtn-cover-orb::after{inset:118px}
+.gtn-paged .gtn-cover-kicker{display:inline-flex;align-items:center;gap:11px;color:#d5c29c;font:800 10px/1 var(--zh-mono);letter-spacing:.2em;text-transform:uppercase;margin:0 0 16px}
+.gtn-paged .gtn-cover-kicker::before{content:"";display:block;width:25px;height:1px;background:var(--zh-gold)}
+.gtn-paged .gtn-cover-inner{display:flex;flex-direction:column;justify-content:center;min-height:calc(100svh - 82px)}
+.gtn-paged .gtn-cover-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:24px;align-items:center;padding-bottom:20px}
+.gtn-paged .gtn-cover-grid h1{font:400 clamp(34px,4.2vw,56px)/1.08 var(--zh-serif);letter-spacing:-.045em;color:var(--zh-white);margin:0 0 16px;max-width:820px}
+.gtn-paged .gtn-cover-grid h1 span{display:block;color:var(--zh-gold-light);font-style:italic}
+.gtn-paged .gtn-cover-lead{color:var(--zh-white);font-size:15px;line-height:1.6;font-weight:600;margin:0 0 10px;max-width:660px}
+.gtn-paged .gtn-cover-desc{color:rgba(245,245,235,.74);font-size:13px;line-height:1.8;margin:0;max-width:660px}
+.gtn-paged .gtn-cover-cta{display:inline-flex;align-items:center;gap:12px;min-height:44px;margin-top:22px;padding:0 18px;background:var(--zh-gold-light);color:var(--zh-deep)!important;font:800 10.5px/1 var(--zh-mono);letter-spacing:.06em;text-transform:uppercase;transition:transform .25s,background .25s}
+.gtn-paged .gtn-cover-cta:hover{transform:translateY(-3px);background:#f2dcb4}
+.gtn-paged .gtn-cover-cta span{font-size:14px;line-height:1;font-weight:400}
+.gtn-paged .gtn-cover-visual{height:320px;position:relative;display:flex;align-items:center;justify-content:center}
+.gtn-paged .gtn-cover-visual::before{content:"";width:min(100%,360px);aspect-ratio:1;border-radius:50%;border:1px solid rgba(226,201,154,.28);box-shadow:0 0 0 46px rgba(226,201,154,.04),0 0 0 92px rgba(226,201,154,.025),inset 0 0 0 56px rgba(226,201,154,.05)}
+.gtn-paged .gtn-cover-visual::after{content:"";position:absolute;width:min(62%,220px);aspect-ratio:1;border-radius:50%;border:1px dashed rgba(226,201,154,.35);transform:rotate(-18deg)}
+.gtn-paged .gtn-cover-strip{border-top:1px solid rgba(255,255,255,.19);display:grid;grid-template-columns:repeat(2,1fr);margin-top:auto}
+.gtn-paged .gtn-cover-strip div{padding:16px 24px 16px 0;border-right:1px solid rgba(255,255,255,.13);margin-right:24px}
+.gtn-paged .gtn-cover-strip div:last-child{border:0;margin:0}
+.gtn-paged .gtn-cover-strip strong{display:block;font:700 10px/1.4 var(--zh-mono);letter-spacing:.18em;color:var(--zh-gold-light);margin-bottom:6px}
+.gtn-paged .gtn-cover-strip span{display:block;font-size:13px;line-height:1.6;color:rgba(255,255,255,.82)}
+@media(max-width:1050px){.gtn-paged .gtn-cover-grid{grid-template-columns:1fr}.gtn-paged .gtn-cover-visual{display:none}}
+@media(max-width:1050px){html.gtn-paged .gtn-zh-page .topbar{height:auto!important;min-height:82px}}
+@media(prefers-reduced-motion:reduce){html.gtn-paged{scroll-snap-type:y proximity}}

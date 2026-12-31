@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-CN" class="gtn-paged">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -15,6 +15,8 @@
 <meta property="og:description" content="GTN 新加坡 ⇄ 中国科技跨境项目：新加坡枢纽商务考察团、6 周中国市场验证项目、中国产业需求 × 新加坡技术方案。">
 <meta property="og:url" content="https://gatewaytonew.com/programs/singapore-china/">
 <meta property="og:site_name" content="Gateway To New (GTN)">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../zh-pages.css">
 <style>
 :root{
   --ink:#132b29;
@@ -275,6 +277,39 @@ button{font:inherit}
 a.gtn-back{display:inline-flex;align-items:center;gap:6px;font:600 12px 'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;letter-spacing:.06em;line-height:1.4;color:inherit;text-decoration:none;opacity:.88;transition:color .2s,opacity .2s;cursor:pointer}
 a.gtn-back:hover{color:#c3a16b;opacity:1}
 @media(max-width:560px){a.gtn-back{font-size:11.5px}}
+/* 引用根目录公共样式后的本页兼容 + 整屏翻页适配（通用翻页与封面样式见 zh-pages.css） */
+.section{max-width:none!important;margin:0!important;padding:var(--pad) 0!important}
+.section + .section{border-top:0!important}
+.section-title{font-size:clamp(24px,2.7vw,34px)!important;color:inherit}
+.section-head{margin-bottom:20px!important}
+.site-footer .footer-brand{margin-bottom:0}
+.gtn-paged .page{overflow:visible}
+.gtn-paged main > section.section{padding:82px 0 24px!important;align-items:center}
+.gtn-paged main > section.section>.container{width:min(1240px,calc(100% - 88px));margin-inline:auto}
+.gtn-paged .hero{min-height:100svh;padding:96px 0 36px;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
+.gtn-paged .hero>.container{width:min(1240px,calc(100% - 88px));margin-inline:auto}
+.gtn-paged .hero>.hero-orb{width:520px;height:520px}
+.gtn-paged .hero h1{font-size:clamp(34px,4.2vw,56px)!important}
+@media(max-height:800px){
+.gtn-paged #programmes .section-head{margin-bottom:12px!important}
+.gtn-paged #programmes .prog{padding:14px 14px 12px}
+.gtn-paged #programmes .prog h3{font-size:18px;margin:7px 0 5px}
+.gtn-paged #programmes .prog dl{gap:4px}
+.gtn-paged #programmes .prog dd,.gtn-paged #programmes .gain li{line-height:1.5}
+.gtn-paged #programmes .gain{margin-top:7px;padding-top:7px}
+.gtn-paged #programmes .fee-note{margin-top:6px;padding:5px 8px}
+.gtn-paged #programmes .prog-foot{padding-top:8px}
+}
+@media(max-height:740px){
+.gtn-paged #programmes .prog h3{font-size:17px;margin:5px 0 4px}
+.gtn-paged #programmes .prog-line{font-size:11.2px;margin-bottom:8px}
+.gtn-paged #programmes .prog dd,.gtn-paged #programmes .gain li{font-size:10.8px}
+.gtn-paged #programmes .section-intro{font-size:11.5px}
+}
+</style>
+<style>
+/* 全局 style.css 的 .tag 为事件卡绝对定位，此处恢复项目卡标签为普通流 */
+.gtn-paged #programmes .prog .tag{position:static;top:auto;right:auto;margin:0}
 </style>
 </head>
 <body>
@@ -304,21 +339,20 @@ a.gtn-back:hover{color:#c3a16b;opacity:1}
 </header>
 
 <main>
-<section class="hero" aria-labelledby="hero-title">
+<section class="hero gtn-page" id="cover" aria-labelledby="hero-title">
   <div class="hero-orb"></div>
   <div class="container">
     <div class="hero-content">
       <div class="hero-copy reveal visible">
-        <div class="eyebrow light hero-kicker">新加坡 ⇄ 中国 · 科技跨境项目</div>
-        <h1 class="display" id="hero-title">新加坡 ⇄ 中国<span>科技跨境项目。</span></h1>
-        <p class="hero-position">连接新加坡科技企业与中国产业需求方，也帮助中国科技企业以新加坡为区域支点。</p>
-        <p class="hero-lead">三类跨境项目：新加坡企业进入中国、中国企业落地新加坡、中国产业需求对接新加坡方案。固定周期、定向会议、结业后持续跟进。</p>
+        <div class="eyebrow light hero-kicker">TECHNOLOGY &amp; SUPPLY CHAIN MATCHING</div>
+        <h1 class="display" id="hero-title">跨境技术与<span>供应链资源对接</span></h1>
+        <p class="hero-position">围绕一个真实需求：寻找能够回应需求的企业与技术资源。</p>
+        <p class="hero-lead">针对企业的技术、设备、供应链或市场合作需求，组织需求拆解、资源寻源、候选对象沟通、方案交流及商务条件讨论，推动双方进入实质性评估。</p>
         <div class="hero-actions">
-          <a class="button button-primary" href="mailto:gatewaytonew@gmail.com?subject=%E7%94%B3%E8%AF%B7%E5%8F%82%E5%8A%A0%20GTN%20%E6%96%B0%E4%B8%AD%E7%A7%91%E6%8A%80%E8%B7%A8%E5%A2%83%E9%A1%B9%E7%9B%AE">申请参加项目 <span class="arrow">↗</span></a>
-          <a class="button button-ghost" href="mailto:gatewaytonew@gmail.com?subject=%E6%9C%BA%E6%9E%84%E5%90%88%E4%BD%9C%EF%BC%9A%E7%B4%A2%E5%8F%96%20GTN%20%E6%96%B0%E4%B8%AD%E7%A7%91%E6%8A%80%E8%B7%A8%E5%A2%83%E9%A1%B9%E7%9B%AE%E6%96%B9%E6%A1%88%E4%B9%A6">机构合作：索取项目方案书 <span class="arrow">↗</span></a>
+          <a class="button button-primary" href="#programmes">查看中新科技跨境项目 <span class="arrow">↗</span></a>
         </div>
       </div>
-      <div class="hero-art reveal" aria-label="GTN 连接新加坡、中国与东盟市场的跨区域网络">
+      <div class="hero-art reveal visible" aria-label="GTN 连接新加坡、中国与东盟市场的跨区域网络">
         <div class="map-art">
           <svg viewBox="0 0 620 480" role="img" aria-label="连接新加坡与中国、东盟市场的抽象网络路径">
             <defs>
@@ -346,7 +380,7 @@ a.gtn-back:hover{color:#c3a16b;opacity:1}
         </div>
       </div>
     </div>
-    <div class="hero-bottom reveal" aria-label="2026 年 11 月新加坡考察与海外考察数据">
+    <div class="hero-bottom reveal visible" aria-label="2026 年 11 月新加坡考察与海外考察数据">
       <div class="metric"><strong>10+</strong><span>位中国企业家，2026 年 11 月新加坡考察</span></div>
       <div class="metric"><strong>5</strong><span>家新加坡机构走访</span></div>
       <div class="metric"><strong>2</strong><span>家新加坡企业交流</span></div>
@@ -356,7 +390,7 @@ a.gtn-back:hover{color:#c3a16b;opacity:1}
   </div>
 </section>
 
-<section class="section section-white" id="programmes">
+<section class="section section-white gtn-page" id="programmes">
   <div class="container">
     <div class="section-head reveal">
       <div><span class="section-index">01 / 三个项目 Programmes</span><h2 class="section-title display">选一个，<br><em>按同一套规格执行。</em></h2></div>
@@ -439,7 +473,7 @@ a.gtn-back:hover{color:#c3a16b;opacity:1}
   </div>
 </section>
 
-<section class="section section-paper" id="why">
+<section class="section section-paper gtn-page" id="why">
   <div class="container">
     <div class="section-head reveal">
       <div><span class="section-index">02 / 为什么是 GTN Why GTN</span><h2 class="section-title display">两端都有网络，<br><em>中间有人执行。</em></h2></div>
@@ -454,7 +488,7 @@ a.gtn-back:hover{color:#c3a16b;opacity:1}
   </div>
 </section>
 
-<section class="section section-white" id="case">
+<section class="section section-white gtn-page" id="case">
   <div class="container">
     <div class="section-head reveal">
       <div><span class="section-index">03 / 案例 Case · VISIT-41</span><h2 class="section-title display">2026 年 11 月，<br><em>新加坡 3 日。</em></h2></div>
@@ -480,7 +514,7 @@ a.gtn-back:hover{color:#c3a16b;opacity:1}
   </div>
 </section>
 
-<section class="section section-paper" id="flow">
+<section class="section section-paper gtn-page" id="flow">
   <div class="container">
     <div class="section-head reveal">
       <div><span class="section-index">04 / 怎么进行 How It Works</span><h2 class="section-title display">六个步骤，<br><em>每一步都有交付物。</em></h2></div>
@@ -497,7 +531,7 @@ a.gtn-back:hover{color:#c3a16b;opacity:1}
   </div>
 </section>
 
-<section class="section section-white" id="faq">
+<section class="section section-white gtn-page" id="faq">
   <div class="container">
     <div class="section-head reveal">
       <div><span class="section-index">05 / 常见问题 FAQ</span><h2 class="section-title display">申请前，<br><em>常问的六件事。</em></h2></div>
@@ -514,7 +548,7 @@ a.gtn-back:hover{color:#c3a16b;opacity:1}
   </div>
 </section>
 
-<section class="section section-dark" id="contact">
+<section class="section section-dark gtn-page" id="contact">
   <div class="container">
     <div class="section-head reveal">
       <div><span class="section-index" style="color:var(--gold-light)">06 / 联系与机构合作 Contact</span><h2 class="section-title display">申请参加，<br><em>或者一起运营。</em></h2></div>
@@ -582,103 +616,37 @@ a.gtn-back:hover{color:#c3a16b;opacity:1}
   }else{items.forEach(el=>el.classList.add('visible'));}
 })();
 </script>
+<script src="../../script.js" defer></script>
 <script>
-/* 统一返回按钮：回到来源页并恢复原滚动位置，并在顶部导航与底部自动加返回按钮 */
-(function () {
-  var KEY = 'gtn:scroll:';
-  var pathKey = function () { return location.pathname + location.search; };
-  try { if ('scrollRestoration' in history) history.scrollRestoration = 'manual'; } catch (e) {}
-  var prefix = (function () {
-    var ss = document.getElementsByTagName('script');
-    for (var i = 0; i < ss.length; i++) {
-      var src = ss[i].getAttribute('src') || '';
-      if (/script\.js(\?|#|$)/.test(src)) {
-        try {
-          var rootPath = decodeURIComponent(new URL(src, location.href).pathname).replace(/script\.js$/, '');
-          var pageDir = decodeURIComponent(location.pathname).replace(/[^/]*$/, '');
-          if (pageDir.indexOf(rootPath) === 0) {
-            var rel = pageDir.slice(rootPath.length);
-            return new Array(rel.split('/').filter(Boolean).length + 1).join('../');
-          }
-        } catch (e) {}
-      }
+(function(){
+  var pages=[].slice.call(document.querySelectorAll('.gtn-page'));
+  if(pages.length<2)return;
+  var lock=0;
+  function idx(){
+    var y=window.pageYOffset+10,best=0,dist=1e9;
+    for(var i=0;i<pages.length;i++){
+      var top=pages[i].getBoundingClientRect().top+window.pageYOffset;
+      var d=Math.abs(top-y);
+      if(d<dist){dist=d;best=i;}
     }
-    return '../../';
-  })();
-  var isHome = false;
-  try {
-    var pn = decodeURIComponent(location.pathname);
-    if (prefix === '' && /(^|\/)index\.html$/i.test(pn)) isHome = true;
-    if (prefix === '../' && /\/en\/index\.html$/i.test(pn)) isHome = true;
-  } catch (e) {}
-  var save = function () {
-    try { sessionStorage.setItem(KEY + pathKey(), String(window.scrollY || window.pageYOffset || 0)); } catch (e) {}
-  };
-  var restore = function () {
-    var raw;
-    try { raw = sessionStorage.getItem(KEY + pathKey()); } catch (e) { return; }
-    if (raw == null) return;
-    var y = parseInt(raw, 10) || 0;
-    try { sessionStorage.removeItem(KEY + pathKey()); } catch (e) {}
-    var html = document.documentElement;
-    var oldSB = html.style.scrollBehavior;
-    html.style.scrollBehavior = 'auto';
-    var tries = 0;
-    var apply = function () {
-      window.scrollTo(0, y);
-      tries++;
-      if (Math.abs((window.scrollY || 0) - y) > 2 && tries < 90) {
-        requestAnimationFrame(apply);
-      } else {
-        html.style.scrollBehavior = oldSB;
-      }
-    };
-    var start = function () { apply(); setTimeout(apply, 150); setTimeout(apply, 500); };
-    if (document.readyState === 'complete') start();
-    else window.addEventListener('load', start);
-  };
-  var injectBack = function () {
-    if (isHome) return;
-    var href = prefix + 'index.html';
-    var link = '<a class="gtn-back" href="' + href + '">&larr; 返回上一页</a>';
-    var nav = document.querySelector('#primary-nav, #gtnNav, #gtn-nav, .gtn-nav, .nav-links, .main-nav');
-    if (nav && !nav.querySelector('.gtn-back')) {
-      nav.insertAdjacentHTML('afterbegin', link);
-    } else if (!nav) {
-      var header = document.querySelector('header');
-      if (header && !header.querySelector('.gtn-back')) {
-        var top = header.querySelector('.topbar-inner, .gtn-header-inner, .site-header-inner, .header-inner') || header;
-        top.insertAdjacentHTML('beforeend', link);
-      } else if (!header) {
-        var main = document.querySelector('main');
-        if (main && !main.querySelector('.gtn-back')) main.insertAdjacentHTML('afterbegin', link);
-      }
-    }
-    var footer = document.querySelector('footer');
-    if (footer && !footer.querySelector('.gtn-back')) {
-      var holder = footer.querySelector('.ft-nav-col:last-child') || footer.querySelector('.ft-nav') || footer.querySelector('.site-footer-inner') || footer.querySelector('.footer-bottom') || footer.querySelector('.footer-nav') || footer.querySelector('.wrap') || footer;
-      holder.insertAdjacentHTML('beforeend', link);
-    }
-  };
-  window.addEventListener('pagehide', save);
-  window.addEventListener('pageshow', function (e) { if (e.persisted) restore(); });
-  document.addEventListener('click', function (e) {
-    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
-    if (!a) return;
-    if (a.target === '_blank' || a.hasAttribute('download')) return;
-    var ahref = a.getAttribute('href') || '';
-    if (!ahref || ahref.charAt(0) === '#' || /^(mailto:|tel:|javascript:)/i.test(ahref)) return;
-    if (a.classList.contains('gtn-back')) {
-      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
-      if (history.length > 1) { e.preventDefault(); history.back(); return; }
-      save();
-      return;
-    }
-    save();
-  }, true);
-  restore();
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', injectBack);
-  else injectBack();
+    return best;
+  }
+  function go(i){
+    if(Date.now()<lock)return;
+    if(i<0){lock=Date.now()+650;window.scrollTo({top:0,behavior:'smooth'});return;}
+    if(i>=pages.length){lock=Date.now()+650;window.scrollTo({top:document.documentElement.scrollHeight,behavior:'smooth'});return;}
+    lock=Date.now()+650;
+    window.scrollTo({top:Math.max(0,pages[i].getBoundingClientRect().top+window.pageYOffset),behavior:'smooth'});
+  }
+  window.addEventListener('keydown',function(e){
+    if(e.ctrlKey||e.metaKey||e.altKey)return;
+    var t=e.target;
+    if(t&&(t.tagName==='INPUT'||t.tagName==='TEXTAREA'||t.tagName==='SELECT'||t.isContentEditable))return;
+    var k=e.key;
+    if(k!=='ArrowRight'&&k!=='ArrowDown'&&k!=='ArrowLeft'&&k!=='ArrowUp')return;
+    e.preventDefault();
+    go(idx()+((k==='ArrowRight'||k==='ArrowDown')?1:-1));
+  },{passive:false});
 })();
 </script>
 </body>
