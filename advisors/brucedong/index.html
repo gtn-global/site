@@ -101,7 +101,7 @@
     body.is-light .bd-rail-btn:disabled:hover{border-color:rgba(26,53,47,.22); color:inherit;}
 
     /* ---------- deck & pages ---------- */
-    .bd-deck{position:fixed; inset:0; overflow:hidden; background:var(--navy);}
+    .bd-deck{position:fixed; inset:0; overflow:clip; background:var(--navy);}
     .bd-page{position:absolute; inset:0; overflow:hidden; opacity:0; visibility:hidden; pointer-events:none; transform:translateY(44px); transition:opacity .7s ease, transform .8s cubic-bezier(.22,.75,.2,1), visibility 0s linear .8s; color:#fff;}
     .bd-page.is-active{opacity:1; visibility:visible; pointer-events:auto; transform:none; z-index:2; transition:opacity .7s ease, transform .9s cubic-bezier(.22,.75,.2,1), visibility 0s;}
     .bd-page.is-leaving{opacity:0; transform:translateY(-36px);}
@@ -239,24 +239,16 @@
     .bd-photo:hover img{transform:scale(1.035); filter:saturate(1) contrast(1.02);}
     .bd-photo figcaption{display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; min-height:2.9em; margin-top:6px; color:var(--ink-2); font:400 clamp(10px,1.35vh,11px)/1.45 var(--serif); letter-spacing:.02em;}
     .bd-photo figcaption span{display:inline-block; margin-right:7px; color:var(--green); font-family:var(--geo); font-size:9.5px; letter-spacing:.12em;}
-    .bd-wtca-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:clamp(6px,.9vh,11px) clamp(10px,1.5vw,18px);}
-    .bd-wtca-grid .bd-photo img{width:100%; height:calc((clamp(200px,44vh,470px) - 2*clamp(6px,.9vh,11px))/3); aspect-ratio:auto; object-fit:cover;}
-    .bd-wtca-grid .bd-photo figcaption{position:absolute; left:1px; right:1px; bottom:1px; z-index:2; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; min-height:0; margin:0; padding:20px 9px 0; border-bottom:7px solid transparent; white-space:normal; overflow:hidden; background:linear-gradient(to top, rgba(6,18,15,.95) 0%, rgba(6,18,15,.72) 58%, transparent 100%); color:rgba(255,255,255,.96); text-shadow:0 1px 2px rgba(0,0,0,.5); font-size:clamp(8.5px,.72vw,10.5px); line-height:1.38; pointer-events:none;}
-    .bd-wtca-grid .bd-photo figcaption span{color:var(--gold-2); font-size:8.5px; margin-right:5px;}
+    .bd-wtca-grid{display:grid; grid-template-columns:repeat(5,1fr); gap:clamp(6px,.9vh,11px) clamp(10px,1.5vw,18px);}
+    .bd-wtca-grid .bd-photo img{width:100%; height:auto; aspect-ratio:16/9; object-fit:cover;}
+    .bd-wtca-grid .bd-photo figcaption{position:absolute; left:1px; right:1px; bottom:1px; z-index:2; display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; min-height:0; margin:0; padding:18px 9px 0; border-bottom:6px solid transparent; white-space:normal; overflow:hidden; background:linear-gradient(to top, rgba(6,18,15,.95) 0%, rgba(6,18,15,.72) 58%, transparent 100%); color:rgba(255,255,255,.96); text-shadow:0 1px 2px rgba(0,0,0,.5); font-size:clamp(6.5px,.54vw,8.5px); line-height:1.35; pointer-events:none;}
+    .bd-wtca-grid .bd-photo figcaption span{color:var(--gold-2); font-size:6.5px; margin-right:5px;}
 
     .bd-gallery--dark{background:radial-gradient(ellipse at 12% 12%, rgba(71,125,112,.24), transparent 44%), linear-gradient(135deg,#081714 0%,#0c201e 58%,#15302c 100%);}
     .bd-gallery--dark .bd-photo-img{border-color:rgba(213,182,126,.3); background:#102923;}
     .bd-gallery--dark .bd-photo-img::after{background:linear-gradient(to top, rgba(6,18,15,.32), transparent 42%);}
     .bd-gallery--dark .bd-photo figcaption{color:rgba(255,255,255,.72);}
     .bd-gallery--dark .bd-photo figcaption span{color:var(--gold-2);}
-    .bd-embassy-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:clamp(6px,1vh,12px) clamp(10px,1.5vw,18px);}
-    .bd-embassy-grid .bd-photo img{object-position:center 32%; height:clamp(92px,18.5vh,220px);}
-    #p8 .bd-embassy-grid .bd-photo{position:relative;}
-    #p8 .bd-embassy-grid .bd-photo img{height:clamp(100px,23vh,280px);}
-    #p8 .bd-embassy-grid .bd-photo:first-child img{object-position:center 0%;}
-    #p8 .bd-embassy-grid .bd-photo figcaption{position:absolute; left:1px; right:1px; bottom:1px; z-index:2; margin:0; min-height:0; padding:30px 12px 9px; background:linear-gradient(to top, rgba(6,18,15,.92) 0%, rgba(6,18,15,.58) 55%, transparent 100%); color:rgba(255,255,255,.94); text-shadow:0 1px 2px rgba(0,0,0,.35); pointer-events:none;}
-    #p8 .bd-embassy-grid .bd-photo:nth-child(4) img,
-    #p8 .bd-embassy-grid .bd-photo:nth-child(9) img{position:relative; top:-10px; height:calc(clamp(100px,23vh,280px) + 10px);}
 
     /* ---------- 09 expertise ---------- */
     .bd-expertise{background:radial-gradient(ellipse at 88% 8%, rgba(71,125,112,.24), transparent 46%), linear-gradient(135deg,#081714 0%,#0c201e 58%,#15302c 100%);}
@@ -314,7 +306,8 @@
     #p3 .bd-sec-title{white-space:nowrap;}
     .bd-diff-item .bd-photo-img{height:clamp(120px,23vh,205px); margin-bottom:clamp(10px,1.8vh,18px); overflow:hidden; border:1px solid rgba(154,123,68,.22); background:#102923;}
     .bd-diff-item .bd-photo-img img{display:block; width:100%; height:100%; object-fit:cover; object-position:center 40%;}
-    .bd-diff-item:first-child .bd-photo-img img{object-position:center calc(100% + 8px);}
+    .bd-diff-item:first-child .bd-photo-img img:not(.bd-photo-flag){object-position:center top;}
+    .bd-diff-item .bd-photo-img img.bd-photo-flag{position:absolute; top:10px; right:10px; z-index:2; width:26px; height:auto; object-fit:contain; object-position:center; border:1px solid rgba(255,255,255,.7); box-shadow:0 2px 8px rgba(8,24,20,.3);}
 
     /* ---------- 04 thesis photo ---------- */
 
@@ -324,11 +317,11 @@
     #p5 .bd-sec-lead{max-width:none; white-space:nowrap; font-size:clamp(11px,1.05vw,13px);}
 
     /* ---------- 07 main + grid ---------- */
-    .bd-wtca-layout{display:grid; grid-template-columns:minmax(0,.98fr) minmax(0,1.02fr); gap:clamp(12px,1.8vw,26px); align-items:start;}
+    .bd-wtca-layout{display:grid; grid-template-columns:clamp(220px,23vw,318px) minmax(0,1fr); gap:clamp(12px,1.8vw,26px); align-items:start;}
     .bd-wtca-main{margin:0; min-width:0;}
-    .bd-wtca-main .bd-photo-img img{display:block; width:100%; height:clamp(200px,44vh,470px); aspect-ratio:auto; object-fit:cover; object-position:center 30%;}
-    .bd-wtca-main figcaption{position:absolute; left:1px; right:1px; bottom:1px; z-index:2; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; margin:0; padding:42px 16px 0; border-bottom:13px solid transparent; background:linear-gradient(to top, rgba(6,18,15,.94) 0%, rgba(6,18,15,.66) 58%, transparent 100%); color:rgba(255,255,255,.96); text-shadow:0 1px 2px rgba(0,0,0,.5); font:400 clamp(11px,1.6vh,14px)/1.5 var(--serif); letter-spacing:.02em; pointer-events:none;}
-    .bd-wtca-main figcaption span{display:inline-block; margin-right:9px; color:var(--gold-2); font-family:var(--geo); font-size:11px; letter-spacing:.12em;}
+    .bd-wtca-main .bd-photo-img img{display:block; width:100%; height:auto; aspect-ratio:4/5; object-fit:cover; object-position:60% center;}
+    .bd-wtca-main figcaption{position:absolute; left:1px; right:1px; bottom:1px; z-index:2; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; margin:0; padding:42px 16px 0; border-bottom:13px solid transparent; background:linear-gradient(to top, rgba(6,18,15,.94) 0%, rgba(6,18,15,.66) 58%, transparent 100%); color:rgba(255,255,255,.96); text-shadow:0 1px 2px rgba(0,0,0,.5); font:400 clamp(9px,1.25vh,12px)/1.5 var(--serif); letter-spacing:.02em; pointer-events:none;}
+    .bd-wtca-main figcaption span{display:inline-block; margin-right:9px; color:var(--gold-2); font-family:var(--geo); font-size:9px; letter-spacing:.12em;}
 
     /* ---------- responsive ---------- */
     @media (max-width: 1080px){
@@ -368,9 +361,9 @@
       .bd-bio-photo{width:fit-content; max-width:100%;}
       .bd-bio-photo img{height:clamp(220px,34vh,320px);}
       .bd-wtca-layout{grid-template-columns:1fr; gap:14px;}
-      .bd-wtca-main .bd-photo-img img{height:clamp(190px,32vh,340px);}
+      .bd-wtca-main .bd-photo-img img{height:auto;}
       .bd-wtca-grid{grid-template-columns:repeat(2,1fr);}
-      .bd-wtca-grid .bd-photo img{height:clamp(112px,16vh,170px);}
+      .bd-wtca-grid .bd-photo img{height:auto;}
       #p3 .bd-sec-title,#p5 .bd-sec-title,#p5 .bd-sec-lead{white-space:normal;}
       .bd-cover-bg img{width:100%; height:100%; object-fit:cover; object-position:80% 16%;}
       .bd-cover-bg::after{background:linear-gradient(180deg, rgba(7,22,18,.86) 0%, rgba(7,22,18,.9) 42%, rgba(7,22,18,.97) 100%);}
@@ -379,9 +372,6 @@
       .bd-metric{display:flex; align-items:baseline; gap:14px; padding:8px 0; border-top:1px solid rgba(255,255,255,.14);}
       .bd-metric + .bd-metric{padding-left:0; border-left:0;}
       .bd-metric span{margin-top:0;}
-      .bd-embassy-grid{grid-template-columns:repeat(2,1fr);}
-      .bd-embassy-grid .bd-photo img{height:clamp(70px,12vh,110px);}
-      #p8 .bd-embassy-grid .bd-photo img{height:clamp(84px,15vh,150px);}
       .bd-closing-inner{display:block;}
       .bd-closing-actions{align-items:flex-start; margin-top:22px;}
     }
@@ -391,6 +381,7 @@
       .bd-brand-txt small{font-size:8px; letter-spacing:1px;}
       .bd-wtca-grid{gap:8px 10px;}
       .bd-photo figcaption{font-size:9.5px;}
+      #p7 .bd-wtca-main figcaption{font-size:7.5px;}
       .bd-note{display:none;}
       .bd-rail-in{gap:10px;}
       .bd-rail-title{font-size:10px;}
@@ -403,8 +394,7 @@
       .bd-step{padding:7px 0;}
     }
     @media (max-height: 700px) and (max-width: 900px){
-      .bd-wtca-grid .bd-photo img{height:clamp(96px,15vh,140px);}
-      .bd-embassy-grid .bd-photo img{height:clamp(58px,10vh,90px);}
+      .bd-wtca-grid .bd-photo img{height:auto;}
     }
     @media (prefers-reduced-motion: reduce){
       *,*::before,*::after{transition-duration:.01ms !important; animation-duration:.01ms !important;}
@@ -426,9 +416,9 @@
         <button type="button" data-go="3">全球化思考</button>
         <button type="button" data-go="4">项目实践</button>
         <button type="button" data-go="5">海鑫汇</button>
-        <button type="button" data-go="6" data-also="7">国际网络</button>
-        <button type="button" data-go="8">专业输出</button>
-        <button type="button" data-go="9">联系</button>
+        <button type="button" data-go="6">国际网络</button>
+        <button type="button" data-go="7">专业输出</button>
+        <button type="button" data-go="8">联系</button>
       </nav>
       <span class="bd-lang" aria-label="语言切换"><b aria-current="true">中文</b><i>|</i><a href="en/index.html" hreflang="en" lang="en">EN</a></span>
       <a class="bd-cta" href="https://gatewaytonew.com/">返回 GTN 官网 ↗</a>
@@ -487,7 +477,7 @@
         </div>
         <div class="bd-bio rv" style="--d:.14s">
           <figure class="bd-bio-photo">
-            <img src="../../../Intro/first-map/Photo%20Placeholder2.JPG" alt="董立鑫 Bruce Dong">
+            <img src="bruce-dong-portrait.jpg" alt="董立鑫 Bruce Dong">
           </figure>
           <div class="bd-bio-txt">
             <h3>董立鑫　Bruce Dong</h3>
@@ -516,7 +506,7 @@
         </div>
         <div class="bd-diff rv" style="--d:.14s">
           <article class="bd-diff-item">
-            <div class="bd-photo-img"><img src="../../brand/GTN-Trade-Missions/images/商务访问_德国斯图加特4-RoroFrankAG合影.webp" alt="德国斯图加特 ROTO FRANK AG 合影" loading="lazy"></div>
+            <div class="bd-photo-img"><img src="../../brand/GTN-Trade-Missions/images/商务访问_德国斯图加特4-RoroFrankAG合影.webp" alt="德国斯图加特 ROTO FRANK AG 合影" loading="lazy"><img class="bd-photo-flag" src="../../flags/de.svg" alt="德国国旗"></div>
             <div class="bd-diff-no">01 / 德国</div>
             <h3>跨国企业的经营视角</h3>
             <div class="bd-diff-meta">ROTO FRANK AG · 亚太市场 · 总经理</div>
@@ -524,7 +514,7 @@
             <div class="bd-diff-year">国际制造业</div>
           </article>
           <article class="bd-diff-item">
-            <div class="bd-photo-img"><img src="../../brand/GTN-Industry-Roundtables/images/商务访问_现场讨论3-中外代表团会谈.webp" alt="中外代表团会谈现场" loading="lazy"></div>
+            <div class="bd-photo-img"><img src="../../brand/GTN-Industry-Roundtables/images/商务访问_现场讨论3-中外代表团会谈.webp" alt="中外代表团会谈现场" loading="lazy"><img class="bd-photo-flag" src="../../flags/cn.svg" alt="中国国旗"></div>
             <div class="bd-diff-no">02 / 中国</div>
             <h3>中国企业的增长与战略视角</h3>
             <div class="bd-diff-meta">上市公司 · 数字商业 · 咨询与产业研究</div>
@@ -532,7 +522,7 @@
             <div class="bd-diff-year">业务增长与战略</div>
           </article>
           <article class="bd-diff-item">
-            <div class="bd-photo-img"><img src="../../brand/Bruce-WTCA/机构合作_WTCA首席执行官Annette Gregg.webp" alt="与 WTCA 首席执行官 Annette Gregg" loading="lazy"></div>
+            <div class="bd-photo-img"><img src="../../brand/Bruce-WTCA/机构合作_WTCA首席执行官Annette Gregg.webp" alt="与 WTCA 首席执行官 Annette Gregg" loading="lazy"><img class="bd-photo-flag" src="../../flags/sg.svg" alt="新加坡国旗"></div>
             <div class="bd-diff-no">03 / 新加坡</div>
             <h3>国际商业组织的协作视角</h3>
             <div class="bd-diff-meta">WTC Singapore · 秘书长兼首席运营官</div>
@@ -639,14 +629,6 @@
       <div class="bd-inner">
         <div class="bd-gallery-head bd-head--tight rv">
           <div class="bd-sec-label"><span>07 / 国际网络</span><span>国际机构交流</span><i></i></div>
-          <div>
-            <h2 class="bd-sec-title">国际机构网络与全球商业交流。</h2>
-            <p class="bd-sec-lead">通过世界贸易中心协会（WTCA）网络及不同国家和地区的国际商务交流，持续接触跨区域商业组织、企业经营者与产业合作伙伴。</p>
-            <p class="bd-net-copy">WTC Singapore 是世界贸易中心协会网络中的新加坡成员机构。相关交流涉及不同国家和地区的世界贸易中心成员机构、国际商务活动及跨境合作议题。</p>
-            <div class="bd-net-tags">
-              <span>WTCA</span><span>WTC Singapore</span><span>WTC Mumbai</span><span>WTC Tokyo</span><span>WTC Jakarta</span><span>WTC Metro Manila</span><span>WTC Binh Duong New City</span>
-            </div>
-          </div>
         </div>
         <div class="bd-wtca-layout rv" style="--d:.14s">
           <figure class="bd-photo bd-wtca-main">
@@ -675,8 +657,8 @@
             <figcaption title="雅加达世贸 2"><span>06</span>雅加达世贸 2</figcaption>
           </figure>
           <figure class="bd-photo">
-            <div class="bd-photo-img"><img src="../../brand/Bruce-WTCA/%E8%A1%8C%E4%B8%9A%E8%AE%BA%E5%9D%9B_%E9%9B%85%E5%8A%A0%E8%BE%BE%E4%B8%96%E8%B4%B83-WTCA%E4%BA%9A%E5%A4%AA%E5%B9%B4%E4%BC%9A2026%E5%90%88%E5%BD%B1.webp" alt="WTCA APC" loading="lazy"></div>
-            <figcaption title="WTCA APC"><span>07</span>WTCA APC</figcaption>
+            <div class="bd-photo-img"><img src="../../brand/Bruce-WTCA/%E8%A1%8C%E4%B8%9A%E8%AE%BA%E5%9D%9B_%E9%9B%85%E5%8A%A0%E8%BE%BE%E4%B8%96%E8%B4%B83-WTCA%E4%BA%9A%E5%A4%AA%E5%B9%B4%E4%BC%9A2026%E5%90%88%E5%BD%B1.webp" alt="WTCA 亚太年会 2026" loading="lazy"></div>
+            <figcaption title="WTCA 亚太年会 2026"><span>07</span>WTCA 亚太年会 2026</figcaption>
           </figure>
           <figure class="bd-photo">
             <div class="bd-photo-img"><img src="../../brand/Bruce-WTCA/%E6%9C%BA%E6%9E%84%E5%90%88%E4%BD%9C_WTCA%E4%BC%9A%E5%91%98%E6%9C%8D%E5%8A%A1%E6%89%A7%E8%A1%8C%E6%80%BB%E7%9B%91Crystal%20Edn.webp" alt="会员服务执行总监 Crystal Edn" loading="lazy"></div>
@@ -694,57 +676,48 @@
             <div class="bd-photo-img"><img src="../../brand/Bruce-WTCA/%E6%9C%BA%E6%9E%84%E5%90%88%E4%BD%9C_WTC%20Metro%20Manila%E4%B8%BB%E5%B8%AD%E5%85%BC%E9%A6%96%E5%B8%AD%E6%89%A7%E8%A1%8C%E5%AE%98Pamela%20D.%20Pascual.webp" alt="WTC Metro Manila 主席兼首席执行官 Pamela D. Pascual" loading="lazy"></div>
             <figcaption title="WTC Metro Manila 主席兼首席执行官 Pamela D. Pascual"><span>11</span>WTC Metro Manila 主席兼首席执行官 Pamela D. Pascual</figcaption>
           </figure>
+          <figure class="bd-photo">
+            <div class="bd-photo-img"><img src="../../brand/Bruce-Embassy/%E5%95%86%E5%8A%A1%E8%AE%BF%E9%97%AE_%E6%96%B0%E5%8A%A0%E5%9D%A1%E9%99%88%E6%B5%B7%E6%B3%89.webp" alt="陈海泉（Peter Tan），新加坡驻华大使" loading="lazy"></div>
+            <figcaption title="陈海泉（Peter Tan），新加坡驻华大使"><span>12</span>陈海泉（Peter Tan），新加坡驻华大使</figcaption>
+          </figure>
+          <figure class="bd-photo">
+            <div class="bd-photo-img"><img src="../../brand/Bruce-Embassy/%E5%95%86%E5%8A%A1%E8%AE%BF%E9%97%AE_%E7%8E%8B%E7%91%9E%E6%9D%B0-Heng%20Swee%20Keat.webp" alt="王瑞杰（Heng Swee Keat），曾任新加坡副总理兼财政部长" loading="lazy"></div>
+            <figcaption title="王瑞杰（Heng Swee Keat），曾任新加坡副总理兼财政部长"><span>13</span>王瑞杰（Heng Swee Keat），曾任新加坡副总理兼财政部长</figcaption>
+          </figure>
+          <figure class="bd-photo">
+            <div class="bd-photo-img"><img src="../../brand/Bruce-Embassy/%E5%95%86%E5%8A%A1%E8%AE%BF%E9%97%AE_%E8%8F%B2%E5%BE%8B%E5%AE%BE2026%E6%A0%BC%E4%BC%A6%C2%B7%E4%BD%A9%E5%B0%BC%E4%BA%9A%E5%85%B0%E8%BE%BE.webp" alt="格伦·佩尼亚兰达（Glenn Peñaranda），菲律宾驻华使馆商务参赞" loading="lazy"></div>
+            <figcaption title="格伦·佩尼亚兰达（Glenn Peñaranda），菲律宾驻华使馆商务参赞"><span>14</span>格伦·佩尼亚兰达（Glenn Peñaranda），菲律宾驻华使馆商务参赞</figcaption>
+          </figure>
+          <figure class="bd-photo">
+            <div class="bd-photo-img"><img src="../../brand/Bruce-Embassy/%E5%95%86%E5%8A%A1%E8%AE%BF%E9%97%AE_%E8%90%A8%E5%B0%94%E7%93%A6%E5%A4%9A-Paola%20Caballero.webp" alt="宝拉·卡瓦列罗（Paola Caballero），萨尔瓦多驻华使馆参赞" loading="lazy"></div>
+            <figcaption title="宝拉·卡瓦列罗（Paola Caballero），萨尔瓦多驻华使馆参赞"><span>15</span>宝拉·卡瓦列罗（Paola Caballero），萨尔瓦多驻华使馆参赞</figcaption>
+          </figure>
+          <figure class="bd-photo">
+            <div class="bd-photo-img"><img src="../../brand/Bruce-Embassy/%E5%95%86%E5%8A%A1%E8%AE%BF%E9%97%AE_%E8%91%A1%E8%90%84%E7%89%99%E4%BC%AF%E7%BA%B3%E5%BE%B7Bernardo.webp" alt="伯纳德·门迪亚（Bernardo Mendia），葡中工商会秘书长" loading="lazy"></div>
+            <figcaption title="伯纳德·门迪亚（Bernardo Mendia），葡中工商会秘书长"><span>16</span>伯纳德·门迪亚（Bernardo Mendia），葡中工商会秘书长</figcaption>
+          </figure>
+          <figure class="bd-photo">
+            <div class="bd-photo-img"><img src="../../brand/Bruce-Embassy/%E5%95%86%E5%8A%A1%E8%AE%BF%E9%97%AE_%E9%A9%AC%E5%B0%94%E4%BB%A3%E5%A4%AB%E6%B3%95%E6%B3%BD%E5%B0%94%C2%B7%E7%BA%B3%E5%90%89%E5%B8%83.webp" alt="法泽尔·纳吉布（Fazeel Najeeb），马尔代夫驻华大使" loading="lazy"></div>
+            <figcaption title="法泽尔·纳吉布（Fazeel Najeeb），马尔代夫驻华大使"><span>17</span>法泽尔·纳吉布（Fazeel Najeeb），马尔代夫驻华大使</figcaption>
+          </figure>
+          <figure class="bd-photo">
+            <div class="bd-photo-img"><img src="../../brand/Bruce-Embassy/%E5%95%86%E5%8A%A1%E8%AE%BF%E9%97%AE_%E4%BC%8A%E6%8B%89%E5%85%8B-%E8%89%BE%E5%93%88%E8%BF%88%E5%BE%B7%C2%B7%E8%B4%9D%E5%B0%94%E7%93%A6%E5%88%A9.webp" alt="艾哈迈德·贝尔瓦利（Ahmad Tahsin Berwari），伊拉克驻华大使" loading="lazy" style="object-position:center 0%"></div>
+            <figcaption title="艾哈迈德·贝尔瓦利（Ahmad Tahsin Berwari），伊拉克驻华大使"><span>18</span>艾哈迈德·贝尔瓦利（Ahmad Tahsin Berwari），伊拉克驻华大使</figcaption>
+          </figure>
+          <figure class="bd-photo">
+            <div class="bd-photo-img"><img src="../../brand/Bruce-Embassy/%E5%95%86%E5%8A%A1%E8%AE%BF%E9%97%AE_%E5%A2%A8%E8%A5%BF%E5%93%A5%E9%A9%BB%E5%8D%8E%E5%8F%82%E8%B5%9ESantiago%20TOLEDO.webp" alt="圣地亚哥·托莱多（Santiago Toledo），墨西哥驻华使馆参赞" loading="lazy"></div>
+            <figcaption title="圣地亚哥·托莱多（Santiago Toledo），墨西哥驻华使馆参赞"><span>19</span>圣地亚哥·托莱多（Santiago Toledo），墨西哥驻华使馆参赞</figcaption>
+          </figure>
+          <figure class="bd-photo">
+            <div class="bd-photo-img"><img src="../../brand/Bruce-Embassy/%E6%9C%BA%E6%9E%84%E5%90%88%E4%BD%9C_%E6%9F%8F%E6%9E%97%E9%A9%BB%E5%8D%8E%E8%81%94%E7%BB%9C%E5%A4%842-%E6%9F%8F%E6%9E%97%E4%BB%A3%E8%A1%A8%E5%9B%A2%E5%90%88%E5%BD%B1.webp" alt="柏林驻华联络处" loading="lazy" style="object-position:center 0%"></div>
+            <figcaption title="柏林驻华联络处"><span>20</span>柏林驻华联络处</figcaption>
+          </figure>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 08 全球对话 · 使领馆与海外机构 -->
-    <section class="bd-page bd-gallery--dark bd-dark" id="p8" data-theme="dark" data-title="全球对话">
-      <div class="bd-inner">
-        <div class="bd-gallery-head bd-head--tight rv">
-          <div class="bd-sec-label bd-sec-label--gold"><span>08 / 全球对话</span><i></i></div>
-        </div>
-        <div class="bd-embassy-grid rv" style="--d:.14s">
-          <figure class="bd-photo">
-            <div class="bd-photo-img"><img src="../../brand/Bruce-Embassy/%E5%95%86%E5%8A%A1%E8%AE%BF%E9%97%AE_%E7%8E%8B%E7%91%9E%E6%9D%B0-Heng%20Swee%20Keat.webp" alt="王瑞杰（Heng Swee Keat），曾任新加坡副总理兼财政部长" loading="lazy"></div>
-            <figcaption title="王瑞杰（Heng Swee Keat），曾任新加坡副总理兼财政部长"><span>01</span>王瑞杰（Heng Swee Keat），曾任新加坡副总理兼财政部长</figcaption>
-          </figure>
-          <figure class="bd-photo">
-            <div class="bd-photo-img"><img src="../../brand/Bruce-Embassy/%E5%95%86%E5%8A%A1%E8%AE%BF%E9%97%AE_%E8%8F%B2%E5%BE%8B%E5%AE%BE2026%E6%A0%BC%E4%BC%A6%C2%B7%E4%BD%A9%E5%B0%BC%E4%BA%9A%E5%85%B0%E8%BE%BE.webp" alt="菲律宾 格伦·佩尼亚兰达" loading="lazy"></div>
-            <figcaption title="菲律宾 2026 · 格伦·佩尼亚兰达"><span>02</span>菲律宾 2026 · 格伦·佩尼亚兰达</figcaption>
-          </figure>
-          <figure class="bd-photo">
-            <div class="bd-photo-img"><img src="../../brand/Bruce-Embassy/%E5%95%86%E5%8A%A1%E8%AE%BF%E9%97%AE_%E8%90%A8%E5%B0%94%E7%93%A6%E5%A4%9A-Paola%20Caballero.webp" alt="萨尔瓦多 Paola Caballero" loading="lazy"></div>
-            <figcaption title="萨尔瓦多 · Paola Caballero"><span>03</span>萨尔瓦多 · Paola Caballero</figcaption>
-          </figure>
-          <figure class="bd-photo">
-            <div class="bd-photo-img"><img src="../../brand/Bruce-Embassy/%E5%95%86%E5%8A%A1%E8%AE%BF%E9%97%AE_%E8%91%A1%E8%90%84%E7%89%99%E4%BC%AF%E7%BA%B3%E5%BE%B7Bernardo.webp" alt="葡萄牙 伯纳德 Bernardo" loading="lazy"></div>
-            <figcaption title="葡萄牙 伯纳德 Bernardo"><span>04</span>葡萄牙 · 伯纳德 Bernardo</figcaption>
-          </figure>
-          <figure class="bd-photo">
-            <div class="bd-photo-img"><img src="../../brand/Bruce-Embassy/%E5%95%86%E5%8A%A1%E8%AE%BF%E9%97%AE_%E9%A9%AC%E5%B0%94%E4%BB%A3%E5%A4%AB%E6%B3%95%E6%B3%BD%E5%B0%94%C2%B7%E7%BA%B3%E5%90%89%E5%B8%83.webp" alt="马尔代夫 法泽尔·纳吉布" loading="lazy"></div>
-            <figcaption title="马尔代夫 法泽尔·纳吉布"><span>05</span>马尔代夫 · 法泽尔·纳吉布</figcaption>
-          </figure>
-          <figure class="bd-photo">
-            <div class="bd-photo-img"><img src="../../brand/Bruce-Embassy/%E5%95%86%E5%8A%A1%E8%AE%BF%E9%97%AE_%E4%BC%8A%E6%8B%89%E5%85%8B-%E8%89%BE%E5%93%88%E8%BF%88%E5%BE%B7%C2%B7%E8%B4%9D%E5%B0%94%E7%93%A6%E5%88%A9.webp" alt="伊拉克 艾哈迈德·贝尔瓦利" loading="lazy" style="object-position:center 0%"></div>
-            <figcaption title="伊拉克 艾哈迈德·贝尔瓦利"><span>06</span>伊拉克 · 艾哈迈德·贝尔瓦利</figcaption>
-          </figure>
-          <figure class="bd-photo">
-            <div class="bd-photo-img"><img src="../../brand/Bruce-Embassy/%E5%95%86%E5%8A%A1%E8%AE%BF%E9%97%AE_%E5%A2%A8%E8%A5%BF%E5%93%A5%E9%A9%BB%E5%8D%8E%E5%8F%82%E8%B5%9ESantiago%20TOLEDO.webp" alt="墨西哥驻华参赞 Santiago Toledo" loading="lazy"></div>
-            <figcaption title="墨西哥驻华参赞 Santiago Toledo"><span>07</span>墨西哥驻华参赞 Santiago Toledo</figcaption>
-          </figure>
-          <figure class="bd-photo">
-            <div class="bd-photo-img"><img src="../../brand/Bruce-Embassy/%E5%95%86%E5%8A%A1%E8%AE%BF%E9%97%AE_%E6%96%B0%E5%8A%A0%E5%9D%A1%E9%99%88%E6%B5%B7%E6%B3%89.webp" alt="新加坡 陈海泉" loading="lazy"></div>
-            <figcaption title="新加坡 · 陈海泉"><span>08</span>新加坡 · 陈海泉</figcaption>
-          </figure>
-          <figure class="bd-photo">
-            <div class="bd-photo-img"><img src="../../brand/Bruce-Embassy/%E6%9C%BA%E6%9E%84%E5%90%88%E4%BD%9C_%E6%9F%8F%E6%9E%97%E9%A9%BB%E5%8D%8E%E8%81%94%E7%BB%9C%E5%A4%842-%E6%9F%8F%E6%9E%97%E4%BB%A3%E8%A1%A8%E5%9B%A2%E5%90%88%E5%BD%B1.webp" alt="柏林驻华联络处" loading="lazy" style="object-position:center 0%"></div>
-            <figcaption title="柏林驻华联络处"><span>09</span>柏林驻华联络处</figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
+    
 
     <!-- 09 专业输出 -->
     <section class="bd-page bd-expertise bd-dark" id="p9" data-theme="dark" data-title="专业输出">

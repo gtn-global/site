@@ -101,7 +101,7 @@
     body.is-light .bd-rail-btn:disabled:hover{border-color:rgba(26,53,47,.22); color:inherit;}
 
     /* ---------- deck & pages ---------- */
-    .bd-deck{position:fixed; inset:0; overflow:hidden; background:var(--navy);}
+    .bd-deck{position:fixed; inset:0; overflow:clip; background:var(--navy);}
     .bd-page{position:absolute; inset:0; overflow:hidden; opacity:0; visibility:hidden; pointer-events:none; transform:translateY(44px); transition:opacity .7s ease, transform .8s cubic-bezier(.22,.75,.2,1), visibility 0s linear .8s; color:#fff;}
     .bd-page.is-active{opacity:1; visibility:visible; pointer-events:auto; transform:none; z-index:2; transition:opacity .7s ease, transform .9s cubic-bezier(.22,.75,.2,1), visibility 0s;}
     .bd-page.is-leaving{opacity:0; transform:translateY(-36px);}
@@ -173,7 +173,7 @@
     .bd-reserve p{max-width:620px; margin:0; color:var(--muted); font:400 clamp(11.5px,1.6vh,13px)/1.95 var(--serif);}
 
     /* ---------- 03 difference (career) ---------- */
-    .bd-diff{display:grid; grid-template-columns:repeat(3,1fr); border-top:1px solid rgba(26,53,47,.2); border-bottom:1px solid rgba(26,53,47,.2);}
+    .bd-diff{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); border-top:1px solid rgba(26,53,47,.2); border-bottom:1px solid rgba(26,53,47,.2);}
     .bd-diff-item{padding:clamp(14px,2.8vh,28px) clamp(16px,2.2vw,32px) clamp(16px,3vh,30px) 0;}
     .bd-diff-item + .bd-diff-item{padding-left:clamp(16px,2.2vw,32px); border-left:1px solid rgba(26,53,47,.14);}
     .bd-diff-no{color:var(--green); font-family:var(--geo); font-size:10.5px; letter-spacing:.15em;}
@@ -239,24 +239,16 @@
     .bd-photo:hover img{transform:scale(1.035); filter:saturate(1) contrast(1.02);}
     .bd-photo figcaption{display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; min-height:2.9em; margin-top:6px; color:var(--ink-2); font:400 clamp(10px,1.35vh,11px)/1.45 var(--serif); letter-spacing:.02em;}
     .bd-photo figcaption span{display:inline-block; margin-right:7px; color:var(--green); font-family:var(--geo); font-size:9.5px; letter-spacing:.12em;}
-    .bd-wtca-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:clamp(6px,.9vh,11px) clamp(10px,1.5vw,18px);}
-    .bd-wtca-grid .bd-photo img{width:100%; height:calc((clamp(200px,44vh,470px) - 2*clamp(6px,.9vh,11px))/3); aspect-ratio:auto; object-fit:cover;}
-    .bd-wtca-grid .bd-photo figcaption{position:absolute; left:1px; right:1px; bottom:1px; z-index:2; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; min-height:0; margin:0; padding:20px 9px 0; border-bottom:7px solid transparent; white-space:normal; overflow:hidden; background:linear-gradient(to top, rgba(6,18,15,.95) 0%, rgba(6,18,15,.72) 58%, transparent 100%); color:rgba(255,255,255,.96); text-shadow:0 1px 2px rgba(0,0,0,.5); font-size:clamp(8.5px,.72vw,10.5px); line-height:1.38; pointer-events:none;}
-    .bd-wtca-grid .bd-photo figcaption span{color:var(--gold-2); font-size:8.5px; margin-right:5px;}
+    .bd-wtca-grid{display:grid; grid-template-columns:repeat(5,1fr); gap:clamp(6px,.9vh,11px) clamp(10px,1.5vw,18px);}
+    .bd-wtca-grid .bd-photo img{width:100%; height:auto; aspect-ratio:16/9; object-fit:cover;}
+    .bd-wtca-grid .bd-photo figcaption{position:absolute; left:1px; right:1px; bottom:1px; z-index:2; display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; min-height:0; margin:0; padding:16px 9px 0; border-bottom:5px solid transparent; white-space:normal; overflow:hidden; background:linear-gradient(to top, rgba(6,18,15,.95) 0%, rgba(6,18,15,.72) 58%, transparent 100%); color:rgba(255,255,255,.96); text-shadow:0 1px 2px rgba(0,0,0,.5); font-size:clamp(6px,.5vw,8px); line-height:1.3; pointer-events:none;}
+    .bd-wtca-grid .bd-photo figcaption span{color:var(--gold-2); font-size:6.5px; margin-right:5px;}
 
     .bd-gallery--dark{background:radial-gradient(ellipse at 12% 12%, rgba(71,125,112,.24), transparent 44%), linear-gradient(135deg,#081714 0%,#0c201e 58%,#15302c 100%);}
     .bd-gallery--dark .bd-photo-img{border-color:rgba(213,182,126,.3); background:#102923;}
     .bd-gallery--dark .bd-photo-img::after{background:linear-gradient(to top, rgba(6,18,15,.32), transparent 42%);}
     .bd-gallery--dark .bd-photo figcaption{color:rgba(255,255,255,.72);}
     .bd-gallery--dark .bd-photo figcaption span{color:var(--gold-2);}
-    .bd-embassy-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:clamp(6px,1vh,12px) clamp(10px,1.5vw,18px);}
-    .bd-embassy-grid .bd-photo img{object-position:center 32%; height:clamp(92px,18.5vh,220px);}
-    #p8 .bd-embassy-grid .bd-photo{position:relative;}
-    #p8 .bd-embassy-grid .bd-photo img{height:clamp(100px,23vh,280px);}
-    #p8 .bd-embassy-grid .bd-photo:first-child img{object-position:center 0%;}
-    #p8 .bd-embassy-grid .bd-photo figcaption{position:absolute; left:1px; right:1px; bottom:1px; z-index:2; margin:0; min-height:0; padding:30px 12px 9px; background:linear-gradient(to top, rgba(6,18,15,.92) 0%, rgba(6,18,15,.58) 55%, transparent 100%); color:rgba(255,255,255,.94); text-shadow:0 1px 2px rgba(0,0,0,.35); pointer-events:none;}
-    #p8 .bd-embassy-grid .bd-photo:nth-child(4) img,
-    #p8 .bd-embassy-grid .bd-photo:nth-child(9) img{position:relative; top:-10px; height:calc(clamp(100px,23vh,280px) + 10px);}
 
     /* ---------- 09 expertise ---------- */
     .bd-expertise{background:radial-gradient(ellipse at 88% 8%, rgba(71,125,112,.24), transparent 46%), linear-gradient(135deg,#081714 0%,#0c201e 58%,#15302c 100%);}
@@ -314,7 +306,8 @@
     #p3 .bd-sec-title{white-space:nowrap;}
     .bd-diff-item .bd-photo-img{height:clamp(120px,23vh,205px); margin-bottom:clamp(10px,1.8vh,18px); overflow:hidden; border:1px solid rgba(154,123,68,.22); background:#102923;}
     .bd-diff-item .bd-photo-img img{display:block; width:100%; height:100%; object-fit:cover; object-position:center 40%;}
-    .bd-diff-item:first-child .bd-photo-img img{object-position:center calc(100% + 8px);}
+    .bd-diff-item:first-child .bd-photo-img img:not(.bd-photo-flag){object-position:center top;}
+    .bd-diff-item .bd-photo-img img.bd-photo-flag{position:absolute; top:10px; right:10px; z-index:2; width:26px; height:auto; object-fit:contain; object-position:center; border:1px solid rgba(255,255,255,.7); box-shadow:0 2px 8px rgba(8,24,20,.3);}
 
     /* ---------- 05 single-line head ---------- */
     #p5 .bd-sec-head{grid-template-columns:190px minmax(0,1fr);}
@@ -322,11 +315,11 @@
     #p5 .bd-sec-lead{max-width:none; white-space:nowrap; font-size:clamp(11px,1.05vw,13px);}
 
     /* ---------- 07 main + grid ---------- */
-    .bd-wtca-layout{display:grid; grid-template-columns:minmax(0,.98fr) minmax(0,1.02fr); gap:clamp(12px,1.8vw,26px); align-items:start;}
+    .bd-wtca-layout{display:grid; grid-template-columns:clamp(220px,23vw,318px) minmax(0,1fr); gap:clamp(12px,1.8vw,26px); align-items:start;}
     .bd-wtca-main{margin:0; min-width:0;}
-    .bd-wtca-main .bd-photo-img img{display:block; width:100%; height:clamp(200px,44vh,470px); aspect-ratio:auto; object-fit:cover; object-position:center 30%;}
-    .bd-wtca-main figcaption{position:absolute; left:1px; right:1px; bottom:1px; z-index:2; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; margin:0; padding:42px 16px 0; border-bottom:13px solid transparent; background:linear-gradient(to top, rgba(6,18,15,.94) 0%, rgba(6,18,15,.66) 58%, transparent 100%); color:rgba(255,255,255,.96); text-shadow:0 1px 2px rgba(0,0,0,.5); font:400 clamp(11px,1.6vh,14px)/1.5 var(--serif); letter-spacing:.02em; pointer-events:none;}
-    .bd-wtca-main figcaption span{display:inline-block; margin-right:9px; color:var(--gold-2); font-family:var(--geo); font-size:11px; letter-spacing:.12em;}
+    .bd-wtca-main .bd-photo-img img{display:block; width:100%; height:auto; aspect-ratio:4/5; object-fit:cover; object-position:60% center;}
+    .bd-wtca-main figcaption{position:absolute; left:1px; right:1px; bottom:1px; z-index:2; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; margin:0; padding:42px 16px 0; border-bottom:13px solid transparent; background:linear-gradient(to top, rgba(6,18,15,.94) 0%, rgba(6,18,15,.66) 58%, transparent 100%); color:rgba(255,255,255,.96); text-shadow:0 1px 2px rgba(0,0,0,.5); font:400 clamp(9px,1.25vh,12px)/1.5 var(--serif); letter-spacing:.02em; pointer-events:none;}
+    .bd-wtca-main figcaption span{display:inline-block; margin-right:9px; color:var(--gold-2); font-family:var(--geo); font-size:9px; letter-spacing:.12em;}
 
     /* ---------- EN typography & fit ---------- */
     .bd-nav{gap:clamp(8px,1.12vw,17px);}
@@ -339,11 +332,16 @@
     .bd-roles span + span::before{display:none;}
     .bd-subcopy{max-width:640px;}
     .bd-metrics{max-width:min(640px,52vw);}
-    #p3 .bd-sec-title,#p5 .bd-sec-title,#p5 .bd-sec-lead,.bd-gallery-head .bd-sec-title{white-space:normal;}
-    #p3 .bd-diff-item .bd-photo-img{height:clamp(110px,19vh,170px); margin-bottom:clamp(8px,1.4vh,14px);}
+    #p5 .bd-sec-title,#p5 .bd-sec-lead,.bd-gallery-head .bd-sec-title{white-space:normal;}
+    #p3 .bd-sec-title{white-space:nowrap; font-size:clamp(14px,min(2.4vh,1.5vw),26px); letter-spacing:.01em;}
+    #p3 .bd-diff-item + .bd-diff-item{padding-right:0;}
+    #p3 .bd-diff-item .bd-photo-img{height:auto; aspect-ratio:16/9; margin-bottom:clamp(10px,1.6vh,18px);}
+    #p3 .bd-diff-item .bd-photo-img img:not(.bd-photo-flag){position:absolute; inset:0; width:100%; height:100%;}
     .bd-diff-item{padding-top:clamp(12px,2.2vh,22px); padding-bottom:clamp(12px,2.4vh,24px);}
     .bd-diff-item h3{font-size:clamp(17px,2.3vh,22px); margin:clamp(6px,1.2vh,12px) 0 6px;}
+    #p3 .bd-diff-item h3{font-size:clamp(10px,min(1.35vh,.92vw),13.5px); letter-spacing:.01em; white-space:nowrap;}
     .bd-diff-meta{font-size:8.5px; letter-spacing:.06em;}
+    #p3 .bd-diff-meta--tight{font-size:7.5px; letter-spacing:.04em; white-space:nowrap;}
     .bd-diff-item p{font-size:clamp(10.5px,1.42vh,12.5px); line-height:1.82; margin-top:clamp(6px,1.2vh,12px);}
     .bd-diff-year{margin-top:clamp(6px,1.2vh,12px); font-size:8px; letter-spacing:.1em;}
     .bd-bio-txt h3{font-size:clamp(20px,2.9vh,30px); letter-spacing:.02em;}
@@ -415,10 +413,12 @@
       .bd-bio-photo{width:fit-content; max-width:100%;}
       .bd-bio-photo img{height:clamp(220px,34vh,320px);}
       .bd-wtca-layout{grid-template-columns:1fr; gap:14px;}
-      .bd-wtca-main .bd-photo-img img{height:clamp(190px,32vh,340px);}
+      .bd-wtca-main .bd-photo-img img{height:auto;}
       .bd-wtca-grid{grid-template-columns:repeat(2,1fr);}
-      .bd-wtca-grid .bd-photo img{height:clamp(112px,16vh,170px);}
-      #p3 .bd-sec-title,#p5 .bd-sec-title,#p5 .bd-sec-lead{white-space:normal;}
+      .bd-wtca-grid .bd-photo img{height:auto;}
+      #p5 .bd-sec-title,#p5 .bd-sec-lead{white-space:normal;}
+      #p3 .bd-sec-title{font-size:clamp(9px,2.5vw,14px);}
+      #p3 .bd-diff-item h3{font-size:clamp(10px,2.7vw,13px);}
       .bd-cover-bg img{width:100%; height:100%; object-fit:cover; object-position:80% 16%;}
       .bd-cover-bg::after{background:linear-gradient(180deg, rgba(7,22,18,.86) 0%, rgba(7,22,18,.9) 42%, rgba(7,22,18,.97) 100%);}
       .bd-cover-copy{max-width:none;}
@@ -426,13 +426,8 @@
       .bd-metric{display:flex; align-items:baseline; gap:14px; padding:8px 0; border-top:1px solid rgba(255,255,255,.14);}
       .bd-metric + .bd-metric{padding-left:0; border-left:0;}
       .bd-metric span{margin-top:0;}
-      .bd-embassy-grid{grid-template-columns:repeat(2,1fr);}
-      .bd-embassy-grid .bd-photo img{height:clamp(70px,12vh,110px);}
-      #p8 .bd-embassy-grid .bd-photo img{height:clamp(84px,15vh,150px);}
       .bd-closing-inner{display:block;}
       .bd-closing-actions{align-items:flex-start; margin-top:22px;}
-      #p8 .bd-embassy-grid .bd-photo:nth-child(4) img,
-      #p8 .bd-embassy-grid .bd-photo:nth-child(9) img{top:0; height:clamp(84px,15vh,150px);}
     }
     @media (max-width: 600px){
       .bd-logo{width:30px; height:30px;}
@@ -440,6 +435,7 @@
       .bd-brand-txt small{font-size:8px; letter-spacing:1px;}
       .bd-wtca-grid{gap:8px 10px;}
       .bd-photo figcaption{font-size:9.5px;}
+      #p7 .bd-wtca-main figcaption{font-size:7.5px;}
       .bd-note{display:none;}
       .bd-rail-in{gap:10px;}
       .bd-rail-title{font-size:10px;}
@@ -448,11 +444,11 @@
     }
     @media (max-height: 820px) and (min-width: 901px){
       #p3 .bd-sec-head{margin-bottom:clamp(8px,1.6vh,16px);}
-      #p3 .bd-sec-title{font-size:clamp(20px,3.2vh,34px); line-height:1.28;}
+      #p3 .bd-sec-title{font-size:clamp(15px,2.1vh,23px); line-height:1.28;}
       #p3 .bd-sec-lead{font-size:clamp(10.5px,1.34vh,12.5px); line-height:1.75; margin-top:clamp(5px,.9vh,10px);}
       #p3 .bd-diff-item{padding-top:clamp(8px,1.5vh,15px); padding-bottom:clamp(8px,1.5vh,15px);}
-      #p3 .bd-diff-item .bd-photo-img{height:clamp(84px,16.5vh,145px); margin-bottom:clamp(6px,1vh,10px);}
-      #p3 .bd-diff-item h3{font-size:clamp(15px,2vh,19px); margin:clamp(4px,.9vh,8px) 0 4px;}
+      #p3 .bd-diff-item .bd-photo-img{height:auto; aspect-ratio:16/9; margin-bottom:clamp(8px,1.3vh,14px);}
+      #p3 .bd-diff-item h3{font-size:clamp(10.5px,1.25vh,12.5px); margin:clamp(4px,.9vh,8px) 0 4px;}
       #p3 .bd-diff-item p{font-size:clamp(10px,1.3vh,12px); line-height:1.68; margin-top:clamp(5px,.9vh,9px);}
       #p3 .bd-diff-year{margin-top:clamp(5px,.9vh,9px);}
     }
@@ -462,8 +458,7 @@
       .bd-step{padding:7px 0;}
     }
     @media (max-height: 700px) and (max-width: 900px){
-      .bd-wtca-grid .bd-photo img{height:clamp(96px,15vh,140px);}
-      .bd-embassy-grid .bd-photo img{height:clamp(58px,10vh,90px);}
+      .bd-wtca-grid .bd-photo img{height:auto;}
     }
     @media (prefers-reduced-motion: reduce){
       *,*::before,*::after{transition-duration:.01ms !important; animation-duration:.01ms !important;}
@@ -485,10 +480,10 @@
         <button type="button" data-go="3">Perspective</button>
         <button type="button" data-go="4">Projects</button>
         <button type="button" data-go="5">GTN</button>
-        <button type="button" data-go="6" data-also="7">Global Network</button>
-        <button type="button" data-go="8">Expertise</button>
-        <button type="button" data-go="9">Education</button>
-        <button type="button" data-go="10">Contact</button>
+        <button type="button" data-go="6">Global Network</button>
+        <button type="button" data-go="7">Expertise</button>
+        <button type="button" data-go="8">Education</button>
+        <button type="button" data-go="9">Contact</button>
       </nav>
       <span class="bd-lang" aria-label="Language switch"><a href="../index.html" hreflang="zh-CN" lang="zh-CN">中文</a><i>|</i><b aria-current="true">EN</b></span>
       <a class="bd-cta" href="https://gatewaytonew.com/">Back to GTN ↗</a>
@@ -547,7 +542,7 @@
         </div>
         <div class="bd-bio rv" style="--d:.14s">
           <figure class="bd-bio-photo">
-            <img src="../../../../Intro/first-map/Photo%20Placeholder2.JPG" alt="Bruce Dong">
+            <img src="../bruce-dong-portrait.jpg" alt="Bruce Dong">
           </figure>
           <div class="bd-bio-txt">
             <h3>Bruce Dong</h3>
@@ -570,34 +565,30 @@
         <div class="bd-sec-head rv">
           <div class="bd-sec-label"><span>03 / PROFESSIONAL EXPERIENCE</span><span>THREE BUSINESS ENVIRONMENTS</span><i></i></div>
           <div>
-            <h2 class="bd-sec-title">Three business environments.<br>One international perspective.</h2>
-            <p class="bd-sec-lead">A global business perspective is built through experience, not simply exposure to different countries. Bruce's professional journey across Germany, China and Singapore has given him first-hand insight into three distinct business environments: multinational corporate management, China's rapidly evolving business landscape, and international business cooperation.</p>
+            <h2 class="bd-sec-title">Three business environments. One international perspective.</h2>
           </div>
         </div>
         <div class="bd-diff rv" style="--d:.14s">
           <article class="bd-diff-item">
-            <div class="bd-photo-img"><img src="../../../brand/GTN-Trade-Missions/images/商务访问_德国斯图加特4-RoroFrankAG合影.webp" alt="ROTO FRANK AG, Stuttgart, Germany" loading="lazy"></div>
+            <div class="bd-photo-img"><img src="../../../brand/GTN-Trade-Missions/images/商务访问_德国斯图加特4-RoroFrankAG合影.webp" alt="ROTO FRANK AG, Stuttgart, Germany" loading="lazy"><img class="bd-photo-flag" src="../../../flags/de.svg" alt="德国国旗"></div>
             <div class="bd-diff-no">01 / GERMANY</div>
             <h3>Multinational Business Management</h3>
-            <div class="bd-diff-meta">ROTO FRANK AG · Asia-Pacific Markets · General Manager</div>
+            <div class="bd-diff-meta">ROTO FRANK AG · Asia-Pacific · General Manager</div>
             <p>Bruce joined German multinational ROTO FRANK AG in 2008 and developed extensive experience in Asia-Pacific market operations and business management, eventually taking on a General Manager role. His work provided first-hand exposure to the management practices of an established European manufacturing group, including regional business development, market expansion and long-term operational management.</p>
-            <div class="bd-diff-year">INTERNATIONAL MANUFACTURING &amp; REGIONAL MANAGEMENT</div>
           </article>
           <article class="bd-diff-item">
-            <div class="bd-photo-img"><img src="../../../brand/GTN-Industry-Roundtables/images/商务访问_现场讨论3-中外代表团会谈.webp" alt="Discussion between Chinese and international delegations" loading="lazy"></div>
+            <div class="bd-photo-img"><img src="../../../brand/GTN-Industry-Roundtables/images/商务访问_现场讨论3-中外代表团会谈.webp" alt="Discussion between Chinese and international delegations" loading="lazy"><img class="bd-photo-flag" src="../../../flags/cn.svg" alt="中国国旗"></div>
             <div class="bd-diff-no">02 / CHINA</div>
             <h3>Business Growth, Strategy &amp; Transformation</h3>
-            <div class="bd-diff-meta">Listed Companies · Digital Business · Consulting &amp; Industry Research</div>
+            <div class="bd-diff-meta bd-diff-meta--tight">Listed Companies · Digital Business · Industry Research</div>
             <p>Bruce subsequently worked across China's corporate and consulting landscape, including organisations listed on Nasdaq and the New York Stock Exchange, as well as consulting and investment groups. His experience includes involvement in JD.com's direct retail business, an internal venture initiative at KE Holdings (Beike), corporate strategy, industry research and international business development.</p>
-            <div class="bd-diff-year">BUSINESS GROWTH &amp; CORPORATE STRATEGY</div>
           </article>
           <article class="bd-diff-item">
-            <div class="bd-photo-img"><img src="../../../brand/Bruce-WTCA/机构合作_WTCA首席执行官Annette Gregg.webp" alt="With WTCA CEO Annette Gregg" loading="lazy"></div>
+            <div class="bd-photo-img"><img src="../../../brand/Bruce-WTCA/机构合作_WTCA首席执行官Annette Gregg.webp" alt="With WTCA CEO Annette Gregg" loading="lazy"><img class="bd-photo-flag" src="../../../flags/sg.svg" alt="新加坡国旗"></div>
             <div class="bd-diff-no">03 / SINGAPORE</div>
-            <h3>International Business &amp; Institutional Cooperation</h3>
-            <div class="bd-diff-meta">WTC Singapore · Secretary General &amp; Chief Operating Officer</div>
+            <h3>International Business &amp; Cooperation</h3>
+            <div class="bd-diff-meta">WTC Singapore · Secretary General &amp; COO</div>
             <p>In 2025, Bruce joined WTC Singapore, a member organisation of the World Trade Centers Association (WTCA), as Secretary General and Chief Operating Officer. His work involves international business organisation management, cross-border engagement and the development of business connections across markets.</p>
-            <div class="bd-diff-year">GLOBAL BUSINESS NETWORK &amp; INTERNATIONAL ENGAGEMENT</div>
           </article>
         </div>
       </div>
@@ -636,7 +627,6 @@
           <div class="bd-sec-label"><span>05 / SELECTED PROJECT EXPERIENCE</span><span>REPRESENTATIVE WORK</span><i></i></div>
           <div>
             <h2 class="bd-sec-title">Turning strategic insight into practical business initiatives.</h2>
-            <p class="bd-sec-lead">Bruce's professional experience covers corporate strategy, organisational development, overseas market expansion and cross-border industry cooperation. Rather than presenting an extensive list of project names, this section highlights three areas of work that reflect the breadth of his professional experience.</p>
           </div>
         </div>
         <div class="bd-proj-grid rv" style="--d:.14s">
@@ -699,14 +689,6 @@
       <div class="bd-inner">
         <div class="bd-gallery-head bd-head--tight rv">
           <div class="bd-sec-label"><span>07 / GLOBAL NETWORK</span><span>INTERNATIONAL ENGAGEMENT</span><i></i></div>
-          <div>
-            <h2 class="bd-sec-title">Connected to the global business community.</h2>
-            <p class="bd-sec-lead">Through the World Trade Centers Association network and international business engagement, Bruce works with business organisations, entrepreneurs and industry representatives across different markets.</p>
-            <p class="bd-net-copy">WTC Singapore is part of the global network of the World Trade Centers Association (WTCA), connecting businesses and trade-related organisations across international markets. Through this network, Bruce engages with World Trade Center member organisations, international business communities and cross-border cooperation initiatives — with an emphasis on meaningful institutional engagement, business dialogue and opportunities to develop practical international partnerships.</p>
-            <div class="bd-net-tags">
-              <span>WTCA</span><span>WTC Singapore</span><span>WTC Mumbai</span><span>WTC Tokyo</span><span>WTC Jakarta</span><span>WTC Metro Manila</span><span>WTC Binh Duong New City</span>
-            </div>
-          </div>
         </div>
         <div class="bd-wtca-layout rv" style="--d:.14s">
           <figure class="bd-photo bd-wtca-main">
@@ -754,57 +736,48 @@
             <div class="bd-photo-img"><img src="../../../brand/Bruce-WTCA/%E6%9C%BA%E6%9E%84%E5%90%88%E4%BD%9C_WTC%20Metro%20Manila%E4%B8%BB%E5%B8%AD%E5%85%BC%E9%A6%96%E5%B8%AD%E6%89%A7%E8%A1%8C%E5%AE%98Pamela%20D.%20Pascual.webp" alt="WTC Metro Manila Chairman &amp; CEO Pamela D. Pascual" loading="lazy"></div>
             <figcaption title="WTC Metro Manila Chairman &amp; CEO Pamela D. Pascual"><span>11</span>WTC Metro Manila Chairman &amp; CEO Pamela D. Pascual</figcaption>
           </figure>
+          <figure class="bd-photo">
+            <div class="bd-photo-img"><img src="../../../brand/Bruce-Embassy/%E5%95%86%E5%8A%A1%E8%AE%BF%E9%97%AE_%E6%96%B0%E5%8A%A0%E5%9D%A1%E9%99%88%E6%B5%B7%E6%B3%89.webp" alt="Peter Tan, Ambassador of Singapore to China" loading="lazy"></div>
+            <figcaption title="Peter Tan, Ambassador of Singapore to China"><span>12</span>Peter Tan, Ambassador of Singapore to China</figcaption>
+          </figure>
+          <figure class="bd-photo">
+            <div class="bd-photo-img"><img src="../../../brand/Bruce-Embassy/%E5%95%86%E5%8A%A1%E8%AE%BF%E9%97%AE_%E7%8E%8B%E7%91%9E%E6%9D%B0-Heng%20Swee%20Keat.webp" alt="Heng Swee Keat, former Deputy Prime Minister of Singapore" loading="lazy"></div>
+            <figcaption title="Heng Swee Keat, former Deputy Prime Minister of Singapore"><span>13</span>Heng Swee Keat, former Deputy Prime Minister of Singapore</figcaption>
+          </figure>
+          <figure class="bd-photo">
+            <div class="bd-photo-img"><img src="../../../brand/Bruce-Embassy/%E5%95%86%E5%8A%A1%E8%AE%BF%E9%97%AE_%E8%8F%B2%E5%BE%8B%E5%AE%BE2026%E6%A0%BC%E4%BC%A6%C2%B7%E4%BD%A9%E5%B0%BC%E4%BA%9A%E5%85%B0%E8%BE%BE.webp" alt="Glenn Peñaranda, Commercial Counsellor, Philippine Embassy" loading="lazy"></div>
+            <figcaption title="Glenn Peñaranda, Commercial Counsellor, Philippine Embassy"><span>14</span>Glenn Peñaranda, Commercial Counsellor, Philippine Embassy</figcaption>
+          </figure>
+          <figure class="bd-photo">
+            <div class="bd-photo-img"><img src="../../../brand/Bruce-Embassy/%E5%95%86%E5%8A%A1%E8%AE%BF%E9%97%AE_%E8%90%A8%E5%B0%94%E7%93%A6%E5%A4%9A-Paola%20Caballero.webp" alt="Paola Caballero, Counsellor, Embassy of El Salvador in China" loading="lazy"></div>
+            <figcaption title="Paola Caballero, Counsellor, Embassy of El Salvador in China"><span>15</span>Paola Caballero, Counsellor, Embassy of El Salvador in China</figcaption>
+          </figure>
+          <figure class="bd-photo">
+            <div class="bd-photo-img"><img src="../../../brand/Bruce-Embassy/%E5%95%86%E5%8A%A1%E8%AE%BF%E9%97%AE_%E8%91%A1%E8%90%84%E7%89%99%E4%BC%AF%E7%BA%B3%E5%BE%B7Bernardo.webp" alt="Bernardo Mendia, Secretary-General, Portugal-China Chamber" loading="lazy"></div>
+            <figcaption title="Bernardo Mendia, Secretary-General, Portugal-China Chamber"><span>16</span>Bernardo Mendia, Secretary-General, Portugal-China Chamber</figcaption>
+          </figure>
+          <figure class="bd-photo">
+            <div class="bd-photo-img"><img src="../../../brand/Bruce-Embassy/%E5%95%86%E5%8A%A1%E8%AE%BF%E9%97%AE_%E9%A9%AC%E5%B0%94%E4%BB%A3%E5%A4%AB%E6%B3%95%E6%B3%BD%E5%B0%94%C2%B7%E7%BA%B3%E5%90%89%E5%B8%83.webp" alt="Dr. Fazeel Najeeb, Ambassador of the Maldives to China" loading="lazy"></div>
+            <figcaption title="Dr. Fazeel Najeeb, Ambassador of the Maldives to China"><span>17</span>Dr. Fazeel Najeeb, Ambassador of the Maldives to China</figcaption>
+          </figure>
+          <figure class="bd-photo">
+            <div class="bd-photo-img"><img src="../../../brand/Bruce-Embassy/%E5%95%86%E5%8A%A1%E8%AE%BF%E9%97%AE_%E4%BC%8A%E6%8B%89%E5%85%8B-%E8%89%BE%E5%93%88%E8%BF%88%E5%BE%B7%C2%B7%E8%B4%9D%E5%B0%94%E7%93%A6%E5%88%A9.webp" alt="Ahmad Tahsin Berwari, Ambassador of Iraq to China" loading="lazy" style="object-position:center 0%"></div>
+            <figcaption title="Ahmad Tahsin Berwari, Ambassador of Iraq to China"><span>18</span>Ahmad Tahsin Berwari, Ambassador of Iraq to China</figcaption>
+          </figure>
+          <figure class="bd-photo">
+            <div class="bd-photo-img"><img src="../../../brand/Bruce-Embassy/%E5%95%86%E5%8A%A1%E8%AE%BF%E9%97%AE_%E5%A2%A8%E8%A5%BF%E5%93%A5%E9%A9%BB%E5%8D%8E%E5%8F%82%E8%B5%9ESantiago%20TOLEDO.webp" alt="Santiago Toledo, Counsellor, Embassy of Mexico in China" loading="lazy"></div>
+            <figcaption title="Santiago Toledo, Counsellor, Embassy of Mexico in China"><span>19</span>Santiago Toledo, Counsellor, Embassy of Mexico in China</figcaption>
+          </figure>
+          <figure class="bd-photo">
+            <div class="bd-photo-img"><img src="../../../brand/Bruce-Embassy/%E6%9C%BA%E6%9E%84%E5%90%88%E4%BD%9C_%E6%9F%8F%E6%9E%97%E9%A9%BB%E5%8D%8E%E8%81%94%E7%BB%9C%E5%A4%842-%E6%9F%8F%E6%9E%97%E4%BB%A3%E8%A1%A8%E5%9B%A2%E5%90%88%E5%BD%B1.webp" alt="Berlin Liaison Office in China" loading="lazy" style="object-position:center 0%"></div>
+            <figcaption title="Berlin Liaison Office in China"><span>20</span>Berlin Liaison Office in China</figcaption>
+          </figure>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 08 Global Dialogue -->
-    <section class="bd-page bd-gallery--dark bd-dark" id="p8" data-theme="dark" data-title="Global Dialogue">
-      <div class="bd-inner">
-        <div class="bd-gallery-head bd-head--tight rv">
-          <div class="bd-sec-label bd-sec-label--gold"><span>08 / GLOBAL DIALOGUE</span><i></i></div>
-        </div>
-        <div class="bd-embassy-grid rv" style="--d:.14s">
-          <figure class="bd-photo">
-            <div class="bd-photo-img"><img src="../../../brand/Bruce-Embassy/%E5%95%86%E5%8A%A1%E8%AE%BF%E9%97%AE_%E7%8E%8B%E7%91%9E%E6%9D%B0-Heng%20Swee%20Keat.webp" alt="Heng Swee Keat, former Deputy Prime Minister and Minister for Finance of Singapore" loading="lazy"></div>
-            <figcaption title="Heng Swee Keat, former Deputy Prime Minister and Minister for Finance of Singapore"><span>01</span>Heng Swee Keat, former Deputy Prime Minister and Minister for Finance of Singapore</figcaption>
-          </figure>
-          <figure class="bd-photo">
-            <div class="bd-photo-img"><img src="../../../brand/Bruce-Embassy/%E5%95%86%E5%8A%A1%E8%AE%BF%E9%97%AE_%E8%8F%B2%E5%BE%8B%E5%AE%BE2026%E6%A0%BC%E4%BC%A6%C2%B7%E4%BD%A9%E5%B0%BC%E4%BA%9A%E5%85%B0%E8%BE%BE.webp" alt="Philippines 2026, Glenn Peñaranda" loading="lazy"></div>
-            <figcaption title="Philippines 2026 · Glenn Peñaranda"><span>02</span>Philippines 2026 · Glenn Peñaranda</figcaption>
-          </figure>
-          <figure class="bd-photo">
-            <div class="bd-photo-img"><img src="../../../brand/Bruce-Embassy/%E5%95%86%E5%8A%A1%E8%AE%BF%E9%97%AE_%E8%90%A8%E5%B0%94%E7%93%A6%E5%A4%9A-Paola%20Caballero.webp" alt="El Salvador, Paola Caballero" loading="lazy"></div>
-            <figcaption title="El Salvador · Paola Caballero"><span>03</span>El Salvador · Paola Caballero</figcaption>
-          </figure>
-          <figure class="bd-photo">
-            <div class="bd-photo-img"><img src="../../../brand/Bruce-Embassy/%E5%95%86%E5%8A%A1%E8%AE%BF%E9%97%AE_%E8%91%A1%E8%90%84%E7%89%99%E4%BC%AF%E7%BA%B3%E5%BE%B7Bernardo.webp" alt="Portugal, Bernardo" loading="lazy"></div>
-            <figcaption title="Portugal · Bernardo"><span>04</span>Portugal · Bernardo</figcaption>
-          </figure>
-          <figure class="bd-photo">
-            <div class="bd-photo-img"><img src="../../../brand/Bruce-Embassy/%E5%95%86%E5%8A%A1%E8%AE%BF%E9%97%AE_%E9%A9%AC%E5%B0%94%E4%BB%A3%E5%A4%AB%E6%B3%95%E6%B3%BD%E5%B0%94%C2%B7%E7%BA%B3%E5%90%89%E5%B8%83.webp" alt="Maldives, Fazel Najeeb" loading="lazy"></div>
-            <figcaption title="Maldives · Fazel Najeeb"><span>05</span>Maldives · Fazel Najeeb</figcaption>
-          </figure>
-          <figure class="bd-photo">
-            <div class="bd-photo-img"><img src="../../../brand/Bruce-Embassy/%E5%95%86%E5%8A%A1%E8%AE%BF%E9%97%AE_%E4%BC%8A%E6%8B%89%E5%85%8B-%E8%89%BE%E5%93%88%E8%BF%88%E5%BE%B7%C2%B7%E8%B4%9D%E5%B0%94%E7%93%A6%E5%88%A9.webp" alt="Iraq, Ahmed Barwari" loading="lazy" style="object-position:center 0%"></div>
-            <figcaption title="Iraq · Ahmed Barwari"><span>06</span>Iraq · Ahmed Barwari</figcaption>
-          </figure>
-          <figure class="bd-photo">
-            <div class="bd-photo-img"><img src="../../../brand/Bruce-Embassy/%E5%95%86%E5%8A%A1%E8%AE%BF%E9%97%AE_%E5%A2%A8%E8%A5%BF%E5%93%A5%E9%A9%BB%E5%8D%8E%E5%8F%82%E8%B5%9ESantiago%20TOLEDO.webp" alt="Santiago Toledo, Counsellor at the Embassy of Mexico in China" loading="lazy"></div>
-            <figcaption title="Counsellor, Embassy of Mexico in China · Santiago Toledo"><span>07</span>Counsellor, Embassy of Mexico in China · Santiago Toledo</figcaption>
-          </figure>
-          <figure class="bd-photo">
-            <div class="bd-photo-img"><img src="../../../brand/Bruce-Embassy/%E5%95%86%E5%8A%A1%E8%AE%BF%E9%97%AE_%E6%96%B0%E5%8A%A0%E5%9D%A1%E9%99%88%E6%B5%B7%E6%B3%89.webp" alt="Singapore, Chen Haiquan" loading="lazy"></div>
-            <figcaption title="Singapore · Chen Haiquan"><span>08</span>Singapore · Chen Haiquan</figcaption>
-          </figure>
-          <figure class="bd-photo">
-            <div class="bd-photo-img"><img src="../../../brand/Bruce-Embassy/%E6%9C%BA%E6%9E%84%E5%90%88%E4%BD%9C_%E6%9F%8F%E6%9E%97%E9%A9%BB%E5%8D%8E%E8%81%94%E7%BB%9C%E5%A4%842-%E6%9F%8F%E6%9E%97%E4%BB%A3%E8%A1%A8%E5%9B%A2%E5%90%88%E5%BD%B1.webp" alt="Berlin Liaison Office in China" loading="lazy" style="object-position:center 0%"></div>
-            <figcaption title="Berlin Liaison Office in China"><span>09</span>Berlin Liaison Office in China</figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
+    
 
     <!-- 09 Professional Expertise & Knowledge Sharing -->
     <section class="bd-page bd-expertise bd-dark" id="p9" data-theme="dark" data-title="Professional Expertise">

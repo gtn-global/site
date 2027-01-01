@@ -206,17 +206,19 @@
   const flowGrid = document.getElementById('flow-grid');
   canvasTiles.forEach((t, i) => {
     const n = String(i + 1).padStart(2, '0');
+    const src = t.querySelector('img').getAttribute('src');
     const fig = document.createElement('figure');
     fig.className = 'tile';
-    fig.innerHTML = '<img src="wall/client-' + n + '.webp" alt="GTN 客户足迹 ' + n + '" loading="lazy"><figcaption class="cap">' + n + ' / 40</figcaption>';
-    fig.dataset.src = 'wall/client-' + n + '.webp';
-    fig.dataset.cap = n + ' / 40 · wall/client-' + n + '.webp';
+    fig.innerHTML = '<img src="' + src + '" alt="GTN 客户足迹 ' + n + '" loading="lazy"><figcaption class="cap">' + n + ' / 40</figcaption>';
+    fig.dataset.src = src;
+    fig.dataset.cap = n + ' / 40 · ' + src;
     flowGrid.appendChild(fig);
   });
   canvasTiles.forEach((t, i) => {
     const n = String(i + 1).padStart(2, '0');
-    t.dataset.src = 'wall/client-' + n + '.webp';
-    t.dataset.cap = n + ' / 40 · wall/client-' + n + '.webp';
+    const src = t.querySelector('img').getAttribute('src');
+    t.dataset.src = src;
+    t.dataset.cap = n + ' / 40 · ' + src;
   });
 
   const modeBtns = [...document.querySelectorAll('.bar button[data-mode]')];

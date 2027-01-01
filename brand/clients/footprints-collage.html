@@ -102,8 +102,9 @@
   const tiles = [...document.querySelectorAll('#grid .tile')];
   tiles.forEach((t, i) => {
     const n = String(i + 1).padStart(2, '0');
-    t.dataset.src = 'wall/client-' + n + '.webp';
-    t.dataset.cap = n + ' / 40 · wall/client-' + n + '.webp';
+    const src = t.querySelector('img').getAttribute('src');
+    t.dataset.src = src;
+    t.dataset.cap = n + ' / 40 · ' + src;
   });
   function fit(){
     const s = Math.min(window.innerWidth / 1600, window.innerHeight / 900) * 0.98;
